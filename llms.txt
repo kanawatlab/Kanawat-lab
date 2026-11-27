@@ -1,0 +1,68 @@
+# อาจารย์กณวรรธน์ กลับกลายดี (Kanawat Klabklaydee)
+
+> Executive and lecturer in Thailand with 19 years in technology. Executive Vice President at Codefin Co., Ltd. and special lecturer in Financial and Insurance Technology at KMITL. Shares practical knowledge on strategic technology, innovation management, AI for organisations, AI-DLC, AI project management, Agile, Lean software development, service delivery, FinTech, InsurTech and CRM. Teaching style: friendly, hands-on, built on real projects, explained in business language.
+
+ผู้บริหารและอาจารย์ ประสบการณ์ 19 ปีในงานเทคโนโลยี รองประธานบริหาร บริษัท โค้ดฟิน จำกัด และอาจารย์พิเศษด้านเทคโนโลยีการเงินและประกันภัย สจล. สอนแบบเป็นกันเอง เน้นลงมือทำจากงานจริง
+
+## Expertise / ความเชี่ยวชาญ
+- Strategic Technology, Innovation Management
+- AI for Business, AI-DLC, AI Project Management, AI Governance & PDPA
+- Agile, Lean Software Development, Service Delivery
+- FinTech, InsurTech, CRM & sales pipeline
+
+## Education / การศึกษา
+- MBA, Strategic Management — Thammasat University
+- B.Eng., Computer Engineering — Naresuan University
+
+## Courses 2027 / หลักสูตรปี 2027
+- Strategic Technology for Executives (กลยุทธ์เทคโนโลยีสำหรับผู้บริหาร): Build a technology roadmap tied to business goals and make principled investment decisions
+- Innovation Management in Practice (การบริหารนวัตกรรมในองค์กร): Set up a system that turns ideas into scaled innovation, repeatedly
+- AI Agents for Business Operations (AI Agent สำหรับงานธุรกิจ): Design multi-step AI agents that work, with human checkpoints
+- AI Project Management (การบริหารโครงการ AI): Deliver uncertain AI projects — and use AI to run projects
+- AI Governance, PDPA & Data Security (ธรรมาภิบาล AI, PDPA และความปลอดภัยข้อมูล): Set responsible-AI rules aligned with PDPA and ISO/IEC 27001
+- AI-DLC: The AI-Driven Development Life Cycle (AI-DLC: พัฒนาซอฟต์แวร์ด้วย AI ทั้งวงจร): Rework the development life cycle so AI and the team ship faster without losing quality
+- Agile & Lean Software Development (Agile และ Lean Software Development): Deliver in short cycles, cut waste and measure lead time
+- Service Delivery for Software Firms (Service Delivery สำหรับบริษัทซอฟต์แวร์): Deliver and run client systems to SLA and keep clients satisfied
+- AI-powered CRM & Revenue Operations (AI-powered CRM และ Revenue Operations): Use CRM data and AI to grow sales and keep customers
+- AI in FinTech & InsurTech (AI ในธุรกิจการเงินและประกันภัย): Design AI-powered digital financial services that work under regulation
+- From Business Idea to Prototype with AI (จากไอเดียสู่ต้นแบบธุรกิจด้วย AI): Test a business idea fast with an AI-built prototype — no coding — and pitch it so leaders or investors can see it
+
+## Glossary / คำศัพท์
+- [Technology Roadmap](https://YOUR-DOMAIN.com/#blog-technology-roadmap): A plan sequencing technology investments against business goals. — แผนลำดับการลงทุนเทคโนโลยีที่ผูกกับเป้าหมายธุรกิจ
+- [Build vs Buy](https://YOUR-DOMAIN.com/#blog-build-vs-buy): Choosing whether to build a system, buy one, or partner. — การตัดสินใจระหว่างพัฒนาระบบเอง ซื้อสำเร็จรูป หรือร่วมมือกับพันธมิตร
+- [Digital Transformation](https://YOUR-DOMAIN.com/#blog-digital-transformation): Reshaping processes, business models and culture with digital technology. — การปรับกระบวนการ โมเดลธุรกิจ และวัฒนธรรมองค์กรด้วยเทคโนโลยีดิจิทัล
+- [API](https://YOUR-DOMAIN.com/#blog-api): A standard way for two systems to talk and exchange data. — ช่องทางมาตรฐานให้ระบบสองระบบคุยและแลกเปลี่ยนข้อมูลกัน
+- [OCR](https://YOUR-DOMAIN.com/#blog-ocr): Turning text in images into editable text. — เทคโนโลยีอ่านตัวอักษรจากภาพให้เป็นข้อความ
+- [eKYC](https://YOUR-DOMAIN.com/#blog-ekyc): Verifying a customer's identity online instead of in person. — การยืนยันตัวตนลูกค้าทางออนไลน์ แทนการไปพบเจ้าหน้าที่
+- [PromptPay](https://YOUR-DOMAIN.com/#blog-promptpay): Thailand's transfer system using a phone or ID number instead of an account number. — ระบบโอนเงินของไทยที่ใช้เบอร์มือถือหรือเลขบัตรประชาชนแทนเลขบัญชี
+- [Robo-Advisor](https://YOUR-DOMAIN.com/#blog-robo-advisor): Automated investment advice and portfolio management. — ระบบแนะนำและจัดพอร์ตการลงทุนอัตโนมัติ
+- [Open Banking](https://YOUR-DOMAIN.com/#blog-open-banking): Securely sharing account data with other providers, with consent. — การแชร์ข้อมูลบัญชีให้ผู้ให้บริการอื่นอย่างปลอดภัย โดยลูกค้ายินยอม
+- [CRM](https://YOUR-DOMAIN.com/#blog-crm): Customer relationship management. — ระบบบริหารความสัมพันธ์และข้อมูลลูกค้า
+- [Sales Pipeline](https://YOUR-DOMAIN.com/#blog-pipeline): The stages an opportunity moves through until it closes. — ลำดับขั้นของโอกาสขายตั้งแต่เริ่มคุยจนปิดการขาย
+- [Win Rate](https://YOUR-DOMAIN.com/#blog-win-rate): The share of opportunities that end in a sale. — สัดส่วนโอกาสขายที่ปิดได้สำเร็จ
+- [Churn](https://YOUR-DOMAIN.com/#blog-churn): The rate at which customers stop using a service. — อัตราลูกค้าที่เลิกใช้บริการในช่วงเวลาหนึ่ง
+- [CLV](https://YOUR-DOMAIN.com/#blog-clv): Total revenue expected from one customer over the relationship. — มูลค่ารายได้รวมที่คาดว่าจะได้จากลูกค้าหนึ่งรายตลอดความสัมพันธ์
+- [LLM](https://YOUR-DOMAIN.com/#blog-llm): Large language model — the engine behind AI assistants. — โมเดลภาษาขนาดใหญ่ ที่อยู่เบื้องหลังผู้ช่วย AI
+- [RAG](https://YOUR-DOMAIN.com/#blog-rag): Letting AI look up documents before it answers. — ให้ AI ค้นข้อมูลจากเอกสารก่อนตอบ
+- [AI Agent](https://YOUR-DOMAIN.com/#blog-ai-agent): AI that carries out multi-step work and uses tools. — AI ที่ทำงานหลายขั้นตอนและใช้เครื่องมือได้เอง
+- [Prompt](https://YOUR-DOMAIN.com/#blog-prompt): The instruction or question you give an AI. — คำสั่งหรือคำถามที่เราพิมพ์ให้ AI
+- [Vibe Coding](https://YOUR-DOMAIN.com/#blog-vibe-coding): Building software by describing what you want and letting AI write the code. — สร้างซอฟต์แวร์โดยอธิบายสิ่งที่ต้องการ แล้วให้ AI เขียนโค้ด
+- [PDPA](https://YOUR-DOMAIN.com/#blog-pdpa): Thailand's Personal Data Protection Act. — พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคลของไทย
+- [ISO/IEC 27001](https://YOUR-DOMAIN.com/#blog-iso-27001): The standard for information security management systems. — มาตรฐานระบบบริหารความมั่นคงปลอดภัยสารสนเทศ
+- [Innovation Management](https://YOUR-DOMAIN.com/#blog-innovation-management): Managing innovation as a repeatable system, not a lucky accident. — การบริหารให้องค์กรสร้างนวัตกรรมได้อย่างเป็นระบบและต่อเนื่อง
+- [Agile](https://YOUR-DOMAIN.com/#blog-agile): Delivering value in short cycles and adapting as needs change. — แนวคิดการทำงานที่ส่งมอบคุณค่าเป็นรอบสั้น และปรับตัวตามความต้องการที่เปลี่ยน
+- [Lean Software Development](https://YOUR-DOMAIN.com/#blog-lean-software-development): Building software by cutting waste and delivering customer value as fast as possible. — การพัฒนาซอฟต์แวร์แบบลดความสูญเปล่า ส่งมอบคุณค่าให้ลูกค้าเร็วที่สุด
+- [AI-DLC](https://YOUR-DOMAIN.com/#blog-ai-dlc): AI-Driven Development Life Cycle — software delivery with AI at the centre. — วงจรการพัฒนาซอฟต์แวร์ที่ขับเคลื่อนด้วย AI (AI-Driven Development Life Cycle)
+- [AI Project Management](https://YOUR-DOMAIN.com/#blog-ai-project-management): Managing AI projects — and using AI to manage projects. — การบริหารโครงการ AI และการใช้ AI ช่วยบริหารโครงการ
+- [Service Delivery](https://YOUR-DOMAIN.com/#blog-service-delivery): Delivering IT services to clients at the agreed quality. — การส่งมอบบริการไอทีให้ลูกค้าได้ตามคุณภาพและข้อตกลง
+- [TOR / BRS](https://YOUR-DOMAIN.com/#blog-tor-brs): Terms of reference and business requirement specification. — เอกสารขอบเขตงานและข้อกำหนดความต้องการทางธุรกิจ
+- [Sprint](https://YOUR-DOMAIN.com/#blog-sprint): A short Scrum cycle that ends with usable work. — รอบการทำงานสั้น ๆ ใน Scrum ที่ส่งมอบงานที่ใช้ได้ทุกครั้ง
+- [MVP](https://YOUR-DOMAIN.com/#blog-mvp): Minimum viable product — the smallest usable first version. — ผลิตภัณฑ์รุ่นแรกที่เล็กที่สุดแต่ใช้งานได้
+- [UAT](https://YOUR-DOMAIN.com/#blog-uat): User acceptance testing before sign-off. — การทดสอบโดยผู้ใช้จริงก่อนรับมอบระบบ
+
+## Contact / ติดต่อ
+- Email: kanawat.lab@gmail.com
+- LinkedIn: https://www.linkedin.com/in/kanawat/
+- Medium: https://medium.com/@aobklab
+- FutureSkill: https://futureskill.co/instructor/detail/429
+- Google Scholar: https://scholar.google.com/citations?user=siaSFcsAAAAJ
