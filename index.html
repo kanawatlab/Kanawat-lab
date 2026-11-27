@@ -60,13 +60,10 @@ nav .in{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px)}
 .lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 /* hero */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(84vh,720px);position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(55% 45% at 22% 18%,rgba(60,210,255,.32),transparent 62%),radial-gradient(50% 42% at 82% 26%,rgba(170,120,255,.3),transparent 62%),radial-gradient(60% 50% at 55% 95%,rgba(80,130,255,.45),transparent 70%),linear-gradient(160deg,#0c2a7a 0%,#1440b0 50%,#0a2266 100%)}
-.hero::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(220,245,255,.07) 0 1px,transparent 1px 4px)}
 .hero>.holo-grid{z-index:0}
 .vis::after{display:none}
 .hero .txt{padding:clamp(40px,6vw,88px) clamp(24px,4vw,56px) 44px max(5vw,16px);align-self:stretch;display:flex;flex-direction:column;justify-content:center;position:relative;isolation:isolate;overflow:hidden;
  background:transparent;color:#fff}
-.hero .txt::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(255,255,255,.3) 1.2px,transparent 1.4px);background-size:22px 22px;-webkit-mask-image:linear-gradient(135deg,#000 0%,transparent 60%);mask-image:linear-gradient(135deg,#000 0%,transparent 60%)}
-.hero .txt::after{content:"";position:absolute;z-index:-1;width:420px;height:420px;left:-180px;bottom:-200px;border-radius:50%;border:1px solid rgba(255,255,255,.22);box-shadow:0 0 0 60px rgba(255,255,255,.04),0 0 0 120px rgba(255,255,255,.03)}
 .hero .chips a{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.38);color:#fff;backdrop-filter:blur(6px)}.hero .chips a:hover{background:#fff;color:#1d4ed8;border-color:#fff}
 .hero h1{color:#fff;text-shadow:0 2px 18px rgba(20,50,160,.35)}.hero .eyebrow{color:#d6f6ff}.hero .lead{color:#eef4ff}.hero .exlabel{color:#e2ecff}
 .lead{color:var(--mute);font-size:18px}
@@ -275,7 +272,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
     <div class="exlabel"><span data-l="th">ความเชี่ยวชาญ</span><span data-l="en">Areas of expertise</span></div>
     <div class="chips" id="chips"></div>
   </div>
-  <div class="vis" aria-hidden="true"><div class="holo-ring" style="width:78%;aspect-ratio:1;left:11%;top:6%"></div><div class="holo-ring" style="width:52%;aspect-ratio:1;left:24%;top:19%;animation-delay:-2.5s"></div><svg id="net" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid meet"></svg></div>
+  <div class="vis" aria-hidden="true"><svg id="net" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid meet"></svg></div>
 </header>
 
 <section class="band" id="learn" style="background:var(--card)"><div class="wrap">
@@ -702,9 +699,6 @@ document.getElementById('certs').innerHTML=["AI Ethics","AI for Data Entry Speci
  let o=`<defs><radialGradient id="qg"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#9fc0ff" stop-opacity=".6"/><stop offset="1" stop-color="#9fc0ff" stop-opacity="0"/></radialGradient>
  <radialGradient id="sp" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#cfe0ff" stop-opacity=".55"/><stop offset="1" stop-color="#7fa6ff" stop-opacity=".25"/></radialGradient>
  <linearGradient id="pl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ff5ff" stop-opacity=".32"/><stop offset=".5" stop-color="#c9a2ff" stop-opacity=".2"/><stop offset="1" stop-color="#ffffff" stop-opacity=".06"/></linearGradient></defs>`;
- // flowing wave functions
- for(let k=0;k<3;k++){let d=`M-240 ${70+k*16}`;for(let x=-240;x<=840;x+=30)d+=` Q${x+15} ${70+k*16+(k%2?-1:1)*(14-k*3)} ${x+30} ${70+k*16}`;o+=`<path class="wave" style="animation-duration:${5+k*2}s" d="${d}" fill="none" stroke="#fff" stroke-opacity="${.28-k*.07}" stroke-width="1.4"/>`}
- for(let k=0;k<2;k++){let y=540+k*18,d=`M-240 ${y}`;for(let x=-240;x<=840;x+=40)d+=` Q${x+20} ${y+(k?-10:10)} ${x+40} ${y}`;o+=`<path class="wave" style="animation-duration:${7+k*3}s" d="${d}" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1.2"/>`}
  // stacked chip plates
  const hx=268,hy=134,cy0=c-10;
  for(let k=3;k>=0;k--){const dy=k*14;o+=`<polygon points="${c},${cy0-hy+dy} ${c+hx},${cy0+dy} ${c},${cy0+hy+dy} ${c-hx},${cy0+dy}" fill="${k?'#0d2a7a':'url(#pl)'}" fill-opacity="${k?.55-k*.1:1}" stroke="#fff" stroke-opacity="${k?.12:.45}"/>`}
