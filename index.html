@@ -457,7 +457,7 @@ tabs.addEventListener('keydown',e=>{const bs=[...tabs.querySelectorAll('button')
 showL('strategy');
 const EXP=[["Strategic Technology","Strategic Technology","#learn","strategy"],["Innovation Management","Innovation Management","#blog-innovation-management"],
  ["AI สำหรับธุรกิจ","AI for Business","#learn","ai"],["AI-DLC","AI-DLC","#blog-ai-dlc"],["AI Project Management","AI Project Management","#blog-ai-project-management"],
- ["Agile","Agile","#blog-agile"],["Lean Software Development","Lean Software Development","#blog-lean-software-development"],["Service Delivery","Service Delivery","#blog-service-delivery"],
+ ["Agile Process","Agile Process","#blog-agile"],["Lean Software Development","Lean Software Development","#blog-lean-software-development"],["Service Delivery","Service Delivery","#blog-service-delivery"],
  ["FinTech","FinTech","#learn","fintech"],["InsurTech","InsurTech","#learn","insurtech"],["CRM & Sales Pipeline","CRM & Sales Pipeline","#learn","crm"]];
 document.getElementById('chips').innerHTML=EXP.map(x=>`<a href="${x[2]}"${x[3]?` data-id="${x[3]}"`:''}>${T(x[0],x[1])}</a>`).join('');
 document.getElementById('chips').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.dataset.id)showL(a.dataset.id)});
