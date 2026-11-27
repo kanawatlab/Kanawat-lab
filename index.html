@@ -697,7 +697,8 @@ document.getElementById('certs').innerHTML=["AI Ethics","AI for Data Entry Speci
 /* ---------- hero: quantum knowledge chip ---------- */
 {const s=document.getElementById('net'),c=300,S=52,n=5,ns='http://www.w3.org/2000/svg';
  const P=(i,j)=>[c+(i-j)*S,c+(i+j-4)*S*.5-10];
- const lab={"0,0":"FinTech","4,0":"InsurTech","0,4":"Startup","4,4":"AI","4,2":"CRM","2,4":"Agile"};
+ const lab={"0,0":"AI for Business","4,0":"FinTech","4,4":"CRM","0,4":"InsurTech"};
+ const tags={"2,0":"AI-DLC","3,1":"AI Project Mgmt","4,2":"Service Delivery","2,4":"Lean","1,3":"Agile Process","0,2":"Innovation Mgmt"};
  let o=`<defs><radialGradient id="qg"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#9fc0ff" stop-opacity=".6"/><stop offset="1" stop-color="#9fc0ff" stop-opacity="0"/></radialGradient>
  <radialGradient id="sp" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#cfe0ff" stop-opacity=".55"/><stop offset="1" stop-color="#7fa6ff" stop-opacity=".25"/></radialGradient>
  <linearGradient id="pl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ff5ff" stop-opacity=".32"/><stop offset=".5" stop-color="#c9a2ff" stop-opacity=".2"/><stop offset="1" stop-color="#ffffff" stop-opacity=".06"/></linearGradient></defs>`;
@@ -715,6 +716,7 @@ document.getElementById('certs').innerHTML=["AI Ethics","AI for Data Entry Speci
   <ellipse cx="${x}" cy="${y-r*3.2}" rx="${r}" ry="${r*.32}" fill="none" stroke="#fff" stroke-opacity=".55"/>
   <g class="spin2" style="transform-origin:${x}px ${y-r*3.2}px;animation-duration:${dur}s"><line x1="${x}" y1="${y-r*3.2}" x2="${x+r*.55}" y2="${y-r*3.2-r*.8}" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="${x+r*.55}" cy="${y-r*3.2-r*.8}" r="2.6" fill="#fff"/></g>`;
  Object.entries(lab).forEach(([k,name],m)=>{const [i,j]=k.split(',').map(Number),[x,y]=P(i,j);o+=bloch(x,y,13,5+m)+`<text x="${x}" y="${y-13*3.2-22}" text-anchor="middle">${name}</text>`});
+ Object.entries(tags).forEach(([k,name])=>{const [i,j]=k.split(',').map(Number),[x,y]=P(i,j),w=name.length*7.2+18;o+=`<g class="tagq"><circle cx="${x}" cy="${y}" r="6" fill="#9fd8ff"/><rect x="${x-w/2}" y="${y-36}" width="${w}" height="22" rx="11" fill="#0b2470" fill-opacity=".72" stroke="#bfe0ff" stroke-opacity=".7"/><text x="${x}" y="${y-20.5}" text-anchor="middle" style="font-size:12.5px;stroke:none">${name}</text></g>`});
  const [x0,y0]=P(2,2);o+=`<circle class="pulse" cx="${x0}" cy="${y0-70}" r="62" fill="url(#qg)"/>`+bloch(x0,y0,22,9);
  o+=`<rect x="${c-100}" y="${c+150}" width="200" height="36" rx="18" fill="#fff"/><text x="${c}" y="${c+174}" text-anchor="middle" style="fill:#0a2580;font-weight:700;stroke:none">Strategic Technology</text><line x1="${c}" y1="${c+150}" x2="${c}" y2="${y0+8}" stroke="#fff" stroke-opacity=".35" stroke-dasharray="2 4"/>`;
  s.innerHTML=o;
