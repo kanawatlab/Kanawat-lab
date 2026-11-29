@@ -11,7 +11,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-PFgHiO9qIenZA0/7mfZJ7yaigEajjsv8HZn4Cmwpudk=' 'sha256-uqnM0JhOaHFNbSjETvvJMV1Y2++UmNVglLzk4X78JvY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-PFgHiO9qIenZA0/7mfZJ7yaigEajjsv8HZn4Cmwpudk=' 'sha256-PsstUm4Lv16UV4uU3siGFiGe25Qa8i54NeZFL6CmQMc='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -1549,8 +1549,8 @@ document.getElementById('certs').innerHTML=CI.map(c=>`<div class="czc"><div clas
    GC.forEach(q=>{if(!still){q.y-=q.v*dt;q.p+=dt*2.6;if(q.y<lv+.02){q.y=.88;q.x=.24+R()*.52}}const[a,b]=F(q.x+.008*Math.sin(T*1.2+q.w),q.y),tw=.65+.35*Math.sin(q.p),r=q.r,g=cx.createRadialGradient(a-r*.35,b-r*.35,0,a,b,r*1.6);g.addColorStop(0,`rgba(255,246,200,${tw})`);g.addColorStop(.45,`rgba(245,197,66,${.9*tw})`);g.addColorStop(1,'rgba(200,140,30,0)');cx.fillStyle=g;cx.beginPath();cx.arc(a,b,r*1.6,0,7);cx.fill()});
    cx.restore();
    {const[a,b]=F(.5,.9),gw=cx.createRadialGradient(a,b,0,a,b,s*.34);gw.addColorStop(0,'rgba(245,197,66,.20)');gw.addColorStop(1,'rgba(245,197,66,0)');cx.fillStyle=gw;cx.beginPath();cx.arc(a,b,s*.34,0,7);cx.fill()}
-   cx.lineWidth=2.4;cx.strokeStyle=LT?'rgba(29,78,216,.75)':'rgba(170,210,255,.85)';cx.shadowColor=LT?'rgba(59,130,246,.35)':'rgba(120,180,255,.8)';cx.shadowBlur=14;flask();cx.stroke();
-   {const[a,b]=F(.385,.09),[c,d]=F(.615,.09);cx.strokeStyle='rgba(245,197,66,.95)';cx.lineWidth=5;cx.lineCap='round';cx.shadowColor='rgba(245,197,66,.7)';cx.beginPath();cx.moveTo(a,b);cx.lineTo(c,d);cx.stroke();cx.lineCap='butt'}
+   cx.lineWidth=Math.max(4,s/90);cx.lineJoin='round';cx.strokeStyle=LT?'rgba(29,78,216,.9)':'rgba(170,210,255,.95)';cx.shadowColor=LT?'rgba(59,130,246,.35)':'rgba(120,180,255,.8)';cx.shadowBlur=14;flask();cx.stroke();
+   {const[a,b]=F(.385,.09),[c,d]=F(.615,.09);cx.strokeStyle='rgba(245,197,66,.95)';cx.lineWidth=Math.max(7,s/60);cx.lineCap='round';cx.shadowColor='rgba(245,197,66,.7)';cx.beginPath();cx.moveTo(a,b);cx.lineTo(c,d);cx.stroke();cx.lineCap='butt'}
    {const[a,b]=F(.4,.42),[c,d]=F(.22,.74);cx.strokeStyle=LT?'rgba(255,255,255,.85)':'rgba(255,255,255,.35)';cx.lineWidth=3;cx.shadowBlur=0;cx.lineCap='round';cx.beginPath();cx.moveTo(a,b);cx.lineTo(c,d);cx.stroke();cx.lineCap='butt'}
    cx.shadowBlur=0}
   cx.lineWidth=1;cx.strokeStyle=LT?'rgba(29,78,216,.13)':'rgba(140,185,255,.15)';cx.beginPath();E.forEach(([i,j])=>{const k=i<j?i+'-'+j:j+'-'+i;if(ringE.has(k))return;cx.moveTo(X(N[i]),Y(N[i]));cx.lineTo(X(N[j]),Y(N[j]))});cx.stroke();
