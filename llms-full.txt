@@ -1,0 +1,1026 @@
+# อาจารย์กณวรรธน์ กลับกลายดี (Kanawat Klabklaydee)
+
+> รวบรวมเรื่องที่ผู้บริหารและคนทำงานยุคนี้ควรเข้าใจ ในยุคที่ AI เข้ามามีบทบาทในธุรกิจ โดย อาจารย์ กณวรรธน์ กลับกลายดี ผู้เชี่ยวชาญด้านเทคโนโลยีสำหรับองค์กร กว่า 19 ปี
+> What managers and professionals need to understand as AI reshapes business — by Kanawat Klabklaydee, enterprise technology expert with 19+ years.
+
+> Executive and lecturer in Thailand with 19 years in technology. Executive Vice President at Codefin Co., Ltd. and special lecturer in Financial and Insurance Technology at KMITL. Shares practical knowledge on strategic technology, innovation management, AI for organisations, AI-DLC, AI project management, Agile, Lean software development, service delivery, FinTech, InsurTech and CRM. Teaching style: friendly, hands-on, built on real projects, explained in business language.
+
+ผู้บริหารและอาจารย์ ประสบการณ์ 19 ปีในงานเทคโนโลยี รองประธานบริหาร บริษัท โค้ดฟิน จำกัด และอาจารย์พิเศษด้านเทคโนโลยีการเงินและประกันภัย สจล. สอนแบบเป็นกันเอง เน้นลงมือทำจากงานจริง
+
+# Full content (Thai + English)
+
+## Technology Roadmap — https://aobklab.com/glossary/technology-roadmap/
+
+บล็อกคำศัพท์ · กลยุทธ์ · อ่าน 3 นาทีTechnology Roadmapแผนลำดับการลงทุนเทคโนโลยีที่ผูกกับเป้าหมายธุรกิจ
+ คืออะไรTechnology Roadmap คือแผนที่เชื่อม “เป้าหมายธุรกิจ” เข้ากับ “การลงทุนเทคโนโลยี” ตามเส้นเวลา มันตอบคำถามง่าย ๆ ว่า ปีนี้ ปีหน้า และอีกสามปีข้างหน้า องค์กรจะลงทุนเทคโนโลยีอะไร เพื่อให้ได้ความสามารถใหม่อะไร และส่งผลต่อธุรกิจอย่างไรแนวคิดนี้มีมาตั้งแต่ยุคที่บริษัทอย่าง Motorola ใช้วางแผนผลิตภัณฑ์ร่วมกับเทคโนโลยีในทศวรรษ 1970 ปัจจุบันกลายเป็นเครื่องมือมาตรฐานของ CIO/CTO เพราะช่วยให้ผู้บริหารเห็นภาพรวมเดียวกัน ลดโครงการซ้ำซ้อน และกันไม่ให้ใช้งบไปกับของใหม่ที่ไม่ตอบโจทย์
+ ทำงานอย่างไรเริ่มจากเป้าหมายธุรกิจ 1–3 ปี แล้วไล่ว่าต้องมีความสามารถอะไร เทคโนโลยีไหนสนับสนุน และควรลงทุนตามลำดับเวลาอย่างไรระบุเป้าหมายธุรกิจ 1–3 ปี เช่น ลดต้นทุนบริการ 20% หรือเปิดช่องทางดิจิทัลใหม่แปลงเป้าหมายเป็น “ความสามารถ” ที่ต้องมี เช่น บริการตัวเองได้ 24 ชม. ข้อมูลลูกค้ารวมศูนย์สำรวจระบบปัจจุบัน หาช่องว่างและหนี้ทางเทคนิค (Technical Debt)จัดลำดับโครงการตามคุณค่า ความเสี่ยง และการพึ่งพากัน แล้ววางบนไทม์ไลน์ Now / Next / Laterทบทวนทุกไตรมาสหรือทุกปี ปรับตามตลาดและเทคโนโลยีใหม่
+ ใช้ในธุรกิจอย่างไรใช้สื่อสารกับบอร์ดและทุกหน่วยงานว่างบไอทีไปที่ไหน เพื่อผลลัพธ์อะไร
+ Use Case การใช้งานธนาคารวางลำดับการย้ายระบบ Core Banking ขึ้น Cloud ทีละโมดูล โดยไม่กระทบบริการลูกค้าประกันภัยทำแผน 3 ปีสู่การเคลมออนไลน์ เริ่มจาก OCR เอกสาร ตามด้วย AI ประเมินความเสียหายบริษัทซอฟต์แวร์กำหนดว่าจะลงทุน AI Coding Tools ช่วงไหน ควบคู่การฝึกทีมและปรับกระบวนการหน่วยงานรัฐใช้ Roadmap ประกอบคำของบประมาณรายปี ให้เห็นความต่อเนื่องของโครงการ
+ ตัวอย่างจากสถานการณ์จริงองค์กรด้านการเงินหลายแห่งในไทยวาง Roadmap แบบ “Mobile First → Data Platform → AI” คือทำแอปให้แข็งก่อน แล้วรวมข้อมูลลูกค้า จากนั้นจึงต่อยอดด้วยโมเดล AI เพราะ AI จะดีได้ก็ต่อเมื่อข้อมูลพร้อม
+ ข้อดีทุกฝ่ายเห็นภาพเดียวกันว่าเงินไอทีไปที่ไหนลดโครงการซ้ำซ้อนและลงทุนผิดจังหวะใช้สื่อสารกับบอร์ดและนักลงทุนได้ดีข้อควรระวังทำละเอียดเกินไปจนแก้ไม่ได้ กลายเป็นเอกสารตายเริ่มจากเทคโนโลยีแทนที่จะเริ่มจากปัญหาธุรกิจไม่มีเจ้าของ ไม่มีใครทบทวน
+ ข้อแนะนำทบทวน Roadmap อย่างน้อยปีละครั้ง เพราะเทคโนโลยีเปลี่ยนเร็ว
+ บทความที่เกี่ยวข้องAtlassian — What is a technology roadmap?atlassian.comWikipedia — Technology roadmapen.wikipedia.org
+ คำที่เกี่ยวข้องBuild vs BuyDigital Transformation
+
+Glossary blog · Strategy · 3 min readTechnology RoadmapA plan sequencing technology investments against business goals.
+ What it isA technology roadmap links business goals to technology investments on a timeline. It answers a simple question: this year, next year and three years out, what will we invest in, what new capability will that give us, and how will it move the business?The practice goes back to firms like Motorola planning products and technologies together in the 1970s. Today it is a standard CIO/CTO tool because it gives leaders one shared picture, removes duplicate projects and stops money flowing to shiny tools that don't serve the strategy.
+ How it worksStart from 1–3 year business goals, list the capabilities needed, map technologies to them and sequence the investments.Name the 1–3 year business goals, e.g. cut service cost 20% or open a new digital channelTranslate goals into capabilities, e.g. 24/7 self-service, a single customer viewAssess current systems, gaps and technical debtPrioritise initiatives by value, risk and dependency; lay them out as Now / Next / LaterReview quarterly or yearly and adjust to market and technology shifts
+ How business uses itShows the board and every unit where technology money goes and what it buys.
+ Use casesวางลำดับการย้ายระบบ Core Banking ขึ้น Cloud ทีละโมดูล โดยไม่กระทบบริการลูกค้าBank — sequence a core-banking move to cloud module by module without disrupting customersทำแผน 3 ปีสู่การเคลมออนไลน์ เริ่มจาก OCR เอกสาร ตามด้วย AI ประเมินความเสียหายInsurer — a 3-year plan to online claims: document OCR first, then AI damage assessmentกำหนดว่าจะลงทุน AI Coding Tools ช่วงไหน ควบคู่การฝึกทีมและปรับกระบวนการSoftware house — decide when to adopt AI coding tools alongside training and process changeใช้ Roadmap ประกอบคำของบประมาณรายปี ให้เห็นความต่อเนื่องของโครงการPublic agency — use the roadmap to justify annual budget requests and show continuity
+ Real-world exampleMany Thai financial firms follow a “mobile first → data platform → AI” roadmap: strengthen the app, unify customer data, then add AI models — because AI is only as good as the data under it.
+ BenefitsEveryone sees where technology money goesFewer duplicate or mistimed projectsA strong story for boards and investorsWatch-outsOver-detailed roadmaps turn into dead documentsStarting from technology instead of business problemsNo owner, so nobody reviews it
+ TipReview it at least once a year — technology moves fast.
+ Further readingAtlassian — What is a technology roadmap?atlassian.comWikipedia — Technology roadmapen.wikipedia.org
+ Related termsBuild vs BuyDigital Transformation
+
+## Build vs Buy — https://aobklab.com/glossary/build-vs-buy/
+
+บล็อกคำศัพท์ · กลยุทธ์ · อ่าน 3 นาทีBuild vs Buyการตัดสินใจระหว่างพัฒนาระบบเอง ซื้อสำเร็จรูป หรือร่วมมือกับพันธมิตร
+ คืออะไรBuild vs Buy คือการตัดสินใจว่าจะ “สร้างระบบเอง” หรือ “ซื้อ/เช่าซอฟต์แวร์สำเร็จรูป” (รวมถึง SaaS) เป็นหนึ่งในคำถามที่ผู้บริหารเทคโนโลยีต้องตอบบ่อยที่สุด และถ้าตอบผิด ต้นทุนจะตามมาอีกหลายปีหลักคิดที่ใช้กันแพร่หลายคือ อะไรที่เป็น “จุดแข็งที่ทำให้เราต่างจากคู่แข่ง” ควรพิจารณาสร้างเอง ส่วนงานมาตรฐานที่ทุกบริษัททำเหมือนกัน เช่น บัญชี เงินเดือน อีเมล ควรซื้อ ปัจจุบันยังมีทางเลือกที่สาม คือ Partner หรือ Compose — ซื้อแพลตฟอร์มแล้วต่อยอดเฉพาะส่วนที่สำคัญ
+ ทำงานอย่างไรถามว่าระบบนี้สร้างความแตกต่างให้ธุรกิจหรือไม่ ถ้าใช่ควรพัฒนาเอง ถ้าเป็นงานมาตรฐาน การซื้อหรือใช้ SaaS มักคุ้มกว่านิยามปัญหาและผลลัพธ์ที่ต้องการให้ชัดก่อนดูโซลูชันถามว่าระบบนี้เป็นความได้เปรียบเชิงแข่งขันหรือไม่คำนวณต้นทุนรวมตลอดอายุ (TCO) 3–5 ปี รวมคน ดูแลรักษา และค่าไลเซนส์ประเมินเวลาออกสู่ตลาด ความเสี่ยง Vendor Lock-in และความปลอดภัยข้อมูลตัดสินใจแล้วกำหนดจุดทบทวน เช่น เมื่อผู้ใช้เกิน 1 แสนราย
+ ใช้ในธุรกิจอย่างไรใช้ตัดสินใจเรื่อง CRM ระบบบัญชี หรือแอปสำหรับลูกค้า
+ Use Case การใช้งานFintechซื้อบริการ eKYC สำเร็จรูป แต่สร้างระบบแนะนำการลงทุนเอง เพราะเป็นจุดขายค้าปลีกใช้ CRM แบบ SaaS แล้วพัฒนาส่วนโปรแกรมสะสมแต้มเฉพาะแบรนด์โรงงานซื้อ ERP มาตรฐาน แต่สร้าง Dashboard IoT ของสายการผลิตเองสตาร์ทอัปซื้อเกือบทุกอย่างช่วงแรกเพื่อความเร็ว แล้วค่อยสร้างเองเมื่อธุรกิจโต
+ ตัวอย่างจากสถานการณ์จริงตัวอย่างที่พบบ่อยในโครงการ AI: องค์กรเลือกใช้โมเดลภาษาของผู้ให้บริการ (Buy) แต่สร้างระบบ RAG ที่ต่อกับฐานความรู้ภายในเอง (Build) จึงได้ทั้งความเร็วและความเฉพาะตัว
+ ข้อดีBuy: เร็ว ได้ฟีเจอร์ครบ มีผู้ดูแลBuild: ตรงความต้องการ เป็นทรัพย์สินของบริษัทHybrid: ได้ทั้งสองด้านถ้าออกแบบดีข้อควรระวังBuy: ผูกติดผู้ขาย ค่าใช้จ่ายขึ้นทุกปีBuild: ใช้เวลานาน ต้องมีทีมดูแลตลอดไปประเมิน TCO ต่ำเกินจริง
+ ข้อแนะนำนับต้นทุนดูแลระยะยาวด้วย ไม่ใช่แค่ค่าพัฒนาครั้งแรก
+ บทความที่เกี่ยวข้องUniversity of San Diego — Build vs. Buy decision frameworkonlinedegrees.sandiego.eduCIO — When to build or buy enterprise softwarecio.com
+ คำที่เกี่ยวข้องTechnology RoadmapCRM
+
+Glossary blog · Strategy · 3 min readBuild vs BuyChoosing whether to build a system, buy one, or partner.
+ What it isBuild vs buy is the decision to develop a system in-house or acquire ready-made software (including SaaS). Technology leaders face it constantly, and a wrong call keeps costing money for years.The common rule: build what differentiates you from competitors, buy what everyone does the same way — accounting, payroll, email. A third path is now normal too: partner or compose — buy a platform and build only the parts that matter.
+ How it worksAsk whether the system differentiates you. If it does, build it; if it is standard, buying or SaaS is usually better value.Define the problem and target outcome before looking at solutionsAsk whether the capability is a competitive differentiatorEstimate 3–5 year total cost of ownership: people, maintenance, licencesWeigh time-to-market, vendor lock-in and data securityDecide, then set a review trigger, e.g. beyond 100k users
+ How business uses itUsed for decisions on CRM, accounting or customer apps.
+ Use casesซื้อบริการ eKYC สำเร็จรูป แต่สร้างระบบแนะนำการลงทุนเอง เพราะเป็นจุดขายFintech — buy eKYC as a service, build the investment-advice engine because it's the selling pointใช้ CRM แบบ SaaS แล้วพัฒนาส่วนโปรแกรมสะสมแต้มเฉพาะแบรนด์Retail — SaaS CRM plus a custom loyalty moduleซื้อ ERP มาตรฐาน แต่สร้าง Dashboard IoT ของสายการผลิตเองFactory — standard ERP, custom IoT production dashboardซื้อเกือบทุกอย่างช่วงแรกเพื่อความเร็ว แล้วค่อยสร้างเองเมื่อธุรกิจโตStartup — buy almost everything early for speed, build later as it scales
+ Real-world exampleA common AI pattern: use a provider's language model (buy) but build the RAG layer over internal knowledge (build) — speed plus differentiation.
+ BenefitsBuy: fast, feature-rich, supportedBuild: exact fit, owned IPHybrid: best of both if designed wellWatch-outsBuy: lock-in and rising feesBuild: slow, needs a permanent teamUnderestimating TCO
+ TipCount long-term maintenance, not just the first build.
+ Further readingUniversity of San Diego — Build vs. Buy decision frameworkonlinedegrees.sandiego.eduCIO — When to build or buy enterprise softwarecio.com
+ Related termsTechnology RoadmapCRM
+
+## Digital Transformation — https://aobklab.com/glossary/digital-transformation/
+
+บล็อกคำศัพท์ · กลยุทธ์ · อ่าน 3 นาทีDigital Transformationการปรับกระบวนการ โมเดลธุรกิจ และวัฒนธรรมองค์กรด้วยเทคโนโลยีดิจิทัล
+ คืออะไรDigital Transformation คือการใช้เทคโนโลยีดิจิทัล “เปลี่ยนวิธีทำธุรกิจ” ไม่ใช่แค่เปลี่ยนเครื่องมือ มันครอบคลุมทั้งกระบวนการทำงาน ประสบการณ์ลูกค้า โมเดลรายได้ และวัฒนธรรมองค์กรควรแยกให้ออกระหว่าง 3 ระดับ: Digitization (เปลี่ยนกระดาษเป็นไฟล์), Digitalization (ทำกระบวนการให้เป็นดิจิทัล เช่น อนุมัติออนไลน์) และ Transformation (คิดธุรกิจใหม่ เช่น ธนาคารที่ลูกค้าไม่ต้องไปสาขาเลย) องค์กรส่วนใหญ่ติดอยู่ระดับสองเพราะลืมเรื่องคนและวัฒนธรรม
+ ทำงานอย่างไรต้องเปลี่ยน 3 ด้านไปพร้อมกัน คือ คน กระบวนการ และเทคโนโลยีกำหนดวิสัยทัศน์ว่าธุรกิจจะต่างไปอย่างไรใน 3–5 ปีเลือกเส้นทางลูกค้าหรือกระบวนการที่เจ็บที่สุดมาเริ่มก่อนวางรากฐานข้อมูล Cloud และ API ให้ระบบคุยกันได้ทำเป็นรอบสั้น วัดผลด้วยตัวชี้วัดธุรกิจ ไม่ใช่จำนวนระบบที่ขึ้นพัฒนาทักษะคนและปรับโครงสร้าง ให้ทีมธุรกิจกับไอทีทำงานร่วมกัน
+ ใช้ในธุรกิจอย่างไรเช่น ธนาคารย้ายการเปิดบัญชีจากสาขาสู่แอป ต้องปรับทั้งกฎ ทีม และระบบ
+ Use Case การใช้งานธนาคารเปิดบัญชีด้วยมือถือ อนุมัติสินเชื่อจากข้อมูลแบบเรียลไทม์ประกันภัยซื้อกรมธรรม์และเคลมผ่านแอป ลดงานเอกสารภาครัฐบริการประชาชนแบบ One Stop ผ่าน Digital IDการผลิตโรงงานอัจฉริยะที่ใช้ IoT และ AI คาดการณ์การเสียของเครื่องจักร
+ ตัวอย่างจากสถานการณ์จริงPromptPay เป็นตัวอย่างการเปลี่ยนผ่านระดับประเทศ: เมื่อโอนเงินด้วยเบอร์โทรได้ฟรี ร้านค้ารายย่อยจำนวนมากเปลี่ยนมารับ QR พฤติกรรมการใช้เงินสดของคนไทยเปลี่ยนไปภายในไม่กี่ปี
+ ข้อดีลดต้นทุนและเวลาทำงานประสบการณ์ลูกค้าดีขึ้นเปิดช่องทางรายได้ใหม่จากข้อมูลข้อควรระวังทำเป็นโครงการไอทีล้วน ไม่เปลี่ยนวิธีทำงานผู้บริหารไม่สนับสนุนต่อเนื่องระบบเก่าและข้อมูลไม่พร้อม
+ ข้อแนะนำเริ่มจากประสบการณ์ลูกค้า ไม่ใช่เริ่มจากเครื่องมือ
+ บทความที่เกี่ยวข้องIBM — What is digital transformation?ibm.comIBM — Digital transformation in bankingibm.com
+ คำที่เกี่ยวข้องTechnology RoadmapeKYC
+
+Glossary blog · Strategy · 3 min readDigital TransformationReshaping processes, business models and culture with digital technology.
+ What it isDigital transformation uses digital technology to change how the business works, not just which tools it uses. It spans processes, customer experience, revenue models and culture.It helps to separate three levels: digitization (paper to files), digitalization (digital processes such as online approvals) and transformation (rethinking the business — a bank customers never need to visit). Most organisations stall at level two because they forget people and culture.
+ How it worksPeople, process and technology change together.Set a vision of how the business will differ in 3–5 yearsStart with the most painful customer journey or processLay foundations: data, cloud and APIs so systems connectWork in short cycles; measure business KPIs, not systems launchedReskill people and restructure so business and IT work as one
+ How business uses itA bank moving account opening into an app changes rules, teams and systems.
+ Use casesเปิดบัญชีด้วยมือถือ อนุมัติสินเชื่อจากข้อมูลแบบเรียลไทม์Banking — mobile account opening, real-time credit decisionsซื้อกรมธรรม์และเคลมผ่านแอป ลดงานเอกสารInsurance — buy policies and claim in-app, less paperworkบริการประชาชนแบบ One Stop ผ่าน Digital IDGovernment — one-stop citizen services via digital IDโรงงานอัจฉริยะที่ใช้ IoT และ AI คาดการณ์การเสียของเครื่องจักรManufacturing — smart factories using IoT and AI for predictive maintenance
+ Real-world examplePromptPay is a national-scale example: once phone-number transfers became free, small merchants switched to QR and Thai cash habits shifted within a few years.
+ BenefitsLower cost and cycle timeBetter customer experienceNew data-driven revenueWatch-outsTreating it as a pure IT projectFading executive sponsorshipLegacy systems and messy data
+ TipStart from the customer experience, not the tool.
+ Further readingIBM — What is digital transformation?ibm.comIBM — Digital transformation in bankingibm.com
+ Related termsTechnology RoadmapeKYC
+
+## API — https://aobklab.com/glossary/api/
+
+บล็อกคำศัพท์ · เทคโนโลยีพื้นฐาน · อ่าน 3 นาทีAPIช่องทางมาตรฐานให้ระบบสองระบบคุยและแลกเปลี่ยนข้อมูลกัน
+ คืออะไรAPI (Application Programming Interface) คือ “ข้อตกลงการคุย” ระหว่างซอฟต์แวร์สองระบบ เปรียบเหมือนพนักงานเสิร์ฟที่รับออร์เดอร์จากลูกค้าไปบอกครัว แล้วนำอาหารกลับมา โดยลูกค้าไม่ต้องรู้ว่าครัวทำงานอย่างไรAPI ที่ใช้มากที่สุดวันนี้คือ REST API ซึ่งส่งข้อมูลผ่าน HTTP ในรูปแบบ JSON องค์กรยุคใหม่มองว่า API คือ “สินค้า” ชนิดหนึ่ง เพราะช่วยให้พันธมิตรนำบริการไปต่อยอดได้ — แนวคิดนี้เรียกว่า API Economy
+ ทำงานอย่างไรระบบหนึ่งส่งคำขอตามรูปแบบที่ตกลงกัน อีกระบบตอบกลับเป็นข้อมูล มักอยู่ในรูปแบบ JSONระบบผู้เรียก (Client) ส่งคำขอ เช่น “ขอยอดคงเหลือบัญชีนี้”คำขอผ่าน API Gateway ที่ตรวจสิทธิ์ (Token/OAuth) และจำกัดปริมาณระบบปลายทางประมวลผลและดึงข้อมูลส่งผลลัพธ์กลับในรูปแบบมาตรฐาน พร้อมรหัสสถานะบันทึก Log และวัดผลการใช้งานเพื่อดูแลและคิดค่าบริการ
+ ใช้ในธุรกิจอย่างไรเชื่อม CRM กับระบบชำระเงิน หรือเชื่อมแอปธนาคารกับพันธมิตร
+ Use Case การใช้งานธนาคารเปิด API ให้แอปพาร์ตเนอร์ตรวจสอบการชำระเงินแบบเรียลไทม์ประกันภัยตัวแทนออกใบเสนอราคาผ่าน API จากระบบของบริษัทประกันอีคอมเมิร์ซเชื่อมระบบขนส่งเพื่อติดตามพัสดุอัตโนมัติAIเรียกใช้โมเดลภาษาผ่าน API แทนการติดตั้งโมเดลเอง
+ ตัวอย่างจากสถานการณ์จริงเมื่อคุณสแกน QR จ่ายเงินในแอปร้านอาหาร เบื้องหลังมี API หลายตัวทำงานต่อกัน — แอปร้านขอสร้าง QR จากธนาคาร ธนาคารยืนยันยอด แล้วส่ง Callback กลับไปบอกร้านว่าจ่ายแล้ว
+ ข้อดีเชื่อมระบบได้เร็ว ไม่ต้องรื้อของเดิมสร้างรายได้จากพันธมิตรแยกส่วนระบบ ดูแลง่ายข้อควรระวังช่องโหว่ความปลอดภัยถ้าตรวจสิทธิ์ไม่ดีเปลี่ยนเวอร์ชันแล้วพาร์ตเนอร์พังไม่มีเอกสารที่ดี คนเลยไม่ใช้
+ ข้อแนะนำทุก API ต้องมีการยืนยันตัวตนและจำกัดสิทธิ์การเข้าถึง
+ บทความที่เกี่ยวข้องAWS — What is an API?aws.amazon.comOWASP — API Security Top 10owasp.org
+ คำที่เกี่ยวข้องOpen BankingAI Agent
+
+Glossary blog · Core tech · 3 min readAPIA standard way for two systems to talk and exchange data.
+ What it isAn API (application programming interface) is an agreed way for two pieces of software to talk. Think of a waiter taking your order to the kitchen and bringing food back — you never need to know how the kitchen works.The most common style today is the REST API, exchanging JSON over HTTP. Modern firms treat APIs as products because partners can build on them — the so-called API economy.
+ How it worksOne system sends a request in an agreed format; the other replies with data, often as JSON.The client sends a request, e.g. “balance for this account”An API gateway checks credentials (token/OAuth) and rate limitsThe back-end processes and fetches dataIt returns a standard response with a status codeCalls are logged and metered for operations and billing
+ How business uses itLinking a CRM to payments, or a bank app to partners.
+ Use casesเปิด API ให้แอปพาร์ตเนอร์ตรวจสอบการชำระเงินแบบเรียลไทม์Banking — partner apps confirm payments in real timeตัวแทนออกใบเสนอราคาผ่าน API จากระบบของบริษัทประกันInsurance — agents quote via the insurer's APIเชื่อมระบบขนส่งเพื่อติดตามพัสดุอัตโนมัติE-commerce — courier APIs for automatic trackingเรียกใช้โมเดลภาษาผ่าน API แทนการติดตั้งโมเดลเองAI — call language models via API instead of hosting them
+ Real-world exampleWhen you pay by QR in a food app, several APIs fire in sequence: the app asks the bank for a QR, the bank confirms the transfer, then a callback tells the merchant it's paid.
+ BenefitsFast integration without rebuildingPartner-driven revenueModular, easier to maintainWatch-outsSecurity holes from weak authBreaking partners when versions changePoor docs mean low adoption
+ TipEvery API needs authentication and access limits.
+ Further readingAWS — What is an API?aws.amazon.comOWASP — API Security Top 10owasp.org
+ Related termsOpen BankingAI Agent
+
+## OCR — https://aobklab.com/glossary/ocr/
+
+บล็อกคำศัพท์ · เทคโนโลยีพื้นฐาน · อ่าน 3 นาทีOCRเทคโนโลยีอ่านตัวอักษรจากภาพให้เป็นข้อความ
+ คืออะไรOCR (Optical Character Recognition) คือเทคโนโลยีที่อ่านตัวอักษรจากภาพหรือเอกสารสแกน แล้วแปลงเป็นข้อความที่คอมพิวเตอร์ค้นหาและแก้ไขได้ เช่น อ่านชื่อและเลขที่จากบัตรประชาชน หรือยอดเงินจากใบแจ้งหนี้OCR ยุคใหม่ใช้ Deep Learning ทำให้อ่านภาษาไทยที่มีวรรณยุกต์และสระซ้อนได้แม่นขึ้นมาก และมักทำงานร่วมกับ IDP (Intelligent Document Processing) ที่ไม่ได้แค่อ่าน แต่ “เข้าใจ” ว่าช่องไหนคือชื่อ วันที่ หรือยอดรวม
+ ทำงานอย่างไรแปลงภาพเอกสารเป็นข้อความ ปัจจุบันใช้ AI ช่วยให้อ่านลายมือและภาษาไทยได้แม่นขึ้นรับภาพหรือไฟล์ PDF จากกล้อง สแกนเนอร์ หรืออีเมลปรับภาพ: หมุนตรง ลดเงา เพิ่มความคมชัดตรวจหาตำแหน่งข้อความ แล้วจดจำตัวอักษรด้วยโมเดลดึงค่าตามฟิลด์ (Key-Value) และตรวจความถูกต้อง เช่น เลขบัตรต้องมี 13 หลักส่งข้อมูลเข้าระบบปลายทาง ส่วนที่ไม่มั่นใจส่งให้คนตรวจ
+ ใช้ในธุรกิจอย่างไรอ่านบัตรประชาชนในขั้นตอน eKYC และอ่านใบเสร็จในการเคลมประกัน
+ Use Case การใช้งานeKYCอ่านบัตรประชาชนตอนเปิดบัญชีออนไลน์บัญชีอ่านใบกำกับภาษีและใบเสร็จเข้าระบบอัตโนมัติประกันภัยอ่านใบเสร็จโรงพยาบาลเพื่อเร่งการเคลมภาครัฐแปลงเอกสารเก่าเป็นดิจิทัลให้ค้นหาได้
+ ตัวอย่างจากสถานการณ์จริงงานคีย์ข้อมูลใบแจ้งหนี้ที่เคยใช้คนหลายคน สามารถลดเหลือการตรวจเฉพาะรายการที่โมเดลไม่มั่นใจ ซึ่งมักเหลือเพียงส่วนน้อยของเอกสารทั้งหมด ทำให้ทีมไปทำงานวิเคราะห์ที่มีคุณค่ามากกว่า
+ ข้อดีลดงานคีย์ข้อมูลและความผิดพลาดบริการลูกค้าเร็วขึ้นเอกสารค้นหาได้ข้อควรระวังภาพไม่ชัดทำให้อ่านผิดข้อมูลส่วนบุคคลต้องคุ้มครองตาม PDPAเชื่อผลลัพธ์ 100% โดยไม่มีจุดตรวจ
+ ข้อแนะนำส่งรายการที่ระบบอ่านแล้วไม่มั่นใจให้คนตรวจทาน
+ บทความที่เกี่ยวข้องIBM — What is OCR?ibm.comAWS — What is OCR?aws.amazon.com
+ คำที่เกี่ยวข้องeKYCRAG
+
+Glossary blog · Core tech · 3 min readOCRTurning text in images into editable text.
+ What it isOCR (optical character recognition) reads text from images or scans and turns it into searchable, editable text — names and numbers from ID cards, amounts from invoices.Modern OCR uses deep learning, which greatly improves accuracy for Thai with its stacked vowels and tone marks. It often runs inside IDP (intelligent document processing), which not only reads but understands which field is a name, a date or a total.
+ How it worksConverts document images to text; AI now reads handwriting and Thai script far more accurately.Capture an image or PDF from camera, scanner or emailPre-process: deskew, remove shadows, sharpenDetect text regions and recognise characters with a modelExtract fields and validate, e.g. ID must be 13 digitsPush data downstream; route low-confidence items to a human
+ How business uses itReading ID cards in eKYC and receipts in insurance claims.
+ Use casesอ่านบัตรประชาชนตอนเปิดบัญชีออนไลน์eKYC — read ID cards during online onboardingอ่านใบกำกับภาษีและใบเสร็จเข้าระบบอัตโนมัติAccounting — auto-capture tax invoices and receiptsอ่านใบเสร็จโรงพยาบาลเพื่อเร่งการเคลมInsurance — read hospital bills to speed up claimsแปลงเอกสารเก่าเป็นดิจิทัลให้ค้นหาได้Government — digitise archives for search
+ Real-world exampleInvoice data entry that once took several people can shrink to reviewing only the items the model isn't sure of — usually a small share — freeing the team for higher-value analysis.
+ BenefitsLess manual entry and fewer errorsFaster customer serviceSearchable documentsWatch-outsPoor images cause misreadsPersonal data must be protected under PDPATrusting output without checkpoints
+ TipSend low-confidence reads to a person.
+ Further readingIBM — What is OCR?ibm.comAWS — What is OCR?aws.amazon.com
+ Related termseKYCRAG
+
+## eKYC — https://aobklab.com/glossary/ekyc/
+
+บล็อกคำศัพท์ · FinTech · อ่าน 3 นาทีeKYCการยืนยันตัวตนลูกค้าทางออนไลน์ แทนการไปพบเจ้าหน้าที่
+ คืออะไรeKYC (Electronic Know Your Customer) คือการยืนยันตัวตนลูกค้าแบบออนไลน์ แทนการไปแสดงบัตรที่สาขา ใช้ในการเปิดบัญชีธนาคาร บัญชีหลักทรัพย์ กระเป๋าเงินอิเล็กทรอนิกส์ หรือสมัครสินเชื่อในไทย ธนาคารแห่งประเทศไทยอนุญาตให้ใช้การเทียบใบหน้า (Facial Biometrics) ในกระบวนการ eKYC ตั้งแต่ปี 2563 และมีโครงข่าย NDID (National Digital ID) ที่ให้ลูกค้ายืนยันตัวตนข้ามสถาบันได้ เช่น ใช้แอปธนาคารที่มีอยู่แล้วยืนยันตัวตนเพื่อเปิดบัญชีกับบริษัทหลักทรัพย์
+ ทำงานอย่างไรอ่านบัตรด้วย OCR → เทียบใบหน้ากับรูปบนบัตรพร้อมตรวจว่าเป็นคนจริง (liveness) → ตรวจสอบกับแหล่งข้อมูลที่เชื่อถือได้ลูกค้าถ่ายภาพบัตรประชาชน ระบบใช้ OCR อ่านข้อมูลตรวจความแท้ของบัตรและตรวจกับฐานข้อมูลทางการ (Dopa)ถ่ายเซลฟีพร้อม Liveness Detection ป้องกันการใช้รูปหรือวิดีโอปลอมเทียบใบหน้ากับภาพบนบัตร (Face Match) ได้คะแนนความเหมือนประเมินความเสี่ยง (AML/CFT) แล้วอนุมัติหรือส่งให้เจ้าหน้าที่ตรวจ
+ ใช้ในธุรกิจอย่างไรเปิดบัญชีธนาคาร บัญชีลงทุน และสมัครประกันออนไลน์
+ Use Case การใช้งานธนาคารเปิดบัญชีออมทรัพย์ผ่านแอปภายในไม่กี่นาทีหลักทรัพย์เปิดพอร์ตลงทุนโดยยืนยันตัวผ่าน NDIDประกันภัยยืนยันตัวผู้เอาประกันก่อนออกกรมธรรม์ออนไลน์สินเชื่อดิจิทัลตรวจตัวตนก่อนพิจารณาวงเงิน
+ ตัวอย่างจากสถานการณ์จริงก่อนมี eKYC การเปิดบัญชีหลักทรัพย์อาจต้องส่งเอกสารและรอหลายวัน ปัจจุบันลูกค้าจำนวนมากเปิดบัญชีและเริ่มลงทุนได้ภายในวันเดียว ซึ่งเป็นปัจจัยสำคัญที่ทำให้นักลงทุนรายใหม่เพิ่มขึ้นอย่างรวดเร็ว
+ ข้อดีลูกค้าสมัครได้ทุกที่ทุกเวลาลดต้นทุนสาขาและงานเอกสารตรวจสอบได้ย้อนหลังข้อควรระวังDeepfake และการปลอมแปลงบัตรข้อมูลชีวมิติเป็นข้อมูลอ่อนไหวตาม PDPAขั้นตอนยากเกินไป ลูกค้าเลิกกลางทาง
+ ข้อแนะนำต้องเป็นไปตามเกณฑ์ของหน่วยงานกำกับและ PDPA
+ บทความที่เกี่ยวข้องBangkok Post — Launch of e-KYC for depositsbangkokpost.comBiometric Update — Bank of Thailand authorizes facial biometrics for eKYCbiometricupdate.com
+ คำที่เกี่ยวข้องOCRPDPA
+
+Glossary blog · FinTech · 3 min readeKYCVerifying a customer's identity online instead of in person.
+ What it iseKYC (electronic know-your-customer) verifies a customer's identity online instead of at a branch — for bank and brokerage accounts, e-wallets and loans.In Thailand the Bank of Thailand has allowed facial biometrics in eKYC since 2020, and the NDID (National Digital ID) network lets customers verify across institutions — for example, using an existing bank app to confirm identity when opening a brokerage account.
+ How it worksRead the card with OCR → match the face to the card photo with a liveness check → verify against trusted sources.The customer photographs their ID; OCR reads itCheck card authenticity and verify against official recordsTake a selfie with liveness detection to block photos or deepfakesMatch the face to the ID photo and score similarityRun AML/CFT risk checks; approve or route to staff
+ How business uses itOpening bank, investment and insurance accounts online.
+ Use casesเปิดบัญชีออมทรัพย์ผ่านแอปภายในไม่กี่นาทีBanking — open a savings account in minutes in-appเปิดพอร์ตลงทุนโดยยืนยันตัวผ่าน NDIDBrokerage — open accounts via NDIDยืนยันตัวผู้เอาประกันก่อนออกกรมธรรม์ออนไลน์Insurance — verify policyholders before issuing onlineตรวจตัวตนก่อนพิจารณาวงเงินDigital lending — verify identity before credit decisions
+ Real-world exampleBefore eKYC, opening a brokerage account could mean posting documents and waiting days; now many customers open and trade on the same day — a key driver of rapid growth in new investors.
+ BenefitsSign up anywhere, anytimeLower branch and paperwork costFull audit trailWatch-outsDeepfakes and forged IDsBiometrics are sensitive data under PDPAToo much friction causes drop-off
+ TipMust meet regulator rules and PDPA.
+ Further readingBangkok Post — Launch of e-KYC for depositsbangkokpost.comBiometric Update — Bank of Thailand authorizes facial biometrics for eKYCbiometricupdate.com
+ Related termsOCRPDPA
+
+## PromptPay — https://aobklab.com/glossary/promptpay/
+
+บล็อกคำศัพท์ · FinTech · อ่าน 3 นาทีPromptPayระบบโอนเงินของไทยที่ใช้เบอร์มือถือหรือเลขบัตรประชาชนแทนเลขบัญชี
+ คืออะไรพร้อมเพย์ (PromptPay) คือบริการโอนและรับเงินของไทยที่ผูกบัญชีธนาคารกับเบอร์มือถือ เลขบัตรประชาชน หรือเลขผู้เสียภาษี ทำให้โอนเงินได้โดยไม่ต้องรู้เลขบัญชี เป็นส่วนหนึ่งของแผนยุทธศาสตร์ National e-Payment และเปิดให้บริการตั้งแต่ปี 2560ต่อยอดเป็น Thai QR Payment ที่ร้านค้าทุกขนาดใช้รับเงิน และเชื่อมการโอนข้ามประเทศ เช่น การเชื่อมกับ PayNow ของสิงคโปร์ ทำให้โอนเงินระหว่างประเทศด้วยเบอร์มือถือได้
+ ทำงานอย่างไรผูกเบอร์มือถือหรือเลขบัตรประชาชนไว้กับบัญชีธนาคาร แล้วรับโอนผ่านเลขนั้นได้ทันทีผู้ใช้ลงทะเบียนผูกเบอร์มือถือหรือเลขบัตรกับบัญชีธนาคารผู้โอนกรอกเบอร์/เลขบัตร หรือสแกน Thai QRระบบกลาง (ITMX) ค้นหาว่าเลขนี้ผูกกับธนาคารใดโอนเงินแบบเรียลไทม์ระหว่างธนาคารทั้งสองฝ่ายได้รับการแจ้งเตือน ร้านค้ารับ Callback ยืนยันอัตโนมัติ
+ ใช้ในธุรกิจอย่างไรร้านค้ารับเงินผ่าน QR และภาครัฐใช้จ่ายเงินช่วยเหลือเข้าบัญชีประชาชน
+ Use Case การใช้งานร้านค้ารายย่อยรับเงินด้วย QR ไม่ต้องมีเครื่องรูดบัตรภาครัฐจ่ายเงินช่วยเหลือและคืนภาษีเข้าพร้อมเพย์ที่ผูกเลขบัตรอีคอมเมิร์ซสร้าง Dynamic QR ต่อออร์เดอร์ ตรวจยอดอัตโนมัติท่องเที่ยวนักท่องเที่ยวต่างชาติสแกนจ่ายผ่านการเชื่อม QR ข้ามประเทศ
+ ตัวอย่างจากสถานการณ์จริงโครงการช่วยเหลือของรัฐหลายโครงการโอนเงินเข้าพร้อมเพย์ที่ผูกกับเลขบัตรประชาชนโดยตรง ลดต้นทุนการจ่ายและลดเวลาที่ประชาชนจะได้รับเงิน
+ ข้อดีโอนรายย่อยฟรี เร็วร้านค้าเริ่มรับเงินดิจิทัลได้ง่ายลดการใช้เงินสดข้อควรระวังมิจฉาชีพหลอกให้โอน (Social Engineering)สลิปปลอม — ร้านควรตรวจยอดจริงพึ่งพาระบบกลาง ต้องมีแผนสำรอง
+ ข้อแนะนำเป็นตัวอย่างโครงสร้างพื้นฐานการเงินดิจิทัลที่เปลี่ยนพฤติกรรมของคนทั้งประเทศ
+ บทความที่เกี่ยวข้องธนาคารแห่งประเทศไทย — พร้อมเพย์bot.or.thBank of Thailand — PromptPay (EN)bot.or.th
+ คำที่เกี่ยวข้องOpen BankingAPI
+
+Glossary blog · FinTech · 3 min readPromptPayThailand's transfer system using a phone or ID number instead of an account number.
+ What it isPromptPay is Thailand's transfer service that links a bank account to a mobile number, national ID or tax ID, so money moves without knowing an account number. Part of the National e-Payment master plan, it launched in 2017.It grew into Thai QR Payment, used by merchants of every size, and into cross-border links such as the connection with Singapore's PayNow for phone-number transfers between the two countries.
+ How it worksLink a phone or ID number to a bank account and receive transfers to it instantly.Users link a phone number or ID to a bank accountThe payer enters the number or scans a Thai QRThe central switch (ITMX) looks up which bank holds itFunds move bank-to-bank in real timeBoth sides are notified; merchants get automatic callbacks
+ How business uses itMerchants accept QR payments; government pays benefits straight to citizens.
+ Use casesรับเงินด้วย QR ไม่ต้องมีเครื่องรูดบัตรSmall merchants — accept QR with no card terminalจ่ายเงินช่วยเหลือและคืนภาษีเข้าพร้อมเพย์ที่ผูกเลขบัตรGovernment — welfare and tax refunds to ID-linked PromptPayสร้าง Dynamic QR ต่อออร์เดอร์ ตรวจยอดอัตโนมัติE-commerce — dynamic QR per order with auto reconciliationนักท่องเที่ยวต่างชาติสแกนจ่ายผ่านการเชื่อม QR ข้ามประเทศTourism — visitors pay via cross-border QR links
+ Real-world exampleSeveral state relief schemes paid directly into ID-linked PromptPay accounts, cutting distribution cost and getting money to people faster.
+ BenefitsFree, instant small transfersEasy digital acceptance for merchantsLess cash handlingWatch-outsScams that trick people into transferringFake slips — merchants must verify receiptsDependence on a central switch needs fallbacks
+ TipA case of digital infrastructure changing a whole nation's habits.
+ Further readingธนาคารแห่งประเทศไทย — พร้อมเพย์bot.or.thBank of Thailand — PromptPay (EN)bot.or.th
+ Related termsOpen BankingAPI
+
+## Robo-Advisor — https://aobklab.com/glossary/robo-advisor/
+
+บล็อกคำศัพท์ · FinTech · อ่าน 3 นาทีRobo-Advisorระบบแนะนำและจัดพอร์ตการลงทุนอัตโนมัติ
+ คืออะไรRobo-Advisor คือบริการแนะนำและบริหารการลงทุนอัตโนมัติด้วยอัลกอริทึม ลูกค้าตอบแบบประเมินความเสี่ยง ระบบจะจัดพอร์ต (มักเป็นกองทุนดัชนีหรือ ETF) และปรับสมดุลให้เองเมื่อสัดส่วนเบี่ยงจากเป้าหมายบริการแนวนี้เติบโตในสหรัฐฯ หลังวิกฤตการเงินปี 2008 จุดเด่นคือค่าธรรมเนียมต่ำและเงินลงทุนขั้นต่ำน้อย ทำให้คนทั่วไปเข้าถึงการจัดพอร์ตแบบมืออาชีพได้ ในไทยผู้ให้บริการต้องได้รับอนุญาตและอยู่ภายใต้การกำกับของ ก.ล.ต.
+ ทำงานอย่างไรถามเป้าหมายและระดับความเสี่ยงที่รับได้ → จัดสัดส่วนสินทรัพย์ → ปรับสมดุลพอร์ตให้อัตโนมัติลูกค้าทำแบบประเมินความเสี่ยงและระบุเป้าหมาย เช่น เกษียณ ซื้อบ้านอัลกอริทึมจัดสรรสินทรัพย์ (Asset Allocation) ตามหลัก Modern Portfolio Theoryระบบเลือกกองทุน/ETF และส่งคำสั่งซื้อติดตามพอร์ตและปรับสมดุลอัตโนมัติ (Rebalancing)รายงานผลและแนะนำเมื่อเป้าหมายหรือความเสี่ยงของลูกค้าเปลี่ยน
+ ใช้ในธุรกิจอย่างไรให้คำแนะนำการลงทุนต้นทุนต่ำแก่นักลงทุนรายย่อย
+ Use Case การใช้งานบลจ./โบรกเกอร์เปิดบริการจัดพอร์ตอัตโนมัติสำหรับนักลงทุนรายย่อยธนาคารผสาน Robo เข้ากับแอปเพื่อแนะนำกองทุนตามโปรไฟล์Hybrid AdviceRobo ทำงานประจำ ที่ปรึกษาตัวจริงดูแลเรื่องซับซ้อนสวัสดิการพนักงานแนะนำการลงทุนกองทุนสำรองเลี้ยงชีพ
+ ตัวอย่างจากสถานการณ์จริงประสบการณ์จากการออกแบบระบบ Robo-Advisor: ส่วนที่ยากที่สุดไม่ใช่สูตรคำนวณ แต่เป็นการออกแบบแบบประเมินความเสี่ยงที่ลูกค้าเข้าใจ และการอธิบายว่า “ทำไมระบบแนะนำแบบนี้” ให้ทั้งลูกค้าและหน่วยงานกำกับเชื่อมั่น
+ ข้อดีค่าธรรมเนียมต่ำ เริ่มลงทุนด้วยเงินน้อยมีวินัย ไม่ใช้อารมณ์บริการได้ลูกค้าจำนวนมากข้อควรระวังประเมินความเสี่ยงลูกค้าผิดลูกค้าไม่เข้าใจว่าระบบทำอะไรตลาดผันผวนรุนแรงเกินสมมติฐานโมเดล
+ ข้อแนะนำยังต้องอธิบายความเสี่ยงให้ลูกค้าเข้าใจอย่างชัดเจน
+ บทความที่เกี่ยวข้องInvestor.gov — Robo-adviserinvestor.govWikipedia — Robo-advisoren.wikipedia.org
+ คำที่เกี่ยวข้องeKYCLLM
+
+Glossary blog · FinTech · 3 min readRobo-AdvisorAutomated investment advice and portfolio management.
+ What it isA robo-advisor provides automated, algorithm-driven investment advice and management. Customers answer a risk questionnaire; the system builds a portfolio (often index funds or ETFs) and rebalances when weights drift.The model grew in the US after the 2008 financial crisis. Low fees and small minimums bring professional-style allocation to ordinary investors. In Thailand, providers must be licensed and are supervised by the SEC.
+ How it worksAsks goals and risk tolerance → allocates assets → rebalances automatically.The customer completes a risk profile and goal, e.g. retirement or a homeAn algorithm allocates assets, typically using modern portfolio theoryIt selects funds/ETFs and places ordersIt monitors and rebalances automaticallyIt reports performance and prompts updates when goals change
+ How business uses itLow-cost advice for retail investors.
+ Use casesเปิดบริการจัดพอร์ตอัตโนมัติสำหรับนักลงทุนรายย่อยAsset managers — automated portfolios for retail investorsผสาน Robo เข้ากับแอปเพื่อแนะนำกองทุนตามโปรไฟล์Banks — robo features inside the app to suggest fundsRobo ทำงานประจำ ที่ปรึกษาตัวจริงดูแลเรื่องซับซ้อนHybrid advice — robo for routine, humans for complex needsแนะนำการลงทุนกองทุนสำรองเลี้ยงชีพEmployee benefits — provident-fund allocation guidance
+ Real-world exampleFrom designing robo-advisor systems: the hardest part isn't the maths but a risk questionnaire customers understand and a clear “why this recommendation” that satisfies both customers and regulators.
+ BenefitsLow fees, low minimumsDisciplined, emotion-freeScales to many customersWatch-outsMis-profiling customer riskCustomers not understanding the logicExtreme markets beyond model assumptions
+ TipRisks still have to be explained clearly.
+ Further readingInvestor.gov — Robo-adviserinvestor.govWikipedia — Robo-advisoren.wikipedia.org
+ Related termseKYCLLM
+
+## Open Banking — https://aobklab.com/glossary/open-banking/
+
+บล็อกคำศัพท์ · FinTech · อ่าน 3 นาทีOpen Bankingการแชร์ข้อมูลบัญชีให้ผู้ให้บริการอื่นอย่างปลอดภัย โดยลูกค้ายินยอม
+ คืออะไรOpen Banking คือแนวคิดที่ให้ลูกค้าเป็นเจ้าของข้อมูลการเงินของตัวเอง และสามารถ “ยินยอม” ให้ธนาคารหรือผู้ให้บริการรายอื่นเข้าถึงข้อมูลนั้นผ่าน API ที่ปลอดภัย เพื่อรับบริการที่ดีขึ้น เช่น สินเชื่อดอกเบี้ยต่ำลง หรือแอปที่รวมทุกบัญชีไว้ในที่เดียวสหราชอาณาจักรและสหภาพยุโรป (PSD2) เป็นผู้บุกเบิก ในไทยธนาคารแห่งประเทศไทยผลักดันโครงการ “Your Data” ให้ประชาชนส่งต่อข้อมูลของตนเองระหว่างผู้ให้บริการได้ ซึ่งต่อยอดไปถึงแนวคิด Open Data ที่กว้างกว่าภาคการเงิน
+ ทำงานอย่างไรลูกค้ากดยินยอม → ธนาคารส่งข้อมูลผ่าน API ที่ปลอดภัยให้ผู้ให้บริการที่ได้รับอนุญาตลูกค้าเลือกบริการใหม่และกดยินยอมแชร์ข้อมูลที่ระบุผู้ให้บริการรายใหม่ขอข้อมูลผ่าน API มาตรฐานธนาคารต้นทางยืนยันตัวตนลูกค้าและความยินยอมส่งข้อมูลเฉพาะที่ยินยอม ในระยะเวลาที่กำหนดลูกค้าเพิกถอนความยินยอมได้ตลอดเวลา
+ ใช้ในธุรกิจอย่างไรขอสินเชื่อโดยใช้ข้อมูลบัญชีแทนเอกสาร หรือดูทุกบัญชีในแอปเดียว
+ Use Case การใช้งานสินเชื่อใช้ข้อมูลเดินบัญชีจริงพิจารณาวงเงินให้ร้านค้ารายย่อยบริหารเงินส่วนบุคคลแอปรวมทุกบัญชีและวิเคราะห์ค่าใช้จ่ายการชำระเงินสั่งจ่ายตรงจากบัญชีโดยไม่ผ่านบัตรประกันภัยใช้ข้อมูลเสนอผลิตภัณฑ์ที่เหมาะกับลูกค้า
+ ตัวอย่างจากสถานการณ์จริงผู้ประกอบการรายเล็กที่ไม่มีหลักทรัพย์ค้ำประกัน เมื่อยินยอมให้ดูประวัติรายรับจากแอปขายของหรือบัญชีธนาคาร ผู้ให้สินเชื่อจะประเมินความสามารถชำระหนี้ได้แม่นขึ้น โอกาสได้สินเชื่อในระบบจึงสูงขึ้น
+ ข้อดีลูกค้าได้ข้อเสนอที่ดีขึ้นเกิดการแข่งขันและนวัตกรรมลดการกรอกข้อมูลซ้ำข้อควรระวังความปลอดภัยของ API และการรั่วไหลลูกค้าไม่เข้าใจว่ายินยอมอะไรมาตรฐานไม่ตรงกันระหว่างสถาบัน
+ ข้อแนะนำหัวใจคือความยินยอมของลูกค้าและความปลอดภัยของข้อมูล
+ บทความที่เกี่ยวข้องThai PBS Policy Watch — Your Data / Open Datapolicywatch.thaipbs.or.thWikipedia — Open bankingen.wikipedia.org
+ คำที่เกี่ยวข้องAPIPDPA
+
+Glossary blog · FinTech · 3 min readOpen BankingSecurely sharing account data with other providers, with consent.
+ What it isOpen banking treats customers as owners of their financial data, able to consent to share it with other banks or providers through secure APIs — for better deals such as cheaper loans or apps that show every account in one place.The UK and EU (PSD2) pioneered it. In Thailand the Bank of Thailand is driving the “Your Data” initiative so people can move their own data between providers — a step toward broader open data beyond finance.
+ How it worksThe customer consents → the bank shares data through a secure API with an authorised provider.The customer picks a service and consents to share specific dataThe new provider requests data via a standard APIThe source bank authenticates the customer and checks consentOnly consented data is sent, for a set periodConsent can be revoked anytime
+ How business uses itApplying for a loan with account data instead of paperwork, or seeing every account in one app.
+ Use casesใช้ข้อมูลเดินบัญชีจริงพิจารณาวงเงินให้ร้านค้ารายย่อยLending — real cash-flow data to underwrite small merchantsแอปรวมทุกบัญชีและวิเคราะห์ค่าใช้จ่ายPersonal finance — aggregate accounts and analyse spendingสั่งจ่ายตรงจากบัญชีโดยไม่ผ่านบัตรPayments — account-to-account payment initiationใช้ข้อมูลเสนอผลิตภัณฑ์ที่เหมาะกับลูกค้าInsurance — tailored offers from shared data
+ Real-world exampleSmall business owners without collateral who share their sales or bank history let lenders judge repayment ability more accurately — improving their chances of formal credit.
+ BenefitsBetter offers for customersMore competition and innovationLess repeated data entryWatch-outsAPI security and leaksCustomers unclear what they consented toInconsistent standards across institutions
+ TipConsent and data security are the core.
+ Further readingThai PBS Policy Watch — Your Data / Open Datapolicywatch.thaipbs.or.thWikipedia — Open bankingen.wikipedia.org
+ Related termsAPIPDPA
+
+## CRM — https://aobklab.com/glossary/crm/
+
+บล็อกคำศัพท์ · CRM และการขาย · อ่าน 3 นาทีCRMระบบบริหารความสัมพันธ์และข้อมูลลูกค้า
+ คืออะไรCRM (Customer Relationship Management) คือทั้งแนวคิดและระบบสำหรับบริหารความสัมพันธ์กับลูกค้าตลอดเส้นทาง ตั้งแต่เป็นผู้สนใจ (Lead) ซื้อครั้งแรก ไปจนถึงกลับมาซื้อซ้ำ ระบบ CRM เก็บข้อมูลติดต่อ ประวัติการคุย ดีลที่กำลังขาย และเรื่องร้องเรียนไว้ในที่เดียวCRM ที่ดีไม่ใช่แค่สมุดรายชื่อ แต่เป็น “ความจำร่วม” ของทั้งองค์กร พนักงานขายลาออกข้อมูลก็ไม่หาย ทีมบริการรู้ว่าลูกค้าเพิ่งซื้ออะไร และผู้บริหารเห็นยอดขายที่คาดการณ์ได้แม่นขึ้น ปัจจุบัน CRM หลายระบบฝัง AI ช่วยสรุปการคุยและแนะนำว่าควรติดต่อลูกค้ารายไหนก่อน
+ ทำงานอย่างไรรวมข้อมูลลูกค้า การติดต่อ โอกาสขาย และเคสบริการไว้ในระบบเดียวรวบรวมข้อมูลลูกค้าจากทุกช่องทาง: เว็บ แชต โทรศัพท์ หน้าร้านบันทึกทุกการติดต่อและผูกกับลูกค้าหรือดีลบริหาร Pipeline การขาย และมอบหมายงานให้ทีมทำแคมเปญการตลาดและบริการหลังขายจากข้อมูลเดียวกันวิเคราะห์รายงาน: ยอดขาย Win Rate อัตราการเลิกใช้
+ ใช้ในธุรกิจอย่างไรทีมขายติดตามดีล การตลาดแบ่งกลุ่มลูกค้า ทีมบริการเห็นประวัติก่อนรับสาย
+ Use Case การใช้งานB2B Softwareติดตามดีลยาว 3–6 เดือนกับลูกค้าองค์กรประกันภัยตัวแทนเห็นกรมธรรม์ที่ใกล้ครบกำหนดต่ออายุค้าปลีกส่งโปรโมชันตามประวัติการซื้อCall Centerเห็นประวัติลูกค้าทันทีที่รับสาย
+ ตัวอย่างจากสถานการณ์จริงบริษัทที่ย้ายจาก Excel มาใช้ CRM มักพบว่าดีลที่ “หายเงียบ” ลดลงชัดเจน เพราะระบบเตือนเมื่อไม่มีการติดตามลูกค้าเกินจำนวนวันที่กำหนด
+ ข้อดีข้อมูลลูกค้าอยู่ที่เดียวคาดการณ์ยอดขายแม่นขึ้นบริการลูกค้าต่อเนื่องข้อควรระวังทีมไม่บันทึกข้อมูล ระบบจึงว่างเปล่าปรับแต่งมากเกินจนอัปเกรดยากข้อมูลซ้ำซ้อนและไม่สะอาด
+ ข้อแนะนำระบบจะดีแค่ไหน ขึ้นกับวินัยการบันทึกข้อมูลของทีม
+ บทความที่เกี่ยวข้องSalesforce — What is CRM?salesforce.comWikipedia — Customer relationship managementen.wikipedia.org
+ คำที่เกี่ยวข้องSales PipelineChurn
+
+Glossary blog · CRM & sales · 3 min readCRMCustomer relationship management.
+ What it isCRM (customer relationship management) is both a discipline and a system for managing customer relationships across the journey — from lead to first purchase to repeat business. A CRM holds contacts, conversation history, open deals and service cases in one place.Good CRM is more than an address book: it is the organisation's shared memory. Data survives when a salesperson leaves, service knows what a customer just bought, and leaders get more reliable forecasts. Many CRMs now embed AI to summarise conversations and suggest who to contact next.
+ How it worksHolds customer data, contacts, opportunities and service cases in one system.Capture customer data from web, chat, phone and storeLog every interaction against a contact or dealManage the sales pipeline and assign tasksRun marketing and service from the same dataReport on revenue, win rate and churn
+ How business uses itSales tracks deals, marketing segments customers, service sees history before answering.
+ Use casesติดตามดีลยาว 3–6 เดือนกับลูกค้าองค์กรB2B software — track 3–6 month enterprise dealsตัวแทนเห็นกรมธรรม์ที่ใกล้ครบกำหนดต่ออายุInsurance — agents see policies due for renewalส่งโปรโมชันตามประวัติการซื้อRetail — promotions based on purchase historyเห็นประวัติลูกค้าทันทีที่รับสายCall centre — full history the moment a call connects
+ Real-world exampleFirms moving from spreadsheets to CRM usually see far fewer deals go quiet, because the system flags any deal with no follow-up beyond a set number of days.
+ BenefitsOne source of customer truthMore accurate forecastsConsistent customer serviceWatch-outsLow adoption leaves the system emptyOver-customisation blocks upgradesDuplicate, dirty data
+ TipA CRM is only as good as the team's data discipline.
+ Further readingSalesforce — What is CRM?salesforce.comWikipedia — Customer relationship managementen.wikipedia.org
+ Related termsSales PipelineChurn
+
+## Sales Pipeline — https://aobklab.com/glossary/pipeline/
+
+บล็อกคำศัพท์ · CRM และการขาย · อ่าน 3 นาทีSales Pipelineลำดับขั้นของโอกาสขายตั้งแต่เริ่มคุยจนปิดการขาย
+ คืออะไรSales Pipeline คือภาพรวมของดีลทั้งหมดที่กำลังขาย จัดเรียงตามขั้นตอน เช่น ผู้สนใจ → ยืนยันความต้องการ → นำเสนอ → เจรจา → ปิดการขาย ช่วยให้รู้ว่ามีโอกาสอยู่เท่าไร ติดอยู่ตรงไหน และเดือนหน้าน่าจะได้ยอดเท่าไรต่างจาก Sales Funnel ที่มองจากมุมลูกค้าว่าผ่านแต่ละขั้นกี่คน Pipeline มองจากมุมทีมขายว่า “ต้องทำอะไรต่อ” กับดีลแต่ละดีล ตัวชี้วัดสำคัญมี 4 ตัว คือ จำนวนดีล มูลค่าเฉลี่ย Win Rate และระยะเวลาขาย ซึ่งรวมกันเป็น Sales Velocity
+ ทำงานอย่างไรแบ่งเป็นขั้น เช่น Lead → Qualified → Proposal → Negotiation → Won / Lostกำหนดขั้นตอนการขายให้ตรงกับวิธีที่ลูกค้าซื้อจริงตั้งเกณฑ์ชัดว่าเมื่อไรดีลเลื่อนขั้นได้ (Exit Criteria)ใส่มูลค่าและวันที่คาดว่าจะปิดให้ทุกดีลประชุม Pipeline Review รายสัปดาห์ ดูดีลที่ค้างคาดการณ์ยอดจากมูลค่า × โอกาสปิดของแต่ละขั้น
+ ใช้ในธุรกิจอย่างไรดูอัตราแปลงระหว่างขั้นเพื่อหาคอขวด และใช้พยากรณ์ยอดขาย
+ Use Case การใช้งานบริษัทซอฟต์แวร์ดูว่าต้องมี Pipeline กี่เท่าของเป้า (เช่น 3 เท่า) จึงจะถึงยอดงานโครงการรัฐแยกขั้นตอนตาม TOR ประกาศ ยื่นซอง และประกาศผลประกัน/การเงินติดตามลีดจากแคมเปญจนถึงการออกกรมธรรม์ผู้บริหารวางแผนกำลังคนและการเงินจากยอดคาดการณ์
+ ตัวอย่างจากสถานการณ์จริงถ้าเป้าไตรมาสคือ 10 ล้านบาทและ Win Rate เฉลี่ย 30% ทีมควรมี Pipeline ที่มีคุณภาพราว 33 ล้านบาท หากต่ำกว่านี้ต้องเร่งหาลีดตั้งแต่ต้นไตรมาส ไม่ใช่รอถึงเดือนสุดท้าย
+ ข้อดีเห็นปัญหาก่อนพลาดเป้าโฟกัสดีลที่มีโอกาสสูงคาดการณ์รายได้ได้ข้อควรระวังดีลค้างนานทำให้ตัวเลขดูดีเกินจริงขั้นตอนไม่ตรงพฤติกรรมลูกค้าพนักงานกรอกข้อมูลไม่ครบ
+ ข้อแนะนำนิยามแต่ละขั้นให้ชัด ทุกคนต้องใช้เกณฑ์เดียวกัน
+ บทความที่เกี่ยวข้องHubSpot — Sales pipelineblog.hubspot.comSalesforce — Sales pipeline stagessalesforce.com
+ คำที่เกี่ยวข้องWin RateCRM
+
+Glossary blog · CRM & sales · 3 min readSales PipelineThe stages an opportunity moves through until it closes.
+ What it isA sales pipeline is a view of every deal in progress, arranged by stage — lead → qualified → proposal → negotiation → closed. It shows how much opportunity exists, where deals stall and what next month will likely bring.Unlike a funnel, which counts how many customers pass each stage, a pipeline asks what the team must do next on each deal. Four metrics matter: number of deals, average value, win rate and sales-cycle length — together they form sales velocity.
+ How it worksStages such as Lead → Qualified → Proposal → Negotiation → Won / Lost.Define stages that match how customers actually buySet clear exit criteria for each stageGive every deal a value and expected close dateHold weekly pipeline reviews on stalled dealsForecast from value × stage probability
+ How business uses itConversion between stages reveals bottlenecks and drives forecasts.
+ Use casesดูว่าต้องมี Pipeline กี่เท่าของเป้า (เช่น 3 เท่า) จึงจะถึงยอดSoftware firm — check pipeline coverage (e.g. 3× target)แยกขั้นตอนตาม TOR ประกาศ ยื่นซอง และประกาศผลPublic tenders — stages around TOR, bid and awardติดตามลีดจากแคมเปญจนถึงการออกกรมธรรม์Insurance/finance — leads from campaign to policyวางแผนกำลังคนและการเงินจากยอดคาดการณ์Leadership — plan staffing and cash from the forecast
+ Real-world exampleWith a 10M baht quarterly target and a 30% average win rate, the team needs roughly 33M baht of qualified pipeline. Below that, prospecting must start at the beginning of the quarter, not the last month.
+ BenefitsSpot shortfalls earlyFocus on winnable dealsPredictable revenueWatch-outsStale deals inflate the numbersStages that don't match buying behaviourIncomplete data entry
+ TipDefine every stage so everyone uses the same criteria.
+ Further readingHubSpot — Sales pipelineblog.hubspot.comSalesforce — Sales pipeline stagessalesforce.com
+ Related termsWin RateCRM
+
+## Win Rate — https://aobklab.com/glossary/win-rate/
+
+บล็อกคำศัพท์ · CRM และการขาย · อ่าน 3 นาทีWin Rateสัดส่วนโอกาสขายที่ปิดได้สำเร็จ
+ คืออะไรWin Rate คือสัดส่วนดีลที่ปิดการขายได้ เทียบกับดีลที่จบแล้วทั้งหมด สูตรพื้นฐานคือ ดีลที่ชนะ ÷ (ดีลที่ชนะ + ดีลที่แพ้) × 100 บางองค์กรนับเฉพาะดีลที่ผ่านการคัดกรองแล้ว เพื่อให้ตัวเลขสะท้อนฝีมือการขายจริงWin Rate บอกได้มากกว่าความเก่งของพนักงานขาย มันสะท้อนว่าสินค้าตรงตลาดไหม ราคาแข่งได้ไหม และเราเลือกลูกค้าเป้าหมายถูกหรือไม่ การวิเคราะห์ “ทำไมแพ้” (Win/Loss Analysis) จึงมีค่าพอ ๆ กับการฉลองดีลที่ชนะ
+ ทำงานอย่างไรจำนวนดีลที่ชนะ ÷ จำนวนดีลที่จบแล้วทั้งหมด (ชนะ + แพ้)กำหนดนิยามให้ชัด: นับดีลแบบไหน ช่วงเวลาไหนบันทึกผลทุกดีลพร้อมเหตุผลที่ชนะหรือแพ้แยกวิเคราะห์ตามกลุ่มลูกค้า สินค้า พนักงาน และแหล่งลีดสัมภาษณ์ลูกค้าที่เลือกคู่แข่ง หาสาเหตุเชิงลึกปรับข้อเสนอ ราคา หรือกลุ่มเป้าหมาย แล้ววัดใหม่
+ ใช้ในธุรกิจอย่างไรเปรียบเทียบระหว่างพนักงานขาย ผลิตภัณฑ์ หรือช่องทางขาย
+ Use Case การใช้งานหัวหน้าทีมขายโค้ชพนักงานที่ Win Rate ต่ำในขั้นนำเสนอการตลาดดูว่าลีดจากช่องทางไหนปิดได้จริงผู้บริหารผลิตภัณฑ์รู้ว่าแพ้เพราะฟีเจอร์ขาดตัวไหนงานประมูลวัดอัตราชนะต่อประเภทหน่วยงาน
+ ตัวอย่างจากสถานการณ์จริงทีมที่ Win Rate รวม 25% อาจพบว่ากลุ่มธุรกิจการเงินชนะถึง 45% แต่กลุ่มค้าปลีกเพียง 10% การย้ายเวลาไปโฟกัสกลุ่มที่ถนัดมักเพิ่มยอดได้เร็วกว่าการเพิ่มจำนวนลีด
+ ข้อดีวัดประสิทธิภาพการขายได้ชัดช่วยคาดการณ์ยอดชี้จุดที่ต้องพัฒนาข้อควรระวังตัวเลขสูงเพราะเลือกแต่ดีลง่ายนิยามไม่ตรงกันระหว่างทีมไม่บันทึกเหตุผลที่แพ้
+ ข้อแนะนำเป็นตัวแปรหนึ่งใน Sales Velocity = (โอกาสขาย × มูลค่าเฉลี่ย × Win Rate) ÷ ระยะเวลาปิดการขาย
+ บทความที่เกี่ยวข้องHubSpot — Win rateblog.hubspot.comZendesk — Win ratezendesk.com
+ คำที่เกี่ยวข้องSales PipelineCLV
+
+Glossary blog · CRM & sales · 3 min readWin RateThe share of opportunities that end in a sale.
+ What it isWin rate is the share of closed deals you actually win: won ÷ (won + lost) × 100. Some teams count only qualified deals so the figure reflects real selling skill.It says more than how good the sellers are: it reflects product-market fit, price competitiveness and whether you target the right customers. That's why win/loss analysis — understanding why you lost — is as valuable as celebrating wins.
+ How it worksDeals won ÷ all closed deals (won + lost).Define precisely which deals and which period countRecord every outcome with the reasonSlice by segment, product, rep and lead sourceInterview lost customers for root causesAdjust offer, price or targeting and remeasure
+ How business uses itCompare across reps, products or channels.
+ Use casesโค้ชพนักงานที่ Win Rate ต่ำในขั้นนำเสนอSales leaders — coach reps weak at proposal stageดูว่าลีดจากช่องทางไหนปิดได้จริงMarketing — see which channels produce winnable leadsรู้ว่าแพ้เพราะฟีเจอร์ขาดตัวไหนProduct — learn which missing features lose dealsวัดอัตราชนะต่อประเภทหน่วยงานTenders — win rate by agency type
+ Real-world exampleA team at 25% overall may find it wins 45% in finance but 10% in retail. Shifting effort to the strong segment often grows revenue faster than adding leads.
+ BenefitsClear measure of sales effectivenessImproves forecastingPinpoints what to fixWatch-outsHigh rates from cherry-picking easy dealsInconsistent definitions across teamsNo loss reasons recorded
+ TipOne input of sales velocity = (opportunities × average deal × win rate) ÷ sales cycle.
+ Further readingHubSpot — Win rateblog.hubspot.comZendesk — Win ratezendesk.com
+ Related termsSales PipelineCLV
+
+## Churn — https://aobklab.com/glossary/churn/
+
+บล็อกคำศัพท์ · CRM และการขาย · อ่าน 3 นาทีChurnอัตราลูกค้าที่เลิกใช้บริการในช่วงเวลาหนึ่ง
+ คืออะไรChurn หรืออัตราการเลิกใช้ คือสัดส่วนลูกค้าที่หยุดใช้บริการหรือไม่ต่ออายุในช่วงเวลาหนึ่ง สูตรพื้นฐานคือ ลูกค้าที่หายไป ÷ ลูกค้าต้นงวด × 100 สำคัญมากในธุรกิจสมาชิก SaaS ประกันภัย โทรคมนาคม และธนาคารการหาลูกค้าใหม่มักมีต้นทุนสูงกว่าการรักษาลูกค้าเดิมหลายเท่า การลด Churn เพียงเล็กน้อยจึงส่งผลต่อกำไรระยะยาวอย่างมาก ควรแยก Churn เป็นสองแบบ: แบบตั้งใจ (ไม่พอใจ ย้ายไปคู่แข่ง) และแบบไม่ตั้งใจ (บัตรหมดอายุ จ่ายเงินไม่ผ่าน) ซึ่งแก้ด้วยวิธีต่างกัน
+ ทำงานอย่างไรจำนวนลูกค้าที่เลิกใช้ในช่วงเวลา ÷ จำนวนลูกค้าต้นงวดวัด Churn รายเดือน/รายปี แยกตามกลุ่มลูกค้าหาสัญญาณเตือน: ใช้งานลดลง ร้องเรียนบ่อย ไม่เปิดอีเมลสร้าง Health Score หรือโมเดล AI ทำนายลูกค้าที่เสี่ยงลงมือก่อน: โทรหา เสนอช่วยเหลือ ปรับแพ็กเกจสัมภาษณ์ลูกค้าที่ออกไปแล้ว นำข้อมูลกลับไปแก้ที่ต้นเหตุ
+ ใช้ในธุรกิจอย่างไรสำคัญมากในธุรกิจสมาชิก ประกันภัย และ SaaS
+ Use Case การใช้งานSaaSทีม Customer Success ติดต่อลูกค้าที่ไม่ล็อกอิน 30 วันประกันภัยเตือนและเสนอทางเลือกก่อนกรมธรรม์ขาดต่ออายุโทรคมนาคมข้อเสนอพิเศษให้ลูกค้าที่โมเดลทำนายว่าจะย้ายค่ายธนาคารดูบัญชีที่เงินเข้าน้อยลงต่อเนื่อง
+ ตัวอย่างจากสถานการณ์จริงธุรกิจสมาชิกที่มี Churn 5% ต่อเดือน จะเสียลูกค้าเกือบครึ่งในหนึ่งปี หากลดเหลือ 3% ต่อเดือน ฐานลูกค้าที่เหลือเมื่อสิ้นปีจะต่างกันอย่างมาก โดยไม่ต้องเพิ่มงบการตลาดเลย
+ ข้อดีเพิ่มกำไรโดยไม่ต้องหาลูกค้าใหม่เข้าใจปัญหาสินค้าและบริการCLV สูงขึ้นข้อควรระวังวัดช้า รู้ตัวเมื่อลูกค้าไปแล้วแจกส่วนลดอย่างเดียวโดยไม่แก้ต้นเหตุนิยาม “เลิกใช้” ไม่ชัด
+ ข้อแนะนำใช้ข้อมูลใน CRM ทำนายลูกค้าที่มีแนวโน้มจะเลิก แล้วดูแลก่อน
+ บทความที่เกี่ยวข้องIBM — What is customer churn?ibm.comHubSpot — What is customer churn?blog.hubspot.com
+ คำที่เกี่ยวข้องCLVCRM
+
+Glossary blog · CRM & sales · 3 min readChurnThe rate at which customers stop using a service.
+ What it isChurn is the share of customers who stop using or don't renew in a period: customers lost ÷ customers at start × 100. It matters most in subscriptions, SaaS, insurance, telecoms and banking.Winning new customers usually costs several times more than keeping existing ones, so even small churn reductions lift long-term profit. Separate voluntary churn (unhappy, switching) from involuntary churn (expired card, failed payment) — the fixes differ.
+ How it worksCustomers lost in a period ÷ customers at its start.Measure monthly/annual churn by segmentFind warning signs: falling usage, complaints, ignored emailsBuild a health score or AI model to predict at-risk customersIntervene early: call, help, adjust plansInterview leavers and fix root causes
+ How business uses itCritical for subscriptions, insurance and SaaS.
+ Use casesทีม Customer Success ติดต่อลูกค้าที่ไม่ล็อกอิน 30 วันSaaS — customer success contacts accounts idle for 30 daysเตือนและเสนอทางเลือกก่อนกรมธรรม์ขาดต่ออายุInsurance — reminders and options before lapseข้อเสนอพิเศษให้ลูกค้าที่โมเดลทำนายว่าจะย้ายค่ายTelecom — retention offers for predicted switchersดูบัญชีที่เงินเข้าน้อยลงต่อเนื่องBanking — watch accounts with declining inflows
+ Real-world exampleA subscription business at 5% monthly churn loses almost half its customers in a year; at 3% the year-end base is dramatically larger — with no extra marketing spend.
+ BenefitsProfit growth without new acquisitionReveals product and service gapsHigher lifetime valueWatch-outsMeasuring too lateDiscounting without fixing causesUnclear definition of churn
+ TipUse CRM data to predict who may leave, and act early.
+ Further readingIBM — What is customer churn?ibm.comHubSpot — What is customer churn?blog.hubspot.com
+ Related termsCLVCRM
+
+## CLV — https://aobklab.com/glossary/clv/
+
+บล็อกคำศัพท์ · CRM และการขาย · อ่าน 3 นาทีCLVมูลค่ารายได้รวมที่คาดว่าจะได้จากลูกค้าหนึ่งรายตลอดความสัมพันธ์
+ คืออะไรCLV (Customer Lifetime Value) คือมูลค่ารวมที่ลูกค้าหนึ่งรายน่าจะสร้างให้ธุรกิจตลอดช่วงที่ยังเป็นลูกค้า สูตรอย่างง่ายคือ มูลค่าซื้อเฉลี่ยต่อครั้ง × ความถี่ในการซื้อต่อปี × จำนวนปีที่เป็นลูกค้า (ถ้าคิดจากกำไรขั้นต้นจะสะท้อนความจริงได้ดีกว่า)CLV เปลี่ยนวิธีคิดจาก “ขายครั้งนี้ได้เท่าไร” เป็น “ความสัมพันธ์นี้มีค่าแค่ไหน” ใช้ร่วมกับ CAC (ต้นทุนหาลูกค้าใหม่) เกณฑ์ที่อ้างอิงกันบ่อยคือ CLV ควรสูงกว่า CAC ราว 3 เท่า ถ้าต่ำกว่านี้แปลว่าเราจ่ายแพงเกินไปเพื่อได้ลูกค้ามา
+ ทำงานอย่างไรประมาณจากรายได้เฉลี่ยต่อปี × จำนวนปีที่คาดว่าลูกค้าจะอยู่ (หักต้นทุนได้ตามต้องการ)รวบรวมข้อมูลการซื้อย้อนหลังต่อลูกค้าคำนวณมูลค่าเฉลี่ย ความถี่ และอายุลูกค้า (หรืออัตรา Churn)หักต้นทุนให้ได้ CLV เชิงกำไรแบ่งกลุ่มลูกค้าตาม CLV สูง กลาง ต่ำจัดสรรงบการตลาดและบริการตามมูลค่าของแต่ละกลุ่ม
+ ใช้ในธุรกิจอย่างไรใช้ตัดสินใจว่าควรลงทุนหาลูกค้าใหม่ได้มากเท่าไร
+ Use Case การใช้งานธนาคารให้บริการ Wealth แก่ลูกค้าที่ CLV สูงอีคอมเมิร์ซกำหนดงบโฆษณาสูงสุดต่อลูกค้าใหม่จาก CLVประกันภัยลงทุนรักษาลูกค้าที่ถือหลายกรมธรรม์SaaSออกแบบแพ็กเกจ Upsell เพื่อเพิ่ม CLV
+ ตัวอย่างจากสถานการณ์จริงร้านกาแฟที่ลูกค้าซื้อแก้วละ 70 บาท สัปดาห์ละ 3 ครั้ง เป็นเวลา 3 ปี มี CLV เชิงรายได้ราว 32,000 บาท มุมมองนี้ทำให้รู้ว่าการแจกกาแฟฟรีหนึ่งแก้วเพื่อเรียกลูกค้าใหม่นั้นคุ้มมาก
+ ข้อดีตัดสินใจลงทุนการตลาดได้มีเหตุผลโฟกัสลูกค้าที่มีค่าที่สุดใช้คู่กับ CAC ดูสุขภาพธุรกิจข้อควรระวังสมมติฐานอายุลูกค้าเกินจริงใช้รายได้แทนกำไรละเลยลูกค้า CLV ต่ำที่อาจโตได้
+ ข้อแนะนำเทียบกับต้นทุนการหาลูกค้าใหม่ (CAC) เสมอ
+ บทความที่เกี่ยวข้องIBM — Customer lifetime valueibm.comSalesforce — Customer lifetime valuesalesforce.com
+ คำที่เกี่ยวข้องChurnWin Rate
+
+Glossary blog · CRM & sales · 3 min readCLVTotal revenue expected from one customer over the relationship.
+ What it isCLV (customer lifetime value) is the total value a customer is expected to bring over the relationship. A simple formula: average order value × purchases per year × years as a customer (using gross margin is more realistic).CLV shifts thinking from “what did this sale make” to “what is this relationship worth”. Paired with CAC (customer acquisition cost), a commonly cited benchmark is CLV around 3× CAC — below that, you're overpaying to win customers.
+ How it worksRoughly average yearly revenue × expected years as a customer (optionally net of cost).Gather purchase history per customerCompute average value, frequency and lifespan (or churn)Subtract costs for margin-based CLVSegment customers into high, mid and low CLVAllocate marketing and service effort by value
+ How business uses itTells you how much you can spend to win a customer.
+ Use casesให้บริการ Wealth แก่ลูกค้าที่ CLV สูงBanking — wealth services for high-CLV clientsกำหนดงบโฆษณาสูงสุดต่อลูกค้าใหม่จาก CLVE-commerce — cap acquisition spend using CLVลงทุนรักษาลูกค้าที่ถือหลายกรมธรรม์Insurance — invest in retaining multi-policy customersออกแบบแพ็กเกจ Upsell เพื่อเพิ่ม CLVSaaS — upsell paths to raise CLV
+ Real-world exampleA coffee customer buying a 70-baht cup three times a week for three years is worth about 32,000 baht in revenue — making a free first cup an obvious bargain.
+ BenefitsRational marketing investmentFocus on the most valuable customersShows business health with CACWatch-outsOverestimated customer lifespanUsing revenue instead of marginIgnoring low-CLV customers who could grow
+ TipAlways compare it with customer acquisition cost (CAC).
+ Further readingIBM — Customer lifetime valueibm.comSalesforce — Customer lifetime valuesalesforce.com
+ Related termsChurnWin Rate
+
+## LLM — https://aobklab.com/glossary/llm/
+
+บล็อกคำศัพท์ · AI · อ่าน 3 นาทีLLMโมเดลภาษาขนาดใหญ่ ที่อยู่เบื้องหลังผู้ช่วย AI
+ คืออะไรLLM (Large Language Model) คือโมเดล AI ที่ฝึกจากข้อความจำนวนมหาศาล — หนังสือ บทความ เว็บไซต์ และโค้ด — จนเข้าใจและสร้างภาษามนุษย์ได้ หลักการพื้นฐานคือ “ทำนายคำถัดไป” ซ้ำแล้วซ้ำอีกในระดับที่ใหญ่มาก จนสามารถตอบคำถาม สรุปเอกสาร แปลภาษา และเขียนโค้ดได้เบื้องหลังคือสถาปัตยกรรม Transformer ที่ใช้กลไก Attention ดูความสัมพันธ์ของคำทั้งประโยคพร้อมกัน ตัวเลข “พารามิเตอร์” หลักพันล้านถึงล้านล้านคือค่าน้ำหนักภายในที่โมเดลเรียนรู้ สิ่งที่ผู้บริหารควรรู้คือ LLM เก่งเรื่องภาษาแต่ไม่ได้ “รู้ความจริง” เสมอไป จึงอาจตอบผิดอย่างมั่นใจ (Hallucination) ได้
+ ทำงานอย่างไรฝึกจากข้อความจำนวนมหาศาลเพื่อทำนายคำถัดไป จึงเขียน สรุป และตอบคำถามได้Pre-training — อ่านข้อความจำนวนมหาศาลเพื่อเรียนรู้โครงสร้างภาษาและความรู้ทั่วไปFine-tuning — ฝึกต่อกับข้อมูลเฉพาะทาง หรือฝึกให้ทำตามคำสั่งAlignment — ปรับด้วยความคิดเห็นมนุษย์ให้ตอบอย่างปลอดภัยและเป็นประโยชน์Inference — ผู้ใช้ส่ง Prompt แบ่งเป็น Token แล้วโมเดลสร้างคำตอบทีละ TokenContext Window — โมเดลพิจารณาข้อความได้จำกัดต่อครั้ง เปรียบเหมือนความจำระยะสั้น
+ ใช้ในธุรกิจอย่างไรผู้ช่วยเขียนงาน แชตบอต และสรุปการประชุม
+ Use Case การใช้งานบริการลูกค้าแชตบอตตอบคำถามภาษาไทยได้เป็นธรรมชาติงานเอกสารสรุปรายงานยาว ร่างอีเมล ร่างสัญญาเบื้องต้นพัฒนาซอฟต์แวร์ช่วยเขียนโค้ด เขียนเทสต์ อธิบายโค้ดเก่าวิเคราะห์ข้อมูลถามข้อมูลเป็นภาษาธรรมชาติแล้วได้ตารางหรือกราฟ
+ ตัวอย่างจากสถานการณ์จริงทีมขายที่ต้องเตรียมข้อเสนอให้ลูกค้าองค์กร สามารถให้ LLM ร่างเอกสารจากข้อมูลโครงการเก่าภายในไม่กี่นาที แล้วให้คนปรับเฉพาะส่วนราคาและเงื่อนไข ลดเวลาเตรียมงานได้มาก — แต่ต้องตรวจตัวเลขทุกครั้ง
+ ข้อดีทำงานภาษาได้หลากหลายด้วยโมเดลเดียวใช้ภาษาธรรมชาติ ไม่ต้องเขียนโปรแกรมเพิ่มผลิตภาพงานความรู้ข้อควรระวังHallucination — ตอบผิดอย่างมั่นใจข้อมูลลับรั่วถ้าใช้เครื่องมือไม่ได้รับอนุญาตอคติจากข้อมูลฝึก
+ ข้อแนะนำอาจตอบผิดอย่างมั่นใจ (hallucination) งานสำคัญต้องมีคนตรวจ
+ บทความที่เกี่ยวข้องIBM — What are large language models?ibm.comCloudflare — What is a large language model?cloudflare.com
+ คำที่เกี่ยวข้องRAGPrompt
+
+Glossary blog · AI · 3 min readLLMLarge language model — the engine behind AI assistants.
+ What it isAn LLM (large language model) is an AI model trained on enormous amounts of text — books, articles, websites and code — until it can understand and generate human language. At its core it predicts the next token, repeated at vast scale, which lets it answer questions, summarise, translate and write code.It runs on the Transformer architecture, whose attention mechanism weighs relationships across a whole passage at once. Billions to trillions of parameters are the internal weights it learns. Leaders should remember: LLMs are fluent, not always factual — they can be confidently wrong (hallucination).
+ How it worksTrained on vast amounts of text to predict the next word, so it can write, summarise and answer.Pre-training — read vast text to learn language and general knowledgeFine-tuning — further training on specialised or instruction dataAlignment — tune with human feedback for safe, helpful answersInference — the prompt is tokenised and the answer generated token by tokenContext window — a limited amount of text per request, like short-term memory
+ How business uses itWriting assistants, chatbots and meeting summaries.
+ Use casesแชตบอตตอบคำถามภาษาไทยได้เป็นธรรมชาติCustomer service — natural Thai-language chatbotsสรุปรายงานยาว ร่างอีเมล ร่างสัญญาเบื้องต้นDocuments — summarise reports, draft emails and contractsช่วยเขียนโค้ด เขียนเทสต์ อธิบายโค้ดเก่าSoftware — write code and tests, explain legacy codeถามข้อมูลเป็นภาษาธรรมชาติแล้วได้ตารางหรือกราฟAnalytics — ask questions in plain language, get tables or charts
+ Real-world exampleA sales team preparing enterprise proposals can have an LLM draft from past project material in minutes, leaving people to refine pricing and terms — a big time saving, but every number must be checked.
+ BenefitsOne model, many language tasksNatural language, no coding neededBoosts knowledge-work productivityWatch-outsHallucination — confident errorsData leaks via unapproved toolsBias inherited from training data
+ TipIt can be confidently wrong (hallucination); check important work.
+ Further readingIBM — What are large language models?ibm.comCloudflare — What is a large language model?cloudflare.com
+ Related termsRAGPrompt
+
+## RAG — https://aobklab.com/glossary/rag/
+
+บล็อกคำศัพท์ · AI · อ่าน 3 นาทีRAGให้ AI ค้นข้อมูลจากเอกสารก่อนตอบ
+ คืออะไรRAG (Retrieval-Augmented Generation) คือเทคนิคที่ให้ LLM “ค้นหาข้อมูลก่อนตอบ” จากแหล่งความรู้ภายนอก เช่น คู่มือบริษัท นโยบาย สัญญา หรือฐานข้อมูลสินค้า แล้วนำข้อมูลที่ค้นเจอมาประกอบคำตอบ เหมือนให้ AI สอบแบบเปิดตำราข้อดีใหญ่คือไม่ต้องฝึกโมเดลใหม่ทุกครั้งที่ข้อมูลเปลี่ยน แค่อัปเดตเอกสารในคลัง คำตอบก็ทันสมัยขึ้นทันที และยังอ้างอิงแหล่งที่มาได้ จึงช่วยลด Hallucination และเหมาะกับงานองค์กรที่ต้องตรวจสอบได้
+ ทำงานอย่างไรค้นเอกสารที่เกี่ยวข้อง → ส่งให้ LLM พร้อมคำถาม → ตอบโดยอ้างอิงเอกสารนั้นIngest — นำเอกสารเข้า แบ่งเป็นชิ้น (Chunk) ตามย่อหน้าหรือหัวข้อEmbed — แปลงแต่ละชิ้นเป็นเวกเตอร์ที่แทนความหมาย เก็บใน Vector DatabaseRetrieve — เมื่อมีคำถาม ค้นชิ้นที่ความหมายใกล้เคียงที่สุด (Semantic + Keyword Search)Rerank — จัดลำดับใหม่ให้ชิ้นที่ตรงที่สุดอยู่บนสุดGenerate — ส่งคำถามพร้อมข้อมูลที่ค้นได้ให้ LLM ตอบ และแนบแหล่งอ้างอิง
+ ใช้ในธุรกิจอย่างไรแชตบอตตอบเรื่องนโยบายบริษัท คู่มือผลิตภัณฑ์ หรือเงื่อนไขกรมธรรม์
+ Use Case การใช้งานHRแชตบอตตอบคำถามสวัสดิการจากคู่มือพนักงานประกันภัยค้นเงื่อนไขกรมธรรม์ให้เจ้าหน้าที่เคลมธนาคารผู้ช่วย Compliance ค้นประกาศของหน่วยงานกำกับIT Supportตอบปัญหาจากฐานความรู้และ Ticket เก่า
+ ตัวอย่างจากสถานการณ์จริงองค์กรที่มีคู่มือหลายร้อยหน้า เมื่อทำ RAG ให้พนักงานถาม เช่น “ลาคลอดได้กี่วัน” ระบบจะตอบพร้อมแนบหน้าที่มาในคู่มือ พนักงานตรวจสอบได้เองทันที ฝ่าย HR ลดคำถามซ้ำได้มาก
+ ข้อดีข้อมูลทันสมัยโดยไม่ต้องฝึกโมเดลใหม่อ้างอิงแหล่งที่มาได้ลด Hallucinationข้อควรระวังเอกสารต้นทางผิดหรือเก่า คำตอบก็ผิดต้องคุมสิทธิ์ว่าใครเห็นเอกสารไหนแบ่ง Chunk ไม่ดี ค้นไม่เจอ
+ ข้อแนะนำคุณภาพคำตอบขึ้นกับคุณภาพและความทันสมัยของเอกสาร
+ บทความที่เกี่ยวข้องIBM — What is retrieval-augmented generation?ibm.comNVIDIA — What is RAG?nvidia.comSalesforce — What is RAG?salesforce.com
+ คำที่เกี่ยวข้องLLMAI Agent
+
+Glossary blog · AI · 3 min readRAGLetting AI look up documents before it answers.
+ What it isRAG (retrieval-augmented generation) has an LLM look things up before answering — in company manuals, policies, contracts or product databases — and ground its answer in what it finds. It's an open-book exam for AI.The big win: no retraining when data changes. Update the documents and answers update immediately, with citations. That reduces hallucination and suits enterprise work that must be auditable.
+ How it worksRetrieve relevant documents → pass them to the LLM with the question → answer from them.Ingest — split documents into chunks by paragraph or sectionEmbed — turn chunks into meaning vectors in a vector databaseRetrieve — find the most relevant chunks via semantic and keyword searchRerank — reorder so the best matches come firstGenerate — the LLM answers from the retrieved context, with citations
+ How business uses itBots answering on company policy, product manuals or policy wording.
+ Use casesแชตบอตตอบคำถามสวัสดิการจากคู่มือพนักงานHR — a benefits chatbot over the employee handbookค้นเงื่อนไขกรมธรรม์ให้เจ้าหน้าที่เคลมInsurance — policy wording lookup for claims staffผู้ช่วย Compliance ค้นประกาศของหน่วยงานกำกับBanking — compliance assistant over regulatory noticesตอบปัญหาจากฐานความรู้และ Ticket เก่าIT support — answers from knowledge base and past tickets
+ Real-world exampleAn organisation with hundreds of manual pages can let staff ask “how many days of maternity leave?” and get an answer with the exact page cited — instantly verifiable, and far fewer repeat questions for HR.
+ BenefitsFresh answers without retrainingCites sourcesFewer hallucinationsWatch-outsBad or stale source docs give bad answersAccess control per document is essentialPoor chunking hurts retrieval
+ TipAnswers are only as good and current as the documents.
+ Further readingIBM — What is retrieval-augmented generation?ibm.comNVIDIA — What is RAG?nvidia.comSalesforce — What is RAG?salesforce.com
+ Related termsLLMAI Agent
+
+## AI Agent — https://aobklab.com/glossary/ai-agent/
+
+บล็อกคำศัพท์ · AI · อ่าน 3 นาทีAI AgentAI ที่ทำงานหลายขั้นตอนและใช้เครื่องมือได้เอง
+ คืออะไรAI Agent คือระบบ AI ที่ไม่ได้แค่ตอบคำถาม แต่ “ลงมือทำงาน” ได้เอง — รับเป้าหมาย วางแผนเป็นขั้นตอน เรียกใช้เครื่องมือ (ค้นข้อมูล เปิดระบบ ส่งอีเมล) ตรวจผลลัพธ์ และปรับแผนจนงานเสร็จ โดยมี LLM ทำหน้าที่เป็น “สมอง”เมื่อหลาย Agent ทำงานร่วมกันเรียกว่า Multi-Agent System เช่น Agent หนึ่งค้นข้อมูล อีกตัวเขียนรายงาน อีกตัวตรวจทาน ระดับความเป็นอิสระ (Autonomy) ควรถูกกำหนดโดยมนุษย์ เหมือนรับพนักงานใหม่ ให้สิทธิ์น้อยก่อน แล้วเพิ่มเมื่อพิสูจน์ได้ว่าทำงานได้ดี
+ ทำงานอย่างไรรับเป้าหมาย → วางแผน → เรียกใช้เครื่องมือ เช่น ค้นข้อมูล อัปเดต CRM ส่งอีเมล → ตรวจผลแล้วทำต่อรับเป้าหมายจากผู้ใช้ เช่น “สรุปสถานะเคลมที่ค้างเกิน 7 วัน”วางแผน (Plan) แตกเป็นงานย่อยลงมือ (Act) ด้วยเครื่องมือที่อนุญาต เช่น API ฐานข้อมูลสังเกตผล (Observe) แล้วตัดสินใจขั้นต่อไป วนจนเสร็จขออนุมัติจากมนุษย์ก่อนทำงานที่มีผลกระทบสูง (Human-in-the-loop)
+ ใช้ในธุรกิจอย่างไรเตรียมใบเสนอราคา ติดตามลูกค้า และสรุปรายงานประจำสัปดาห์
+ Use Case การใช้งานบริการลูกค้าตรวจสถานะพัสดุกับระบบขนส่งแล้วแจ้งลูกค้าเองการเงินกระทบยอดบัญชีและแจ้งรายการผิดปกติขายค้นข้อมูลลูกค้าเป้าหมายและร่างอีเมลแนะนำตัวพัฒนาซอฟต์แวร์Coding Agent แก้บั๊ก รันเทสต์ และเปิด Pull Request
+ ตัวอย่างจากสถานการณ์จริงAgent ด้านบริการลูกค้าที่ถูกถามว่า “ของผมถึงไหนแล้ว” จะค้นเลขออร์เดอร์ เรียก API ขนส่งดูสถานะ คำนวณวันถึงโดยประมาณ แล้วตอบลูกค้า — งานที่เคยต้องเปิด 3 ระบบ ทำเสร็จในไม่กี่วินาที
+ ข้อดีทำงานหลายขั้นตอนอัตโนมัติทำงานได้ 24 ชม.ปลดคนจากงานซ้ำซากข้อควรระวังทำผิดแล้วลุกลามเพราะมีสิทธิ์ลงมือจริงช่องโหว่ Prompt Injection จากข้อมูลภายนอกตรวจสอบย้อนหลังยาก ถ้าไม่มี Log
+ ข้อแนะนำให้สิทธิ์เท่าที่จำเป็น และให้คนอนุมัติในขั้นตอนสำคัญ
+ บทความที่เกี่ยวข้องOracle — What are AI agents?oracle.comIBM — What are AI agents?ibm.com
+ คำที่เกี่ยวข้องRAGAPI
+
+Glossary blog · AI · 3 min readAI AgentAI that carries out multi-step work and uses tools.
+ What it isAn AI agent doesn't just answer — it acts. It takes a goal, plans steps, calls tools (search, enterprise systems, email), checks results and adjusts until the task is done, with an LLM as its “brain”.Several agents working together form a multi-agent system — one researches, one drafts, one reviews. Humans should set the level of autonomy, as with a new hire: start with limited permissions and widen them as reliability is proven.
+ How it worksTakes a goal → plans → calls tools such as search, CRM updates or email → checks results and continues.Receive a goal, e.g. “summarise claims pending over 7 days”Plan and break it into sub-tasksAct using permitted tools such as APIs and databasesObserve results and decide the next step, looping until doneAsk a human before high-impact actions (human-in-the-loop)
+ How business uses itDrafting quotes, following up leads and writing weekly reports.
+ Use casesตรวจสถานะพัสดุกับระบบขนส่งแล้วแจ้งลูกค้าเองCustomer service — check courier status and update the customerกระทบยอดบัญชีและแจ้งรายการผิดปกติFinance — reconcile accounts and flag anomaliesค้นข้อมูลลูกค้าเป้าหมายและร่างอีเมลแนะนำตัวSales — research prospects and draft outreachCoding Agent แก้บั๊ก รันเทสต์ และเปิด Pull RequestSoftware — coding agents fix bugs, run tests, open pull requests
+ Real-world exampleAsked “where's my order?”, a service agent looks up the order, calls the courier API, estimates arrival and replies — a three-system task done in seconds.
+ BenefitsAutomates multi-step workWorks around the clockFrees people from repetitive tasksWatch-outsErrors compound because agents act for realPrompt injection via external contentHard to audit without logs
+ TipGrant only the access needed, and keep a human approval on key steps.
+ Further readingOracle — What are AI agents?oracle.comIBM — What are AI agents?ibm.com
+ Related termsRAGAPI
+
+## Prompt — https://aobklab.com/glossary/prompt/
+
+บล็อกคำศัพท์ · AI · อ่าน 3 นาทีPromptคำสั่งหรือคำถามที่เราพิมพ์ให้ AI
+ คืออะไรPrompt คือคำสั่งหรือข้อความที่เราส่งให้ AI ส่วน Prompt Engineering คือทักษะการออกแบบและปรับคำสั่งให้ AI ให้ผลลัพธ์ที่ตรงความต้องการ แม่นยำ และปลอดภัย คุณภาพของคำตอบขึ้นกับคุณภาพของคำถามโดยตรงไม่ต้องเขียนโปรแกรมเป็นก็ฝึกได้ เพราะใช้ภาษาธรรมชาติ หลักง่าย ๆ คือคิดว่ากำลังมอบหมายงานให้ผู้ช่วยเก่งที่ยังไม่รู้จักบริษัทเรา ต้องบอกบริบท เป้าหมาย รูปแบบที่ต้องการ และตัวอย่าง ในระดับองค์กร Prompt ที่ดีจะถูกเก็บเป็น “แม่แบบ” ให้ทีมใช้ซ้ำและปรับปรุงต่อ
+ ทำงานอย่างไรระบุบทบาท เป้าหมาย บริบท และรูปแบบผลลัพธ์ที่ต้องการบทบาท (Role) — “คุณคือนักวิเคราะห์สินเชื่อ…”บริบท (Context) — ข้อมูลพื้นหลัง กลุ่มผู้อ่าน ข้อจำกัดงาน (Task) — ใช้คำกริยาชัด เช่น สรุป เปรียบเทียบ จัดลำดับรูปแบบ (Format) — ตาราง หัวข้อ จำนวนคำ ภาษาตัวอย่างและการวนปรับ (Few-shot + Iterate) — ให้ตัวอย่าง แล้วปรับจากผลลัพธ์
+ ใช้ในธุรกิจอย่างไรใช้ทุกครั้งที่ทำงานกับผู้ช่วย AI
+ Use Case การใช้งานการตลาดสร้างแคปชันหลายแบบแล้วเลือกตามกลุ่มเป้าหมายผู้บริหารสรุปรายงาน 50 หน้าเป็นประเด็นตัดสินใจ 1 หน้าครูและวิทยากรออกข้อสอบและเฉลยตามระดับผู้เรียนนักพัฒนากำหนดสเปกให้ AI สร้างโค้ดตามมาตรฐานทีม
+ ตัวอย่างจากสถานการณ์จริงเปลี่ยนจาก “สรุปรายงานนี้” เป็น “สรุปรายงานนี้ให้ CEO ที่มีเวลา 2 นาที เป็น 5 ข้อ ระบุความเสี่ยงและสิ่งที่ต้องตัดสินใจ ใช้ภาษาไทยกระชับ” — ผลลัพธ์จะนำไปใช้ได้ทันทีโดยแทบไม่ต้องแก้
+ ข้อดีได้ผลลัพธ์ดีขึ้นทันทีโดยไม่เสียเงินเพิ่มทุกคนในองค์กรเรียนได้ทำเป็นแม่แบบใช้ซ้ำได้ข้อควรระวังใส่ข้อมูลลับลงในเครื่องมือสาธารณะเชื่อผลลัพธ์โดยไม่ตรวจPrompt ยาวเกินจนสับสน
+ ข้อแนะนำใส่ตัวอย่างที่ดี ผลลัพธ์จะดีขึ้นมาก
+ บทความที่เกี่ยวข้องGoogle Cloud — Prompt engineering overview and guidecloud.google.comAnthropic — Prompt engineering overviewdocs.claude.com
+ คำที่เกี่ยวข้องLLMVibe Coding
+
+Glossary blog · AI · 3 min readPromptThe instruction or question you give an AI.
+ What it isA prompt is the instruction you give an AI. Prompt engineering is the skill of designing and refining prompts so outputs are on-target, accurate and safe — answer quality tracks question quality.No coding is required; it's natural language. Treat it like briefing a brilliant assistant who doesn't know your company: give context, goal, desired format and examples. In organisations, good prompts become shared templates the team reuses and improves.
+ How it worksState the role, goal, context and the output format you want.Role — “You are a credit analyst…”Context — background, audience, constraintsTask — clear verbs: summarise, compare, rankFormat — table, bullets, length, languageExamples and iteration — give few-shot examples, then refine
+ How business uses itEvery time you work with an AI assistant.
+ Use casesสร้างแคปชันหลายแบบแล้วเลือกตามกลุ่มเป้าหมายMarketing — generate caption variants per audienceสรุปรายงาน 50 หน้าเป็นประเด็นตัดสินใจ 1 หน้าExecutives — turn a 50-page report into a one-page decision briefออกข้อสอบและเฉลยตามระดับผู้เรียนTeaching — create quizzes and answer keys by levelกำหนดสเปกให้ AI สร้างโค้ดตามมาตรฐานทีมDevelopers — specs that make AI code to team standards
+ Real-world exampleSwap “summarise this report” for “summarise this for a CEO with two minutes: five bullets, risks and decisions needed, concise Thai” — the output is usable almost as is.
+ BenefitsBetter results at no extra costAnyone can learn itReusable templatesWatch-outsPasting confidential data into public toolsTrusting output uncheckedOverlong prompts that confuse
+ TipGood examples improve results dramatically.
+ Further readingGoogle Cloud — Prompt engineering overview and guidecloud.google.comAnthropic — Prompt engineering overviewdocs.claude.com
+ Related termsLLMVibe Coding
+
+## Vibe Coding — https://aobklab.com/glossary/vibe-coding/
+
+บล็อกคำศัพท์ · AI · อ่าน 3 นาทีVibe Codingสร้างซอฟต์แวร์โดยอธิบายสิ่งที่ต้องการ แล้วให้ AI เขียนโค้ด
+ คืออะไรVibe Coding คือการสร้างซอฟต์แวร์ด้วยการ “บอก AI ว่าอยากได้อะไร” เป็นภาษาธรรมชาติ แล้วให้ AI เขียนโค้ด รัน และแก้ไขให้ ผู้ใช้ดูผลลัพธ์แล้วสั่งปรับต่อ โดยแทบไม่ได้อ่านโค้ดเอง คำนี้ถูกตั้งโดย Andrej Karpathy ผู้ร่วมก่อตั้ง OpenAI ในเดือนกุมภาพันธ์ 2025จุดแข็งคือทำให้คนที่ไม่ใช่โปรแกรมเมอร์ — เจ้าของธุรกิจ นักการตลาด อาจารย์ — สร้างต้นแบบ (Prototype) ได้ในไม่กี่ชั่วโมง เหมาะกับการทดสอบไอเดีย แต่สำหรับระบบที่ใช้จริงกับลูกค้าหรือมีข้อมูลสำคัญ ยังต้องมีวิศวกรตรวจทานเรื่องความปลอดภัยและการดูแลระยะยาว
+ ทำงานอย่างไรอธิบายฟีเจอร์เป็นภาษาธรรมชาติ → AI เขียนโค้ด → ทดลองใช้และสั่งแก้ทีละรอบเล่าไอเดียและผู้ใช้เป้าหมายให้ AI ฟังให้ AI สร้างหน้าจอและฟังก์ชันแรกลองใช้จริง แล้วสั่งแก้ด้วยภาษาธรรมชาติเมื่อเจอ Error คัดลอกข้อความให้ AI แก้เมื่อไอเดียผ่านการทดสอบ ส่งต่อให้ทีมวิศวกรรมทำให้แข็งแรงก่อนใช้งานจริง
+ ใช้ในธุรกิจอย่างไรทำต้นแบบ MVP เดโมสำหรับนักลงทุน และเครื่องมือภายในทีม
+ Use Case การใช้งานสตาร์ทอัปทำ MVP ไปทดสอบกับลูกค้าก่อนระดมทุนนักศึกษาสร้าง Demo App ประกอบการ Pitch โปรเจกต์ทีมธุรกิจทำเครื่องมือภายในเล็ก ๆ เช่น ฟอร์มคำนวณ Dashboard ง่าย ๆผู้บริหารผลิตภัณฑ์สร้างต้นแบบให้ลูกค้าเห็นภาพก่อนเขียนสเปก
+ ตัวอย่างจากสถานการณ์จริงในวิชา FinTech ผู้เรียนที่ไม่เคยเขียนโปรแกรมสามารถสร้างแอปต้นแบบ เช่น แอปออมเงินที่มีกราฟและการแจ้งเตือน เพื่อนำไป Pitch ได้ภายในไม่กี่วัน ทำให้โฟกัสที่ “ปัญหาและคุณค่าทางธุรกิจ” ได้มากขึ้น
+ ข้อดีจากไอเดียถึงต้นแบบเร็วมากไม่ต้องเขียนโปรแกรมเป็นทดสอบตลาดได้ถูกข้อควรระวังโค้ดอาจมีช่องโหว่ความปลอดภัยดูแลต่อยากเมื่อระบบใหญ่ขึ้นไม่มีใครเข้าใจโค้ดเมื่อเกิดปัญหา
+ ข้อแนะนำก่อนใช้งานจริงต้องตรวจความปลอดภัยและคุณภาพของโค้ด
+ บทความที่เกี่ยวข้องMIT Technology Review — What is vibe coding, exactly?technologyreview.comIBM — What is vibe coding?ibm.comOpenSSF Glossary — Vibe codingglossary.openssf.org
+ คำที่เกี่ยวข้องMVPPrompt
+
+Glossary blog · AI · 3 min readVibe CodingBuilding software by describing what you want and letting AI write the code.
+ What it isVibe coding means building software by telling an AI what you want in plain language and letting it write, run and fix the code; you judge the result and ask for changes, barely reading the code. OpenAI co-founder Andrej Karpathy coined the term in February 2025.Its strength is letting non-programmers — business owners, marketers, teachers — build a working prototype in hours, ideal for testing ideas. For production systems with customers or sensitive data, engineers still need to review security and long-term maintainability.
+ How it worksDescribe the feature in plain language → AI writes the code → try it and iterate.Describe the idea and target users to the AILet the AI generate the first screens and featuresTry it and request changes in plain languagePaste errors back for the AI to fixOnce validated, hand to engineers to harden before production
+ How business uses itPrototypes, investor demos and internal tools.
+ Use casesทำ MVP ไปทดสอบกับลูกค้าก่อนระดมทุนStartups — build an MVP to test before fundraisingสร้าง Demo App ประกอบการ Pitch โปรเจกต์Students — demo apps for project pitchesทำเครื่องมือภายในเล็ก ๆ เช่น ฟอร์มคำนวณ Dashboard ง่าย ๆBusiness teams — small internal tools, calculators, simple dashboardsสร้างต้นแบบให้ลูกค้าเห็นภาพก่อนเขียนสเปกProduct managers — clickable prototypes before writing specs
+ Real-world exampleIn a FinTech course, students with no programming background can build a prototype — say, a savings app with charts and reminders — within days to pitch, keeping focus on the business problem and value.
+ BenefitsIdea to prototype very fastNo coding skills requiredCheap market testingWatch-outsCode may contain security holesHard to maintain as it growsNobody understands the code when it breaks
+ TipReview security and code quality before production.
+ Further readingMIT Technology Review — What is vibe coding, exactly?technologyreview.comIBM — What is vibe coding?ibm.comOpenSSF Glossary — Vibe codingglossary.openssf.org
+ Related termsMVPPrompt
+
+## PDPA — https://aobklab.com/glossary/pdpa/
+
+บล็อกคำศัพท์ · ธรรมาภิบาลและความปลอดภัย · อ่าน 3 นาทีPDPAพ.ร.บ.คุ้มครองข้อมูลส่วนบุคคลของไทย
+ คืออะไรPDPA หรือ พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 คือกฎหมายไทยที่กำหนดว่าองค์กรจะเก็บ ใช้ และเปิดเผยข้อมูลส่วนบุคคลได้อย่างไร และให้สิทธิ์เจ้าของข้อมูลควบคุมข้อมูลของตนเอง ประกาศในราชกิจจานุเบกษาเมื่อ 27 พฤษภาคม 2562 และบังคับใช้เต็มรูปแบบตั้งแต่ 1 มิถุนายน 2565 โดยมีสำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (สคส.) เป็นหน่วยงานกำกับบทบาทหลักมี 3 ฝ่าย คือ เจ้าของข้อมูล (Data Subject) ผู้ควบคุมข้อมูล (Data Controller) ที่ตัดสินใจว่าจะใช้ข้อมูลเพื่ออะไร และผู้ประมวลผลข้อมูล (Data Processor) ที่ทำตามคำสั่ง ข้อมูลอ่อนไหว เช่น ศาสนา สุขภาพ ข้อมูลชีวมิติ ได้รับการคุ้มครองเข้มกว่าข้อมูลทั่วไป และการฝ่าฝืนมีโทษทั้งทางแพ่ง อาญา และปกครอง
+ ทำงานอย่างไรต้องมีฐานทางกฎหมายในการเก็บข้อมูล เช่น ความยินยอม แจ้งวัตถุประสงค์ และเคารพสิทธิของเจ้าของข้อมูลทำบัญชีข้อมูล (Data Inventory/RoPA) ว่าเก็บข้อมูลอะไร จากใคร เพื่ออะไรเลือกฐานทางกฎหมาย (Lawful Basis) เช่น สัญญา หน้าที่ตามกฎหมาย หรือความยินยอมแจ้ง Privacy Notice และขอความยินยอมเมื่อจำเป็นรองรับสิทธิ์เจ้าของข้อมูล: เข้าถึง แก้ไข ลบ คัดค้าน โอนย้ายวางมาตรการความปลอดภัย และแจ้ง สคส. เมื่อข้อมูลรั่วภายใน 72 ชั่วโมงในกรณีที่มีความเสี่ยง
+ ใช้ในธุรกิจอย่างไรทุกระบบที่เก็บข้อมูลลูกค้า ทั้ง CRM, eKYC และ AI
+ Use Case การใช้งานธนาคาร/ประกันจัดการความยินยอมก่อนนำข้อมูลไปทำการตลาดHRเก็บข้อมูลพนักงานและผู้สมัครงานอย่างถูกต้องเว็บไซต์Cookie Consent และนโยบายความเป็นส่วนตัวโครงการ AIตรวจว่าข้อมูลที่ใช้ฝึกหรือส่งเข้าโมเดลมีฐานทางกฎหมายรองรับ
+ ตัวอย่างจากสถานการณ์จริงเมื่อพัฒนาระบบ eKYC หรือ CDP ให้ลูกค้า ควรออกแบบตามหลัก Privacy by Design ตั้งแต่แรก — เก็บเฉพาะที่จำเป็น เข้ารหัสข้อมูลชีวมิติ กำหนดระยะเวลาเก็บ และมีหน้าจอให้ลูกค้าถอนความยินยอมได้เอง ซึ่งถูกกว่าการแก้ทีหลังมาก
+ ข้อดีสร้างความเชื่อมั่นให้ลูกค้าลดความเสี่ยงค่าปรับและคดีบังคับให้จัดระเบียบข้อมูลข้อควรระวังขอความยินยอมพร่ำเพรื่อแทนใช้ฐานที่ถูกต้องส่งข้อมูลให้ผู้ประมวลผลโดยไม่มีสัญญา (DPA)ไม่มี DPO หรือผู้รับผิดชอบชัดเจน
+ ข้อแนะนำออกแบบความเป็นส่วนตัวตั้งแต่ต้น (Privacy by Design)
+ บทความที่เกี่ยวข้องสคส. (PDPC Thailand)pdpc.or.thก.ล.ต. — เอกสารบรรยาย พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคลsec.or.th
+ คำที่เกี่ยวข้องISO/IEC 27001eKYC
+
+Glossary blog · Governance & security · 3 min readPDPAThailand's Personal Data Protection Act.
+ What it isPDPA — Thailand's Personal Data Protection Act B.E. 2562 (2019) — governs how organisations collect, use and disclose personal data, and gives individuals control over it. Published on 27 May 2019, it took full effect on 1 June 2022, overseen by the Personal Data Protection Committee office (PDPC).Three roles matter: the data subject, the data controller who decides why data is used, and the data processor who acts on instructions. Sensitive data — religion, health, biometrics — gets stricter protection, and breaches carry civil, criminal and administrative penalties.
+ How it worksRequires a lawful basis such as consent, a stated purpose, and respect for data-subject rights.Build a data inventory / record of processing: what, from whom, whyChoose a lawful basis — contract, legal obligation, consent and othersPublish privacy notices and get consent where requiredHandle subject rights: access, correction, deletion, objection, portabilitySecure data and notify the PDPC within 72 hours of a risky breach
+ How business uses itEvery system holding customer data — CRM, eKYC and AI.
+ Use casesจัดการความยินยอมก่อนนำข้อมูลไปทำการตลาดBanking/insurance — consent before marketing useเก็บข้อมูลพนักงานและผู้สมัครงานอย่างถูกต้องHR — lawful handling of staff and applicant dataCookie Consent และนโยบายความเป็นส่วนตัวWebsites — cookie consent and privacy policiesตรวจว่าข้อมูลที่ใช้ฝึกหรือส่งเข้าโมเดลมีฐานทางกฎหมายรองรับAI projects — confirm a lawful basis for training or prompt data
+ Real-world exampleWhen building eKYC or a CDP for clients, apply privacy by design from day one — collect only what's needed, encrypt biometrics, set retention periods and give customers a self-service way to withdraw consent. Far cheaper than retrofitting.
+ BenefitsBuilds customer trustReduces fines and litigation riskForces better data hygieneWatch-outsOver-relying on consent instead of the right basisSharing with processors without a data processing agreementNo DPO or clear owner
+ TipBuild privacy in from the start (privacy by design).
+ Further readingสคส. (PDPC Thailand)pdpc.or.thก.ล.ต. — เอกสารบรรยาย พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคลsec.or.th
+ Related termsISO/IEC 27001eKYC
+
+## ISO/IEC 27001 — https://aobklab.com/glossary/iso-27001/
+
+บล็อกคำศัพท์ · ธรรมาภิบาลและความปลอดภัย · อ่าน 3 นาทีISO/IEC 27001มาตรฐานระบบบริหารความมั่นคงปลอดภัยสารสนเทศ
+ คืออะไรISO/IEC 27001 คือมาตรฐานสากลด้านระบบบริหารความมั่นคงปลอดภัยสารสนเทศ (ISMS) ที่ได้รับการยอมรับมากที่สุดในโลก กำหนดข้อกำหนดในการจัดตั้ง ดำเนินการ รักษา และปรับปรุงระบบอย่างต่อเนื่อง เพื่อปกป้องความลับ (Confidentiality) ความถูกต้อง (Integrity) และความพร้อมใช้ (Availability) ของข้อมูลฉบับปัจจุบันคือ ISO/IEC 27001:2022 ซึ่งมีมาตรการควบคุมใน Annex A 93 ข้อ จัดเป็น 4 หมวด ได้แก่ องค์กร บุคคล กายภาพ และเทคโนโลยี หัวใจของมาตรฐานคือ “การบริหารความเสี่ยง” ไม่ใช่การติดตั้งเครื่องมือ การขอใบรับรองเป็นความสมัครใจ แต่ลูกค้าองค์กรและภาครัฐมักใช้เป็นเงื่อนไขในการจัดซื้อ
+ ทำงานอย่างไรกำหนดนโยบาย ประเมินความเสี่ยง วางมาตรการควบคุม แล้วตรวจสอบและปรับปรุงต่อเนื่องกำหนดขอบเขต (Scope) ว่าระบบ สถานที่ และกระบวนการใดอยู่ใน ISMSประเมินความเสี่ยง: ทรัพย์สิน ภัยคุกคาม ช่องโหว่ และผลกระทบเลือกมาตรการจาก Annex A และจัดทำ Statement of Applicability (SoA)ปฏิบัติ ฝึกอบรม เก็บหลักฐาน และตรวจประเมินภายในผู้บริหารทบทวน แล้วให้หน่วยรับรองภายนอกตรวจ วนตามวงจร PDCA
+ ใช้ในธุรกิจอย่างไรบริษัทที่ดูแลข้อมูลลูกค้าการเงินมักต้องแสดงมาตรฐานนี้ต่อลูกค้า
+ Use Case การใช้งานบริษัทซอฟต์แวร์ใช้ใบรับรองเป็นเงื่อนไขในการรับงานธนาคารCloud/SaaSแสดงความน่าเชื่อถือให้ลูกค้าองค์กรหน่วยงานรัฐวางกรอบป้องกันข้อมูลประชาชนโรงพยาบาลปกป้องเวชระเบียนและระบบที่ต้องทำงานตลอดเวลา
+ ตัวอย่างจากสถานการณ์จริงเมื่อบริษัทรับพัฒนาระบบให้สถาบันการเงิน ลูกค้ามักส่งแบบสอบถามด้านความปลอดภัยหลายสิบข้อ การมี ISMS ตาม ISO 27001 ทำให้ตอบได้ครบพร้อมหลักฐาน และย่นเวลาผ่านการคัดเลือกผู้ขาย (Vendor Assessment) ได้มาก
+ ข้อดียกระดับความปลอดภัยอย่างเป็นระบบเพิ่มโอกาสชนะงานองค์กรใหญ่สอดคล้องกับ PDPA และกฎหมายไซเบอร์ข้อควรระวังทำเอกสารเพื่อสอบผ่าน แต่ไม่ได้ปฏิบัติจริงขอบเขตแคบเกินจนไม่สะท้อนความเสี่ยงจริงไม่ได้รับการสนับสนุนจากผู้บริหาร
+ ข้อแนะนำเป็นระบบบริหารจัดการ ไม่ใช่แค่การติดตั้งเครื่องมือความปลอดภัย
+ บทความที่เกี่ยวข้องISO — ISO/IEC 27001 Information security management systemsiso.orgTechTarget — What is ISO 27001?techtarget.com
+ คำที่เกี่ยวข้องPDPAAPI
+
+Glossary blog · Governance & security · 3 min readISO/IEC 27001The standard for information security management systems.
+ What it isISO/IEC 27001 is the world's best-known standard for an information security management system (ISMS). It sets requirements to establish, operate, maintain and continually improve that system to protect the confidentiality, integrity and availability of information.The current edition, ISO/IEC 27001:2022, lists 93 Annex A controls in four themes: organisational, people, physical and technological. Its core is risk management, not tools. Certification is voluntary, but enterprise and government buyers often require it.
+ How it worksSet policy, assess risk, apply controls, then audit and improve continuously.Define the ISMS scope — systems, sites, processesAssess risk: assets, threats, vulnerabilities, impactSelect Annex A controls and produce a Statement of ApplicabilityImplement, train, keep evidence and run internal auditsManagement review, external certification audit, then the PDCA cycle
+ How business uses itFirms handling financial data are often asked to show it.
+ Use casesใช้ใบรับรองเป็นเงื่อนไขในการรับงานธนาคารSoftware firms — certification to win banking workแสดงความน่าเชื่อถือให้ลูกค้าองค์กรCloud/SaaS — demonstrate trust to enterprise clientsวางกรอบป้องกันข้อมูลประชาชนPublic sector — protect citizen dataปกป้องเวชระเบียนและระบบที่ต้องทำงานตลอดเวลาHospitals — protect records and always-on systems
+ Real-world exampleSoftware vendors serving financial institutions face long security questionnaires. An ISO 27001 ISMS lets them answer fully with evidence and shortens vendor assessment considerably.
+ BenefitsSystematic security upliftWins enterprise dealsSupports PDPA and cyber law complianceWatch-outsPaper compliance without practiceScope too narrow to matterLack of leadership support
+ TipIt is a management system, not just security tools.
+ Further readingISO — ISO/IEC 27001 Information security management systemsiso.orgTechTarget — What is ISO 27001?techtarget.com
+ Related termsPDPAAPI
+
+## Innovation Management — https://aobklab.com/glossary/innovation-management/
+
+บล็อกคำศัพท์ · กลยุทธ์ · อ่าน 3 นาทีInnovation Managementการบริหารให้องค์กรสร้างนวัตกรรมได้อย่างเป็นระบบและต่อเนื่อง
+ คืออะไรInnovation Management คือการบริหารนวัตกรรมให้เป็น “ระบบ” ไม่ใช่รอโชคหรือรอไอเดียจากคนเก่งไม่กี่คน ครอบคลุมตั้งแต่การหาไอเดีย คัดกรอง ทดลอง ลงทุน ไปจนถึงขยายผลเชิงพาณิชย์มีมาตรฐานสากลรองรับคือ ISO 56000 series ซึ่งวางแนวทางระบบบริหารนวัตกรรมคล้ายกับที่ ISO 9001 ทำกับคุณภาพ เครื่องมือที่นิยมใช้ร่วมกัน เช่น Design Thinking, Lean Startup และ Three Horizons ที่แบ่งการลงทุนเป็นธุรกิจหลัก ธุรกิจที่กำลังโต และโอกาสในอนาคต
+ ทำงานอย่างไรเก็บไอเดีย → คัดกรองด้วยเกณฑ์ที่ชัด → ทดลองขนาดเล็ก → ขยายผลสิ่งที่ได้ผล บริหารเป็นพอร์ตเหมือนการลงทุนกำหนดว่าองค์กรต้องการนวัตกรรมเรื่องอะไร (Innovation Thesis)เปิดช่องทางรับไอเดียจากพนักงาน ลูกค้า และพันธมิตรคัดกรองด้วยเกณฑ์ชัด: คุณค่า ความเป็นไปได้ ความเสี่ยงทดลองแบบเล็ก เร็ว ถูก ด้วย MVP แล้ววัดผลขยายผลสิ่งที่เวิร์ก ปิดสิ่งที่ไม่เวิร์กอย่างกล้าหาญ
+ ใช้ในธุรกิจอย่างไรใช้วางกระบวนการ ทีม งบประมาณ และตัวชี้วัด ให้นวัตกรรมเกิดได้ทั้งในงานเดิมและธุรกิจใหม่
+ Use Case การใช้งานธนาคารตั้ง Innovation Lab ทดลองบริการใหม่ก่อนนำเข้าระบบหลักบริษัทซอฟต์แวร์จัด Hackathon ภายในเพื่อหาไอเดียใช้ AI กับลูกค้าอุตสาหกรรมร่วมมือกับสตาร์ทอัป (Open Innovation) แทนการพัฒนาเองทั้งหมดองค์กรรัฐใช้ Sandbox ทดลองบริการดิจิทัลก่อนบังคับใช้ทั่วประเทศ
+ ตัวอย่างจากสถานการณ์จริงธนาคารแห่งประเทศไทยใช้ Regulatory Sandbox ให้ผู้ให้บริการทดลองนวัตกรรมทางการเงินในวงจำกัดก่อน เป็นตัวอย่างการบริหารนวัตกรรมที่สมดุลระหว่างความเร็วกับการคุมความเสี่ยง
+ ข้อดีไอเดียกลายเป็นรายได้ได้จริงกระจายความเสี่ยงการลงทุนสร้างวัฒนธรรมกล้าลองข้อควรระวังทำ Innovation Theater — จัดงานเยอะแต่ไม่มีผลไม่มีงบและเจ้าของต่อเนื่องวัดผลนวัตกรรมด้วยเกณฑ์ธุรกิจหลักเร็วเกินไป
+ ข้อแนะนำยอมรับความล้มเหลวที่เล็กและเร็ว แต่ต้องเรียนรู้จากทุกการทดลอง
+ บทความที่เกี่ยวข้องTechTarget — Innovation management definitiontechtarget.comISO — ISO 56002 Innovation management systemiso.org
+ คำที่เกี่ยวข้องDigital TransformationMVP
+
+Glossary blog · Strategy · 3 min readInnovation ManagementManaging innovation as a repeatable system, not a lucky accident.
+ What it isInnovation management turns innovation into a system rather than luck or a few bright individuals. It covers finding ideas, screening, experimenting, funding and scaling them commercially.The ISO 56000 series provides international guidance for an innovation management system, much as ISO 9001 does for quality. Common companion tools include design thinking, lean startup and the Three Horizons model, which splits investment between the core business, emerging growth and future options.
+ How it worksCollect ideas → screen them with clear criteria → test small → scale what works, managed as a portfolio like investments.Define where you want innovation (an innovation thesis)Open idea channels for staff, customers and partnersScreen against clear criteria: value, feasibility, riskRun small, fast, cheap MVP experiments and measureScale what works; kill what doesn't, decisively
+ How business uses itSets the process, teams, budget and metrics so innovation happens in the core business and in new ventures.
+ Use casesตั้ง Innovation Lab ทดลองบริการใหม่ก่อนนำเข้าระบบหลักBank — an innovation lab testing services before core rolloutจัด Hackathon ภายในเพื่อหาไอเดียใช้ AI กับลูกค้าSoftware house — internal hackathons for client AI ideasร่วมมือกับสตาร์ทอัป (Open Innovation) แทนการพัฒนาเองทั้งหมดIndustry — open innovation with startups instead of building everythingใช้ Sandbox ทดลองบริการดิจิทัลก่อนบังคับใช้ทั่วประเทศPublic sector — sandboxes before national rollout
+ Real-world exampleThe Bank of Thailand's regulatory sandbox lets providers trial financial innovations in a limited setting first — innovation management that balances speed with risk control.
+ BenefitsIdeas actually reach revenueSpreads investment riskBuilds a culture of experimentationWatch-outsInnovation theatre — events without resultsNo sustained budget or ownerJudging early bets by core-business metrics
+ TipAccept small, fast failures — but learn from every experiment.
+ Further readingTechTarget — Innovation management definitiontechtarget.comISO — ISO 56002 Innovation management systemiso.org
+ Related termsDigital TransformationMVP
+
+## Agile — https://aobklab.com/glossary/agile/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีAgileแนวคิดการทำงานที่ส่งมอบคุณค่าเป็นรอบสั้น และปรับตัวตามความต้องการที่เปลี่ยน
+ คืออะไรAgile คือแนวคิดการทำงานที่ส่งมอบคุณค่าเป็นรอบสั้น ๆ รับฟังผู้ใช้ตลอดทาง และพร้อมปรับแผนเมื่อสถานการณ์เปลี่ยน ต่างจาก Waterfall ที่วางแผนทั้งหมดก่อนแล้วค่อยส่งมอบตอนจบ จุดเริ่มต้นคือ Agile Manifesto ที่นักพัฒนาซอฟต์แวร์ 17 คนร่วมกันเขียนที่ Snowbird รัฐยูทาห์ เมื่อปี 2001Manifesto มี 4 คุณค่าหลัก: ให้ความสำคัญกับคนและการสื่อสารมากกว่ากระบวนการและเครื่องมือ, ซอฟต์แวร์ที่ใช้ได้จริงมากกว่าเอกสารที่ครบถ้วน, ความร่วมมือกับลูกค้ามากกว่าการต่อรองสัญญา และการตอบสนองต่อการเปลี่ยนแปลงมากกว่าการทำตามแผน พร้อม 12 หลักการ Agile ไม่ใช่เครื่องมือ แต่เป็นวิธีคิด ส่วน Scrum และ Kanban คือกรอบการทำงานที่นำวิธีคิดนี้ไปใช้
+ ทำงานอย่างไรแบ่งงานเป็นชิ้นเล็ก ทำงานใกล้ชิดผู้ใช้ ส่งมอบบ่อย และปรับแผนจากผลตอบรับจริง โดยมี Scrum และ Kanban เป็นวิธีที่นิยมรวบรวมความต้องการเป็น Backlog และเรียงตามคุณค่าวางแผนรอบสั้น (1–4 สัปดาห์) เลือกงานที่สำคัญที่สุดทีมข้ามสายงานทำงานร่วมกัน มีประชุมสั้นรายวันสาธิตผลงานที่ใช้ได้จริงให้ผู้ใช้ดูและให้ความเห็นทบทวนวิธีทำงาน (Retrospective) แล้วปรับรอบถัดไป
+ ใช้ในธุรกิจอย่างไรพัฒนาแอปการเงิน CRM และโครงการดิจิทัลที่ความต้องการยังไม่นิ่ง
+ Use Case การใช้งานพัฒนาแอปมือถือปล่อยฟีเจอร์ใหม่ทุก 2 สัปดาห์โครงการดิจิทัลธนาคารทำงานร่วมกับฝ่ายธุรกิจแบบ Squadการตลาดวางแคมเปญเป็นรอบ ทดสอบและปรับจากผลจริงงานโครงการลูกค้าให้ลูกค้าเห็นความคืบหน้าทุกรอบ ลดความเสี่ยงเซอร์ไพรส์ตอนส่งมอบ
+ ตัวอย่างจากสถานการณ์จริงโครงการที่ลูกค้าเห็นระบบจริงทุก 2 สัปดาห์ มักพบความเข้าใจคลาดเคลื่อนตั้งแต่เดือนแรก แทนที่จะไปเจอตอน UAT ในเดือนที่หก ซึ่งตอนนั้นการแก้มีต้นทุนสูงกว่ามาก
+ ข้อดีส่งมอบคุณค่าเร็วและต่อเนื่องรับมือความไม่แน่นอนได้ดีลูกค้ามีส่วนร่วมตลอดข้อควรระวังทำพิธีกรรมครบแต่ไม่ได้ส่งมอบจริง (Fake Agile)สัญญาแบบราคาเหมาขัดกับการปรับขอบเขตลูกค้าไม่มีเวลาร่วมรีวิว
+ ข้อแนะนำAgile ไม่ได้แปลว่าไม่มีแผน แต่คือการวางแผนบ่อยขึ้น
+ บทความที่เกี่ยวข้องManifesto for Agile Software Developmentagilemanifesto.orgPrinciples behind the Agile Manifestoagilemanifesto.orgAtlassian — Agile Manifestoatlassian.com
+ คำที่เกี่ยวข้องSprintMVP
+
+Glossary blog · Projects & delivery · 3 min readAgileDelivering value in short cycles and adapting as needs change.
+ What it isAgile is a way of working that delivers value in short cycles, listens to users throughout and adapts the plan as things change — unlike waterfall, which plans everything up front and delivers at the end. It began with the Agile Manifesto, written by 17 software practitioners at Snowbird, Utah, in 2001.The manifesto states four values — individuals and interactions over processes and tools; working software over comprehensive documentation; customer collaboration over contract negotiation; responding to change over following a plan — plus 12 principles. Agile is a mindset; Scrum and Kanban are frameworks that put it into practice.
+ How it worksBreak work into small pieces, work closely with users, deliver often and re-plan from real feedback; Scrum and Kanban are common methods.Capture needs as a backlog ordered by valuePlan a short cycle (1–4 weeks) with the most valuable itemsA cross-functional team works together with a short daily syncDemo working results and gather feedbackRun a retrospective and improve the next cycle
+ How business uses itBuilding finance apps, CRMs and digital products whose requirements are still moving.
+ Use casesปล่อยฟีเจอร์ใหม่ทุก 2 สัปดาห์Mobile apps — ship features every two weeksทำงานร่วมกับฝ่ายธุรกิจแบบ SquadBank digital programmes — business-IT squadsวางแคมเปญเป็นรอบ ทดสอบและปรับจากผลจริงMarketing — campaigns in cycles, tuned by resultsให้ลูกค้าเห็นความคืบหน้าทุกรอบ ลดความเสี่ยงเซอร์ไพรส์ตอนส่งมอบClient projects — visible progress every cycle, no end-of-project surprises
+ Real-world exampleWhen clients see working software every two weeks, misunderstandings surface in month one instead of at UAT in month six, when fixing them costs far more.
+ BenefitsFast, continuous valueHandles uncertainty wellCustomers stay involvedWatch-outsCeremonies without delivery (“fake agile”)Fixed-scope contracts clash with changeClients too busy to review
+ TipAgile doesn't mean no plan — it means planning more often.
+ Further readingManifesto for Agile Software Developmentagilemanifesto.orgPrinciples behind the Agile Manifestoagilemanifesto.orgAtlassian — Agile Manifestoatlassian.com
+ Related termsSprintMVP
+
+## Lean Software Development — https://aobklab.com/glossary/lean-software-development/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีLean Software Developmentการพัฒนาซอฟต์แวร์แบบลดความสูญเปล่า ส่งมอบคุณค่าให้ลูกค้าเร็วที่สุด
+ คืออะไรLean Software Development คือการนำหลักคิดแบบ Lean จากระบบการผลิตของโตโยต้ามาใช้กับการพัฒนาซอฟต์แวร์ เผยแพร่โดย Mary และ Tom Poppendieck ในหนังสือ Lean Software Development: An Agile Toolkit ปี 2003 หัวใจคือ “ส่งมอบคุณค่าให้เร็ว โดยตัดทุกอย่างที่ไม่สร้างคุณค่าออก”มี 7 หลักการ: กำจัดความสูญเปล่า, สร้างคุณภาพไว้ในกระบวนการ, สร้างความรู้, ตัดสินใจให้ช้าที่สุดเท่าที่ทำได้ (Defer Commitment), ส่งมอบให้เร็ว, เคารพคน และมองภาพรวมทั้งระบบ ความสูญเปล่าในงานซอฟต์แวร์ เช่น ฟีเจอร์ที่ไม่มีใครใช้ งานที่ทำค้างครึ่งเดียว การรออนุมัติ และการสลับงานไปมา
+ ทำงานอย่างไรนำหลักคิด Lean จากระบบการผลิตของโตโยต้ามาใช้กับซอฟต์แวร์ มี 7 หลักการ: ลดความสูญเปล่า, สร้างคุณภาพตั้งแต่ต้น, เร่งการเรียนรู้, ตัดสินใจเมื่อมีข้อมูลพอ, ส่งมอบให้เร็ว, ให้อำนาจทีม และมองภาพรวมทั้งระบบทำ Value Stream Map ตั้งแต่ไอเดียจนถึงผู้ใช้ได้ใช้หาจุดรอและงานค้าง (Wait Time, WIP) ที่ทำให้ช้าจำกัดงานที่ทำพร้อมกัน (WIP Limit) ด้วยบอร์ด Kanbanสร้างคุณภาพตั้งแต่ต้น: Automated Test, Code Review, CI/CDวัด Lead Time และ Cycle Time แล้วปรับปรุงต่อเนื่อง (Kaizen)
+ ใช้ในธุรกิจอย่างไรใช้ Value Stream Mapping หาขั้นตอนที่ไม่สร้างคุณค่า เช่น งานค้างรออนุมัติ ฟีเจอร์ที่ไม่มีคนใช้ หรือการส่งต่องานไปมา แล้วตัดออก มักใช้คู่กับ Agile และ Kanban
+ Use Case การใช้งานทีม Supportลดเวลาแก้ Ticket ด้วยการจำกัดงานค้างทีมพัฒนาผลิตภัณฑ์ตัดฟีเจอร์ที่ข้อมูลบอกว่าไม่มีคนใช้องค์กรใหญ่ลดขั้นตอนอนุมัติที่ซ้ำซ้อนก่อนขึ้นระบบโครงการ AIทดลองเล็กก่อน ตัดสินใจลงทุนใหญ่เมื่อมีข้อมูลพอ
+ ตัวอย่างจากสถานการณ์จริงทีมที่วัดเวลาจริงมักพบว่างานหนึ่งชิ้นใช้เวลา “ทำ” เพียง 2 วัน แต่ใช้เวลา “รอ” — รอรีวิว รอทดสอบ รออนุมัติ — อีก 10 วัน การลดเวลารอจึงเร่งการส่งมอบได้มากกว่าการเร่งให้คนทำงานหนักขึ้น
+ ข้อดีส่งมอบเร็วขึ้นโดยไม่เพิ่มคนคุณภาพดีขึ้น บั๊กน้อยลงทีมมีส่วนร่วมปรับปรุงข้อควรระวังตีความ Lean เป็นการลดคนเน้นวัดตัวเลขจนลืมคุณค่าลูกค้าปรับเฉพาะทีม ไม่ปรับทั้งระบบ
+ ข้อแนะนำวัด Lead Time ตั้งแต่ได้รับความต้องการจนถึงมือผู้ใช้ ตัวเลขนี้บอกความสูญเปล่าได้ชัดที่สุด
+ บทความที่เกี่ยวข้องWikipedia — Lean software developmenten.wikipedia.orgPlanview — 7 Lean development principlesplanview.com
+ คำที่เกี่ยวข้องAgileMVP
+
+Glossary blog · Projects & delivery · 3 min readLean Software DevelopmentBuilding software by cutting waste and delivering customer value as fast as possible.
+ What it isLean software development applies Toyota Production System thinking to software. Mary and Tom Poppendieck set it out in Lean Software Development: An Agile Toolkit (2003). The core idea: deliver value fast by removing everything that doesn't create it.Its seven principles: eliminate waste, build quality in, create knowledge, defer commitment, deliver fast, respect people and optimise the whole. Software waste includes unused features, half-done work, waiting for approvals and task switching.
+ How it worksLean thinking from the Toyota Production System applied to software, in seven principles: eliminate waste, build quality in, amplify learning, decide as late as responsibly possible, deliver fast, empower the team and optimise the whole.Map the value stream from idea to userFind waiting and work-in-progress that slow flowLimit WIP with a Kanban boardBuild quality in: automated tests, code review, CI/CDMeasure lead and cycle time; improve continuously (kaizen)
+ How business uses itValue stream mapping exposes steps that add no value — work waiting for approval, unused features, hand-offs — so they can be removed. It pairs naturally with Agile and Kanban.
+ Use casesลดเวลาแก้ Ticket ด้วยการจำกัดงานค้างSupport teams — cut ticket time by limiting WIPตัดฟีเจอร์ที่ข้อมูลบอกว่าไม่มีคนใช้Product teams — remove features data shows nobody usesลดขั้นตอนอนุมัติที่ซ้ำซ้อนก่อนขึ้นระบบLarge firms — strip duplicate release approvalsทดลองเล็กก่อน ตัดสินใจลงทุนใหญ่เมื่อมีข้อมูลพอAI projects — small experiments before big commitments
+ Real-world exampleTeams measuring real flow often find an item takes two days of work but ten days of waiting — for review, testing, approval. Cutting the wait speeds delivery more than pushing people harder.
+ BenefitsFaster delivery without more headcountHigher quality, fewer bugsTeams own improvementWatch-outsMistaking lean for headcount cutsMetric obsession over customer valueLocal optimisation, not the whole
+ TipMeasure lead time from request to the user's hands — it reveals waste more clearly than anything else.
+ Further readingWikipedia — Lean software developmenten.wikipedia.orgPlanview — 7 Lean development principlesplanview.com
+ Related termsAgileMVP
+
+## AI-DLC — https://aobklab.com/glossary/ai-dlc/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีAI-DLCวงจรการพัฒนาซอฟต์แวร์ที่ขับเคลื่อนด้วย AI (AI-Driven Development Life Cycle)
+ คืออะไรAI-DLC (AI-Driven Development Lifecycle) คือวิธีการพัฒนาซอฟต์แวร์ที่ AWS นำเสนอในปี 2025 โดยวาง AI เป็น “เพื่อนร่วมทีมหลัก” ตลอดวงจรการพัฒนา ไม่ใช่แค่ผู้ช่วยเขียนโค้ด แนวคิดหลักคือ AI เป็นผู้ร่างแผน ข้อกำหนด โค้ด เทสต์ และการตั้งค่าระบบ ส่วนมนุษย์เป็นผู้ตรวจทาน ตัดสินใจ และอนุมัติในจุดสำคัญAI-DLC แบ่งเป็น 3 ระยะ: Inception (ทำความเข้าใจความต้องการและออกแบบ), Construction (สร้างและทดสอบ) และ Operations (นำขึ้นใช้งานและดูแล) มีแนวปฏิบัติใหม่ เช่น Mob Elaboration ที่ทีมธุรกิจและเทคนิคนั่งทบทวนข้อกำหนดที่ AI ร่างพร้อมกัน และรอบการทำงานที่สั้นเป็นชั่วโมงหรือวันแทนสัปดาห์
+ ทำงานอย่างไรAI ช่วยตั้งแต่วิเคราะห์ความต้องการ ออกแบบ เขียนโค้ด ทดสอบ จนถึงดูแลระบบ โดยคนทำหน้าที่ตั้งเป้าหมาย ตรวจสอบ และตัดสินใจ งานเดินเป็นรอบสั้นมาก แบ่งเป็นช่วง Inception, Construction และ Operationsเริ่มจาก “Intent” — ความตั้งใจทางธุรกิจที่เขียนเป็นภาษาธรรมชาติAI ถามคำถามกลับ แล้วร่าง User Story ข้อกำหนด และแบ่งงานเป็นหน่วยทีมทบทวนร่วมกัน (Mob Elaboration) ยืนยันหรือแก้ไขAI สร้างแบบ โค้ด และเทสต์ทีละหน่วย มนุษย์ตรวจและอนุมัติก่อนไปต่อนำขึ้นระบบ ติดตามผล แล้วนำข้อมูลการใช้งานกลับมาปรับรอบใหม่
+ ใช้ในธุรกิจอย่างไรทีมพัฒนาที่ต้องการส่งมอบเร็วขึ้นโดยคงคุณภาพ เช่น ทีมที่ดูแลระบบให้ลูกค้าหลายราย
+ Use Case การใช้งานบริษัทรับพัฒนาซอฟต์แวร์ย่นเวลาเก็บความต้องการและทำต้นแบบให้ลูกค้าสถาบันการเงินใช้ AI เร่งงานแต่คงจุดอนุมัติตามกฎเกณฑ์ปรับปรุงระบบเก่า (Modernization)ให้ AI อ่านโค้ดเก่าและเสนอแผนย้ายทีม Productเปลี่ยนไอเดียเป็นสเปกและต้นแบบภายในวัน
+ ตัวอย่างจากสถานการณ์จริงในเวิร์กช็อปแบบ Mob Elaboration ทีมลูกค้าและทีมพัฒนาสามารถเปลี่ยนโจทย์ธุรกิจเป็น User Story พร้อมเกณฑ์การยอมรับได้ภายในครึ่งวัน จากเดิมที่ต้องประชุมเก็บความต้องการหลายสัปดาห์ — สิ่งสำคัญคือต้องมีคนที่รู้ธุรกิจจริงอยู่ในห้อง
+ ข้อดีเร็วขึ้นมากตลอดวงจร ไม่ใช่แค่ตอนเขียนโค้ดเอกสารและเทสต์ครบขึ้นมนุษย์ยังคุมการตัดสินใจสำคัญข้อควรระวังทีมยังทำงานแบบเดิม แค่เพิ่มเครื่องมือตรวจทานผลงาน AI ไม่ละเอียดต้องปรับบทบาทและทักษะทีม
+ ข้อแนะนำต้องปรับบทบาททีม มาตรฐานการรีวิว และการทดสอบ ไม่ใช่แค่เพิ่มเครื่องมือ AI
+ บทความที่เกี่ยวข้องAWS DevOps Blog — AI-Driven Development Life Cycleaws.amazon.comIBM — The AI-DLC explainedibm.comAWS for Industries — AI-DLC for financial servicesaws.amazon.com
+ คำที่เกี่ยวข้องAI Project ManagementVibe Coding
+
+Glossary blog · Projects & delivery · 3 min readAI-DLCAI-Driven Development Life Cycle — software delivery with AI at the centre.
+ What it isAI-DLC (AI-Driven Development Lifecycle) is a software development method AWS introduced in 2025 that makes AI a central teammate across the whole lifecycle, not just a coding assistant. AI drafts plans, requirements, code, tests and infrastructure; humans review, decide and approve at key points.It has three phases — Inception (understand and design), Construction (build and test) and Operations (deploy and run) — and new rituals such as mob elaboration, where business and technical people review AI-drafted requirements together, with cycles measured in hours or days instead of weeks.
+ How it worksAI works across requirements, design, code, testing and operations while people set goals, review and decide. Work runs in very short cycles across Inception, Construction and Operations phases.Start with an intent — the business goal in plain languageAI asks clarifying questions, drafts stories and splits work into unitsThe team reviews together (mob elaboration) and approves or correctsAI generates design, code and tests per unit; humans approve each stepDeploy, monitor and feed operational data into the next cycle
+ How business uses itDelivery teams that need to ship faster without losing quality, such as teams serving many clients.
+ Use casesย่นเวลาเก็บความต้องการและทำต้นแบบให้ลูกค้าSoftware services — compress requirements and prototyping for clientsใช้ AI เร่งงานแต่คงจุดอนุมัติตามกฎเกณฑ์Financial services — AI speed with regulated approval gatesให้ AI อ่านโค้ดเก่าและเสนอแผนย้ายLegacy modernisation — AI reads old code and proposes migrationเปลี่ยนไอเดียเป็นสเปกและต้นแบบภายในวันProduct teams — idea to spec and prototype in a day
+ Real-world exampleIn a mob elaboration workshop, client and delivery teams can turn a business problem into user stories with acceptance criteria in half a day, instead of weeks of requirement meetings — provided real domain experts are in the room.
+ BenefitsSpeed across the lifecycle, not only codingBetter documentation and testsHumans keep control of key decisionsWatch-outsOld process with new tools bolted onShallow review of AI outputRequires new roles and skills
+ TipRoles, review standards and testing must change too — not just adding AI tools.
+ Further readingAWS DevOps Blog — AI-Driven Development Life Cycleaws.amazon.comIBM — The AI-DLC explainedibm.comAWS for Industries — AI-DLC for financial servicesaws.amazon.com
+ Related termsAI Project ManagementVibe Coding
+
+## AI Project Management — https://aobklab.com/glossary/ai-project-management/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีAI Project Managementการบริหารโครงการ AI และการใช้ AI ช่วยบริหารโครงการ
+ คืออะไรAI Project Management มีสองความหมายที่ควรแยกกัน: (1) การบริหาร “โครงการ AI” ซึ่งต่างจากโครงการซอฟต์แวร์ทั่วไปเพราะผลลัพธ์ไม่แน่นอน ขึ้นกับคุณภาพข้อมูล และต้องทดลองวนซ้ำ และ (2) การ “ใช้ AI ช่วยบริหารโครงการ” เช่น สรุปการประชุม คาดการณ์ความเสี่ยง และจัดทำรายงานสถานะอัตโนมัติPMI มีกรอบ CPMAI สำหรับโครงการ AI แบ่งเป็น 6 ระยะ: เข้าใจธุรกิจ, เข้าใจข้อมูล, เตรียมข้อมูล, พัฒนาโมเดล, ประเมินโมเดล และนำไปใช้งาน บทเรียนสำคัญคือโครงการ AI ส่วนใหญ่ล้มเหลวไม่ใช่เพราะเทคโนโลยี แต่เพราะโจทย์ธุรกิจไม่ชัด ข้อมูลไม่พร้อม หรือไม่มีแผนหลังขึ้นระบบ
+ ทำงานอย่างไรโครงการ AI มีความไม่แน่นอนสูงกว่าโครงการซอฟต์แวร์ทั่วไป จึงต้องเริ่มจากตรวจความพร้อมของข้อมูล ทดลองเป็นรอบ ประเมินผลโมเดลด้วยตัวชี้วัดที่ตกลงไว้ และวางแผนดูแลหลังขึ้นระบบนิยามปัญหาธุรกิจและตัวชี้วัดความสำเร็จก่อนเลือกเทคโนโลยีประเมินความพร้อมข้อมูล: มีไหม สะอาดไหม ใช้ได้ตาม PDPA ไหมทำ Proof of Concept ระยะสั้น ตั้งเกณฑ์ Go/No-Goพัฒนาและประเมินเป็นรอบ พร้อมคนตรวจผลลัพธ์วางแผนการใช้งานจริง: ติดตามความแม่นยำ ฝึกผู้ใช้ และบริหารการเปลี่ยนแปลง
+ ใช้ในธุรกิจอย่างไรนำ AI มาใช้ในงานบริการลูกค้า การขาย หรือเอกสาร และใช้ AI ช่วยสรุปสถานะ คาดการณ์ความเสี่ยง และร่างเอกสารโครงการ
+ Use Case การใช้งานประกันภัยโครงการ AI ประเมินความเสียหายรถจากภาพถ่ายธนาคารโมเดลตรวจจับธุรกรรมฉ้อโกงPMOใช้ AI สรุปสถานะหลายโครงการให้ผู้บริหารทุกสัปดาห์บริษัทซอฟต์แวร์ใช้ AI ช่วยประมาณการงานและจัดสรรทีม
+ ตัวอย่างจากสถานการณ์จริงโครงการ Chatbot ที่ตั้งเป้าว่า “ตอบได้ทุกเรื่อง” มักไม่จบ ส่วนโครงการที่ตั้งเป้าว่า “ตอบ 20 คำถามที่พบบ่อยที่สุดได้ถูกต้อง 90% ภายใน 8 สัปดาห์” วัดผลได้ ส่งมอบได้ และขยายต่อได้
+ ข้อดีลดอัตราล้มเหลวของโครงการ AIธุรกิจกับทีมเทคนิคเข้าใจตรงกันผู้บริหารเห็นคุณค่าที่วัดได้ข้อควรระวังสัญญาผลลัพธ์ตายตัวกับงานที่ไม่แน่นอนละเลยต้นทุนดูแลหลังขึ้นระบบไม่มีเจ้าของฝั่งธุรกิจ
+ ข้อแนะนำกำหนดเกณฑ์ว่า “ดีพอ” คืออะไรตั้งแต่ต้น และวางกติกาด้านข้อมูลและจริยธรรม
+ บทความที่เกี่ยวข้องPMI — 6 stages to run a successful AI projectpmi.orgPMI — Leading & Managing AI Projects guidepmi.orgPMI — Skills for AI project managerspmi.org
+ คำที่เกี่ยวข้องAI-DLCAI Agent
+
+Glossary blog · Projects & delivery · 3 min readAI Project ManagementManaging AI projects — and using AI to manage projects.
+ What it isAI project management has two meanings: (1) managing AI projects, which differ from ordinary software because outcomes are uncertain, depend on data quality and need iteration; and (2) using AI to manage projects — meeting summaries, risk prediction, automated status reports.PMI's CPMAI framework defines six phases: business understanding, data understanding, data preparation, model development, model evaluation and operationalisation. Most AI projects fail not on technology but on an unclear business problem, unready data or no plan for life after launch.
+ How it worksAI projects carry more uncertainty than ordinary software: check data readiness first, experiment in rounds, evaluate the model on agreed metrics and plan for operation after go-live.Define the business problem and success metrics before technologyAssess data readiness: available, clean, PDPA-compliant?Run a short proof of concept with go/no-go criteriaBuild and evaluate iteratively with human reviewPlan operations: monitor accuracy, train users, manage change
+ How business uses itRolling out AI in service, sales or document work — and letting AI summarise status, flag risks and draft project documents.
+ Use casesโครงการ AI ประเมินความเสียหายรถจากภาพถ่ายInsurance — AI damage assessment from photosโมเดลตรวจจับธุรกรรมฉ้อโกงBanking — fraud-detection modelsใช้ AI สรุปสถานะหลายโครงการให้ผู้บริหารทุกสัปดาห์PMO — weekly AI-generated portfolio status for executivesใช้ AI ช่วยประมาณการงานและจัดสรรทีมSoftware firms — AI-assisted estimation and staffing
+ Real-world exampleA chatbot project aiming to “answer everything” rarely finishes; one aiming to “answer the 20 most common questions with 90% accuracy within 8 weeks” is measurable, deliverable and extendable.
+ BenefitsLower AI project failure ratesBusiness and tech alignedMeasurable value for leadershipWatch-outsPromising fixed outcomes on uncertain workIgnoring post-launch running costsNo business owner
+ TipDefine what “good enough” means up front, along with data and ethics rules.
+ Further readingPMI — 6 stages to run a successful AI projectpmi.orgPMI — Leading & Managing AI Projects guidepmi.orgPMI — Skills for AI project managerspmi.org
+ Related termsAI-DLCAI Agent
+
+## Service Delivery — https://aobklab.com/glossary/service-delivery/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีService Deliveryการส่งมอบบริการไอทีให้ลูกค้าได้ตามคุณภาพและข้อตกลง
+ คืออะไรService Delivery คือการส่งมอบบริการให้ลูกค้าได้ตามคุณภาพและระดับที่ตกลงกันไว้ อย่างสม่ำเสมอ ไม่ใช่เฉพาะวันส่งมอบโครงการ แต่รวมถึงการดูแลหลังขึ้นระบบ การแก้ปัญหา และการปรับปรุงต่อเนื่อง ในโลกไอทีมักอ้างอิงแนวปฏิบัติ ITILเครื่องมือสำคัญคือ SLA (Service Level Agreement) ข้อตกลงระหว่างผู้ให้บริการกับลูกค้า เช่น ระบบพร้อมใช้ 99.9% หรือแก้ปัญหาร้ายแรงภายใน 4 ชั่วโมง ร่วมกับ OLA (ข้อตกลงระหว่างทีมภายใน) และ Service Catalog ที่บอกว่ามีบริการอะไรบ้าง SLA ที่ดีต้องเฉพาะเจาะจง วัดได้ และทำได้จริง
+ ทำงานอย่างไรตกลงระดับบริการ (SLA) → บริหารเหตุขัดข้อง การเปลี่ยนแปลง และคำขอ → รายงานผลและปรับปรุงต่อเนื่อง โดยมีแนวปฏิบัติอย่าง ITIL เป็นกรอบอ้างอิงจัดทำ Service Catalog ระบุบริการ ขอบเขต และช่องทางติดต่อตกลง SLA กับลูกค้า: เวลาตอบสนอง เวลาแก้ไข ความพร้อมใช้จัดลำดับความรุนแรง (P1–P4) และขั้นตอนยกระดับปัญหา (Escalation)ติดตามตัวชี้วัด เช่น MTTR, % ตาม SLA, ความพึงพอใจลูกค้าทบทวนรายเดือนกับลูกค้า หาสาเหตุราก (Problem Management) และปรับปรุง
+ ใช้ในธุรกิจอย่างไรบริษัทซอฟต์แวร์ที่ดูแลระบบให้ลูกค้าหลังขึ้นระบบจริง หรือบริหารทีมพัฒนาให้ลูกค้าหลายโครงการ
+ Use Case การใช้งานบริษัทซอฟต์แวร์สัญญา MA ดูแลระบบหลังส่งมอบธนาคารกำหนด SLA ระบบชำระเงินที่ต้องพร้อมตลอด 24 ชม.Outsourcingบริหารทีมที่ส่งไปประจำลูกค้าให้ได้มาตรฐานเดียวกันภาครัฐวัดคุณภาพบริการดิจิทัลแก่ประชาชน
+ ตัวอย่างจากสถานการณ์จริงลูกค้าองค์กรมักไม่ได้จดจำว่าเราขึ้นระบบตรงเวลาไหม แต่จำว่า “ตอนระบบล่ม เราตอบเร็วแค่ไหน และสื่อสารชัดเจนไหม” Service Delivery ที่ดีจึงเป็นตัวตัดสินว่าลูกค้าจะต่อสัญญาหรือไม่
+ ข้อดีลูกค้าเชื่อมั่นและต่อสัญญาทีมรู้ลำดับความสำคัญชัดเจนเป็นรายได้ประจำ (Recurring Revenue)ข้อควรระวังรับปาก SLA เกินกำลังทีมวัดแต่ตัวเลข ไม่ดูความพอใจจริงไม่แยกงานบริการกับงานพัฒนาใหม่
+ ข้อแนะนำวัดความพึงพอใจของลูกค้าควบคู่กับตัวเลข SLA เพราะผ่าน SLA ไม่ได้แปลว่าลูกค้าพอใจ
+ บทความที่เกี่ยวข้องFortra — What is ITIL Service Delivery?fortra.comBMC — SLA best practicesbmc.com
+ คำที่เกี่ยวข้องUATAgile
+
+Glossary blog · Projects & delivery · 3 min readService DeliveryDelivering IT services to clients at the agreed quality.
+ What it isService delivery means providing a service at the quality and level agreed, consistently — not only on go-live day but through support, problem fixing and continual improvement afterwards. In IT it usually follows ITIL practice.The key tool is the SLA (service level agreement) between provider and customer — e.g. 99.9% availability or critical issues fixed within four hours — backed by OLAs between internal teams and a service catalogue of what's offered. Good SLAs are specific, measurable and achievable.
+ How it worksAgree service levels (SLAs) → manage incidents, changes and requests → report and improve continuously, often guided by ITIL practices.Define a service catalogue: services, scope, contact channelsAgree SLAs: response, resolution, availabilitySet severity levels (P1–P4) and escalation pathsTrack MTTR, SLA attainment and customer satisfactionReview monthly, run problem management, improve
+ How business uses itSoftware firms running client systems after go-live, or managing development teams across many client projects.
+ Use casesสัญญา MA ดูแลระบบหลังส่งมอบSoftware firms — post-go-live maintenance contractsกำหนด SLA ระบบชำระเงินที่ต้องพร้อมตลอด 24 ชม.Banking — SLAs for always-on payment systemsบริหารทีมที่ส่งไปประจำลูกค้าให้ได้มาตรฐานเดียวกันOutsourcing — consistent standards for embedded teamsวัดคุณภาพบริการดิจิทัลแก่ประชาชนGovernment — measure digital citizen services
+ Real-world exampleEnterprise clients rarely remember whether go-live was on time — they remember how fast and clearly you responded when the system went down. Service delivery decides renewals.
+ BenefitsClient trust and renewalsClear priorities for the teamRecurring revenueWatch-outsSLAs beyond team capacityGreen metrics, unhappy clients (watermelon SLA)Mixing support with new development
+ TipTrack client satisfaction alongside SLA numbers — meeting the SLA doesn't guarantee a happy client.
+ Further readingFortra — What is ITIL Service Delivery?fortra.comBMC — SLA best practicesbmc.com
+ Related termsUATAgile
+
+## CDP — https://aobklab.com/glossary/cdp/
+
+บล็อกคำศัพท์ · CRM และการขาย · อ่าน 3 นาทีCDPแพลตฟอร์มรวมข้อมูลลูกค้าจากทุกช่องทางเป็นโปรไฟล์เดียว
+ คืออะไรCDP (Customer Data Platform) คือระบบที่รวมข้อมูลลูกค้าจากทุกแหล่ง — เว็บไซต์ แอป CRM ระบบขาย อีเมล โซเชียล — มาสร้างเป็น “โปรไฟล์เดียวของลูกค้าแต่ละคน” (Single Customer View) ที่ระบบอื่นเรียกใช้ได้ คำนี้ถูกใช้แพร่หลายโดย David Raab ราวปี 2013ความต่างจาก CRM คือ CRM เน้นบันทึกการติดต่อของทีมขาย/บริการ ส่วน CDP เน้นรวมข้อมูลพฤติกรรมจำนวนมาก โดยเฉพาะข้อมูล First-party ที่ลูกค้าให้กับเราเอง ซึ่งยิ่งสำคัญเมื่อ Third-party Cookie ถูกจำกัด และต้องจัดการความยินยอมตาม PDPA ให้ถูกต้อง
+ ทำงานอย่างไรดึงข้อมูลจากเว็บ แอป CRM ระบบขาย และ LINE OA → จับคู่ว่าเป็นคนเดียวกัน → สร้างโปรไฟล์และกลุ่มลูกค้า → ส่งต่อให้เครื่องมือการตลาดเชื่อมแหล่งข้อมูล (Collect) ผ่าน SDK, API และไฟล์รวมตัวตน (Identity Resolution) ว่าอีเมล เบอร์ และอุปกรณ์ต่าง ๆ คือคนเดียวกันสร้างโปรไฟล์และคุณลักษณะ เช่น ยอดซื้อรวม ความสนใจแบ่งกลุ่ม (Segment) และทำนายพฤติกรรมด้วย AIส่งกลุ่มไปใช้ในระบบโฆษณา อีเมล แอป และ Call Center
+ ใช้ในธุรกิจอย่างไรแคมเปญเฉพาะบุคคล ป้องกันลูกค้าเลิกใช้ และ Cross-sell
+ Use Case การใช้งานค้าปลีกส่งโปรโมชันเฉพาะคนที่ดูสินค้าแต่ยังไม่ซื้อธนาคารเสนอผลิตภัณฑ์ตามช่วงชีวิตลูกค้าประกันภัยรวมข้อมูลตัวแทน แอป และศูนย์บริการเป็นภาพเดียวสื่อ/บันเทิงแนะนำคอนเทนต์ส่วนบุคคล
+ ตัวอย่างจากสถานการณ์จริงลูกค้าคนเดียวอาจมีข้อมูลกระจายใน 5–6 ระบบโดยไม่มีใครรู้ว่าเป็นคนเดียวกัน CDP ทำให้รู้ว่าคนที่เพิ่งร้องเรียนทาง Call Center คือลูกค้าคนเดียวกับที่กำลังจะได้รับอีเมลขายของ — จึงหยุดส่งข้อความที่ไม่เหมาะสมได้ทัน
+ ข้อดีเห็นลูกค้าครบในภาพเดียวPersonalization แม่นขึ้นลดการพึ่งพาข้อมูลบุคคลที่สามข้อควรระวังโครงการใหญ่ ใช้เวลารวมข้อมูลนานต้องจัดการความยินยอมตาม PDPA อย่างเข้มงวดมีข้อมูลแต่ไม่มีทีมนำไปใช้
+ ข้อแนะนำต้องวางระบบความยินยอมตาม PDPA ก่อนรวมข้อมูล
+ บทความที่เกี่ยวข้องTechTarget — Customer data platform (CDP)techtarget.comOracle — What is a CDP?oracle.comSalesforce — What is a customer data platform?salesforce.com
+ คำที่เกี่ยวข้องCRMPDPA
+
+Glossary blog · CRM & sales · 3 min readCDPCustomer Data Platform — unifies customer data from every channel into one profile.
+ What it isA CDP (customer data platform) unifies customer data from every source — website, app, CRM, POS, email, social — into one profile per person (a single customer view) that other systems can use. David Raab popularised the term around 2013.Unlike CRM, which records sales and service interactions, a CDP gathers large volumes of behavioural data, especially first-party data customers give you directly — more important as third-party cookies fade, and it must manage consent properly under PDPA.
+ How it worksCollects web, app, CRM, POS and LINE OA data → matches it to one person → builds profiles and segments → sends them to marketing tools.Collect data via SDKs, APIs and filesResolve identity across email, phone and devicesBuild profiles and traits — total spend, interestsSegment and predict with AIActivate segments in ads, email, app and call centre
+ How business uses itPersonalised campaigns, churn prevention and cross-selling.
+ Use casesส่งโปรโมชันเฉพาะคนที่ดูสินค้าแต่ยังไม่ซื้อRetail — offers to browsers who didn't buyเสนอผลิตภัณฑ์ตามช่วงชีวิตลูกค้าBanking — life-stage product offersรวมข้อมูลตัวแทน แอป และศูนย์บริการเป็นภาพเดียวInsurance — unify agent, app and service dataแนะนำคอนเทนต์ส่วนบุคคลMedia — personalised content recommendations
+ Real-world exampleOne customer can be scattered across five or six systems with nobody linking them. A CDP shows that the person who just complained to the call centre is the same one about to get a sales email — so you can pause it in time.
+ BenefitsComplete single viewSharper personalisationLess reliance on third-party dataWatch-outsLarge, slow integration effortStrict PDPA consent managementData without people to use it
+ TipSet up PDPA consent before unifying data.
+ Further readingTechTarget — Customer data platform (CDP)techtarget.comOracle — What is a CDP?oracle.comSalesforce — What is a customer data platform?salesforce.com
+ Related termsCRMPDPA
+
+## IoT — https://aobklab.com/glossary/iot/
+
+บล็อกคำศัพท์ · เทคโนโลยีพื้นฐาน · อ่าน 3 นาทีIoTการเชื่อมอุปกรณ์และเซนเซอร์เข้ากับอินเทอร์เน็ตเพื่อเก็บข้อมูลจากโลกจริง
+ คืออะไรIoT (Internet of Things) คือการเชื่อมต่ออุปกรณ์ในโลกจริง — เซนเซอร์ เครื่องจักร รถยนต์ เครื่องใช้ไฟฟ้า — เข้ากับอินเทอร์เน็ต ให้ส่งข้อมูลและรับคำสั่งได้เอง คำนี้ถูกตั้งโดย Kevin Ashton ผู้บุกเบิกเทคโนโลยี RFID ในปี 1999คุณค่าของ IoT ไม่ได้อยู่ที่ตัวอุปกรณ์ แต่อยู่ที่ “ข้อมูล” ที่ไหลกลับมาให้วิเคราะห์ เมื่อผนวกกับ AI จะช่วยให้คาดการณ์ล่วงหน้าได้ เช่น รู้ว่ามอเตอร์จะเสียก่อนที่มันจะหยุดสายการผลิต
+ ทำงานอย่างไรเซนเซอร์วัดค่า → ส่งข้อมูลผ่าน Wi-Fi, 4G/5G หรือ LoRaWAN → ประมวลผลที่ Edge หรือ Cloud → แสดงผลและสั่งงานอัตโนมัติอุปกรณ์/เซนเซอร์วัดค่า เช่น อุณหภูมิ แรงสั่น ตำแหน่งส่งข้อมูลผ่านเครือข่าย (Wi-Fi, 4G/5G, LoRaWAN) ด้วยโปรโตคอลเบา เช่น MQTTEdge หรือ Cloud รับข้อมูล กรอง และเก็บวิเคราะห์และแสดงบน Dashboard ตั้งเงื่อนไขแจ้งเตือนสั่งงานกลับไปที่อุปกรณ์ เช่น ปิดวาล์ว ปรับแอร์
+ ใช้ในธุรกิจอย่างไรโรงงาน อาคารอัจฉริยะ ระบบลงเวลา RFID และประกันภัยตามพฤติกรรม
+ Use Case การใช้งานโรงงานPredictive Maintenance ลดเวลาเครื่องจักรหยุดเกษตรSmart Farm วัดความชื้นดินและสั่งรดน้ำอัตโนมัติประกันภัยติดอุปกรณ์ในรถคิดเบี้ยตามพฤติกรรมการขับ (Usage-Based Insurance)อาคารระบบจัดการพลังงานลดค่าไฟ
+ ตัวอย่างจากสถานการณ์จริงห้องเย็นเก็บอาหารหรือยาสามารถติดเซนเซอร์อุณหภูมิที่ส่งข้อมูลทุกนาที เมื่ออุณหภูมิเกินเกณฑ์ระบบแจ้งเตือนทาง LINE ทันที ช่วยป้องกันสินค้าเสียหายมูลค่าสูงได้ด้วยต้นทุนอุปกรณ์ไม่มาก
+ ข้อดีเห็นสถานะจริงแบบเรียลไทม์คาดการณ์และป้องกันปัญหาสร้างบริการใหม่จากข้อมูลข้อควรระวังอุปกรณ์จำนวนมากเป็นจุดโจมตีทางไซเบอร์ค่าใช้จ่ายดูแลอุปกรณ์ภาคสนามข้อมูลเยอะแต่ไม่ได้ใช้
+ ข้อแนะนำอุปกรณ์ทุกตัวคือช่องโหว่ได้ ต้องเปลี่ยนรหัสผ่านเริ่มต้นและอัปเดตเฟิร์มแวร์เสมอ
+ บทความที่เกี่ยวข้องAWS — What is IoT?aws.amazon.comAWS IoT Lens — Definitionsdocs.aws.amazon.com
+ คำที่เกี่ยวข้องAPIDigital Transformation
+
+Glossary blog · Core tech · 3 min readIoTInternet of Things — connecting devices and sensors to capture real-world data.
+ What it isIoT (Internet of Things) connects physical things — sensors, machines, vehicles, appliances — to the internet so they send data and take commands on their own. RFID pioneer Kevin Ashton coined the term in 1999.The value isn't the device but the data that flows back. Combined with AI it becomes predictive — knowing a motor will fail before it stops the line.
+ How it worksSensors measure → data travels over Wi-Fi, 4G/5G or LoRaWAN → processed at the edge or in the cloud → dashboards and automation.Devices or sensors measure temperature, vibration, locationSend data over Wi-Fi, 4G/5G or LoRaWAN using light protocols like MQTTEdge or cloud ingests, filters and stores itAnalyse, visualise on dashboards, trigger alertsSend commands back — close a valve, adjust cooling
+ How business uses itFactories, smart buildings, RFID attendance and usage-based insurance.
+ Use casesPredictive Maintenance ลดเวลาเครื่องจักรหยุดFactory — predictive maintenance to cut downtimeSmart Farm วัดความชื้นดินและสั่งรดน้ำอัตโนมัติAgriculture — smart farms measuring soil moisture and auto-wateringติดอุปกรณ์ในรถคิดเบี้ยตามพฤติกรรมการขับ (Usage-Based Insurance)Insurance — telematics for usage-based premiumsระบบจัดการพลังงานลดค่าไฟBuildings — energy management to cut power bills
+ Real-world exampleCold rooms for food or medicine can use temperature sensors reporting every minute; breaches trigger an instant LINE alert, protecting high-value stock for little hardware cost.
+ BenefitsReal-time visibilityPredict and prevent problemsNew data-based servicesWatch-outsMany devices widen the attack surfaceField maintenance costsLots of data, little use
+ TipEvery device is an attack surface — change default passwords and keep firmware updated.
+ Further readingAWS — What is IoT?aws.amazon.comAWS IoT Lens — Definitionsdocs.aws.amazon.com
+ Related termsAPIDigital Transformation
+
+## AI Governance — https://aobklab.com/glossary/ai-governance/
+
+บล็อกคำศัพท์ · ธรรมาภิบาลและความปลอดภัย · อ่าน 3 นาทีAI Governanceกรอบการกำกับดูแลการใช้ AI ให้ปลอดภัย โปร่งใส และเป็นธรรม
+ คืออะไรAI Governance คือกรอบการกำกับดูแลการพัฒนาและใช้ AI ในองค์กร ให้ปลอดภัย โปร่งใส เป็นธรรม และตรวจสอบได้ ครอบคลุมนโยบาย บทบาทความรับผิดชอบ การประเมินความเสี่ยง การควบคุมข้อมูล และการติดตามผลหลังใช้งานมาตรฐานและกฎหมายสำคัญ ได้แก่ ISO/IEC 42001:2023 ซึ่งเป็นมาตรฐานระบบบริหารจัดการ AI ฉบับแรกของโลก, NIST AI Risk Management Framework ของสหรัฐฯ และ EU AI Act ที่จัดระดับความเสี่ยงของระบบ AI สำหรับไทย ETDA ได้เผยแพร่แนวทางธรรมาภิบาล AI สำหรับองค์กร เป้าหมายไม่ใช่ห้ามใช้ AI แต่ทำให้องค์กรใช้ AI ได้เร็วอย่างมั่นใจ
+ ทำงานอย่างไรกำหนดนโยบาย → จัดระดับความเสี่ยงของแต่ละ Use Case → วางมาตรการควบคุมและให้คนตรวจทาน → ติดตามและตรวจสอบต่อเนื่องทำบัญชีการใช้ AI ทั้งหมด รวมถึงเครื่องมือที่พนักงานใช้เอง (Shadow AI)จัดระดับความเสี่ยงของแต่ละ Use Case: ต่ำ กลาง สูงกำหนดนโยบาย: ข้อมูลอะไรห้ามใส่ ใครอนุมัติ ต้องมีคนตรวจเมื่อไรตั้งคณะกรรมการหรือผู้รับผิดชอบ AI ร่วมกับฝ่ายกฎหมาย ความเสี่ยง และไอทีติดตามผล: ความแม่นยำ อคติ เหตุการณ์ผิดพลาด แล้วทบทวนสม่ำเสมอ
+ ใช้ในธุรกิจอย่างไรทุกองค์กรที่ให้พนักงานใช้ Generative AI หรือใช้ AI ตัดสินใจกับลูกค้า
+ Use Case การใช้งานธนาคารตรวจโมเดลอนุมัติสินเชื่อว่าไม่เลือกปฏิบัติประกันภัยกำหนดให้คนตรวจทุกการปฏิเสธเคลมที่ AI แนะนำบริษัทซอฟต์แวร์นโยบายการใช้ AI Coding Tools กับโค้ดลูกค้าHRควบคุมการใช้ AI คัดกรองผู้สมัครงาน
+ ตัวอย่างจากสถานการณ์จริงองค์กรที่ประกาศ “AI Use Policy” หนึ่งหน้า ระบุชัดว่าเครื่องมือไหนใช้ได้ ข้อมูลระดับใดห้ามใส่ และงานไหนต้องให้คนตรวจ มักพบว่าพนักงานกล้าใช้ AI มากขึ้น เพราะรู้ขอบเขตที่ปลอดภัย
+ ข้อดีใช้ AI ได้เร็วและมั่นใจลดความเสี่ยงด้านกฎหมายและชื่อเสียงสร้างความเชื่อมั่นกับลูกค้าและหน่วยงานกำกับข้อควรระวังเข้มงวดเกินจนไม่มีใครใช้ AIนโยบายบนกระดาษ ไม่มีการติดตามตามกฎหมายต่างประเทศไม่ทัน
+ ข้อแนะนำเริ่มจากนโยบายสั้น ๆ ที่พนักงานเข้าใจ ดีกว่าเอกสารยาวที่ไม่มีใครอ่าน
+ บทความที่เกี่ยวข้องISO — ISO/IEC 42001 AI management systemsiso.orgNIST — AI Risk Management Frameworknist.govISO — AI management systems: what businesses need to knowiso.org
+ คำที่เกี่ยวข้องPDPALLM
+
+Glossary blog · Governance & security · 3 min readAI GovernanceThe framework that keeps AI use safe, transparent and fair.
+ What it isAI governance is the framework for developing and using AI in an organisation safely, transparently, fairly and accountably. It spans policy, roles, risk assessment, data controls and post-deployment monitoring.Key references include ISO/IEC 42001:2023, the world's first AI management system standard; the US NIST AI Risk Management Framework; and the EU AI Act, which tiers AI systems by risk. In Thailand, ETDA has published AI governance guidelines for organisations. The aim isn't to block AI but to let organisations adopt it quickly and confidently.
+ How it worksSet policy → rate each use case's risk → apply controls and human review → monitor and audit continuously.Inventory all AI use, including staff-adopted tools (shadow AI)Classify each use case's risk: low, medium, highSet policy: forbidden data, approvers, when humans must reviewCreate an AI committee or owner with legal, risk and ITMonitor accuracy, bias and incidents; review regularly
+ How business uses itAny organisation using generative AI internally or AI decisions with customers.
+ Use casesตรวจโมเดลอนุมัติสินเชื่อว่าไม่เลือกปฏิบัติBanking — test credit models for unfair biasกำหนดให้คนตรวจทุกการปฏิเสธเคลมที่ AI แนะนำInsurance — human review of every AI-suggested claim denialนโยบายการใช้ AI Coding Tools กับโค้ดลูกค้าSoftware — policy for AI coding tools on client codeควบคุมการใช้ AI คัดกรองผู้สมัครงานHR — controls on AI résumé screening
+ Real-world exampleOrganisations that issue a one-page AI use policy — approved tools, forbidden data classes, tasks needing human review — often see staff use AI more, because the safe boundary is clear.
+ BenefitsFaster, confident adoptionLower legal and reputational riskTrust with customers and regulatorsWatch-outsOverly strict rules stall adoptionPolicy on paper, no monitoringFalling behind fast-changing regulation
+ TipA short policy people understand beats a long one nobody reads.
+ Further readingISO — ISO/IEC 42001 AI management systemsiso.orgNIST — AI Risk Management Frameworknist.govISO — AI management systems: what businesses need to knowiso.org
+ Related termsPDPALLM
+
+## TOR / BRS — https://aobklab.com/glossary/tor-brs/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีTOR / BRSเอกสารขอบเขตงานและข้อกำหนดความต้องการทางธุรกิจ
+ คืออะไรTOR (Terms of Reference) และ BRS/BRD (Business Requirements Specification/Document) คือเอกสารที่บอกว่า “ต้องการอะไร” ก่อนเริ่มโครงการ ในไทย TOR หรือ “ขอบเขตของงาน” เป็นเอกสารสำคัญของการจัดซื้อจัดจ้างภาครัฐตาม พ.ร.บ.การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560 ใช้กำหนดคุณสมบัติผู้ยื่น ขอบเขตงาน สิ่งส่งมอบ และเกณฑ์ตัดสินBRD เน้นความต้องการเชิงธุรกิจ — ปัญหาคืออะไร เป้าหมาย ขอบเขต ผู้เกี่ยวข้อง และตัวชี้วัด — ส่วนรายละเอียดว่าระบบต้องทำงานอย่างไรจะอยู่ใน FRD/SRS เอกสารที่ดีช่วยให้ทุกฝ่ายเข้าใจตรงกัน ลดข้อพิพาท และเป็นฐานในการบริหารการเปลี่ยนแปลงขอบเขต (Change Request)
+ ทำงานอย่างไรTOR บอกขอบเขต ผลส่งมอบ และเงื่อนไข ส่วน BRS อธิบายความต้องการทางธุรกิจอย่างละเอียดสัมภาษณ์ผู้เกี่ยวข้อง เก็บปัญหาและเป้าหมายทางธุรกิจกำหนดขอบเขต: อะไรอยู่ในและไม่อยู่ในโครงการเขียนความต้องการให้วัดได้ พร้อมลำดับความสำคัญ (Must/Should/Could)ระบุสิ่งส่งมอบ ระยะเวลา เกณฑ์การตรวจรับ และงบประมาณทบทวนและลงนามอนุมัติ แล้วใช้เป็นฐาน Change Request
+ ใช้ในธุรกิจอย่างไรใช้ในการจัดซื้อจัดจ้าง และเป็นข้อตกลงระหว่างฝ่ายธุรกิจกับทีมพัฒนา
+ Use Case การใช้งานภาครัฐประกาศ TOR เพื่อจัดหาระบบสารสนเทศบริษัทรับพัฒนาซอฟต์แวร์อ่าน TOR เพื่อประเมินต้นทุนและความเสี่ยงก่อนยื่นราคาองค์กรเอกชนเขียน BRD ก่อนเลือกผู้ขายหรือเริ่มพัฒนาโครงการ AIระบุเกณฑ์ความแม่นยำที่ยอมรับได้ไว้ในเอกสาร
+ ตัวอย่างจากสถานการณ์จริงTOR ที่เขียนว่า “ระบบต้องใช้งานง่าย” ตรวจรับไม่ได้ แต่ “ผู้ใช้ใหม่ทำรายการขอเบิกได้สำเร็จภายใน 3 นาทีโดยไม่ต้องอบรม” วัดได้ชัด ช่วยทั้งผู้ซื้อและผู้ขาย และลดข้อโต้แย้งตอนตรวจรับงาน
+ ข้อดีทุกฝ่ายเข้าใจตรงกันตั้งแต่ต้นประมาณการต้นทุนได้แม่นขึ้นมีฐานในการตรวจรับและเปลี่ยนแปลงข้อควรระวังเขียนกว้างหรือคลุมเครือ ตีความต่างกันล็อกสเปกเฉพาะยี่ห้อไม่เปิดช่องให้ปรับเมื่อความต้องการเปลี่ยน
+ ข้อแนะนำเขียนความต้องการให้วัดผลได้ จะช่วยลดข้อโต้แย้งตอนส่งมอบ
+ บทความที่เกี่ยวข้องWikipedia — Business requirementsen.wikipedia.orgWrike — How to write a business requirements documentwrike.comกรมบัญชีกลาง — ระบบจัดซื้อจัดจ้างภาครัฐgprocurement.go.th
+ คำที่เกี่ยวข้องUATSprint
+
+Glossary blog · Projects & delivery · 3 min readTOR / BRSTerms of reference and business requirement specification.
+ What it isTOR (terms of reference) and BRS/BRD (business requirements specification/document) define what is needed before a project starts. In Thailand, the TOR (“scope of work”) is central to public procurement under the Government Procurement and Supplies Management Act B.E. 2560 (2017), setting bidder qualifications, scope, deliverables and evaluation criteria.A BRD focuses on business needs — the problem, goals, scope, stakeholders and measures — while detail on how the system behaves goes in an FRD/SRS. Good documents align everyone, reduce disputes and anchor change-request management.
+ How it worksThe TOR sets scope, deliverables and terms; the BRS details the business requirements.Interview stakeholders on problems and goalsDefine scope — in and outWrite measurable, prioritised requirements (MoSCoW)Specify deliverables, timeline, acceptance criteria and budgetReview, sign off and use as the change-request baseline
+ How business uses itUsed in procurement and as the agreement between business and developers.
+ Use casesประกาศ TOR เพื่อจัดหาระบบสารสนเทศGovernment — publish a TOR to procure an IT systemอ่าน TOR เพื่อประเมินต้นทุนและความเสี่ยงก่อนยื่นราคาVendors — read the TOR to price risk before biddingเขียน BRD ก่อนเลือกผู้ขายหรือเริ่มพัฒนาEnterprises — BRD before vendor selection or buildระบุเกณฑ์ความแม่นยำที่ยอมรับได้ไว้ในเอกสารAI projects — state acceptable accuracy thresholds
+ Real-world exampleA TOR saying “the system must be easy to use” can't be accepted against; “a new user completes a reimbursement request within three minutes without training” can — helping buyer and vendor and cutting acceptance disputes.
+ BenefitsShared understanding from the startBetter cost estimatesBasis for acceptance and changeWatch-outsVague wording, conflicting interpretationsSpecs locked to one brandNo room for change
+ TipMeasurable requirements prevent disputes at handover.
+ Further readingWikipedia — Business requirementsen.wikipedia.orgWrike — How to write a business requirements documentwrike.comกรมบัญชีกลาง — ระบบจัดซื้อจัดจ้างภาครัฐgprocurement.go.th
+ Related termsUATSprint
+
+## Sprint — https://aobklab.com/glossary/sprint/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีSprintรอบการทำงานสั้น ๆ ใน Scrum ที่ส่งมอบงานที่ใช้ได้ทุกครั้ง
+ คืออะไรSprint คือรอบการทำงานระยะสั้นที่กำหนดความยาวตายตัว ไม่เกินหนึ่งเดือน (ส่วนใหญ่ 2 สัปดาห์) ในกรอบการทำงาน Scrum ทุก Sprint มีเป้าหมาย (Sprint Goal) และต้องได้ผลงานที่ใช้ได้จริง (Increment) ตามนิยามคำว่า “เสร็จ” (Definition of Done) ที่ทีมตกลงกันScrum Guide ซึ่งเขียนโดย Ken Schwaber และ Jeff Sutherland อธิบายว่า Sprint คือ “หัวใจ” ของ Scrum เพราะทุกกิจกรรมอยู่ภายใน Sprint ได้แก่ Sprint Planning, Daily Scrum, Sprint Review และ Sprint Retrospective การมีจังหวะสม่ำเสมอทำให้ทีมและลูกค้าคาดการณ์ได้ และตรวจสอบปรับแผนได้บ่อย
+ ทำงานอย่างไรวางแผนจาก Backlog → ลงมือทำ → Review กับผู้ใช้ → Retrospective ปรับวิธีทำงานSprint Planning — เลือกงานจาก Product Backlog และตั้ง Sprint GoalDaily Scrum — ประชุม 15 นาทีทุกวัน ดูความคืบหน้าและอุปสรรคทำงานจนได้ Increment ที่ผ่าน Definition of DoneSprint Review — สาธิตผลงานให้ผู้เกี่ยวข้องและรับความเห็นSprint Retrospective — ทบทวนวิธีทำงานและเลือกสิ่งที่จะปรับ
+ ใช้ในธุรกิจอย่างไรเหมาะกับโครงการที่ความต้องการเปลี่ยนบ่อย
+ Use Case การใช้งานทีมพัฒนาแอปส่งมอบฟีเจอร์ทุก 2 สัปดาห์โครงการลูกค้าใช้ Sprint Review เป็นจุดตรวจรับย่อยทีมข้อมูล/AIแต่ละ Sprint ทดลองปรับโมเดลหนึ่งรอบทีมการตลาดวางแคมเปญเป็น Sprint และวัดผลทุกรอบ
+ ตัวอย่างจากสถานการณ์จริงการวัด Velocity (จำนวนงานที่ทำเสร็จต่อ Sprint) ต่อเนื่องหลายรอบ ช่วยให้ผู้จัดการโครงการบอกลูกค้าได้อย่างมีหลักฐานว่าฟีเจอร์ที่เหลือน่าจะเสร็จในอีกกี่ Sprint แทนการเดา
+ ข้อดีมีจังหวะและเป้าหมายชัดเห็นผลงานจริงบ่อยปรับแผนได้เร็วข้อควรระวังใส่งานเกินกำลังทุก Sprintเปลี่ยนเป้าหมายกลาง Sprint บ่อยReview กลายเป็นแค่รายงาน ไม่มีผู้ใช้จริงมาดู
+ ข้อแนะนำรักษาความยาว Sprint ให้คงที่ เพื่อวัดความเร็วของทีมได้
+ บทความที่เกี่ยวข้องThe Scrum Guide (2020)scrumguides.orgScrum.org — What is a Sprint?scrum.org
+ คำที่เกี่ยวข้องMVPTOR / BRS
+
+Glossary blog · Projects & delivery · 3 min readSprintA short Scrum cycle that ends with usable work.
+ What it isA sprint is a fixed-length work cycle of one month or less (usually two weeks) in Scrum. Each sprint has a sprint goal and must produce a usable increment that meets the team's definition of done.The Scrum Guide by Ken Schwaber and Jeff Sutherland calls sprints the heartbeat of Scrum: all other events — sprint planning, daily scrum, sprint review and retrospective — happen inside one. A steady rhythm makes progress predictable and allows frequent inspection and adaptation.
+ How it worksPlan from the backlog → build → review with users → retrospective.Sprint planning — pick backlog items and set a sprint goalDaily scrum — 15 minutes on progress and blockersBuild an increment that meets the definition of doneSprint review — demo to stakeholders and gather feedbackRetrospective — reflect and choose improvements
+ How business uses itSuits projects whose needs change often.
+ Use casesส่งมอบฟีเจอร์ทุก 2 สัปดาห์App teams — features every two weeksใช้ Sprint Review เป็นจุดตรวจรับย่อยClient projects — sprint reviews as mini acceptance pointsแต่ละ Sprint ทดลองปรับโมเดลหนึ่งรอบData/AI teams — one model experiment per sprintวางแคมเปญเป็น Sprint และวัดผลทุกรอบMarketing — campaigns run in sprints
+ Real-world exampleTracking velocity over several sprints lets a project manager tell a client, with evidence, how many sprints the remaining features will likely take — instead of guessing.
+ BenefitsClear rhythm and goalsFrequent working resultsFast course correctionWatch-outsOverloading every sprintChanging goals mid-sprintReviews without real users
+ TipKeep sprint length fixed so team velocity can be measured.
+ Further readingThe Scrum Guide (2020)scrumguides.orgScrum.org — What is a Sprint?scrum.org
+ Related termsMVPTOR / BRS
+
+## MVP — https://aobklab.com/glossary/mvp/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีMVPผลิตภัณฑ์รุ่นแรกที่เล็กที่สุดแต่ใช้งานได้
+ คืออะไรMVP (Minimum Viable Product) คือผลิตภัณฑ์เวอร์ชันที่เล็กที่สุดที่ยังส่งมอบคุณค่าให้ผู้ใช้กลุ่มแรกได้ และช่วยให้ทีม “เรียนรู้เกี่ยวกับลูกค้าได้มากที่สุดโดยใช้แรงน้อยที่สุด” คำนี้ใช้ครั้งแรกโดย Frank Robinson ราวปี 2001 และเป็นที่รู้จักกว้างขวางจากแนวคิด Lean Startup ของ Eric RiesMVP ไม่ได้แปลว่า “ของไม่เสร็จ” หรือ “ของคุณภาพต่ำ” แต่หมายถึงตัดฟีเจอร์ให้เหลือเฉพาะสิ่งที่จำเป็นต่อการทดสอบสมมติฐานสำคัญ แล้ววนตามวงจร Build → Measure → Learn บางครั้ง MVP อาจไม่ต้องเขียนโปรแกรมเลย เช่น หน้าเว็บให้ลงทะเบียนความสนใจ หรือวิดีโอสาธิต
+ ทำงานอย่างไรเลือกปัญหาหลักเพียงข้อเดียว สร้างฟีเจอร์น้อยที่สุดที่แก้ได้ แล้วให้ผู้ใช้จริงลองระบุสมมติฐานที่เสี่ยงที่สุด เช่น “ลูกค้ายอมจ่ายเงินเพื่อสิ่งนี้”ออกแบบการทดลองที่เล็กที่สุดที่พิสูจน์ได้สร้าง MVP และกำหนดตัวชี้วัดล่วงหน้าปล่อยให้กลุ่มผู้ใช้จริง วัดผลการใช้งานตัดสินใจ: ไปต่อ (Persevere) ปรับทิศ (Pivot) หรือหยุด
+ ใช้ในธุรกิจอย่างไรสตาร์ทอัพใช้ทดสอบตลาด องค์กรใช้ทดสอบไอเดียก่อนลงทุนใหญ่
+ Use Case การใช้งานสตาร์ทอัปทดสอบตลาดก่อนระดมทุนองค์กรใหญ่ทดลองบริการดิจิทัลใหม่กับลูกค้ากลุ่มเล็กนักศึกษาสร้าง Demo App ประกอบการ Pitchโครงการ AIเริ่มจาก Use Case เดียวที่วัดผลได้
+ ตัวอย่างจากสถานการณ์จริงDropbox ทดสอบความต้องการด้วยวิดีโอสาธิตสั้น ๆ ก่อนที่ระบบจะเสร็จ และได้รายชื่อผู้สนใจจำนวนมาก — พิสูจน์ได้ว่าตลาดต้องการโดยยังไม่ต้องลงทุนสร้างระบบเต็มรูปแบบ
+ ข้อดีลดความเสี่ยงสร้างของที่ไม่มีใครใช้ได้ข้อมูลจริงจากผู้ใช้เร็วประหยัดงบและเวลาข้อควรระวังMVP เล็กเกินจนไม่มีคุณค่าให้ทดสอบใส่ฟีเจอร์มากเกินจนไม่ใช่ MVPไม่กำหนดตัวชี้วัด เลยไม่ได้เรียนรู้อะไร
+ ข้อแนะนำตั้งตัวชี้วัดความสำเร็จไว้ก่อนเริ่ม
+ บทความที่เกี่ยวข้องAgile Alliance — Minimum Viable Productagilealliance.orgMIT — What is a Minimum Viable Product?orbit-kb.mit.eduProductPlan — Minimum viable productproductplan.com
+ คำที่เกี่ยวข้องVibe CodingSprint
+
+Glossary blog · Projects & delivery · 3 min readMVPMinimum viable product — the smallest usable first version.
+ What it isAn MVP (minimum viable product) is the smallest version of a product that still delivers value to early users and lets the team learn the most about customers with the least effort. Frank Robinson used the term around 2001; Eric Ries's Lean Startup made it widely known.MVP doesn't mean unfinished or low quality — it means cutting features to what's needed to test the key hypothesis, then looping build → measure → learn. Sometimes an MVP needs no code at all: a sign-up landing page or a demo video.
+ How it worksPick one core problem, build the fewest features that solve it, and let real users try it.Name the riskiest assumption, e.g. “customers will pay for this”Design the smallest experiment that can test itBuild it and set success metrics in advanceRelease to real users and measureDecide: persevere, pivot or stop
+ How business uses itStartups test markets; enterprises test ideas before large investments.
+ Use casesทดสอบตลาดก่อนระดมทุนStartups — test the market before raising moneyทดลองบริการดิจิทัลใหม่กับลูกค้ากลุ่มเล็กCorporates — pilot new digital services with a small segmentสร้าง Demo App ประกอบการ PitchStudents — demo apps for pitchesเริ่มจาก Use Case เดียวที่วัดผลได้AI projects — start with one measurable use case
+ Real-world exampleDropbox tested demand with a short demo video before the product was finished and gathered a large waitlist — proving demand without building the full system.
+ BenefitsAvoids building what nobody wantsReal user data, fastSaves budget and timeWatch-outsToo minimal to show real valueFeature creep defeats the purposeNo metrics, no learning
+ TipSet success metrics before you start.
+ Further readingAgile Alliance — Minimum Viable Productagilealliance.orgMIT — What is a Minimum Viable Product?orbit-kb.mit.eduProductPlan — Minimum viable productproductplan.com
+ Related termsVibe CodingSprint
+
+## UAT — https://aobklab.com/glossary/uat/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีUATการทดสอบโดยผู้ใช้จริงก่อนรับมอบระบบ
+ คืออะไรUAT (User Acceptance Testing) คือการทดสอบโดยผู้ใช้งานจริงหรือตัวแทนฝ่ายธุรกิจ เพื่อยืนยันว่าระบบ “ใช้ทำงานจริงได้และตรงความต้องการ” ก่อนนำขึ้นใช้งาน มักเป็นการทดสอบขั้นสุดท้าย หลังผ่าน Unit Test, System Test และ Integration Test มาแล้วความต่างสำคัญคือ การทดสอบก่อนหน้าถามว่า “ระบบทำงานถูกตามที่สร้างไหม” แต่ UAT ถามว่า “สร้างถูกสิ่งไหม” ในงานโครงการ UAT มักผูกกับการตรวจรับงานและงวดการจ่ายเงิน จึงต้องตกลงเกณฑ์การยอมรับ (Acceptance Criteria) ให้ชัดตั้งแต่ตอนเขียน TOR หรือ BRD
+ ทำงานอย่างไรผู้ใช้ทดสอบตามสถานการณ์จริง (test scenario) ที่อ้างอิงความต้องการใน BRSวางแผน UAT: ขอบเขต ผู้ทดสอบ ระยะเวลา และสภาพแวดล้อมทดสอบเขียน Test Scenario จากกระบวนการธุรกิจจริง ตั้งแต่ต้นจนจบเตรียมข้อมูลทดสอบที่ใกล้ของจริง (ปกปิดข้อมูลส่วนบุคคล)ผู้ใช้ทดสอบ บันทึกปัญหา จัดระดับความรุนแรง แล้วทีมแก้และทดสอบซ้ำสรุปผลและลงนาม Sign-off เพื่ออนุมัติขึ้นระบบ
+ ใช้ในธุรกิจอย่างไรขั้นสุดท้ายก่อนขึ้นระบบจริงและรับมอบงาน
+ Use Case การใช้งานระบบธนาคารทดสอบการเปิดบัญชีและโอนเงินตามขั้นตอนจริงของสาขาERPฝ่ายบัญชีทดสอบปิดงบรายเดือนในระบบใหม่โครงการภาครัฐUAT เป็นส่วนหนึ่งของการตรวจรับงานตาม TORระบบ AIผู้เชี่ยวชาญตรวจคำตอบของ AI กับกรณีจริงก่อนเปิดใช้
+ ตัวอย่างจากสถานการณ์จริงระบบที่ผ่านเทสต์เทคนิคครบอาจยังล้มใน UAT เพราะพนักงานหน้างานต้องกรอกข้อมูลตามลำดับที่ต่างจากหน้าจอที่ออกแบบไว้ การเชิญผู้ใช้จริงมาลองตั้งแต่ Sprint Review ช่วยลดปัญหานี้ก่อนถึงวัน UAT
+ ข้อดีมั่นใจว่าระบบใช้งานได้จริงผู้ใช้ยอมรับและพร้อมใช้เป็นหลักฐานการตรวจรับข้อควรระวังผู้ใช้ไม่มีเวลาทดสอบจริงจังเกณฑ์การยอมรับไม่ชัด ถกเถียงไม่จบขอฟีเจอร์ใหม่ระหว่าง UAT (Scope Creep)
+ ข้อแนะนำใช้ข้อมูลทดสอบที่เหมือนจริง แต่ไม่ใช่ข้อมูลส่วนบุคคลจริง
+ บทความที่เกี่ยวข้องTechTarget — What is user acceptance testing (UAT)?techtarget.comSplunk — UAT definition, types & best practicessplunk.com
+ คำที่เกี่ยวข้องTOR / BRSPDPA
+
+Glossary blog · Projects & delivery · 3 min readUATUser acceptance testing before sign-off.
+ What it isUAT (user acceptance testing) is testing by real users or business representatives to confirm the system works for real work and meets requirements before go-live. It usually comes last, after unit, system and integration testing.The key difference: earlier tests ask “did we build it right?”; UAT asks “did we build the right thing?”. In client projects UAT is often tied to acceptance and payment milestones, so acceptance criteria must be agreed clearly in the TOR or BRD.
+ How it worksUsers run real-world test scenarios traced to the BRS.Plan scope, testers, timeline and test environmentWrite end-to-end scenarios from real business processesPrepare realistic, masked test dataUsers test and log defects by severity; the team fixes and retestsSummarise results and sign off for go-live
+ How business uses itThe last step before go-live and sign-off.
+ Use casesทดสอบการเปิดบัญชีและโอนเงินตามขั้นตอนจริงของสาขาBanking — test onboarding and transfers as branches really workฝ่ายบัญชีทดสอบปิดงบรายเดือนในระบบใหม่ERP — finance tests month-end close in the new systemUAT เป็นส่วนหนึ่งของการตรวจรับงานตาม TORGovernment — UAT as part of TOR acceptanceผู้เชี่ยวชาญตรวจคำตอบของ AI กับกรณีจริงก่อนเปิดใช้AI systems — experts check AI answers on real cases before launch
+ Real-world exampleA system that passes every technical test can still fail UAT because front-line staff enter data in a different order than the screens assume. Inviting real users to sprint reviews catches this long before UAT day.
+ BenefitsConfidence it works in practiceUser buy-in and readinessFormal acceptance evidenceWatch-outsUsers lack time to test properlyUnclear criteria cause endless debateNew feature requests during UAT
+ TipUse realistic test data that is not real personal data.
+ Further readingTechTarget — What is user acceptance testing (UAT)?techtarget.comSplunk — UAT definition, types & best practicessplunk.com
+ Related termsTOR / BRSPDPA
+
+## FinTech — https://aobklab.com/topics/fintech/
+
+หัวข้อความรู้ · การเงินดิจิทัลFinTechการนำเทคโนโลยีมาเปลี่ยนวิธีให้บริการทางการเงิน ตั้งแต่การชำระเงิน การเปิดบัญชี การลงทุน ไปจนถึงสินเชื่อ ให้เร็วขึ้น ถูกลง และเข้าถึงคนได้มากขึ้น
+ ทำไมจึงสำคัญลูกค้าคาดหวังบริการการเงินที่ทำได้ทันทีบนมือถือ สถาบันการเงินที่ไม่ปรับตัวจะเสียลูกค้าให้ผู้เล่นใหม่ที่คล่องตัวกว่า
+ แนวคิดหลัก1eKYCยืนยันตัวตนออนไลน์ด้วย OCR การเทียบใบหน้า และการตรวจกับแหล่งข้อมูล โดยไม่ต้องไปสาขา2Robo-Advisorจัดพอร์ตและปรับสมดุลการลงทุนอัตโนมัติตามระดับความเสี่ยงของลูกค้า3Open Bankingแชร์ข้อมูลบัญชีผ่าน API อย่างปลอดภัยเมื่อลูกค้ายินยอม เพื่อบริการที่ดีกว่า4Embedded Financeบริการการเงินที่ฝังอยู่ในแอปที่ไม่ใช่ธนาคาร เช่น ผ่อนชำระในแอปช้อปปิง
+ เริ่มต้นอย่างไรเริ่มจาก pain point ของลูกค้า เช่น ขั้นตอนเปิดบัญชีที่ยาวเกินไปตรวจข้อกำหนดของหน่วยงานกำกับตั้งแต่วันแรกเชื่อมระบบผ่าน API และตัดสินใจ Build / Buy / Partnerนำร่องกับลูกค้ากลุ่มเล็ก วัดผลด้วยอัตราการสมัครสำเร็จและเวลาที่ลดลง
+ ตัวอย่างการใช้งานDigital Onboarding ด้วย eKYCแอปลงทุนและ Robo-AdvisorQR Payment และ PromptPay สำหรับร้านค้าสินเชื่อดิจิทัลที่ใช้ข้อมูลทางเลือก
+ มุมมองจากผู้สอน: ประสบการณ์ตรง: ออกแบบระบบ eKYC, Trading App และ Robo-Advisor ให้ลูกค้าธุรกิจการเงิน
+ คำศัพท์ที่เกี่ยวข้องeKYCPromptPayRobo-AdvisorOpen BankingAPI
+ หลักสูตรที่เกี่ยวข้องAI ในธุรกิจการเงินและประกันภัยดูหลักสูตร →
+
+Topics · Digital financeFinTechUsing technology to change how financial services are delivered — payments, account opening, investing and lending — faster, cheaper and for more people.
+ Why it mattersCustomers expect instant, mobile-first finance; institutions that don't adapt lose customers to nimbler players.
+ Core ideas1eKYCOnline identity checks with OCR, face matching and record verification — no branch visit.2Robo-AdvisorAutomated portfolios rebalanced to each investor's risk profile.3Open BankingConsent-based account data sharing via secure APIs for better services.4Embedded FinanceFinancial services inside non-bank apps, like instalments at checkout.
+ How to startStart from a customer pain point, such as slow account openingCheck regulatory requirements from day oneIntegrate via APIs and decide build, buy or partnerPilot with a small segment; measure completion rate and time saved
+ Where it's usedDigital onboarding with eKYCInvestment apps and robo-advisorsQR and PromptPay for merchantsDigital lending with alternative data
+ Instructor's note: Hands-on: designed eKYC, trading app and robo-advisor solutions for financial clients
+ Related termseKYCPromptPayRobo-AdvisorOpen BankingAPI
+ Related courseAI in FinTech & InsurTechSee courses →
+
+## InsurTech — https://aobklab.com/topics/insurtech/
+
+หัวข้อความรู้ · ประกันภัยดิจิทัลInsurTechการใช้เทคโนโลยีปรับทุกขั้นตอนของธุรกิจประกันภัย ตั้งแต่ออกแบบผลิตภัณฑ์ การขาย การพิจารณารับประกัน จนถึงการเคลม
+ ทำไมจึงสำคัญช่วงเคลมคือช่วงที่ลูกค้าตัดสินว่าจะอยู่ต่อหรือไม่ ความเร็วและความโปร่งใสจึงเป็นความได้เปรียบสำคัญ
+ แนวคิดหลัก1Usage-based Insuranceเบี้ยประกันคิดตามพฤติกรรมจริง เช่น ขับน้อยหรือขับปลอดภัยจ่ายน้อยลง2Claims Automationใช้ OCR อ่านเอกสาร และใช้กฎหรือ AI คัดกรอง เพื่อจ่ายเคลมง่าย ๆ ได้เร็วขึ้น3Insurance Chatbotตอบคำถามความคุ้มครอง ติดตามสถานะเคลม และส่งต่อเจ้าหน้าที่เมื่อซับซ้อน4Agent CRMช่วยตัวแทนเลือกลูกค้าที่ควรติดต่อ และเสนอผลิตภัณฑ์ตามช่วงชีวิต
+ เริ่มต้นอย่างไรวาด Customer Journey ตั้งแต่ซื้อกรมธรรม์จนถึงเคลมเปลี่ยนเอกสารกระดาษเป็นดิจิทัลด้วย OCRให้ระบบจัดการเคลมง่ายอัตโนมัติ คนดูแลเคสซับซ้อนวัดผลด้วยระยะเวลาเคลมและความพึงพอใจลูกค้า
+ ตัวอย่างการใช้งานซื้อประกันออนไลน์ครบในแอปเคลมอัตโนมัติสำหรับเคสไม่ซับซ้อนChatbot ตอบความคุ้มครอง 24 ชั่วโมงประกันรถตามพฤติกรรมการขับขี่
+ มุมมองจากผู้สอน: ประสบการณ์ตรง: บรรยาย Chatbot for Insurance ที่ Thailand Insurance CIO Forum 2019 และวางระบบ CRM ให้บริษัทประกันภัย
+ คำศัพท์ที่เกี่ยวข้องOCReKYCCRMAI AgentChurn
+ หลักสูตรที่เกี่ยวข้องAI ในธุรกิจการเงินและประกันภัยดูหลักสูตร →
+
+Topics · Digital insuranceInsurTechApplying technology across insurance — product design, distribution, underwriting and claims.
+ Why it mattersClaims are where customers decide to stay or leave, so speed and transparency win.
+ Core ideas1Usage-based InsurancePremiums based on real behaviour — drive less or safer, pay less.2Claims AutomationOCR plus rules or AI to settle simple claims faster.3Insurance ChatbotAnswers coverage questions, tracks claims, hands off complex cases.4Agent CRMHelps agents prioritise contacts and offer life-stage products.
+ How to startMap the journey from purchase to claimDigitise paperwork with OCRAutomate simple claims; people handle complex onesMeasure claim turnaround and customer satisfaction
+ Where it's usedEnd-to-end online policy purchaseAutomated settlement for simple claims24/7 coverage chatbotUsage-based motor insurance
+ Instructor's note: Hands-on: spoke on Chatbot for Insurance at Thailand Insurance CIO Forum 2019 and built CRM for insurers
+ Related termsOCReKYCCRMAI AgentChurn
+ Related courseAI in FinTech & InsurTechSee courses →
+
+## Strategic Technology — https://aobklab.com/topics/strategic-technology/
+
+หัวข้อความรู้ · กลยุทธ์เทคโนโลยีStrategic Technologyการวางกลยุทธ์เทคโนโลยีให้สอดคล้องกับเป้าหมายธุรกิจ ตัดสินใจว่าจะลงทุนเทคโนโลยีอะไร เมื่อไร และอย่างไร
+ ทำไมจึงสำคัญงบและทีมมีจำกัด การลงทุนผิดจุดเสียทั้งเงินและเวลา ผู้บริหารจึงต้องผูกทุกโครงการเข้ากับผลลัพธ์ทางธุรกิจ
+ แนวคิดหลัก1Technology Roadmapแผนลำดับการลงทุน 1–3 ปีที่ผูกกับเป้าหมายธุรกิจ2Build / Buy / Partnerเลือกพัฒนาเอง ซื้อ หรือร่วมมือ ตามความเป็นแกนหลัก ต้นทุน และความเร็ว3Digital Transformationเปลี่ยนคน กระบวนการ และโมเดลธุรกิจ ไม่ใช่แค่เครื่องมือ4Tech Portfolio & ROIบริหารโครงการเป็นพอร์ต Run–Grow–Transform และวัดผลเป็นตัวเงิน
+ เริ่มต้นอย่างไรตั้งเป้าหมายธุรกิจ 1–3 ปีให้ชัดหาช่องว่างความสามารถที่ต้องเติมทำ Roadmap และตัดสินใจ Build / Buy / Partnerทบทวนพอร์ตทุกไตรมาสด้วยตัวชี้วัดธุรกิจ
+ ตัวอย่างการใช้งานRoadmap การนำ AI เข้าองค์กรปรับปรุงระบบหลัก (Core Modernisation)กลยุทธ์ช่องทางดิจิทัลวางแผนงบเทคโนโลยีประจำปี
+ มุมมองจากผู้สอน: องค์กรที่จะนำ AI มาใช้ เริ่มจาก 1–2 กระบวนการที่วัดผลได้ นำร่อง แล้วขยายตาม Roadmap
+ คำศัพท์ที่เกี่ยวข้องTechnology RoadmapBuild vs BuyDigital TransformationInnovation Management
+ หลักสูตรที่เกี่ยวข้องกลยุทธ์เทคโนโลยีสำหรับผู้บริหารดูหลักสูตร →
+
+Topics · Technology strategyStrategic TechnologyAligning technology with business goals — deciding what to invest in, when and how.
+ Why it mattersBudgets and teams are finite; every tech project must tie to a business outcome.
+ Core ideas1Technology RoadmapA 1–3 year investment sequence tied to business goals.2Build / Buy / PartnerBuild, buy or partner by strategic value, cost and speed.3Digital TransformationChanging people, process and business model, not just tools.4Tech Portfolio & ROIManage run–grow–transform as a portfolio and measure returns.
+ How to startSet clear 1–3 year business goalsFind the capability gapsDraw the roadmap; decide build, buy or partnerReview the portfolio quarterly on business metrics
+ Where it's usedAI adoption roadmapCore system modernisationDigital channel strategyAnnual technology budgeting
+ Instructor's note: Adopting AI: pick one or two measurable processes, pilot, then scale along the roadmap
+ Related termsTechnology RoadmapBuild vs BuyDigital TransformationInnovation Management
+ Related courseStrategic Technology for ExecutivesSee courses →
+
+## CRM — https://aobklab.com/topics/crm/
+
+หัวข้อความรู้ · บริหารลูกค้าสัมพันธ์CRMระบบและวิธีคิดในการบริหารความสัมพันธ์กับลูกค้า เก็บทุกการติดต่อไว้ที่เดียว ให้ทีมขาย การตลาด และบริการเห็นลูกค้าคนเดียวกัน
+ ทำไมจึงสำคัญการรักษาลูกค้าเดิมมักคุ้มกว่าการหาลูกค้าใหม่ และข้อมูลใน Pipeline ทำให้ตัดสินใจจากตัวเลข ไม่ใช่ความรู้สึก
+ แนวคิดหลัก1Customer 360มุมมองลูกค้ารายเดียวที่รวมการซื้อ การติดต่อ และเคสบริการ2Sales Pipelineขั้นตอนโอกาสขาย ดูอัตราแปลงแต่ละขั้นเพื่อหาคอขวด3Lead Scoringให้คะแนนลูกค้าเป้าหมายตามโอกาสซื้อ4Sales Velocity(โอกาสขาย × มูลค่าเฉลี่ย × Win Rate) ÷ ระยะเวลาปิดการขาย
+ เริ่มต้นอย่างไรกำหนด Customer Journey และข้อมูลที่ต้องเก็บนิยามขั้น Pipeline และทำความสะอาดข้อมูลให้ทีมขายใช้ทุกวัน ไม่ใช่แค่กรอกส่งรายงานทำ Dashboard และใช้ AI พยากรณ์ยอดขาย
+ ตัวอย่างการใช้งานบริหาร Pipeline ทีมขายประวัติลูกค้าสำหรับ Call Centerแบ่งกลุ่มลูกค้าเพื่อการตลาดCRM สำหรับตัวแทนประกัน
+ มุมมองจากผู้สอน: ประสบการณ์ตรง: ผู้สอนคอร์ส CRM 3 หลักสูตรบน FutureSkill และเวิร์กช็อป From Pipeline Data to Sales Performance
+ คำศัพท์ที่เกี่ยวข้องCRMSales PipelineWin RateChurnCLV
+ หลักสูตรที่เกี่ยวข้องAI-powered CRM และ Revenue Operationsดูหลักสูตร →
+
+Topics · Customer relationship managementCRMA system and mindset that keeps every interaction in one place so sales, marketing and service see the same customer.
+ Why it mattersKeeping customers usually costs less than winning new ones, and pipeline data replaces gut feel.
+ Core ideas1Customer 360One view of purchases, contacts and service cases.2Sales PipelineDeal stages; conversion reveals bottlenecks.3Lead ScoringScore prospects by likelihood to buy.4Sales Velocity(Opportunities × avg deal × win rate) ÷ sales cycle.
+ How to startDefine the journey and the data to captureDefine pipeline stages and clean the dataMake it the team's daily tool, not a reporting choreAdd dashboards and AI forecasting
+ Where it's usedSales pipeline managementCustomer history for the contact centreMarketing segmentationCRM for insurance agents
+ Instructor's note: Hands-on: three CRM courses on FutureSkill and the From Pipeline Data to Sales Performance workshop
+ Related termsCRMSales PipelineWin RateChurnCLV
+ Related courseAI-powered CRM & Revenue OperationsSee courses →
+
+## CDP — https://aobklab.com/topics/cdp/
+
+หัวข้อความรู้ · Customer Data PlatformCDPแพลตฟอร์มที่รวมข้อมูลลูกค้าจากทุกช่องทาง ทั้งเว็บไซต์ แอป CRM ระบบขาย และ LINE OA ให้เป็นโปรไฟล์เดียวต่อคน แล้วส่งต่อไปใช้ทำการตลาดและบริการแบบเฉพาะบุคคล
+ ทำไมจึงสำคัญข้อมูลลูกค้ามักกระจายหลายระบบ จึงไม่มีใครเห็นภาพครบ CDP ทำให้ใช้ข้อมูลของตัวเอง (First-party Data) ได้เต็มที่ ในยุคที่ต้องพึ่งข้อมูลของตัวเองมากขึ้นและต้องเคารพ PDPA
+ แนวคิดหลัก1Identity Resolutionจับคู่ข้อมูลจากหลายช่องทางว่าเป็นคนเดียวกัน เช่น อีเมล เบอร์โทร LINE ID2Unified Profileโปรไฟล์เดียวที่รวมข้อมูลพื้นฐาน พฤติกรรม และประวัติการซื้อ3Segmentationแบ่งกลุ่มลูกค้าตามพฤติกรรมเพื่อส่งข้อความที่ตรงใจ4Consent Managementเก็บและใช้ข้อมูลตามความยินยอมของลูกค้า สอดคล้อง PDPA
+ เริ่มต้นอย่างไรระบุแหล่งข้อมูลและเป้าหมายทางธุรกิจวางกติกาความยินยอมและธรรมาภิบาลข้อมูลรวมข้อมูลเป็นโปรไฟล์เดียวและแบ่งกลุ่มส่งแคมเปญเฉพาะบุคคลและวัดผล
+ ตัวอย่างการใช้งานแคมเปญการตลาดเฉพาะบุคคลป้องกันลูกค้าเลิกใช้ (Churn)Cross-sell ผลิตภัณฑ์ประกันและการเงินโปรแกรมสมาชิกและสะสมแต้ม
+ มุมมองจากผู้สอน: CRM ช่วยทีมขายดูแลลูกค้ารายคน ส่วน CDP รวมข้อมูลพฤติกรรมทุกช่องทางเพื่อการตลาด สองระบบทำงานเสริมกัน
+ คำศัพท์ที่เกี่ยวข้องCDPCRMPDPAChurnCLV
+ หลักสูตรที่เกี่ยวข้องAI-powered CRM และ Revenue Operationsดูหลักสูตร →
+
+Topics · Customer Data PlatformCDPA platform that unifies customer data from every channel — website, app, CRM, POS and LINE OA — into one profile per person, then feeds marketing and service.
+ Why it mattersData is scattered, so no one sees the whole customer. A CDP makes full use of first-party data while respecting PDPA.
+ Core ideas1Identity ResolutionMatching records across channels to one person — email, phone, LINE ID.2Unified ProfileOne profile with attributes, behaviour and purchases.3SegmentationBehaviour-based segments for relevant messages.4Consent ManagementCollect and use data according to consent, in line with PDPA.
+ How to startList data sources and business goalsSet consent and data-governance rulesUnify profiles and build segmentsActivate personalised campaigns and measure
+ Where it's usedPersonalised marketing campaignsChurn preventionCross-selling insurance and financial productsLoyalty programmes
+ Instructor's note: CRM helps sales manage each relationship; a CDP unifies behavioural data for marketing — they work together
+ Related termsCDPCRMPDPAChurnCLV
+ Related courseAI-powered CRM & Revenue OperationsSee courses →
+
+## AI Governance — https://aobklab.com/topics/ai-governance/
+
+หัวข้อความรู้ · ธรรมาภิบาล AIAI Governanceกรอบการกำกับดูแลการใช้ AI ในองค์กร ตั้งแต่นโยบาย บทบาทความรับผิดชอบ การประเมินความเสี่ยง จนถึงการตรวจสอบผลลัพธ์ ให้ AI ปลอดภัย โปร่งใส และเป็นธรรม
+ ทำไมจึงสำคัญยิ่งใช้ AI มาก ความเสี่ยงยิ่งสูง ทั้งข้อมูลรั่ว ผลลัพธ์ลำเอียง และการตัดสินใจที่อธิบายไม่ได้ องค์กรที่มีกติกาชัดจะขยายการใช้ AI ได้เร็วและมั่นใจกว่า
+ แนวคิดหลัก1AI Policyกติกาว่าใช้ AI กับงานอะไรได้ และข้อมูลประเภทไหนห้ามใส่2Risk Assessmentจัดระดับความเสี่ยงของแต่ละ Use Case แล้วควบคุมให้เหมาะสม3Human-in-the-loopให้คนตรวจทานและตัดสินใจในงานที่มีผลกระทบสูง4Privacy & Securityคุ้มครองข้อมูลตาม PDPA และมาตรฐาน ISO/IEC 27001
+ เริ่มต้นอย่างไรสำรวจว่าใครใช้ AI ทำอะไรอยู่บ้างออกนโยบายและตั้งผู้รับผิดชอบจัดระดับความเสี่ยงและวางมาตรการควบคุมติดตาม ตรวจสอบ และอบรมพนักงานต่อเนื่อง
+ ตัวอย่างการใช้งานนโยบายการใช้ Generative AI ของพนักงานตรวจความเป็นธรรมของโมเดลให้คะแนนสินเชื่อกำกับ Chatbot ที่ตอบลูกค้าประเมิน AI จากผู้ให้บริการภายนอก
+ มุมมองจากผู้สอน: มาตรฐาน ISO/IEC 42001 สำหรับระบบบริหารจัดการ AI ช่วยวางโครงสร้างนี้อย่างเป็นระบบ
+ คำศัพท์ที่เกี่ยวข้องAI GovernancePDPAISO/IEC 27001LLMAI Agent
+ หลักสูตรที่เกี่ยวข้องธรรมาภิบาล AI, PDPA และความปลอดภัยข้อมูลดูหลักสูตร →
+
+Topics · Responsible AIAI GovernanceThe framework for governing AI — policy, roles, risk assessment and monitoring — so AI is safe, transparent and fair.
+ Why it mattersMore AI means more risk — leaks, bias, unexplainable decisions. Clear rules let organisations scale AI faster and with confidence.
+ Core ideas1AI PolicyRules on where AI may be used and which data must never go in.2Risk AssessmentRate each use case's risk and apply matching controls.3Human-in-the-loopPeople review and decide on high-impact work.4Privacy & SecurityProtect data under PDPA and ISO/IEC 27001.
+ How to startInventory who uses AI for whatIssue a policy and name ownersClassify risk and set controlsMonitor, audit and train continuously
+ Where it's usedStaff generative-AI usage policyFairness review of credit-scoring modelsOversight of customer chatbotsEvaluating third-party AI vendors
+ Instructor's note: ISO/IEC 42001, the AI management-system standard, helps structure this systematically
+ Related termsAI GovernancePDPAISO/IEC 27001LLMAI Agent
+ Related courseAI Governance, PDPA & Data SecuritySee courses →
+
+## IoT — https://aobklab.com/topics/iot/
+
+หัวข้อความรู้ · Internet of ThingsIoTการเชื่อมอุปกรณ์และเซนเซอร์เข้ากับอินเทอร์เน็ต เพื่อเก็บข้อมูลจากโลกจริง เช่น อุณหภูมิ การเคลื่อนไหว หรือการใช้พลังงาน แล้ววิเคราะห์และสั่งงานอัตโนมัติ
+ ทำไมจึงสำคัญข้อมูลจากอุปกรณ์จริงทำให้เห็นสิ่งที่เกิดขึ้นแบบเรียลไทม์ ลดต้นทุน คาดการณ์การซ่อมบำรุง และสร้างบริการใหม่ได้
+ แนวคิดหลัก1Sensors & Devicesอุปกรณ์ปลายทางที่วัดค่าและส่งข้อมูล2Connectivityช่องทางส่งข้อมูล เช่น Wi-Fi, 4G/5G, LoRaWAN และโปรโตคอล MQTT3Edge & Cloudประมวลผลบางส่วนที่อุปกรณ์ และวิเคราะห์ภาพรวมบนคลาวด์4Dashboard & Automationแสดงผลเรียลไทม์และสั่งงานอัตโนมัติเมื่อถึงเงื่อนไข
+ เริ่มต้นอย่างไรเลือกปัญหาที่วัดค่าได้ชัด เช่น เครื่องจักรหยุดบ่อยนำร่องติดเซนเซอร์จำนวนน้อยเชื่อมเข้า Dashboard และระบบแจ้งเตือนวางความปลอดภัยของอุปกรณ์ แล้วขยายผล
+ ตัวอย่างการใช้งานเฝ้าระวังเครื่องจักรและซ่อมบำรุงเชิงคาดการณ์ระบบลงเวลาและควบคุมการเข้าออกด้วย RFIDประกันภัยตามพฤติกรรมการขับขี่บริหารพลังงานในอาคาร
+ มุมมองจากผู้สอน: ประสบการณ์ตรง: ปริญญานิพนธ์ระบบตอกบัตรเข้างานด้วย RFID และสอน IoT กับโปรแกรมมิ่งให้โรงงานอุตสาหกรรม
+ คำศัพท์ที่เกี่ยวข้องIoTAPIDigital Transformation
+ หลักสูตรที่เกี่ยวข้องอบรมองค์กรตามโจทย์ (ติดต่อได้)ดูหลักสูตร →
+
+Topics · Internet of ThingsIoTConnecting devices and sensors to the internet to capture real-world data — temperature, movement, energy — then analysing it and acting automatically.
+ Why it mattersReal-world data shows what happens in real time, cuts costs, predicts maintenance and enables new services.
+ Core ideas1Sensors & DevicesEnd devices that measure and transmit.2ConnectivityLinks such as Wi-Fi, 4G/5G, LoRaWAN and the MQTT protocol.3Edge & CloudProcess some data on the device and analyse the big picture in the cloud.4Dashboard & AutomationReal-time dashboards and rule-based automation.
+ How to startPick a measurable problem, like frequent machine stopsPilot with a few sensorsConnect to dashboards and alertsSecure the devices, then scale
+ Where it's usedMachine monitoring and predictive maintenanceRFID attendance and access controlUsage-based motor insuranceSmart building energy management
+ Instructor's note: Hands-on: an RFID attendance system thesis and IoT programming training for factories
+ Related termsIoTAPIDigital Transformation
+ Related courseCustom in-house training (get in touch)See courses →
+
+## AI Project Management — https://aobklab.com/topics/ai-project-management/
+
+หัวข้อความรู้ · บริหารโครงการ AIAI Project Managementการบริหารโครงการ AI ซึ่งมีความไม่แน่นอนสูงกว่าโครงการซอฟต์แวร์ทั่วไป รวมถึงการใช้ AI ช่วยงานบริหารโครงการเอง
+ ทำไมจึงสำคัญโครงการ AI จำนวนมากติดอยู่ที่ขั้นนำร่อง เพราะไม่ได้ตั้งเกณฑ์ความสำเร็จ ข้อมูลไม่พร้อม หรือไม่มีแผนดูแลหลังใช้งานจริง
+ แนวคิดหลัก1Use Case & Valueเลือกปัญหาที่วัดคุณค่าทางธุรกิจได้ชัด2Data Readinessตรวจคุณภาพ ปริมาณ และสิทธิ์การใช้ข้อมูลก่อนเริ่ม3Experiment & Evaluationทดลองเป็นรอบ วัดผลด้วยชุดทดสอบและเกณฑ์ที่ตกลงไว้4Post-launch Monitoringติดตามคุณภาพหลังใช้งานจริง เพราะผลลัพธ์ AI เปลี่ยนตามข้อมูล
+ เริ่มต้นอย่างไรนิยามว่า “สำเร็จ” คืออะไร และตัวชี้วัดคืออะไรตรวจความพร้อมข้อมูลและความเสี่ยงนำร่องพร้อมชุดทดสอบ วัดผลก่อนขยายขึ้นระบบพร้อมการติดตามและธรรมาภิบาล
+ ตัวอย่างการใช้งานโครงการ AI Chatbot บริการลูกค้าAI อ่านและสรุปเอกสารพยากรณ์ยอดขายด้วย AIให้ AI ช่วยสรุปสถานะและความเสี่ยงโครงการ
+ มุมมองจากผู้สอน: ผสานประสบการณ์ IT Project Manager เข้ากับการส่งมอบโครงการ AI ให้ลูกค้าองค์กร
+ คำศัพท์ที่เกี่ยวข้องAI Project ManagementAI-DLCAI GovernanceMVPAgile
+ หลักสูตรที่เกี่ยวข้องการบริหารโครงการ AIดูหลักสูตร →
+
+Topics · Managing AI projectsAI Project ManagementManaging AI projects, which are more uncertain than ordinary software — and using AI to help run projects.
+ Why it mattersMany AI projects stall at pilot because success criteria, data readiness or post-launch plans are missing.
+ Core ideas1Use Case & ValuePick problems with clear, measurable value.2Data ReadinessCheck data quality, volume and usage rights first.3Experiment & EvaluationIterate and evaluate against an agreed test set and criteria.4Post-launch MonitoringMonitor quality after launch — AI output drifts with data.
+ How to startDefine success and its metricsCheck data readiness and riskPilot with an evaluation set before scalingLaunch with monitoring and governance
+ Where it's usedCustomer-service chatbot projectsDocument AIAI sales forecastingAI-assisted status and risk reporting
+ Instructor's note: Combines IT project-management experience with delivering AI projects for enterprise clients
+ Related termsAI Project ManagementAI-DLCAI GovernanceMVPAgile
+ Related courseAI Project ManagementSee courses →
+
+## AI-Driven Business — https://aobklab.com/topics/ai-driven-business/
+
+หัวข้อความรู้ · ธุรกิจที่ขับเคลื่อนด้วย AIAI-Driven Businessการใช้ AI เป็นตัวขับเคลื่อนธุรกิจ ไม่ใช่แค่เครื่องมือช่วยงาน แต่เปลี่ยนวิธีสร้างรายได้ ลดต้นทุน และตัดสินใจด้วยข้อมูล
+ ทำไมจึงสำคัญคู่แข่งที่ใช้ AI ได้ดีจะทำงานเร็วกว่าและต้นทุนต่ำกว่า ผู้บริหารต้องเลือกจุดที่ AI สร้างมูลค่าจริงและวัดผลเป็นตัวเงิน
+ แนวคิดหลัก1AI Use-case Portfolioรวบรวมและจัดลำดับโอกาสใช้ AI ตามมูลค่าและความเป็นไปได้2Data-driven Decisionsใช้ข้อมูลและโมเดลช่วยตัดสินใจแทนความรู้สึก3AI Agents in Operationsให้ Agent ทำงานซ้ำหลายขั้นตอนแทนคน โดยมีคนกำกับ4ROI & Upskillingวัดผลตอบแทนเป็นตัวเงิน และพัฒนาทักษะคนควบคู่กัน
+ เริ่มต้นอย่างไรเลือก 1–2 กระบวนการที่เจ็บปวดและวัดผลได้ทำ Quick Win นำร่องภายในไม่กี่สัปดาห์วัด ROI และเก็บบทเรียนขยายผลพร้อมธรรมาภิบาลและการพัฒนาทักษะ
+ ตัวอย่างการใช้งานการขายและการตลาดเฉพาะบุคคลบริการลูกค้าด้วย AIประมวลผลเอกสารอัตโนมัติพยากรณ์ความต้องการและยอดขาย
+ มุมมองจากผู้สอน: เวิร์กช็อป Vibe Coding CRM: ผู้เรียนสร้างต้นแบบระบบด้วยการสั่ง AI ด้วยภาษาธรรมชาติ
+ คำศัพท์ที่เกี่ยวข้องLLMRAGAI AgentPromptDigital Transformation
+ หลักสูตรที่เกี่ยวข้องAI Agent สำหรับงานธุรกิจดูหลักสูตร →
+
+Topics · AI-driven businessAI-Driven BusinessUsing AI as a driver of the business — not just a helper — to change how revenue is made, costs are cut and decisions are taken.
+ Why it mattersCompetitors who use AI well move faster at lower cost; leaders must pick where AI creates real value and measure it in money.
+ Core ideas1AI Use-case PortfolioList and rank AI opportunities by value and feasibility.2Data-driven DecisionsDecide with data and models, not gut feel.3AI Agents in OperationsAgents run repetitive multi-step work under human oversight.4ROI & UpskillingMeasure financial return and upskill people together.
+ How to startPick one or two painful, measurable processesRun a quick-win pilot within weeksMeasure ROI and capture lessonsScale with governance and upskilling
+ Where it's usedPersonalised sales and marketingAI-powered customer serviceAutomated document processingDemand and sales forecasting
+ Instructor's note: Vibe Coding CRM workshop: participants prototype a system by instructing AI in plain language
+ Related termsLLMRAGAI AgentPromptDigital Transformation
+ Related courseAI Agents for Business OperationsSee courses →
+
+## AI-DLC — https://aobklab.com/topics/ai-dlc/
+
+หัวข้อความรู้ · AI-Driven Development Life CycleAI-DLCวงจรพัฒนาซอฟต์แวร์ที่ AI ทำงานตั้งแต่วิเคราะห์ความต้องการ ออกแบบ เขียนโค้ด ทดสอบ จนถึงดูแลระบบ โดยคนเป็นผู้ตั้งเป้าหมาย ตรวจสอบ และตัดสินใจ
+ ทำไมจึงสำคัญทีมที่ใช้ AI อย่างเป็นระบบส่งมอบได้เร็วขึ้นมาก แต่ถ้าไม่ปรับกระบวนการ คุณภาพและความปลอดภัยจะตามไม่ทัน
+ แนวคิดหลัก1InceptionAI ช่วยวิเคราะห์ความต้องการ แตกงาน และร่างแผน2ConstructionAI เขียนโค้ดและชุดทดสอบ คนรีวิวและตัดสินใจ3OperationsAI ช่วยดูแลระบบ ตรวจจับปัญหา และเสนอวิธีแก้4Human Oversightมาตรฐานการรีวิว การทดสอบ และความปลอดภัยที่ชัดเจน
+ เริ่มต้นอย่างไรเลือกทีมนำร่องหนึ่งทีมตั้งมาตรฐานการรีวิวและการทดสอบก่อนเริ่มทำงานเป็นรอบสั้นมาก พร้อมเก็บข้อมูลวัด Lead Time และจำนวนข้อบกพร่อง แล้วขยายผล
+ ตัวอย่างการใช้งานทีมพัฒนาที่ส่งมอบให้ลูกค้าหลายรายปรับปรุงระบบเก่า (Legacy Modernisation)ทดสอบอัตโนมัติสร้างและอัปเดตเอกสารระบบ
+ มุมมองจากผู้สอน: ต่อยอดจาก SDLC, Agile และ Lean ที่ใช้บริหารทีมพัฒนาให้ลูกค้าองค์กรมานานหลายปี
+ คำศัพท์ที่เกี่ยวข้องAI-DLCAgileLean Software DevelopmentSprintVibe Coding
+ หลักสูตรที่เกี่ยวข้องAI-DLC: พัฒนาซอฟต์แวร์ด้วย AI ทั้งวงจรดูหลักสูตร →
+
+Topics · AI-Driven Development Life CycleAI-DLCA software life cycle where AI works from requirements through design, code, testing and operations, while people set goals, review and decide.
+ Why it mattersTeams using AI systematically ship much faster — but without process changes, quality and security fall behind.
+ Core ideas1InceptionAI helps analyse requirements, break down work and draft plans.2ConstructionAI writes code and tests; people review and decide.3OperationsAI helps run systems, detect issues and propose fixes.4Human OversightClear standards for review, testing and security.
+ How to startPick one pilot teamSet review and testing standards up frontRun very short cycles and collect dataMeasure lead time and defects, then scale
+ Where it's usedDelivery teams serving many clientsLegacy modernisationTest automationGenerating and updating system documentation
+ Instructor's note: Builds on years of SDLC, Agile and Lean practice running delivery teams for enterprise clients
+ Related termsAI-DLCAgileLean Software DevelopmentSprintVibe Coding
+ Related courseAI-DLC: The AI-Driven Development Life CycleSee courses →

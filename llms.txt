@@ -18,16 +18,16 @@
 - B.Eng., Computer Engineering — Naresuan University
 
 ## Topics / หัวข้อความรู้
-- [FinTech](https://aobklab.com/#topic-fintech)
-- [InsurTech](https://aobklab.com/#topic-insurtech)
-- [Strategic Technology](https://aobklab.com/#topic-strategic-technology)
-- [CRM](https://aobklab.com/#topic-crm)
-- [CDP](https://aobklab.com/#topic-cdp)
-- [AI Governance](https://aobklab.com/#topic-ai-governance)
-- [IoT](https://aobklab.com/#topic-iot)
-- [AI Project Management](https://aobklab.com/#topic-ai-project-management)
-- [AI-Driven Business](https://aobklab.com/#topic-ai-driven-business)
-- [AI-DLC](https://aobklab.com/#topic-ai-dlc)
+- [FinTech](https://aobklab.com/topics/fintech/)
+- [InsurTech](https://aobklab.com/topics/insurtech/)
+- [Strategic Technology](https://aobklab.com/topics/strategic-technology/)
+- [CRM](https://aobklab.com/topics/crm/)
+- [CDP](https://aobklab.com/topics/cdp/)
+- [AI Governance](https://aobklab.com/topics/ai-governance/)
+- [IoT](https://aobklab.com/topics/iot/)
+- [AI Project Management](https://aobklab.com/topics/ai-project-management/)
+- [AI-Driven Business](https://aobklab.com/topics/ai-driven-business/)
+- [AI-DLC](https://aobklab.com/topics/ai-dlc/)
 
 ## Courses 2027 / หลักสูตรปี 2027
 - Strategic Technology for Executives (กลยุทธ์เทคโนโลยีสำหรับผู้บริหาร): Build a technology roadmap tied to business goals and make principled investment decisions
@@ -43,37 +43,46 @@
 - From Business Idea to Prototype with AI (จากไอเดียสู่ต้นแบบธุรกิจด้วย AI): Test a business idea fast with an AI-built prototype — no coding — and pitch it so leaders or investors can see it
 
 ## Glossary / คำศัพท์
-- [Technology Roadmap](https://aobklab.com/#blog-technology-roadmap): A plan sequencing technology investments against business goals. — แผนลำดับการลงทุนเทคโนโลยีที่ผูกกับเป้าหมายธุรกิจ
-- [Build vs Buy](https://aobklab.com/#blog-build-vs-buy): Choosing whether to build a system, buy one, or partner. — การตัดสินใจระหว่างพัฒนาระบบเอง ซื้อสำเร็จรูป หรือร่วมมือกับพันธมิตร
-- [Digital Transformation](https://aobklab.com/#blog-digital-transformation): Reshaping processes, business models and culture with digital technology. — การปรับกระบวนการ โมเดลธุรกิจ และวัฒนธรรมองค์กรด้วยเทคโนโลยีดิจิทัล
-- [API](https://aobklab.com/#blog-api): A standard way for two systems to talk and exchange data. — ช่องทางมาตรฐานให้ระบบสองระบบคุยและแลกเปลี่ยนข้อมูลกัน
-- [OCR](https://aobklab.com/#blog-ocr): Turning text in images into editable text. — เทคโนโลยีอ่านตัวอักษรจากภาพให้เป็นข้อความ
-- [eKYC](https://aobklab.com/#blog-ekyc): Verifying a customer's identity online instead of in person. — การยืนยันตัวตนลูกค้าทางออนไลน์ แทนการไปพบเจ้าหน้าที่
-- [PromptPay](https://aobklab.com/#blog-promptpay): Thailand's transfer system using a phone or ID number instead of an account number. — ระบบโอนเงินของไทยที่ใช้เบอร์มือถือหรือเลขบัตรประชาชนแทนเลขบัญชี
-- [Robo-Advisor](https://aobklab.com/#blog-robo-advisor): Automated investment advice and portfolio management. — ระบบแนะนำและจัดพอร์ตการลงทุนอัตโนมัติ
-- [Open Banking](https://aobklab.com/#blog-open-banking): Securely sharing account data with other providers, with consent. — การแชร์ข้อมูลบัญชีให้ผู้ให้บริการอื่นอย่างปลอดภัย โดยลูกค้ายินยอม
-- [CRM](https://aobklab.com/#blog-crm): Customer relationship management. — ระบบบริหารความสัมพันธ์และข้อมูลลูกค้า
-- [Sales Pipeline](https://aobklab.com/#blog-pipeline): The stages an opportunity moves through until it closes. — ลำดับขั้นของโอกาสขายตั้งแต่เริ่มคุยจนปิดการขาย
-- [Win Rate](https://aobklab.com/#blog-win-rate): The share of opportunities that end in a sale. — สัดส่วนโอกาสขายที่ปิดได้สำเร็จ
-- [Churn](https://aobklab.com/#blog-churn): The rate at which customers stop using a service. — อัตราลูกค้าที่เลิกใช้บริการในช่วงเวลาหนึ่ง
-- [CLV](https://aobklab.com/#blog-clv): Total revenue expected from one customer over the relationship. — มูลค่ารายได้รวมที่คาดว่าจะได้จากลูกค้าหนึ่งรายตลอดความสัมพันธ์
-- [LLM](https://aobklab.com/#blog-llm): Large language model — the engine behind AI assistants. — โมเดลภาษาขนาดใหญ่ ที่อยู่เบื้องหลังผู้ช่วย AI
-- [RAG](https://aobklab.com/#blog-rag): Letting AI look up documents before it answers. — ให้ AI ค้นข้อมูลจากเอกสารก่อนตอบ
-- [AI Agent](https://aobklab.com/#blog-ai-agent): AI that carries out multi-step work and uses tools. — AI ที่ทำงานหลายขั้นตอนและใช้เครื่องมือได้เอง
-- [Prompt](https://aobklab.com/#blog-prompt): The instruction or question you give an AI. — คำสั่งหรือคำถามที่เราพิมพ์ให้ AI
-- [Vibe Coding](https://aobklab.com/#blog-vibe-coding): Building software by describing what you want and letting AI write the code. — สร้างซอฟต์แวร์โดยอธิบายสิ่งที่ต้องการ แล้วให้ AI เขียนโค้ด
-- [PDPA](https://aobklab.com/#blog-pdpa): Thailand's Personal Data Protection Act. — พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคลของไทย
-- [ISO/IEC 27001](https://aobklab.com/#blog-iso-27001): The standard for information security management systems. — มาตรฐานระบบบริหารความมั่นคงปลอดภัยสารสนเทศ
-- [Innovation Management](https://aobklab.com/#blog-innovation-management): Managing innovation as a repeatable system, not a lucky accident. — การบริหารให้องค์กรสร้างนวัตกรรมได้อย่างเป็นระบบและต่อเนื่อง
-- [Agile](https://aobklab.com/#blog-agile): Delivering value in short cycles and adapting as needs change. — แนวคิดการทำงานที่ส่งมอบคุณค่าเป็นรอบสั้น และปรับตัวตามความต้องการที่เปลี่ยน
-- [Lean Software Development](https://aobklab.com/#blog-lean-software-development): Building software by cutting waste and delivering customer value as fast as possible. — การพัฒนาซอฟต์แวร์แบบลดความสูญเปล่า ส่งมอบคุณค่าให้ลูกค้าเร็วที่สุด
-- [AI-DLC](https://aobklab.com/#blog-ai-dlc): AI-Driven Development Life Cycle — software delivery with AI at the centre. — วงจรการพัฒนาซอฟต์แวร์ที่ขับเคลื่อนด้วย AI (AI-Driven Development Life Cycle)
-- [AI Project Management](https://aobklab.com/#blog-ai-project-management): Managing AI projects — and using AI to manage projects. — การบริหารโครงการ AI และการใช้ AI ช่วยบริหารโครงการ
-- [Service Delivery](https://aobklab.com/#blog-service-delivery): Delivering IT services to clients at the agreed quality. — การส่งมอบบริการไอทีให้ลูกค้าได้ตามคุณภาพและข้อตกลง
-- [TOR / BRS](https://aobklab.com/#blog-tor-brs): Terms of reference and business requirement specification. — เอกสารขอบเขตงานและข้อกำหนดความต้องการทางธุรกิจ
-- [Sprint](https://aobklab.com/#blog-sprint): A short Scrum cycle that ends with usable work. — รอบการทำงานสั้น ๆ ใน Scrum ที่ส่งมอบงานที่ใช้ได้ทุกครั้ง
-- [MVP](https://aobklab.com/#blog-mvp): Minimum viable product — the smallest usable first version. — ผลิตภัณฑ์รุ่นแรกที่เล็กที่สุดแต่ใช้งานได้
-- [UAT](https://aobklab.com/#blog-uat): User acceptance testing before sign-off. — การทดสอบโดยผู้ใช้จริงก่อนรับมอบระบบ
+- [Technology Roadmap](https://aobklab.com/glossary/technology-roadmap/): A plan sequencing technology investments against business goals. — แผนลำดับการลงทุนเทคโนโลยีที่ผูกกับเป้าหมายธุรกิจ
+- [Build vs Buy](https://aobklab.com/glossary/build-vs-buy/): Choosing whether to build a system, buy one, or partner. — การตัดสินใจระหว่างพัฒนาระบบเอง ซื้อสำเร็จรูป หรือร่วมมือกับพันธมิตร
+- [Digital Transformation](https://aobklab.com/glossary/digital-transformation/): Reshaping processes, business models and culture with digital technology. — การปรับกระบวนการ โมเดลธุรกิจ และวัฒนธรรมองค์กรด้วยเทคโนโลยีดิจิทัล
+- [API](https://aobklab.com/glossary/api/): A standard way for two systems to talk and exchange data. — ช่องทางมาตรฐานให้ระบบสองระบบคุยและแลกเปลี่ยนข้อมูลกัน
+- [OCR](https://aobklab.com/glossary/ocr/): Turning text in images into editable text. — เทคโนโลยีอ่านตัวอักษรจากภาพให้เป็นข้อความ
+- [eKYC](https://aobklab.com/glossary/ekyc/): Verifying a customer's identity online instead of in person. — การยืนยันตัวตนลูกค้าทางออนไลน์ แทนการไปพบเจ้าหน้าที่
+- [PromptPay](https://aobklab.com/glossary/promptpay/): Thailand's transfer system using a phone or ID number instead of an account number. — ระบบโอนเงินของไทยที่ใช้เบอร์มือถือหรือเลขบัตรประชาชนแทนเลขบัญชี
+- [Robo-Advisor](https://aobklab.com/glossary/robo-advisor/): Automated investment advice and portfolio management. — ระบบแนะนำและจัดพอร์ตการลงทุนอัตโนมัติ
+- [Open Banking](https://aobklab.com/glossary/open-banking/): Securely sharing account data with other providers, with consent. — การแชร์ข้อมูลบัญชีให้ผู้ให้บริการอื่นอย่างปลอดภัย โดยลูกค้ายินยอม
+- [CRM](https://aobklab.com/glossary/crm/): Customer relationship management. — ระบบบริหารความสัมพันธ์และข้อมูลลูกค้า
+- [Sales Pipeline](https://aobklab.com/glossary/pipeline/): The stages an opportunity moves through until it closes. — ลำดับขั้นของโอกาสขายตั้งแต่เริ่มคุยจนปิดการขาย
+- [Win Rate](https://aobklab.com/glossary/win-rate/): The share of opportunities that end in a sale. — สัดส่วนโอกาสขายที่ปิดได้สำเร็จ
+- [Churn](https://aobklab.com/glossary/churn/): The rate at which customers stop using a service. — อัตราลูกค้าที่เลิกใช้บริการในช่วงเวลาหนึ่ง
+- [CLV](https://aobklab.com/glossary/clv/): Total revenue expected from one customer over the relationship. — มูลค่ารายได้รวมที่คาดว่าจะได้จากลูกค้าหนึ่งรายตลอดความสัมพันธ์
+- [LLM](https://aobklab.com/glossary/llm/): Large language model — the engine behind AI assistants. — โมเดลภาษาขนาดใหญ่ ที่อยู่เบื้องหลังผู้ช่วย AI
+- [RAG](https://aobklab.com/glossary/rag/): Letting AI look up documents before it answers. — ให้ AI ค้นข้อมูลจากเอกสารก่อนตอบ
+- [AI Agent](https://aobklab.com/glossary/ai-agent/): AI that carries out multi-step work and uses tools. — AI ที่ทำงานหลายขั้นตอนและใช้เครื่องมือได้เอง
+- [Prompt](https://aobklab.com/glossary/prompt/): The instruction or question you give an AI. — คำสั่งหรือคำถามที่เราพิมพ์ให้ AI
+- [Vibe Coding](https://aobklab.com/glossary/vibe-coding/): Building software by describing what you want and letting AI write the code. — สร้างซอฟต์แวร์โดยอธิบายสิ่งที่ต้องการ แล้วให้ AI เขียนโค้ด
+- [PDPA](https://aobklab.com/glossary/pdpa/): Thailand's Personal Data Protection Act. — พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคลของไทย
+- [ISO/IEC 27001](https://aobklab.com/glossary/iso-27001/): The standard for information security management systems. — มาตรฐานระบบบริหารความมั่นคงปลอดภัยสารสนเทศ
+- [Innovation Management](https://aobklab.com/glossary/innovation-management/): Managing innovation as a repeatable system, not a lucky accident. — การบริหารให้องค์กรสร้างนวัตกรรมได้อย่างเป็นระบบและต่อเนื่อง
+- [Agile](https://aobklab.com/glossary/agile/): Delivering value in short cycles and adapting as needs change. — แนวคิดการทำงานที่ส่งมอบคุณค่าเป็นรอบสั้น และปรับตัวตามความต้องการที่เปลี่ยน
+- [Lean Software Development](https://aobklab.com/glossary/lean-software-development/): Building software by cutting waste and delivering customer value as fast as possible. — การพัฒนาซอฟต์แวร์แบบลดความสูญเปล่า ส่งมอบคุณค่าให้ลูกค้าเร็วที่สุด
+- [AI-DLC](https://aobklab.com/glossary/ai-dlc/): AI-Driven Development Life Cycle — software delivery with AI at the centre. — วงจรการพัฒนาซอฟต์แวร์ที่ขับเคลื่อนด้วย AI (AI-Driven Development Life Cycle)
+- [AI Project Management](https://aobklab.com/glossary/ai-project-management/): Managing AI projects — and using AI to manage projects. — การบริหารโครงการ AI และการใช้ AI ช่วยบริหารโครงการ
+- [Service Delivery](https://aobklab.com/glossary/service-delivery/): Delivering IT services to clients at the agreed quality. — การส่งมอบบริการไอทีให้ลูกค้าได้ตามคุณภาพและข้อตกลง
+- [TOR / BRS](https://aobklab.com/glossary/tor-brs/): Terms of reference and business requirement specification. — เอกสารขอบเขตงานและข้อกำหนดความต้องการทางธุรกิจ
+- [Sprint](https://aobklab.com/glossary/sprint/): A short Scrum cycle that ends with usable work. — รอบการทำงานสั้น ๆ ใน Scrum ที่ส่งมอบงานที่ใช้ได้ทุกครั้ง
+- [MVP](https://aobklab.com/glossary/mvp/): Minimum viable product — the smallest usable first version. — ผลิตภัณฑ์รุ่นแรกที่เล็กที่สุดแต่ใช้งานได้
+- [UAT](https://aobklab.com/glossary/uat/): User acceptance testing before sign-off. — การทดสอบโดยผู้ใช้จริงก่อนรับมอบระบบ
+
+## Services / บริการ
+- [AI Business Starter Day](https://aobklab.com/ai-business-starter-day/): 1-day onsite team workshop in Bangkok & vicinity (Saturdays) — find the idea, validate it, design the product/service, build customer channels and set up delivery with AI. 9,000 THB per team (regular 15,000). / เวิร์กช็อป 1 วันแบบทีม Onsite ในกรุงเทพฯ และปริมณฑล ราคา 9,000 บาท/ทีม (ปกติ 15,000)
+- Corporate training and speaking / อบรมองค์กรและบรรยาย: https://aobklab.com/#contact
+
+## Key pages / หน้าหลัก
+- [Glossary index — คำศัพท์เทคโนโลยีธุรกิจ](https://aobklab.com/glossary/)
+- [Blog — บล็อก](https://aobklab.com/blog/)
+- [Full text for LLMs](https://aobklab.com/llms-full.txt)
 
 ## Contact / ติดต่อ
 - Contact form: https://aobklab.com/#contact
