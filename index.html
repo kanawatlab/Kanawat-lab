@@ -630,6 +630,7 @@ summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-weig
 .czc li em{font-style:normal;color:#1d4ed8;font-weight:600;flex:none}
 .abhead h2{word-break:keep-all}.course.hot{display:block;text-decoration:none;color:inherit;border-color:rgba(255,209,102,.6);background:linear-gradient(160deg,rgba(255,209,102,.12),transparent 60%),var(--cardbg,transparent);transition:transform .2s,box-shadow .2s}.course.hot:hover{transform:translateY(-3px);box-shadow:0 14px 30px -16px rgba(255,209,102,.6)}.course.hot .tag{color:#ffd166}.course.hot .tag em{font-style:normal;opacity:.8}.course.hot .org{color:#ffe7a8}.course.flash{animation:ncfl 1.8s ease}@keyframes ncfl{0%,40%{box-shadow:0 0 0 3px #ffd166}}:root[data-theme=light] .course.hot{border-color:#e8b84a;background:#fffaf0}:root[data-theme=light] .course.hot .tag{color:#9a6a00}:root[data-theme=light] .course.hot .org{color:#7a5a10}
 .cic{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:14px;margin-bottom:12px;color:#7ff0cc;background:linear-gradient(140deg,rgba(63,224,176,.22),rgba(91,124,250,.22));border:1px solid rgba(127,240,204,.35);box-shadow:0 8px 22px -12px rgba(63,224,176,.6);transition:transform .25s}.cic svg{width:26px;height:26px}.course:hover .cic{transform:translateY(-2px) rotate(-4deg)}.course.hot .cic{color:#ffd166;background:linear-gradient(140deg,rgba(255,209,102,.25),rgba(255,140,66,.18));border-color:rgba(255,209,102,.5);box-shadow:0 8px 22px -12px rgba(255,209,102,.7)}:root[data-theme=light] .cic{color:#0f8a67;background:linear-gradient(140deg,#e3f8f0,#e7ecff);border-color:#bfe8d9;box-shadow:none}:root[data-theme=light] .course.hot .cic{color:#b07800;background:linear-gradient(140deg,#fff3d1,#ffe6d3);border-color:#f0cf7a}@media(prefers-reduced-motion:reduce){.course:hover .cic{transform:none}}
+.exband{padding:14px max(5vw,16px);background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.exband .wrap{display:flex;align-items:center;gap:16px}.exband .exlabel{margin:0;flex:none;font-weight:700;color:var(--jade,#14a37a);white-space:nowrap}.exband .chips{flex:1;min-width:0;margin:0}@media(max-width:640px){.exband{padding:12px max(5vw,16px)}.exband .wrap{flex-direction:column;align-items:stretch;gap:8px}.exband .exlabel{font-size:13px}}body.pgon>.exband{display:none}
 .abbio p{margin:0 0 12px;line-height:1.75}.abbio p:last-child{margin:0}.abbio b{color:var(--ink,inherit)}
 .abhead{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;margin-bottom:32px}
 .portrait{margin:0;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:1;background:#0a2580;box-shadow:0 20px 40px -20px rgba(10,37,128,.6),0 0 0 6px var(--soft)}
@@ -722,11 +723,13 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
     <h1><span data-l="th">ความรู้มีค่าที่สุด เมื่อถูกแบ่งปัน</span><span data-l="en">Knowledge is worth most when it is shared</span></h1>
     <p class="lead"><span data-l="th">เป้าหมายของการใช้ชีวิตสำหรับผม คือการสั่งสมความรู้จากการลงมือทำจริง แล้วส่งต่อให้คนอื่นนำไปใช้ได้ทันที ประสบการณ์กว่า 19 ปีในงานกลยุทธ์เทคโนโลยี การเงิน ประกันภัย CRM และ AI จึงถูกเรียบเรียงไว้ที่นี่ ให้เข้าใจง่ายและใช้ได้จริง</span><span data-l="en">My purpose is simple: build up knowledge by doing real work, then pass it on so others can use it right away. Nineteen years across technology strategy, finance, insurance, CRM and AI are distilled here — clear enough to apply.</span></p>
     <div class="hcta"><a class="hb1" href="#starter-day"><span data-l="th">AI Business Starter Day</span><span data-l="en">AI Business Starter Day</span></a><a class="hb2" href="#teaching"><span data-l="th">ดูหลักสูตรอบรม</span><span data-l="en">See training programmes</span></a></div>
-    <div class="exlabel"><span data-l="th">ความเชี่ยวชาญ</span><span data-l="en">Areas of expertise</span></div>
-    <div class="chips" id="chips"></div>
   </div>
   <div class="vis" aria-hidden="true"><canvas id="brain"></canvas></div>
 </header>
+<section class="exband" id="expertise" aria-label="Areas of expertise"><div class="wrap">
+    <div class="exlabel"><span data-l="th">ความเชี่ยวชาญ</span><span data-l="en">Areas of expertise</span></div>
+    <div class="chips" id="chips"></div>
+</div></section>
 <section class="band promo hi" id="promo"><div class="wrap pv2">
   <div class="rv"><div class="eyebrow"><span data-l="th">สวัสดีครับ · ทักทายกันก่อน 36 วินาที</span><span data-l="en">Hi there · a 36-second hello</span></div>
   <h2><span data-l="th">ผมอ๊อบครับ ขอพาเดินดูเว็บนี้แบบสั้น ๆ</span><span data-l="en">I'm Op — let me show you around</span></h2>
