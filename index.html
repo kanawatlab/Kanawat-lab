@@ -11,7 +11,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-DyP8qAWyZuO1TepJvTaUkPrpXDeRVOjbEECDA1p9Tn8=' 'sha256-o2yfc+KJ8OZpZYpU7AH3efycHDVhMGfZ7jyY1GEXQ4Y='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-DyP8qAWyZuO1TepJvTaUkPrpXDeRVOjbEECDA1p9Tn8=' 'sha256-+cKN2xMI+kPrijBnppbEbbSuX2jBAIg/WyxUHQ6S0cA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -437,6 +437,20 @@ body.reading>header,body.reading>section:not(#post){display:none}
 .hubg{grid-template-columns:repeat(5,minmax(0,1fr))!important}
 @media(max-width:1000px){.hubg{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
 @media(max-width:760px){.hubg{grid-template-columns:1fr 1fr!important}.hubf{grid-column:1/-1}}
+.mnb{display:none;width:44px;height:44px;flex:none;border-radius:12px;border:1px solid var(--line);background:none;cursor:pointer;padding:0;place-content:center;gap:5px}
+.mnb span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .2s}
+.mnb[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}.mnb[aria-expanded=true] span:nth-child(2){opacity:0}.mnb[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mnp{position:fixed;left:0;right:0;top:var(--navh,64px);bottom:0;z-index:30;overflow-y:auto;background:var(--bg);border-top:1px solid var(--line);animation:mnin .22s ease}
+@keyframes mnin{from{opacity:0;transform:translateY(-8px)}}
+.mnin{padding:16px max(5vw,16px) 40px;display:grid;gap:18px;max-width:640px;margin:0 auto}
+.mncta{display:grid;gap:4px;padding:16px 18px;border-radius:18px;background:linear-gradient(135deg,#14a37a,#0c6e93);color:#fff;text-decoration:none}.mncta b{font-size:17px}.mncta small{opacity:.9;font-size:13.5px}
+.mng{display:grid;gap:2px}.mng>small{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);padding:0 4px 6px}
+.mng a{display:flex;align-items:center;gap:14px;min-height:52px;padding:0 10px;border-radius:12px;color:var(--ink);text-decoration:none;font-size:16.5px;font-weight:500}
+.mng a i{width:32px;height:32px;display:grid;place-items:center;border-radius:10px;background:var(--soft);color:var(--v);font-style:normal;font-size:14px;font-weight:700;flex:none}
+.mng a:hover,.mng a[aria-current=page]{background:var(--soft)}.mng a[aria-current=page]{color:var(--v)}
+body.mnopen{overflow:hidden}
+@media(max-width:900px){nav .links{display:none}.mnb{display:grid}}
+@media(max-width:480px){nav .in{gap:8px}.dd{flex:1;min-width:0}}
 .pg{display:none;min-height:100vh}body.pgon>header,body.pgon>section:not(.pg.on){display:none}body.pgon .pg.on{display:block}
 .gihead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}.gistat{display:grid;grid-template-columns:auto auto;gap:2px 10px;align-items:baseline;padding:16px 20px;border-radius:18px;background:var(--soft);border:1px solid var(--line)}.gistat b{font:800 30px "Plus Jakarta Sans",sans-serif;color:var(--jade);text-align:right}.gistat span{color:var(--mute);font-size:14px}
 .gichips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px}.gichips a{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;transition:border-color .2s,transform .2s}.gichips a:hover{border-color:var(--jade);transform:translateY(-2px)}
@@ -595,7 +609,9 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
     <button id="b-th" type="button" aria-pressed="true">TH</button>
     <button id="b-en" type="button" aria-pressed="false">EN</button>
   </div>
+  <button class="mnb" id="mnb" type="button" aria-expanded="false" aria-controls="mnp" aria-label="เมนู · Menu"><span></span><span></span><span></span></button>
 </div></nav>
+<div class="mnp" id="mnp" hidden><div class="mnin"><a class="mncta" href="#starter-day"><b><span data-l="th">AI Business Starter Day</span><span data-l="en">AI Business Starter Day</span></b><small><span data-l="th">เวิร์กช็อป 1 วัน · 9,000 บาท/ทีม · จองวันเสาร์</span><span data-l="en">1-day workshop · 9,000 THB/team · book a Saturday</span></small></a><div class="mng"><small><span data-l="th">เมนูหลัก</span><span data-l="en">Main</span></small><a href="#top"><i aria-hidden="true">⌂</i><span><span data-l="th">หน้าแรก</span><span data-l="en">Home</span></span></a><a href="#teaching"><i aria-hidden="true">◎</i><span><span data-l="th">หลักสูตรอบรม</span><span data-l="en">Training programmes</span></span></a><a href="#showcase"><i aria-hidden="true">✦</i><span><span data-l="th">Showcase ผลงาน</span><span data-l="en">Showcase</span></span></a><a href="#about"><i aria-hidden="true">☺</i><span><span data-l="th">เกี่ยวกับผู้สอน</span><span data-l="en">About the instructor</span></span></a><a href="#contact"><i aria-hidden="true">✉</i><span><span data-l="th">ติดต่อ</span><span data-l="en">Contact</span></span></a></div><div class="mng"><small><span data-l="th">ความรู้</span><span data-l="en">Learn</span></small><a href="#learn"><i aria-hidden="true">▤</i><span><span data-l="th">คลังความรู้</span><span data-l="en">Knowledge hub</span></span></a><a href="#glossary"><i aria-hidden="true">Aa</i><span><span data-l="th">บล็อกคำศัพท์ 300 คำ</span><span data-l="en">Glossary · 300 terms</span></span></a><a href="#blog"><i aria-hidden="true">✎</i><span><span data-l="th">บล็อก</span><span data-l="en">Blog</span></span></a><a href="#try"><i aria-hidden="true">✓</i><span><span data-l="th">ประเมินความพร้อมองค์กร</span><span data-l="en">Readiness check</span></span></a><a href="#tech"><i aria-hidden="true">⚙</i><span><span data-l="th">เบื้องหลังเว็บนี้</span><span data-l="en">Under the hood</span></span></a></div></div></div>
 
 <section class="band" id="post" hidden></section>
 <header class="hero" id="top">
@@ -1529,6 +1545,14 @@ let BK={"price": 9000, "deposit": null, "currency": "บาท", "promptpay": ""
    ${u?`<a class="scl" href="${esc(u)}"${/^https?:/.test(u)?' target="_blank" rel="noopener"':''}>${T('ดูผลงาน','View')} →</a>`:''}</article>`}).join('')};
  f.addEventListener('click',e=>{const b=e.target.closest('button');if(b){sf=b.dataset.s;draw()}});draw();
  fetch('showcase.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(Array.isArray(d)){SC=d;draw()}}).catch(()=>{})}
+
+/* ---------- mobile menu ---------- */
+{const b=document.getElementById('mnb'),m=document.getElementById('mnp'),nv=document.querySelector('nav');
+ const set=o=>{m.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mnopen',o);if(o){document.documentElement.style.setProperty('--navh',nv.getBoundingClientRect().height+'px');
+  const h=location.hash.slice(1)||'top',cur=h.startsWith('blog-')?'glossary':h.startsWith('topic-')?'learn':h=='spreg'?'starter-day':h;m.querySelectorAll('.mng a').forEach(a=>a.getAttribute('href')=='#'+cur?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}};
+ b.addEventListener('click',()=>set(m.hidden));m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+ addEventListener('keydown',e=>{if(e.key=='Escape'&&!m.hidden){set(false);b.focus()}});addEventListener('hashchange',()=>set(false));
+ matchMedia('(min-width:901px)').addEventListener('change',e=>{if(e.matches)set(false)})}
 /* ---------- theme: light by day, dark by night (Asia/Bangkok) ---------- */
 {const R=document.documentElement,b=document.getElementById('thm'),tc=document.querySelector('meta[name=theme-color]');let mode='auto';
  const bkk=()=>{try{return +new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Bangkok',hour:'numeric',hourCycle:'h23'}).format(new Date())}catch(e){return 12}};
