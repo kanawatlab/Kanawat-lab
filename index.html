@@ -10,7 +10,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-nVDGDgzDJY4EY6Ow1CEVwFAxUBjouBJWIwJDF4E5i00='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-HSF2q8Gy9aTa2s9xrOXeR9wQBPkMcExVk4Aqgdyco6E='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -265,6 +265,7 @@ body.reading>header,body.reading>section:not(#post){display:none}
 .cact b{display:block;font-size:14.5px}.cact small{display:block;font-size:12.5px;color:#6b7a90}
 @media(max-width:600px){.clab{display:none}.cfab{padding:0 6px}}
 @media (prefers-reduced-motion:reduce){.cav2::before{animation:none}.cdock{transition:none}}
+.czm.logo{background:#fff;border:1px solid var(--line);padding:4px}.czm.logo img{max-width:100%;max-height:100%;object-fit:contain;display:block}
 .art{max-width:760px;margin:0 auto}
 .art h1{margin:6px 0 10px}.art h2{font-size:clamp(20px,2.4vw,24px);margin:30px 0 8px}
 .art .chips{margin:6px 0 0}
@@ -1609,9 +1610,9 @@ const CI=[
 ["DITP",["กรมส่งเสริมการค้าระหว่างประเทศ (DITP)","Department of International Trade Promotion (DITP)"],["สตาร์ทอัปสู่ตลาดโลก","Startup globalisation"],[["Thai Startup Globalization Training Program 2026",2026]]],
 ["TIBFA",["สมาคมสถาบันการศึกษาการธนาคารและการเงินไทย","Thai Institute of Banking and Finance Association"],["การบริหารความมั่งคั่ง","Wealth management"],[["Wealth (Asset) Management Program รุ่นที่ 2",2025]]],
 ["ATL",["Atlassian","Atlassian"],["Agile tools","Agile tools"],[["Get the most out of Jira — Learning Path",2025]]]];
-document.getElementById('certs').innerHTML=CI.map(c=>`<div class="czc"><div class="czh"><span class="czm" aria-hidden="true">${c[0]}</span><div><b>${T(c[1][0],c[1][1])}</b><small>${T(c[2][0],c[2][1])}</small></div></div><ul>${c[3].map(x=>`<li><span>${x[0]}</span><em>${x[1]}</em></li>`).join('')}</ul></div>`).join('');
+document.getElementById('certs').innerHTML=CI.map(c=>`<div class="czc"><div class="czh"><span class="czm" data-code="${c[0]}" aria-hidden="true">${c[0]}</span><div><b>${T(c[1][0],c[1][1])}</b><small>${T(c[2][0],c[2][1])}</small></div></div><ul>${c[3].map(x=>`<li><span>${x[0]}</span><em>${x[1]}</em></li>`).join('')}</ul></div>`).join('');
 {const items=[];CI.forEach(c=>c[3].forEach(x=>items.push([c[0],c[1],x[0],x[1]])));items.sort((a,b)=>b[3]-a[3]);
- const sn=s=>{const m=s.match(/\(([^)]+)\)\s*$/);return m?m[1]:s};const card=x=>`<div class="cmc"><span class="czm" aria-hidden="true">${x[0]}</span><div><b>${x[2].split(' · ')[0]}</b><small>${T(sn(x[1][0]),sn(x[1][1]))} · <em>${x[3]}</em></small></div></div>`;
+ const sn=s=>{const m=s.match(/\(([^)]+)\)\s*$/);return m?m[1]:s};const card=x=>`<div class="cmc"><span class="czm" data-code="${x[0]}" aria-hidden="true">${x[0]}</span><div><b>${x[2].split(' · ')[0]}</b><small>${T(sn(x[1][0]),sn(x[1][1]))} · <em>${x[3]}</em></small></div></div>`;
  const half=Math.ceil(items.length/2),rows=[items.slice(0,half),items.slice(half)];
  document.getElementById('cmq').innerHTML=rows.map((r,i)=>{const h=r.map(card).join('');return `<div class="cmr${i?' rv2':''}">${h}<span style="display:contents" aria-hidden="true">${h}</span></div>`}).join('')}
 
@@ -1739,6 +1740,9 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserve
   if(a=='ask'){const f=document.getElementById('ask');if(f){f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>f.elements.c&&f.elements.c.focus({preventScroll:true}),600)}}
   else if(a=='talk')location.href='mailto:'+EM+'?subject='+encodeURIComponent('[AOBKLAB] เชิญบรรยาย / จัดอบรม')+'&body='+encodeURIComponent('หัวข้อ:\nวันที่:\nสถานที่ / ออนไลน์:\nจำนวนผู้เข้าร่วม:\nผู้ติดต่อ:\n');
   else if(a=='mail')location.href='mailto:'+EM});}
+/* ---------- issuer logos: use files in /logos/ when the owner has added them ---------- */
+{const codes=[...new Set([...document.querySelectorAll('.czm[data-code]')].map(e=>e.dataset.code))];
+ codes.forEach(c=>{const tryExt=(exts)=>{if(!exts.length)return;const im=new Image();im.onload=()=>document.querySelectorAll('.czm[data-code="'+c+'"]').forEach(s=>{s.classList.add('logo');s.textContent='';const i=new Image();i.src=im.src;i.alt='';s.appendChild(i)});im.onerror=()=>tryExt(exts.slice(1));im.src='logos/'+encodeURIComponent(c)+exts[0]};tryExt(['.svg','.png','.jpg'])})}
 /* ---------- copy email ---------- */
 {const b=document.getElementById('cpy'),l=document.getElementById('cpyl');b.addEventListener('click',async()=>{const old=l.innerHTML;try{await navigator.clipboard.writeText(EM);l.innerHTML=T('คัดลอกแล้ว ✓','Copied ✓')}catch(e){l.innerHTML=T('คัดลอกไม่ได้ — '+EM,'Copy blocked — '+EM)}setTimeout(()=>l.innerHTML=old,2200)})}
 /* ---------- language ---------- */
