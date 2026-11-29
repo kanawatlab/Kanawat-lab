@@ -10,7 +10,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-JJ+qCk/FR905K+jeRJtvWgzsjneLPRq93Y6wGoH0Qns='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-nYRpEnRsXYG1XqUye56+Qy0NwvMAma46vEkId3OKyLs='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -271,18 +271,20 @@ body.reading>header,body.reading>section:not(#post){display:none}
 .mbr small{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--jade)}.mbr b{font-size:15.5px}.mbr>div>span{font-size:13.5px;color:var(--mute)}
 .mbl{flex:none;font-weight:600;color:var(--v);text-decoration:none;font-size:14px}.mbl:hover{text-decoration:underline}
 .fdesc{display:block;max-width:560px;margin:8px 0 10px;font-size:14px;line-height:1.6;color:var(--mute)}
-.fwrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:32px;padding:40px 0 28px}
+.fwrap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);gap:32px;padding:40px 0 28px}
 .fmain .fdesc{margin:10px 0 8px}.ftag{font-size:13px;font-weight:600;color:var(--jade);letter-spacing:.02em}
 .fcol h4{margin:4px 0 12px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
 .fcol a{display:block;padding:4px 0;color:var(--mute);text-decoration:none;font-size:14.5px}.fcol a:hover{color:var(--jade)}
 .fbrand{font-size:20px}
 .fbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0 22px;border-top:1px solid var(--line);font-size:13.5px}
 .fbr{display:flex;gap:18px;align-items:center}.ftop{color:var(--v);text-decoration:none;font-weight:600}.ftop:hover{text-decoration:underline}
+@media(max-width:980px){.fwrap{grid-template-columns:1fr 1fr 1fr}.fmain{grid-column:1/-1}}
 @media(max-width:760px){.fwrap{grid-template-columns:.8fr 1.2fr;gap:24px}.fmain{grid-column:1/-1}.fcol a{font-size:14px}}
 .fsep{font-style:normal;color:#c9a227;font-weight:800;margin:0 .04em}
 .hsep{font-style:normal;color:#c9a227;font-weight:800;margin:0 .04em}
 .fpl{color:var(--mute);text-decoration:underline}.fpl:hover{color:var(--jade)}.ckp{font-size:13px;color:var(--v);align-self:center;margin-right:4px}
 .art table.pv{width:100%;border-collapse:collapse;margin:10px 0;font-size:14.5px}.art table.pv th,.art table.pv td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.art table.pv th{background:var(--soft)}
+.art .toc{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px}.art .toc a{padding:6px 12px;border-radius:999px;background:var(--soft);text-decoration:none;font-size:14px;color:var(--v)}
 .art{max-width:760px;margin:0 auto}
 .art h1{margin:6px 0 10px}.art h2{font-size:clamp(20px,2.4vw,24px);margin:30px 0 8px}
 .art .chips{margin:6px 0 0}
@@ -567,8 +569,9 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
  <div class="fcol fmain"><span class="fbrand"><svg class="mk" viewBox="0 0 40 40" aria-hidden="true"><defs><radialGradient id="cg2" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#fff6c8"/><stop offset=".45" stop-color="#f5c542"/><stop offset="1" stop-color="#a8740c"/></radialGradient></defs><path d="M19 23V8" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round"/><path d="M19 2.6l3.6 3.6-3.6 3.6-3.6-3.6z" fill="#2563eb" stroke="#0a2580" stroke-width=".8"/><circle cx="19" cy="6.2" r="1.1" fill="#ffd34d"/><circle cx="19" cy="24" r="14" fill="url(#cg2)" stroke="#8a5e08" stroke-width="1"/><circle cx="19" cy="24" r="10.4" fill="none" stroke="#8a5e08" stroke-opacity=".6" stroke-width="1"/><rect x="15.4" y="20.4" width="7.2" height="7.2" rx=".6" fill="#0b2a8a" stroke="#8a5e08" stroke-width="1"/><g fill="#8a5e08"><circle cx="19" cy="16" r="1.4"/><circle cx="27" cy="24" r="1.4"/><circle cx="19" cy="32" r="1.4"/><circle cx="11" cy="24" r="1.4"/></g><path d="M10 18.5a10 10 0 0 1 5.5-4.6" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.4" stroke-linecap="round"/><path d="M34 6.5l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z" fill="#f5c542"/><path d="M5 9l.6 1.4 1.4.6-1.4.6L5 13l-.6-1.4L3 11l1.4-.6z" fill="#f5c542"/></svg><span class="fwm">AOB<i class="fsep">:</i><b>KLAB</b></span></span><span class="fdesc"><span data-l="th">รวบรวมเรื่องที่ผู้บริหารและคนทำงานยุคนี้ควรเข้าใจ ในยุคที่ AI เข้ามามีบทบาทในธุรกิจ จากประสบการณ์จริงด้านเทคโนโลยีสำหรับองค์กร ตลอดระยะเวลา 19 ปี ตั้งแต่การวางกลยุทธ์เทคโนโลยี การนำนวัตกรรมเข้าสู่องค์กร ไปจนถึงการส่งมอบระบบในธุรกิจการเงิน ประกันภัย และ CRM ทุกเรื่องเล่าด้วยภาษาธุรกิจที่เข้าใจง่าย พร้อมตัวอย่างจากงานจริง เพื่อให้ผู้อ่านนำไปปรับใช้ได้ทันที และเติบโตไปพร้อมกับการเปลี่ยนแปลงของเทคโนโลยี</span><span data-l="en">What managers and professionals need to understand as AI reshapes business — drawn from 19 years of hands-on enterprise technology experience, from technology strategy and bringing innovation into organisations to delivering systems in finance, insurance and CRM. Everything is explained in plain business language with real-world examples, so you can apply it right away and grow with every technology shift.</span></span><span class="ftag"><span data-l="th">เรียนรู้ · พัฒนา · แบ่งปัน</span><span data-l="en">Learn · Grow · Share</span></span></div>
  <div class="fcol" role="navigation" aria-label="Footer"><h4><span data-l="th">สำรวจ</span><span data-l="en">Explore</span></h4><a href="#learn"><span data-l="th">คลังความรู้</span><span data-l="en">Knowledge</span></a><a href="#journal"><span data-l="th">บล็อก</span><span data-l="en">Blog</span></a><a href="#glossary"><span data-l="th">คำศัพท์</span><span data-l="en">Glossary</span></a><a href="#teaching"><span data-l="th">หลักสูตร</span><span data-l="en">Courses</span></a><a href="#about"><span data-l="th">เกี่ยวกับผู้สอน</span><span data-l="en">About</span></a></div>
  <div class="fcol"><h4><span data-l="th">ติดต่อ</span><span data-l="en">Connect</span></h4><a data-mail="" href="#contact"><span class="em"></span></a><a href="https://www.linkedin.com/in/kanawat/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://medium.com/@aobklab" target="_blank" rel="noopener noreferrer">Medium</a><a href="https://futureskill.co/instructor/detail/429" target="_blank" rel="noopener noreferrer">FutureSkill</a><a href="https://community.pmi.org/profile/kanawat" target="_blank" rel="noopener noreferrer">PMI Community</a></div>
+ <div class="fcol"><h4><span data-l="th">นโยบาย</span><span data-l="en">Policies</span></h4><a href="#privacy"><span data-l="th">ความเป็นส่วนตัว</span><span data-l="en">Privacy</span></a><a href="#terms"><span data-l="th">ข้อกำหนดการใช้งาน</span><span data-l="en">Terms of use</span></a><a href="#disclaimer"><span data-l="th">ข้อจำกัดความรับผิดชอบ</span><span data-l="en">Disclaimer</span></a><a href="#copyright"><span data-l="th">ลิขสิทธิ์ (CC BY-NC 4.0)</span><span data-l="en">Copyright (CC BY-NC 4.0)</span></a><a href="#ai-policy"><span data-l="th">การใช้ AI</span><span data-l="en">Use of AI</span></a></div>
 </div>
-<div class="fbar"><span>© 2026 Kanawat Klabklaydee · <span data-l="th">ประเทศไทย</span><span data-l="en">Thailand</span></span><span class="fbr"><a href="#privacy" class="fpl"><span data-l="th">นโยบายความเป็นส่วนตัว</span><span data-l="en">Privacy policy</span></a><button type="button" class="cklink" id="ck-open"><span data-l="th">ตั้งค่าคุกกี้</span><span data-l="en">Cookie settings</span></button><a href="#top" class="ftop"><span data-l="th">กลับขึ้นด้านบน</span><span data-l="en">Back to top</span> ↑</a></span></div></footer>
+<div class="fbar"><span>© 2026 Kanawat Klabklaydee · <a href="#copyright" class="fpl">CC BY-NC 4.0</a> · <span data-l="th">ประเทศไทย</span><span data-l="en">Thailand</span></span><span class="fbr"><button type="button" class="cklink" id="ck-open"><span data-l="th">ตั้งค่าคุกกี้</span><span data-l="en">Cookie settings</span></button><a href="#top" class="ftop"><span data-l="th">กลับขึ้นด้านบน</span><span data-l="en">Back to top</span> ↑</a></span></div></footer>
 
 <script>
 {
@@ -1586,7 +1589,65 @@ en:`<h1>Privacy policy</h1><p class="lead">Effective 29 November 2026 · aobklab
 const showPrivacy=()=>{post.innerHTML=`<div class="art"><a class="back" href="#top">${T("← กลับหน้าแรก","← Back to home")}</a><div data-l="th">${PV.th}</div><div data-l="en">${PV.en}</div></div>`;
  post.querySelectorAll('[data-mail]').forEach(a=>a.href='mailto:'+EM+a.dataset.mail);post.querySelectorAll('.em').forEach(e=>e.textContent=EM);
  document.body.classList.add('reading');post.hidden=false;window.scrollTo(0,0);return true};
-const route=()=>{const h=location.hash.slice(1);if(h.startsWith('blog-')&&showPost(h.slice(5)))return;if(h.startsWith('topic-')&&showTopic(h.slice(6)))return;if(h.startsWith('j-')&&showJ(h.slice(2)))return;if(h=='privacy'&&showPrivacy())return;
+/* ---------- terms, copyright, disclaimer, AI policy (#terms) ---------- */
+const TM={th:`<h1>ข้อกำหนดการใช้งาน ลิขสิทธิ์ และข้อจำกัดความรับผิดชอบ</h1><p class="lead">มีผลตั้งแต่วันที่ 29 พฤศจิกายน 2569 · เว็บไซต์ aobklab.com</p>
+<p>เว็บไซต์ aobklab.com ("เว็บไซต์") เป็นของ อาจารย์กณวรรธน์ กลับกลายดี ("ผม") การเข้าใช้เว็บไซต์ถือว่าคุณยอมรับข้อกำหนดในหน้านี้ ร่วมกับ <a href="#privacy">นโยบายความเป็นส่วนตัว</a></p>
+<nav class="toc"><a href="#disclaimer">ข้อจำกัดความรับผิดชอบ</a><a href="#copyright">ลิขสิทธิ์และการนำไปใช้</a><a href="#ai-policy">การใช้ AI</a><a href="#terms-use">กติกาการใช้งาน</a></nav>
+<h2 id="s-disclaimer">1. ข้อจำกัดความรับผิดชอบ (Disclaimer)</h2>
+<ul><li><b>เป็นความรู้ทั่วไปเพื่อการศึกษา:</b> บทความ คำศัพท์ แบบประเมิน และเนื้อหาทั้งหมดมีไว้เพื่อการเรียนรู้ ไม่ใช่คำแนะนำทางกฎหมาย การเงิน การลงทุน ภาษี หรือความปลอดภัยไซเบอร์สำหรับกรณีเฉพาะของคุณ</li>
+<li><b>กฎหมายและมาตรฐาน:</b> เนื้อหาเกี่ยวกับ PDPA, ISO/IEC 27001, ISO/IEC 42001 และกฎเกณฑ์ของหน่วยงานกำกับเป็นการสรุปเพื่อให้เข้าใจง่าย ก่อนนำไปปฏิบัติจริงควรตรวจสอบกับต้นฉบับทางการหรือปรึกษาผู้เชี่ยวชาญ</li>
+<li><b>การเงินและการลงทุน:</b> เนื้อหาเรื่อง FinTech, Robo-Advisor หรือการลงทุนไม่ใช่การชักชวนหรือคำแนะนำให้ซื้อขายผลิตภัณฑ์ใด การลงทุนมีความเสี่ยง</li>
+<li><b>แบบประเมินความพร้อม:</b> ผลที่ได้เป็นการประเมินอย่างง่าย ไม่ใช่การตรวจประเมินอย่างเป็นทางการ</li>
+<li><b>ความถูกต้องและความทันสมัย:</b> ผมพยายามให้ข้อมูลถูกต้องและอ้างอิงแหล่งที่มา แต่เทคโนโลยีและกฎเกณฑ์เปลี่ยนเร็ว จึงไม่รับประกันว่าข้อมูลจะครบถ้วนหรือเป็นปัจจุบันเสมอ</li>
+<li><b>ความเห็นส่วนตัว:</b> ความเห็นบนเว็บไซต์เป็นของผมเอง ไม่ใช่จุดยืนขององค์กร นายจ้าง หรือสถาบันที่ผมเกี่ยวข้อง</li></ul>
+<h2 id="s-copyright">2. ลิขสิทธิ์และการนำเนื้อหาไปใช้</h2>
+<p>บทความ คำอธิบายคำศัพท์ และบันทึกบนเว็บไซต์ © 2569 กณวรรธน์ กลับกลายดี เผยแพร่ภายใต้สัญญาอนุญาต <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.th" target="_blank" rel="noopener noreferrer">ครีเอทีฟคอมมอนส์ แสดงที่มา-ไม่ใช้เพื่อการค้า 4.0 (CC BY-NC 4.0)</a></p>
+<table class="pv"><tr><th>ทำได้ ✓</th><th>ต้องขออนุญาตก่อน ✕</th></tr>
+<tr><td>อ้างอิง แชร์ ทำซ้ำ หรือดัดแปลงเนื้อหา เพื่อการเรียน การสอน หรือใช้ภายในองค์กรแบบไม่หากำไร</td><td>ใช้เนื้อหาในงานที่หารายได้ เช่น ขายคอร์ส หนังสือ หรือเอกสารประกอบการอบรมแบบมีค่าใช้จ่าย</td></tr>
+<tr><td>ใส่ชื่อผู้เขียน "กณวรรธน์ กลับกลายดี" พร้อมลิงก์ aobklab.com และระบุหากมีการดัดแปลง</td><td>นำเนื้อหาไปเผยแพร่โดยไม่ระบุที่มา หรือทำให้เข้าใจว่าเป็นผลงานของผู้อื่น</td></tr></table>
+<p><b>ข้อยกเว้นที่ไม่อยู่ใต้สัญญาอนุญาตข้างต้น:</b></p>
+<ul><li>ชื่อและโลโก้ AOBKLAB, ภาพเหรียญเครือข่าย AI, รูปถ่ายบุคคล และการออกแบบหน้าเว็บ สงวนสิทธิ์ทั้งหมด</li><li>ชื่อ โลโก้ และเครื่องหมายการค้าขององค์กรอื่นที่ปรากฏบนเว็บไซต์ เป็นของเจ้าของแต่ละราย ใช้เพื่ออ้างอิงเท่านั้น ไม่ได้แสดงว่าองค์กรนั้นรับรองเว็บไซต์นี้</li><li>เนื้อหาจากลิงก์ภายนอกและบทความอ้างอิง เป็นลิขสิทธิ์ของเจ้าของเดิม</li></ul>
+<p>ขออนุญาตใช้เชิงพาณิชย์หรือเชิญบรรยายโดยใช้เนื้อหานี้ ติดต่อได้ที่อีเมลด้านล่าง</p>
+<h2 id="s-ai-policy">3. การใช้ AI ในการสร้างเนื้อหาและพัฒนาเว็บไซต์</h2>
+<p>ในฐานะคนที่สอนและทำงานด้าน AI ผมเลือกเปิดเผยอย่างโปร่งใสว่าเว็บไซต์นี้ใช้ AI อย่างไร</p>
+<ul><li><b>สิ่งที่ AI ช่วย:</b> ร่างและเรียบเรียงเนื้อหา แปลภาษาไทย–อังกฤษ ค้นหาแหล่งอ้างอิง และเขียนโค้ดเว็บไซต์ ตามแนวทาง AI-DLC ที่คนกับ AI ทำงานร่วมกัน</li><li><b>สิ่งที่คนทำ:</b> ผมกำหนดหัวข้อ ตรวจความถูกต้อง เติมประสบการณ์จริง และอนุมัติทุกเนื้อหาก่อนเผยแพร่ ความรับผิดชอบต่อเนื้อหาเป็นของผม</li><li><b>ข้อมูลส่วนบุคคล:</b> ไม่นำข้อมูลส่วนบุคคลของผู้ติดต่อไปใส่ในเครื่องมือ AI โดยไม่ได้รับความยินยอม</li><li><b>ภาพ:</b> ภาพประกอบบนหน้าเว็บสร้างจากโค้ด ไม่ได้ใช้ภาพจาก AI แทนรูปถ่ายบุคคลจริง</li><li><b>แจ้งข้อผิดพลาด:</b> หากพบข้อมูลคลาดเคลื่อน แจ้งได้ทางอีเมล ผมจะตรวจและแก้ไขโดยเร็ว</li></ul>
+<h2 id="s-terms-use">4. กติกาการใช้งาน</h2>
+<ul><li>ใช้เว็บไซต์โดยสุจริต ไม่พยายามเจาะระบบ โจมตี ส่งสแปม หรือรบกวนการให้บริการ หากพบช่องโหว่ โปรดแจ้งตามไฟล์ <a href="/.well-known/security.txt">security.txt</a></li><li>ไม่คัดลอกเนื้อหาจำนวนมากด้วยโปรแกรมอัตโนมัติเพื่อนำไปใช้เชิงพาณิชย์</li><li>ข้อความที่ส่งผ่านฟอร์มติดต่อต้องไม่มีเนื้อหาผิดกฎหมาย หมิ่นประมาท หรือละเมิดสิทธิผู้อื่น</li><li><b>ลิงก์ภายนอก:</b> เว็บไซต์มีลิงก์ไปยังเว็บไซต์อื่นเพื่อความสะดวก ผมไม่รับผิดชอบเนื้อหาหรือนโยบายของเว็บไซต์เหล่านั้น</li><li><b>ความพร้อมใช้งาน:</b> ผมอาจปรับปรุง เปลี่ยนแปลง หรือหยุดให้บริการบางส่วนได้โดยไม่ต้องแจ้งล่วงหน้า</li></ul>
+<h2>5. ข้อจำกัดความรับผิด</h2><p>เท่าที่กฎหมายอนุญาต ผมไม่รับผิดต่อความเสียหายใด ๆ ที่เกิดจากการใช้หรือการพึ่งพาเนื้อหาบนเว็บไซต์ การตัดสินใจทางธุรกิจ กฎหมาย หรือการเงินควรทำร่วมกับผู้เชี่ยวชาญในเรื่องนั้น</p>
+<h2>6. กฎหมายที่ใช้บังคับ</h2><p>ข้อกำหนดนี้อยู่ภายใต้กฎหมายแห่งราชอาณาจักรไทย</p>
+<h2>7. การเปลี่ยนแปลง</h2><p>ผมอาจปรับปรุงข้อกำหนดนี้เป็นครั้งคราว โดยจะแก้วันที่มีผลด้านบน การใช้เว็บไซต์ต่อหลังจากนั้นถือว่ายอมรับฉบับใหม่</p>
+<h2>8. ติดต่อ</h2><p>คำถามเกี่ยวกับข้อกำหนด ลิขสิทธิ์ หรือการแจ้งแก้ไขเนื้อหา: <a data-mail="?subject=Terms%20%2F%20Copyright" href="#contact"><span class="em"></span></a></p>`,en:`<h1>Terms of use, copyright and disclaimer</h1><p class="lead">Effective 29 November 2026 · aobklab.com</p>
+<p>aobklab.com (the "site") is owned by Kanawat Klabklaydee ("I"). By using the site you accept these terms together with the <a href="#privacy">privacy policy</a>.</p>
+<nav class="toc"><a href="#disclaimer">Disclaimer</a><a href="#copyright">Copyright & reuse</a><a href="#ai-policy">Use of AI</a><a href="#terms-use">Acceptable use</a></nav>
+<h2 id="s-disclaimer">1. Disclaimer</h2>
+<ul><li><b>General educational information:</b> articles, glossary entries, the readiness check and all other content are for learning, not legal, financial, investment, tax or cybersecurity advice for your specific situation.</li>
+<li><b>Laws and standards:</b> content on PDPA, ISO/IEC 27001, ISO/IEC 42001 and regulators' rules is simplified for understanding. Check the official source or consult a professional before acting on it.</li>
+<li><b>Finance and investment:</b> content on FinTech, robo-advisors or investing is not a solicitation or recommendation to buy or sell any product. Investing involves risk.</li>
+<li><b>Readiness check:</b> results are a simple self-assessment, not a formal audit.</li>
+<li><b>Accuracy:</b> I aim for accuracy and cite sources, but technology and rules change quickly, so completeness and currency are not guaranteed.</li>
+<li><b>Personal views:</b> opinions here are my own, not those of any employer, organisation or institution I am associated with.</li></ul>
+<h2 id="s-copyright">2. Copyright and reuse</h2>
+<p>Articles, glossary explanations and journal entries are © 2026 Kanawat Klabklaydee and licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)</a>.</p>
+<table class="pv"><tr><th>You may ✓</th><th>Ask me first ✕</th></tr>
+<tr><td>Quote, share, copy or adapt the content for study, teaching or non-profit internal use</td><td>Use it in anything that earns money, such as paid courses, books or paid training materials</td></tr>
+<tr><td>Credit "Kanawat Klabklaydee" with a link to aobklab.com and note any changes</td><td>Publish it without credit or present it as someone else's work</td></tr></table>
+<p><b>Not covered by that licence:</b></p>
+<ul><li>The AOBKLAB name and logo, the AI coin artwork, personal photos and the site design — all rights reserved.</li><li>Other organisations' names, logos and trademarks belong to their owners, are used for reference only and do not imply endorsement.</li><li>Linked and cited third-party content remains the property of its owners.</li></ul>
+<p>For commercial use or to invite me to speak using this content, email me below.</p>
+<h2 id="s-ai-policy">3. Use of AI in content and development</h2>
+<p>As someone who teaches and works in AI, I disclose openly how this site uses it.</p>
+<ul><li><b>What AI helps with:</b> drafting and editing text, Thai–English translation, finding sources and writing the site's code, following an AI-DLC approach where human and AI work together.</li><li><b>What I do:</b> choose topics, check accuracy, add real experience and approve everything before publishing. I am responsible for the content.</li><li><b>Personal data:</b> contacts' personal data is not put into AI tools without consent.</li><li><b>Images:</b> visuals are generated by code; AI images are not used in place of real photos of people.</li><li><b>Report an error:</b> email me and I will review and correct it promptly.</li></ul>
+<h2 id="s-terms-use">4. Acceptable use</h2>
+<ul><li>Use the site in good faith — no hacking, attacks, spam or disruption. Report vulnerabilities via <a href="/.well-known/security.txt">security.txt</a>.</li><li>Do not bulk-scrape content for commercial use.</li><li>Messages sent via the contact form must not be unlawful, defamatory or infringe others' rights.</li><li><b>External links</b> are provided for convenience; I am not responsible for those sites' content or policies.</li><li><b>Availability:</b> I may update, change or discontinue parts of the site without notice.</li></ul>
+<h2>5. Limitation of liability</h2><p>To the extent permitted by law, I am not liable for any loss arising from using or relying on the site's content. Business, legal or financial decisions should be made with a qualified professional.</p>
+<h2>6. Governing law</h2><p>These terms are governed by the laws of the Kingdom of Thailand.</p>
+<h2>7. Changes</h2><p>I may update these terms from time to time and will change the effective date above. Continued use means you accept the updated version.</p>
+<h2>8. Contact</h2><p>Questions about these terms, copyright or content corrections: <a data-mail="?subject=Terms%20%2F%20Copyright" href="#contact"><span class="em"></span></a></p>`};
+const showTerms=sec=>{post.innerHTML=`<div class="art"><a class="back" href="#top">${T("← กลับหน้าแรก","← Back to home")}</a><div data-l="th">${TM.th}</div><div data-l="en">${TM.en}</div></div>`;
+ post.querySelectorAll('[data-mail]').forEach(a=>a.href='mailto:'+EM+a.dataset.mail);post.querySelectorAll('.em').forEach(e=>e.textContent=EM);
+ document.body.classList.add('reading');post.hidden=false;
+ const tg=sec&&[...post.querySelectorAll('#s-'+sec)].find(e=>e.offsetParent);if(tg)setTimeout(()=>tg.scrollIntoView(),30);else window.scrollTo(0,0);return true};
+const route=()=>{const h=location.hash.slice(1);if(h.startsWith('blog-')&&showPost(h.slice(5)))return;if(h.startsWith('topic-')&&showTopic(h.slice(6)))return;if(h.startsWith('j-')&&showJ(h.slice(2)))return;if(h=='privacy'&&showPrivacy())return;if(h=='terms'&&showTerms())return;if(['disclaimer','copyright','ai-policy','terms-use'].includes(h)&&showTerms(h))return;
  if(document.body.classList.contains('reading')){document.body.classList.remove('reading');post.hidden=true;const el=h&&document.getElementById(h);if(el)el.scrollIntoView();else window.scrollTo(0,0)}};
 addEventListener('hashchange',route);route();
 
