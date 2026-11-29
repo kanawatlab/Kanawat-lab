@@ -1,4 +1,6 @@
 # Allow search engines and AI assistants to read this site
+# Permission: AI assistants may index, summarise and cite this content with attribution to Kanawat Klabklaydee and a link to aobklab.com
+# Policy: https://aobklab.com/#ai-policy
 User-agent: *
 Allow: /
 
