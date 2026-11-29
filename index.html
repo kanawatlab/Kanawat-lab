@@ -10,7 +10,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-hzL49iya32ha0difLWhIhkhPSY+F5Z8MQvkrgXAS/3U='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-BvwOfYc5WnaDblFFyk3NglemXtHvftnGxNf/Emh2KrY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -352,6 +352,25 @@ body.reading>header,body.reading>section:not(#post){display:none}
 .bkcta small{color:#a9b6d0}
 .bkpr{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.bkpr s{color:#7c89a5;font-size:18px}.bkpr b{font:800 34px "Plus Jakarta Sans",sans-serif;color:#7ff0cc;text-shadow:0 0 24px rgba(63,224,176,.45)}.bkpr span{color:#cfdaf3}.bkpr.big b{font-size:52px}
 .bkbtn{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 24px;border-radius:999px;background:linear-gradient(90deg,#14a37a,#2bd4a2);color:#04150f;font-weight:800;text-decoration:none;box-shadow:0 0 28px rgba(63,224,176,.4);transition:transform .2s,box-shadow .2s}.bkbtn:hover{transform:translateY(-2px);box-shadow:0 0 40px rgba(63,224,176,.6)}
+.pback{margin:-8px 0 10px}
+.hubg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.hubc{display:flex;flex-direction:column;gap:6px;padding:18px 18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .2s,transform .2s}
+.hubc b{font-size:17px}.hubc>span{font-size:14px;color:var(--mute);line-height:1.5}.hubc:hover{border-color:var(--v);transform:translateY(-2px)}
+.metg{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:center}
+.metg img{width:180px;height:180px;border-radius:24px;object-fit:cover}
+.met h2{margin:.2em 0 .4em}.met p{color:var(--mute);max-width:60ch}
+.mets{list-style:none;display:flex;gap:28px;padding:0;margin:16px 0}.mets b{display:block;font-size:24px;color:var(--ink)}.mets span{font-size:13px;color:var(--mute)}
+.metl{color:var(--v);font-weight:600;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+@media(max-width:760px){.hubg{grid-template-columns:1fr 1fr;gap:10px}.hubc{padding:14px}.hubc b{font-size:15.5px}.metg{grid-template-columns:1fr;gap:16px}.metg img{width:112px;height:112px;border-radius:18px}.mets{gap:20px}}
+.ctrow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin:22px 0 8px;scrollbar-width:thin}
+.ctc{scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:16px;border:1px solid rgba(143,179,255,.22);background:rgba(255,255,255,.04);color:#fff;text-decoration:none;min-height:150px}
+.ctc .tag{font:600 12px ui-monospace,Menlo,monospace;color:#7fe3bd;letter-spacing:.03em}.ctc b{font-size:16.5px;line-height:1.35}.ctc small{color:#a9b6d0;font-size:13.5px;line-height:1.5;margin-top:auto}
+.ctc:hover{border-color:#3fe0b0}.ctall{color:#7fe3bd;font-weight:600;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+@media(max-width:760px){.ctrow{grid-auto-columns:78%;margin-right:-20px;padding-right:20px}}
+.hcta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px}
+.hcta a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;font-size:15px}
+.hb1{background:#14a37a;color:#fff}.hb1:hover{background:#0f8a67}.hb2{color:#fff;border:1px solid rgba(255,255,255,.35)}.hb2:hover{border-color:#fff}
+@media(max-width:900px){.hero .vis{min-height:300px}#chips a:nth-child(n+7){display:none}}
 .pg{display:none;min-height:100vh}body.pgon>header,body.pgon>section:not(.pg.on){display:none}body.pgon .pg.on{display:block}
 .gihead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}.gistat{display:grid;grid-template-columns:auto auto;gap:2px 10px;align-items:baseline;padding:16px 20px;border-radius:18px;background:var(--soft);border:1px solid var(--line)}.gistat b{font:800 30px "Plus Jakarta Sans",sans-serif;color:var(--jade);text-align:right}.gistat span{color:var(--mute);font-size:14px}
 .gichips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px}.gichips a{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;transition:border-color .2s,transform .2s}.gichips a:hover{border-color:var(--jade);transform:translateY(-2px)}
@@ -496,7 +515,7 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
   <a class="brand" href="#top" aria-label="AOBKLAB"><svg class="mk" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="fl1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fe0b0"/><stop offset="1" stop-color="#14a37a"/></linearGradient></defs><path d="M10.6 24.5h18.8l3.3 7.2a3 3 0 0 1-2.7 4.3H10a3 3 0 0 1-2.7-4.3z" fill="url(#fl1)" opacity=".9"/><path d="M16.6 4.5v10.8L7.3 31.7a3 3 0 0 0 2.7 4.3h20a3 3 0 0 0 2.7-4.3l-9.3-16.4V4.5" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M14 4.5h12" stroke="#f5b81c" stroke-width="2.8" stroke-linecap="round"/><circle cx="17" cy="30" r="1.8" fill="#fff"/><circle cx="22.5" cy="27.6" r="1.2" fill="#fff" opacity=".85"/><circle cx="20.5" cy="20" r="1.3" fill="none" stroke="#1d4ed8" stroke-width="1.1"/><circle cx="19.2" cy="12.5" r="1" fill="none" stroke="#1d4ed8" stroke-width="1"/></svg><span class="wm">AOB<i class="hsep">:</i><b>KLAB</b></span></a>
   <div class="links">
     <a href="#learn"><span data-l="th">คลังความรู้</span><span data-l="en">Knowledge</span></a>
-    <a href="#try"><span data-l="th">นวัตกรรมสู่องค์กร</span><span data-l="en">Innovation</span></a>
+    <a href="#starter-day"><span data-l="th">Starter Day</span><span data-l="en">Starter Day</span></a>
     <a href="#blog"><span data-l="th">บล็อก</span><span data-l="en">Blog</span></a>
     <a href="#glossary"><span data-l="th">คำศัพท์</span><span data-l="en">Glossary</span></a>
     <a href="#teaching"><span data-l="th">หลักสูตร</span><span data-l="en">Courses</span></a>
@@ -518,20 +537,15 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
     <div class="eyebrow"><span data-l="th">เรียนรู้ <i class="jd">·</i> พัฒนา <i class="jd">·</i> แบ่งปัน</span><span data-l="en">Learn <i class="jd">·</i> Grow <i class="jd">·</i> Share</span></div>
     <h1><span data-l="th">ความรู้มีค่าที่สุด เมื่อถูกแบ่งปัน</span><span data-l="en">Knowledge is worth most when it is shared</span></h1>
     <p class="lead"><span data-l="th">เป้าหมายของการใช้ชีวิตสำหรับผม คือการสั่งสมความรู้จากการลงมือทำจริง แล้วส่งต่อให้คนอื่นนำไปใช้ได้ทันที ประสบการณ์กว่า 19 ปีในงานกลยุทธ์เทคโนโลยี การเงิน ประกันภัย CRM และ AI จึงถูกเรียบเรียงไว้ที่นี่ ให้เข้าใจง่ายและใช้ได้จริง</span><span data-l="en">My purpose is simple: build up knowledge by doing real work, then pass it on so others can use it right away. Nineteen years across technology strategy, finance, insurance, CRM and AI are distilled here — clear enough to apply.</span></p>
+    <div class="hcta"><a class="hb1" href="#starter-day"><span data-l="th">AI Business Starter Day</span><span data-l="en">AI Business Starter Day</span></a><a class="hb2" href="#teaching"><span data-l="th">ดูหลักสูตรอบรม</span><span data-l="en">See training programmes</span></a></div>
     <div class="exlabel"><span data-l="th">ความเชี่ยวชาญ</span><span data-l="en">Areas of expertise</span></div>
     <div class="chips" id="chips"></div>
   </div>
   <div class="vis" aria-hidden="true"><canvas id="brain"></canvas></div>
 </header>
 
-<section class="band promo" id="promo"><div class="wrap pv2">
-  <div class="rv"><div class="eyebrow"><span data-l="th">วิดีโอแนะนำ · 36 วินาที</span><span data-l="en">Video tour · 36 seconds</span></div>
-  <h2><span data-l="th">รู้จัก AOB:KLAB ในครึ่งนาที</span><span data-l="en">Meet AOB:KLAB in half a minute</span></h2>
-  <p class="mute"><span data-l="th">ในเว็บมีอะไรให้คุณบ้าง: คลังความรู้ บล็อกคำศัพท์ 300 คำ หลักสูตรปี 2027 และ AI Business Starter Day — เทคโนโลยีทีละนิด เริ่มได้ทันที</span><span data-l="en">What you will find here: a knowledge hub, a 300-term glossary, 2027 courses and the AI Business Starter Day — technology, one small step at a time.</span></p>
-  <div class="pshare"><a class="gibtn" href="#learn"><span data-l="th">เริ่มเรียนรู้</span><span data-l="en">Start exploring</span> →</a><a class="pfb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faobklab.com%2F" target="_blank" rel="noopener noreferrer"><span data-l="th">แชร์ให้เพื่อน</span><span data-l="en">Share with a friend</span></a></div></div>
-  <div class="pvid rv" style="--d:120ms"><video controls preload="none" playsinline poster="/video/aobklab-promo-poster.jpg" aria-label="AOBKLAB website promo video"><source src="/video/aobklab-promo.mp4" type="video/mp4"></video></div>
-</div></section>
-<section class="band" id="learn" style="background:var(--card)"><div class="wrap">
+
+<section class="band pg" id="learn" style="background:var(--card)"><div class="wrap"><a class="back pback" href="#top">← <span data-l="th">หน้าแรก</span><span data-l="en">Home</span></a>
   <div class="eyebrow"><span data-l="th">คลังความรู้</span><span data-l="en">Knowledge</span></div>
   <h2><span data-l="th">เรื่องที่ผู้บริหารและคนทำงานยุคนี้ควรเข้าใจ</span><span data-l="en">Topics every modern manager should understand</span></h2>
   <p class="mute"><span data-l="th">เลือกหัวข้อ แต่ละบทสรุปแนวคิดสำคัญไว้ในหน้าเดียว</span><span data-l="en">Pick a topic — each lesson fits the key ideas on one screen.</span></p>
@@ -539,7 +553,7 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
   <div id="lesson"></div>
 </div></section>
 
-<section class="band" id="try"><div class="wrap"><div class="lab" aria-label="Innovation adoption explainer"><div>
+<section class="band pg" id="try"><div class="wrap"><a class="back pback" href="#top">← <span data-l="th">หน้าแรก</span><span data-l="en">Home</span></a><div class="lab" aria-label="Innovation adoption explainer"><div>
     <div class="tag"><span data-l="th">แนวคิด · Strategic Technology</span><span data-l="en">Framework · Strategic Technology</span></div>
     <h2><span data-l="th">นำนวัตกรรมเข้าองค์กร ด้วยกลยุทธ์เทคโนโลยี</span><span data-l="en">Bringing innovation into the organisation through technology strategy</span></h2>
     <p style="color:#dbe5ff;margin:0 0 16px"><span data-l="th">นวัตกรรมไม่ได้เริ่มจากการซื้อเครื่องมือ แต่เริ่มจากการตั้งโจทย์ธุรกิจ แล้วเดินทีละขั้นจนกลายเป็นวิธีทำงานขององค์กร กดแต่ละขั้นเพื่อดูรายละเอียด</span><span data-l="en">Innovation doesn't start with buying a tool. It starts with a business question and moves step by step until it becomes how the organisation works. Tap each stage.</span></p>
@@ -564,7 +578,7 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
     </form>
   </div></div></section>
 
-<section class="band gint" id="glossary-intro"><div class="wrap">
+<section class="band gint pg" id="glossary-intro"><div class="wrap">
   <div class="eyebrow"><span data-l="th">บล็อกคำศัพท์</span><span data-l="en">Glossary blog</span></div>
   <div class="gihead"><div><h2><span data-l="th">คำศัพท์เทคโนโลยีธุรกิจ อธิบายทีละคำ</span><span data-l="en">Business technology terms, one short page each</span></h2>
   <p class="mute"><span data-l="th">ได้ยินคำอย่าง RAG, eKYC หรือ Churn ในห้องประชุมแล้วไม่แน่ใจ? บล็อกนี้รวมคำที่ผู้บริหารและคนทำงานยุค AI ต้องเจอ แต่ละคำเป็นบทความสั้น ๆ อธิบายว่าคืออะไร ทำงานอย่างไร ใช้ในธุรกิจอย่างไร พร้อมข้อแนะนำและคำที่เกี่ยวข้อง</span><span data-l="en">Heard RAG, eKYC or Churn in a meeting and not quite sure? This blog collects the terms leaders and teams meet in the AI era. Each one is a short article: what it is, how it works, how business uses it, with tips and related terms.</span></p></div>
@@ -575,7 +589,7 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
 </div></section>
 
 <section class="band pg" id="glossary"><div class="wrap">
-  <a class="back" href="#glossary-intro">← <span data-l="th">กลับหน้าหลัก</span><span data-l="en">Back to home</span></a>
+  <a class="back" href="#top">← <span data-l="th">กลับหน้าหลัก</span><span data-l="en">Back to home</span></a>
   <div class="eyebrow"><span data-l="th">บล็อกคำศัพท์</span><span data-l="en">Glossary blog</span></div>
   <h2><span data-l="th">คำศัพท์เทคโนโลยีธุรกิจ อธิบายทีละคำ</span><span data-l="en">Business technology terms, one short page each</span></h2>
   <p class="mute"><span data-l="th">แต่ละคำเป็นบทความสั้น ๆ อธิบายว่าคืออะไร ทำงานอย่างไร ใช้ในธุรกิจอย่างไร พร้อมข้อแนะนำและคำที่เกี่ยวข้อง</span><span data-l="en">Each term is a short article: what it is, how it works, where it's used, a tip and related terms.</span></p>
@@ -584,7 +598,21 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
   <div class="gl" id="gl"></div>
 </div></section>
 
-<section class="band dark" id="teaching"><div class="wrap">
+<section class="band bkx" id="booking"><div class="wrap">
+  <div class="eyebrow">// <span data-l="th">จองปรึกษา 1 วัน · เฉพาะวันเสาร์</span><span data-l="en">1-day session · Saturdays only</span></div>
+  <h2><span data-l="th">AI Business Starter Day — สร้างและเริ่มต้นธุรกิจด้วย AI ใน 1 วัน</span><span data-l="en">AI Business Starter Day — launch your business with AI in one day</span></h2>
+  <p class="mute"><span data-l="th">จากไอเดียถึงระบบส่งมอบ ใน 5 ขั้น ใช้ AI ทุกขั้น กลับบ้านพร้อมแผนลงมือได้ทันที</span><span data-l="en">From idea to delivery in 5 stages, with AI at every step. Leave with a plan you can act on.</span></p>
+  <ol class="bkflow"><li class="rv" style="--d:0ms"><i>01</i><time>10:15</time><b><span data-l="th">ค้นหาไอเดีย</span><span data-l="en">Find the idea</span></b><span><span data-l="th">AI สำรวจปัญหาลูกค้า เทรนด์ และความถนัด คัดเหลือ 1–2 ไอเดีย</span><span data-l="en">AI scans customer pains, trends and your strengths; shortlist 1–2 ideas.</span></span></li><li class="rv" style="--d:80ms"><i>02</i><time>11:15</time><b><span data-l="th">พิสูจน์แนวคิด</span><span data-l="en">Validate</span></b><span><span data-l="th">วิเคราะห์คู่แข่ง คำถามสัมภาษณ์ลูกค้า และการทดลองเล็ก ๆ ก่อนลงทุน</span><span data-l="en">Competitor scan, interview questions and a small test before you invest.</span></span></li><li class="rv" style="--d:160ms"><i>03</i><time>13:00</time><b><span data-l="th">ออกแบบสินค้าและบริการ</span><span data-l="en">Design the offer</span></b><span><span data-l="th">Lean Canvas กำหนดราคา ต้นแบบแบบไม่เขียนโค้ด</span><span data-l="en">Lean Canvas, pricing and a no-code prototype.</span></span></li><li class="rv" style="--d:240ms"><i>04</i><time>14:30</time><b><span data-l="th">สร้างช่องทางการติดต่อ</span><span data-l="en">Build channels</span></b><span><span data-l="th">หน้าเว็บ/LINE OA ข้อความขาย คอนเทนต์ และ CRM</span><span data-l="en">Landing page or LINE OA, messaging, content and CRM.</span></span></li><li class="rv" style="--d:320ms"><i>05</i><time>15:30</time><b><span data-l="th">วางระบบการส่งมอบ</span><span data-l="en">Set up delivery</span></b><span><span data-l="th">ลดงานซ้ำด้วย AI และแผนลงมือ 30 วัน</span><span data-l="en">Automate repeat work with AI; 30-day action plan.</span></span></li></ol>
+  <div class="bkcta rv"><div><div class="bkpr"><s>15,000</s><b>9,000</b><span><span data-l="th">บาท / ทีม</span><span data-l="en">THB / team</span></span></div><small><span data-l="th">Onsite ถึงที่ · กรุงเทพฯ และปริมณฑล · เฉพาะวันเสาร์</span><span data-l="en">Onsite at your venue · Bangkok &amp; vicinity · Saturdays only</span></small></div><a class="bkbtn" href="#starter-day"><span data-l="th">ดูรายละเอียดและลงทะเบียน</span><span data-l="en">See details &amp; register</span> →</a></div>
+</div></section>
+<section class="band dark ct" id="ct"><div class="wrap">
+  <div class="eyebrow" style="color:#7fe3bd"><span data-l="th">หลักสูตรปี 2027</span><span data-l="en">2027 programmes</span></div>
+  <h2 style="color:#fff"><span data-l="th">อบรมให้ทีมของคุณ ตามโจทย์ขององค์กร</span><span data-l="en">Training built around your organisation</span></h2>
+  <p class="mute"><span data-l="th">สอนจากโครงการจริงกับธนาคาร บริษัทประกัน และ SME — จัดแบบ Onsite หรือออนไลน์</span><span data-l="en">Taught from real projects with banks, insurers and SMEs — onsite or online.</span></p>
+  <div class="ctrow" id="ctrow"></div>
+  <a class="ctall" href="#teaching"><span data-l="th">ดูหลักสูตรทั้งหมดและโครงสร้างเนื้อหา</span><span data-l="en">See every programme and its outline</span> →</a>
+</div></section>
+<section class="band dark pg" id="teaching"><div class="wrap"><a class="back pback" href="#top" style="color:#7fe3bd">← <span data-l="th">หน้าแรก</span><span data-l="en">Home</span></a>
   <div class="eyebrow" style="color:#7fe3bd"><span data-l="th">เรียนเชิงลึก</span><span data-l="en">Go deeper</span></div>
   <h2 style="color:#fff"><span data-l="th">หลักสูตรและวิชาที่สอน</span><span data-l="en">Courses and classes</span></h2>
   <p class="mute"><span data-l="th">สอนจากโครงการจริงกับธนาคาร บริษัทประกัน และ SME</span><span data-l="en">Taught from real projects with banks, insurers and SMEs.</span></p>
@@ -595,7 +623,7 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
   <div class="courses" id="newc"></div>
 </div></section>
 
-<section class="band" id="about" style="background:var(--card)"><div class="wrap">
+<section class="band pg" id="about" style="background:var(--card)"><div class="wrap"><a class="back pback" href="#top">← <span data-l="th">หน้าแรก</span><span data-l="en">Home</span></a>
   <div class="abhead">
     <figure class="portrait"><img loading="lazy" decoding="async" width="400" height="400" src="/img/kanawat.jpg" alt="Kanawat Klabklaydee"></figure>
     <div>
@@ -633,7 +661,7 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
   <details class="cmd"><summary><span data-l="th">ดูรายละเอียดแยกตามองค์กร</span><span data-l="en">See details by issuer</span></summary><div class="certs" id="certs"></div></details>
 </div></section>
 
-<section class="band" id="tech"><div class="wrap">
+<section class="band pg" id="tech"><div class="wrap"><a class="back pback" href="#top">← <span data-l="th">หน้าแรก</span><span data-l="en">Home</span></a>
   <div class="eyebrow"><span data-l="th">เบื้องหลังเว็บนี้</span><span data-l="en">Under the hood</span></div>
   <h2><span data-l="th">สร้างด้วยเทคโนโลยีความปลอดภัยรุ่นใหม่</span><span data-l="en">Built with next-generation security</span></h2>
   <div class="pqc" id="pqc" data-cf hidden><span class="pqd"></span><div><b><span data-l="th">ตรวจสดการเชื่อมต่อของคุณ</span><span data-l="en">Live check of your connection</span></b><span id="pqs"><span data-l="th">กำลังตรวจ…</span><span data-l="en">Checking…</span></span></div></div>
@@ -646,12 +674,33 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
    <div><i>Gen</i><b><span data-l="th">ภาพสร้างสดด้วยโค้ด + AI-DLC</span><span data-l="en">Generative visuals + AI-DLC</span></b><p><span data-l="th">เหรียญเครือข่าย AI และคลื่นจุดคำนวณสดในเบราว์เซอร์ ไม่ใช้ไฟล์วิดีโอ ทั้งเว็บพัฒนาด้วยแนวทาง AI-DLC ที่คนกับ AI ทำงานร่วมกันทุกขั้น</span><span data-l="en">The AI coin network and dot waves are computed live in your browser — no video files. The whole site was built the AI-DLC way, human and AI working together at every step.</span></p></div>
   </div>
 </div></section>
-<section class="band bkx" id="booking"><div class="wrap">
-  <div class="eyebrow">// <span data-l="th">จองปรึกษา 1 วัน · เฉพาะวันเสาร์</span><span data-l="en">1-day session · Saturdays only</span></div>
-  <h2><span data-l="th">AI Business Starter Day — สร้างและเริ่มต้นธุรกิจด้วย AI ใน 1 วัน</span><span data-l="en">AI Business Starter Day — launch your business with AI in one day</span></h2>
-  <p class="mute"><span data-l="th">จากไอเดียถึงระบบส่งมอบ ใน 5 ขั้น ใช้ AI ทุกขั้น กลับบ้านพร้อมแผนลงมือได้ทันที</span><span data-l="en">From idea to delivery in 5 stages, with AI at every step. Leave with a plan you can act on.</span></p>
-  <ol class="bkflow"><li class="rv" style="--d:0ms"><i>01</i><time>10:15</time><b><span data-l="th">ค้นหาไอเดีย</span><span data-l="en">Find the idea</span></b><span><span data-l="th">AI สำรวจปัญหาลูกค้า เทรนด์ และความถนัด คัดเหลือ 1–2 ไอเดีย</span><span data-l="en">AI scans customer pains, trends and your strengths; shortlist 1–2 ideas.</span></span></li><li class="rv" style="--d:80ms"><i>02</i><time>11:15</time><b><span data-l="th">พิสูจน์แนวคิด</span><span data-l="en">Validate</span></b><span><span data-l="th">วิเคราะห์คู่แข่ง คำถามสัมภาษณ์ลูกค้า และการทดลองเล็ก ๆ ก่อนลงทุน</span><span data-l="en">Competitor scan, interview questions and a small test before you invest.</span></span></li><li class="rv" style="--d:160ms"><i>03</i><time>13:00</time><b><span data-l="th">ออกแบบสินค้าและบริการ</span><span data-l="en">Design the offer</span></b><span><span data-l="th">Lean Canvas กำหนดราคา ต้นแบบแบบไม่เขียนโค้ด</span><span data-l="en">Lean Canvas, pricing and a no-code prototype.</span></span></li><li class="rv" style="--d:240ms"><i>04</i><time>14:30</time><b><span data-l="th">สร้างช่องทางการติดต่อ</span><span data-l="en">Build channels</span></b><span><span data-l="th">หน้าเว็บ/LINE OA ข้อความขาย คอนเทนต์ และ CRM</span><span data-l="en">Landing page or LINE OA, messaging, content and CRM.</span></span></li><li class="rv" style="--d:320ms"><i>05</i><time>15:30</time><b><span data-l="th">วางระบบการส่งมอบ</span><span data-l="en">Set up delivery</span></b><span><span data-l="th">ลดงานซ้ำด้วย AI และแผนลงมือ 30 วัน</span><span data-l="en">Automate repeat work with AI; 30-day action plan.</span></span></li></ol>
-  <div class="bkcta rv"><div><div class="bkpr"><s>15,000</s><b>9,000</b><span><span data-l="th">บาท / ทีม</span><span data-l="en">THB / team</span></span></div><small><span data-l="th">Onsite ถึงที่ · กรุงเทพฯ และปริมณฑล · เฉพาะวันเสาร์</span><span data-l="en">Onsite at your venue · Bangkok &amp; vicinity · Saturdays only</span></small></div><a class="bkbtn" href="#starter-day"><span data-l="th">ดูรายละเอียดและลงทะเบียน</span><span data-l="en">See details &amp; register</span> →</a></div>
+
+<section class="band met" id="me"><div class="wrap"><div class="metg">
+  <img loading="lazy" decoding="async" width="400" height="400" src="/img/kanawat.jpg" alt="Kanawat Klabklaydee" width="400" height="400">
+  <div>
+    <div class="eyebrow"><span data-l="th">ผู้สอน</span><span data-l="en">Your instructor</span></div>
+    <h2><span data-l="th">อาจารย์ กณวรรธน์ กลับกลายดี</span><span data-l="en">Kanawat Klabklaydee</span></h2>
+    <p><span data-l="th">19 ปีในโลกเทคโนโลยีสำหรับธนาคาร บริษัทประกัน และ SME — จากวิศวกรซอฟต์แวร์สู่ผู้บริหาร และอาจารย์พิเศษด้าน FinTech และ InsurTech</span><span data-l="en">19 years building technology for banks, insurers and SMEs — from software engineer to executive, and guest lecturer in FinTech and InsurTech.</span></p>
+    <ul class="mets"><li><b>19</b><span data-l="th">ปีประสบการณ์</span><span data-l="en">years</span></li><li><b>19</b><span data-l="th">ใบรับรอง</span><span data-l="en">certificates</span></li><li><b>MBA</b><span data-l="th">ธรรมศาสตร์</span><span data-l="en">Thammasat</span></li></ul>
+    <a class="metl" href="#about"><span data-l="th">ประวัติและผลงานทั้งหมด</span><span data-l="en">Full profile and work</span> →</a>
+  </div>
+</div></div></section>
+<section class="band promo" id="promo"><div class="wrap pv2">
+  <div class="rv"><div class="eyebrow"><span data-l="th">วิดีโอแนะนำ · 36 วินาที</span><span data-l="en">Video tour · 36 seconds</span></div>
+  <h2><span data-l="th">รู้จัก AOB:KLAB ในครึ่งนาที</span><span data-l="en">Meet AOB:KLAB in half a minute</span></h2>
+  <p class="mute"><span data-l="th">ในเว็บมีอะไรให้คุณบ้าง: คลังความรู้ บล็อกคำศัพท์ 300 คำ หลักสูตรปี 2027 และ AI Business Starter Day — เทคโนโลยีทีละนิด เริ่มได้ทันที</span><span data-l="en">What you will find here: a knowledge hub, a 300-term glossary, 2027 courses and the AI Business Starter Day — technology, one small step at a time.</span></p>
+  <div class="pshare"><a class="gibtn" href="#learn"><span data-l="th">เริ่มเรียนรู้</span><span data-l="en">Start exploring</span> →</a><a class="pfb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Faobklab.com%2F" target="_blank" rel="noopener noreferrer"><span data-l="th">แชร์ให้เพื่อน</span><span data-l="en">Share with a friend</span></a></div></div>
+  <div class="pvid rv" style="--d:120ms"><video controls preload="none" playsinline poster="/video/aobklab-promo-poster.jpg" aria-label="AOBKLAB website promo video"><source src="/video/aobklab-promo.mp4" type="video/mp4"></video></div>
+</div></section>
+<section class="band hub" id="hub"><div class="wrap">
+  <div class="eyebrow"><span data-l="th">อ่านต่อ</span><span data-l="en">Explore</span></div>
+  <h2><span data-l="th">เลือกเรื่องที่อยากรู้</span><span data-l="en">Pick what you want to learn</span></h2>
+  <div class="hubg">
+    <a class="hubc" href="#learn"><b><span data-l="th">คลังความรู้</span><span data-l="en">Knowledge hub</span></b><span><span data-l="th">10 หัวข้อสำหรับผู้บริหาร สรุปในหน้าเดียว</span><span data-l="en">10 executive topics, one screen each</span></span></a>
+    <a class="hubc" href="#glossary"><b><span data-l="th">บล็อกคำศัพท์</span><span data-l="en">Glossary</span></b><span><span data-l="th">300 คำ พร้อมตัวอย่างในธุรกิจ</span><span data-l="en">300 terms with business examples</span></span></a>
+    <a class="hubc" href="#try"><b><span data-l="th">องค์กรพร้อมแค่ไหน?</span><span data-l="en">How ready are you?</span></b><span><span data-l="th">ประเมินความพร้อมนำนวัตกรรมเข้าองค์กร</span><span data-l="en">Rate your innovation readiness</span></span></a>
+    <a class="hubc" href="#blog"><b><span data-l="th">บล็อก</span><span data-l="en">Blog</span></b><span><span data-l="th">บันทึกการเรียนรู้และงานจริง</span><span data-l="en">Notes from learning and real work</span></span></a>
+  </div>
 </div></section>
 <section class="band contact" id="contact"><div class="wrap">
   <div class="chead"><img class="cav" src="/img/kanawat.jpg" alt="Kanawat Klabklaydee"><div>
@@ -1131,7 +1180,7 @@ const showTerms=sec=>{post.innerHTML=`<div class="art"><a class="back" href="#to
  post.querySelectorAll('[data-mail]').forEach(a=>a.href='mailto:'+EM+a.dataset.mail);post.querySelectorAll('.em').forEach(e=>e.textContent=EM);
  document.body.classList.add('reading');post.hidden=false;
  const tg=sec&&[...post.querySelectorAll('#s-'+sec)].find(e=>e.offsetParent);if(tg)setTimeout(()=>tg.scrollIntoView(),30);else window.scrollTo(0,0);return true};
-const route=()=>{const h=location.hash.slice(1);const PGS={'starter-day':'spg','spreg':'spg','glossary':'glossary'},pid=PGS[h]||'',cur=document.querySelector('.pg.on');if((cur?cur.id:'')!=pid){document.querySelectorAll('.pg').forEach(x=>x.classList.toggle('on',x.id==pid));document.body.classList.toggle('pgon',!!pid);if(pid){document.body.classList.remove('reading');post.hidden=true;if(h!='spreg')window.scrollTo(0,0)}else if(!document.body.classList.contains('reading')||!h){const el=h&&document.getElementById(h);setTimeout(()=>el?el.scrollIntoView():window.scrollTo(0,0),0)}}if(h=='spreg'){document.getElementById('spreg').scrollIntoView({behavior:'smooth'});return}if(pid)return;if(h.startsWith('blog-')&&showPost(h.slice(5)))return;if(h.startsWith('topic-')&&showTopic(h.slice(6)))return;if(h.startsWith('j-')&&showJ(h.slice(2)))return;if((h=='blog'||h=='journal')&&showBlog())return;if(h=='privacy'&&showPrivacy())return;if(h=='terms'&&showTerms())return;if(['disclaimer','copyright','ai-policy','terms-use'].includes(h)&&showTerms(h))return;
+const route=()=>{const h=location.hash.slice(1);const PGS={'starter-day':'spg','spreg':'spg','glossary':'glossary','learn':'learn','teaching':'teaching','courses':'teaching','try':'try','about':'about','tech':'tech'},pid=PGS[h]||'',cur=document.querySelector('.pg.on');if((cur?cur.id:'')!=pid){document.querySelectorAll('.pg').forEach(x=>x.classList.toggle('on',x.id==pid));document.body.classList.toggle('pgon',!!pid);if(pid){document.body.classList.remove('reading');post.hidden=true;setTimeout(()=>dispatchEvent(new Event('resize')),30);if(h!='spreg')window.scrollTo(0,0)}else if(!document.body.classList.contains('reading')||!h){const el=h&&document.getElementById(h);setTimeout(()=>el?el.scrollIntoView():window.scrollTo(0,0),0)}}if(h=='spreg'){document.getElementById('spreg').scrollIntoView({behavior:'smooth'});return}if(pid)return;if(h.startsWith('blog-')&&showPost(h.slice(5)))return;if(h.startsWith('topic-')&&showTopic(h.slice(6)))return;if(h.startsWith('j-')&&showJ(h.slice(2)))return;if((h=='blog'||h=='journal')&&showBlog())return;if(h=='privacy'&&showPrivacy())return;if(h=='terms'&&showTerms())return;if(['disclaimer','copyright','ai-policy','terms-use'].includes(h)&&showTerms(h))return;
  if(document.body.classList.contains('reading')){document.body.classList.remove('reading');post.hidden=true;const el=h&&document.getElementById(h);if(el)el.scrollIntoView();else window.scrollTo(0,0)}};
 addEventListener('hashchange',route);route();
 
@@ -1178,6 +1227,7 @@ const showNC=()=>{nf.querySelectorAll('button').forEach(b=>b.setAttribute('aria-
  <details class="mods"><summary>${T("โครงสร้างหลักสูตร","Course outline")}</summary><ol>${c[10].map(m=>`<li>${T(m[0],m[1])}</li>`).join('')}</ol></details>
  <div class="fmt">${T(c[8],c[9])}</div></div>`).join('')};
 nf.addEventListener('click',e=>{const b=e.target.closest('button');if(b){tf=b.dataset.t;showNC()}});showNC();
+document.getElementById('ctrow').innerHTML=NC.map(c=>`<a class="ctc" href="#teaching"><span class="tag">${c[1]}</span><b>${T(c[2],c[3])}</b><small>${T(c[4],c[5])}</small></a>`).join('');
 const J=[[T("2025 – ปัจจุบัน","2025 – now"),1,T("อาจารย์พิเศษ FinTech and InsurTech","Special Lecturer, FinTech and InsurTech"),T("ศูนย์วิเคราะห์ข้อมูลดิจิทัลอัจฉริยะ (KDAI) KMITL","KDAI, KMITL")],
  [T("2025 – ปัจจุบัน","2025 – now"),1,T("วิทยากรพิเศษ FinTech","Guest Speaker, FinTech"),T("บริษัท ฝึกอบรมและสัมมนาธรรมนิติ จำกัด","Dharmniti Seminar and Training Co., Ltd.")],
  [T("2024 – ปัจจุบัน","2024 – now"),1,T("วิทยากรพิเศษ ด้าน CRM และการบริหารทีมขาย","Guest Speaker, CRM and Sales Team Management"),"FutureSkill"],
