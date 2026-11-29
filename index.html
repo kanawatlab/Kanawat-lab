@@ -10,7 +10,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-v1fS3xt5xBnLHfFkNEm9kovxfat32lLbbFlXuwS7aao='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-zoRATJtr789OdepgISBiiCKOAME/MXn0QrZ17J1Lc28='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22cg%22%20cx%3D%22.35%22%20cy%3D%22.3%22%20r%3D%22.85%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff6c8%22/%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23f5c542%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a8740c%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath%20d%3D%22M19%2023V8%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M19%202.6l3.6%203.6-3.6%203.6-3.6-3.6z%22%20fill%3D%22%232563eb%22%20stroke%3D%22%230a2580%22%20stroke-width%3D%22.8%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%226.2%22%20r%3D%221.1%22%20fill%3D%22%23ffd34d%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2224%22%20r%3D%2214%22%20fill%3D%22url%28%23cg%29%22%20stroke%3D%22%238a5e08%22%20stroke-width%3D%221%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2224%22%20r%3D%2210.4%22%20fill%3D%22none%22%20stroke%3D%22%238a5e08%22%20stroke-opacity%3D%22.6%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2215.4%22%20y%3D%2220.4%22%20width%3D%227.2%22%20height%3D%227.2%22%20rx%3D%22.6%22%20fill%3D%22%230b2a8a%22%20stroke%3D%22%238a5e08%22%20stroke-width%3D%221%22/%3E%3Cg%20fill%3D%22%238a5e08%22%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2216%22%20r%3D%221.4%22/%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%2224%22%20r%3D%221.4%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2232%22%20r%3D%221.4%22/%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%2224%22%20r%3D%221.4%22/%3E%3C/g%3E%3Cpath%20d%3D%22M10%2018.5a10%2010%200%200%201%205.5-4.6%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.75%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M34%206.5l.9%202.3%202.3.9-2.3.9-.9%202.3-.9-2.3-2.3-.9%202.3-.9z%22%20fill%3D%22%23f5c542%22/%3E%3Cpath%20d%3D%22M5%209l.6%201.4%201.4.6-1.4.6L5%2013l-.6-1.4L3%2011l1.4-.6z%22%20fill%3D%22%23f5c542%22/%3E%3C/svg%3E">
@@ -197,6 +197,17 @@ body.reading>header,body.reading>section:not(#post){display:none}
 .src a{font-weight:600;color:#1d4ed8}.src small{color:#6b7a90}
 @media(max-width:600px){.pr,.uc{grid-template-columns:1fr}}
 .jd{font-style:normal;color:#3fd4a0;font-weight:900}
+@media (prefers-reduced-motion:no-preference){
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.61,.36,1) var(--d,0s),transform 1s cubic-bezier(.22,.61,.36,1) var(--d,0s);will-change:opacity,transform}
+.rv.rvs{transform:scale(.96)}
+.rv.in{opacity:1;transform:none}
+.art{animation:artIn .7s cubic-bezier(.22,.61,.36,1) both}
+.hin{animation:heroIn 1s cubic-bezier(.22,.61,.36,1) var(--d,0s) both}.hsc{animation-name:heroSc;animation-duration:1.4s}
+@keyframes heroIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes heroSc{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@keyframes artIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.czc{transition:transform .35s ease,box-shadow .35s ease}.czc:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(15,40,90,.08)}
+}
 .art{max-width:760px;margin:0 auto}
 .art h1{margin:6px 0 10px}.art h2{font-size:clamp(20px,2.4vw,24px);margin:30px 0 8px}
 .art .chips{margin:6px 0 0}
@@ -1553,6 +1564,16 @@ document.getElementById('certs').innerHTML=CI.map(c=>`<div class="czc"><div clas
   const body=`ชื่อ / Name: ${v('n')||'-'}\nติดต่อ / Contact: ${c}\nคะแนนความพร้อม / Readiness: ${sc}\n\nโจทย์ธุรกิจ / Business problem:\n${v('p')}\n\n— ส่งจาก aobklab.com`;
   location.href='mailto:'+EM+'?subject='+encodeURIComponent('[AOBKLAB] ขอคำปรึกษาธุรกิจ — '+(v('n')||c))+'&body='+encodeURIComponent(body);
   am.innerHTML=T('กำลังเปิดแอปอีเมลของคุณ… ถ้าไม่ขึ้น ส่งตรงมาที่ '+EM+' ได้เลยครับ','Opening your email app… if nothing happens, write to '+EM)})}
+/* ---------- smooth reveal motion ---------- */
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
+ const mark=(el,d,sc)=>{el.classList.add('rv');if(sc)el.classList.add('rvs');el.style.setProperty('--d',d+'s');io.observe(el)};
+ const isGrid=el=>{const cs=getComputedStyle(el);return el.children.length>=3&&(cs.display.includes('grid')||(cs.display.includes('flex')&&cs.flexWrap=='wrap'))};
+ const walk=(box,base)=>{let i=0;[...box.children].forEach(c=>{if(c.tagName=='SCRIPT')return;
+   if(isGrid(c)){[...c.children].forEach((g,j)=>mark(g,base+Math.min(i*.08,.3)+Math.min(j*.06,.48)))}else mark(c,base+Math.min(i*.08,.4));i++})};
+ document.querySelectorAll('section.band:not(#post) > .wrap').forEach(w=>walk(w,0));
+ const hero=document.getElementById('top');if(hero)[...hero.children].forEach(d=>{if(d.querySelector('canvas')){d.classList.add('hin','hsc');d.style.setProperty('--d','.05s')}else [...d.children].forEach((c,i)=>{c.classList.add('hin');c.style.setProperty('--d',(.15+i*.12)+'s')})});
+}
 /* ---------- copy email ---------- */
 {const b=document.getElementById('cpy'),l=document.getElementById('cpyl');b.addEventListener('click',async()=>{const old=l.innerHTML;try{await navigator.clipboard.writeText(EM);l.innerHTML=T('คัดลอกแล้ว ✓','Copied ✓')}catch(e){l.innerHTML=T('คัดลอกไม่ได้ — '+EM,'Copy blocked — '+EM)}setTimeout(()=>l.innerHTML=old,2200)})}
 /* ---------- language ---------- */
