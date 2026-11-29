@@ -10,7 +10,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-z7u2CPe8mDnC46TWzMdbSTMmsMzEWfhpb5z4eOLxNvE='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-nVDGDgzDJY4EY6Ow1CEVwFAxUBjouBJWIwJDF4E5i00='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -242,6 +242,29 @@ body.reading>header,body.reading>section:not(#post){display:none}
 .cmc small{display:block;font-size:12px;color:#6b7a90;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:200px}.cmc small em{font-style:normal;color:var(--jade);font-weight:700}
 .cmd{margin-top:12px}
 @media (prefers-reduced-motion:reduce){.cmr{animation:none;flex-wrap:wrap;width:auto}.cmr[aria-hidden]{display:none}.cmq{-webkit-mask-image:none;mask-image:none}}
+.cdock{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:10px;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .5s ease,transform .5s cubic-bezier(.22,.61,.36,1),bottom .3s}
+.cdock.on{opacity:1;transform:none;pointer-events:auto}body.ckshow .cdock{bottom:92px}
+.cfab{display:flex;align-items:center;gap:10px;height:58px;padding:0 20px 0 6px;border:0;border-radius:999px;background:linear-gradient(135deg,#14a37a,#0f8f6b);color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer;box-shadow:0 14px 34px -12px rgba(10,110,80,.65);transition:transform .25s ease,box-shadow .25s}
+.cfab:hover{transform:translateY(-2px);box-shadow:0 18px 40px -12px rgba(10,110,80,.75)}
+.cav2{position:relative;width:46px;height:46px;flex:none}.cav2 img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid #fff}
+.cav2::before{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid rgba(255,255,255,.7);animation:cring 2.6s ease-out infinite}
+@keyframes cring{0%{transform:scale(.9);opacity:.9}100%{transform:scale(1.35);opacity:0}}
+.cdot{position:absolute;right:0;bottom:1px;width:12px;height:12px;border-radius:50%;background:#7CFFB2;border:2px solid #0f8f6b}
+.cbub{position:relative;max-width:270px;padding:12px 30px 12px 14px;border-radius:16px 16px 4px 16px;background:#fff;color:var(--ink);font-size:14px;line-height:1.5;box-shadow:0 16px 40px -14px rgba(10,37,128,.45);border:1px solid var(--line);display:none}
+.cbub.show{display:block;animation:cpop .5s cubic-bezier(.22,.61,.36,1)}.cbub b{display:block;margin-bottom:2px}
+.cbx{position:absolute;top:4px;right:6px;width:24px;height:24px;border:0;background:none;font-size:18px;color:#6b7a90;cursor:pointer}
+.cpanel{width:min(330px,calc(100vw - 36px));padding:14px;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:0 24px 60px -18px rgba(10,37,128,.5);display:grid;gap:8px;animation:cpop .35s cubic-bezier(.22,.61,.36,1)}
+.cpanel[hidden]{display:none}
+@keyframes cpop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+.cph{display:flex;gap:10px;align-items:center;padding:2px 2px 8px;border-bottom:1px solid var(--line)}.cph img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.cph b{display:block;font-size:15px}.cph small{font-size:12.5px;color:#4a5a73;display:flex;align-items:center;gap:6px}
+.cdot2{width:8px;height:8px;border-radius:50%;background:#14a37a;display:inline-block;font-style:normal}
+.cact{display:flex;gap:12px;align-items:center;width:100%;text-align:left;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.cact:hover{background:#effaf5;border-color:#bfe9d8;transform:translateX(-2px)}
+.cact>i{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#eef3fb;font-style:normal;font-weight:800;color:#0a66c2;font-size:17px}
+.cact b{display:block;font-size:14.5px}.cact small{display:block;font-size:12.5px;color:#6b7a90}
+@media(max-width:600px){.clab{display:none}.cfab{padding:0 6px}}
+@media (prefers-reduced-motion:reduce){.cav2::before{animation:none}.cdock{transition:none}}
 .art{max-width:760px;margin:0 auto}
 .art h1{margin:6px 0 10px}.art h2{font-size:clamp(20px,2.4vw,24px);margin:30px 0 8px}
 .art .chips{margin:6px 0 0}
@@ -324,9 +347,6 @@ summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-weig
 .clinks a{display:flex!important;gap:12px;align-items:center}
 .clinks a b{margin-left:auto;font-size:18px;opacity:.7}
 .ci{width:40px;height:40px;flex:none;padding:9px;border-radius:50%;background:rgba(255,255,255,.16)}
-.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;gap:8px;min-height:52px;padding:0 20px 0 14px;border-radius:999px;background:var(--jade);color:#fff;text-decoration:none;font-weight:600;box-shadow:0 12px 30px -10px rgba(10,100,70,.6)}
-.fab svg{width:22px;height:22px}.fab:hover{background:#1a43bd}
-body.reading .fab{display:none}
 .ck{position:fixed;left:0;right:0;bottom:0;z-index:30;background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:blur(8px);color:var(--ink);border-top:1px solid var(--line);box-shadow:0 -10px 30px -20px rgba(10,37,128,.5);padding:8px max(5vw,16px) calc(8px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap}
 .ck[hidden]{display:none}
 .ck p.ckt{margin:0;flex:1 1 420px;font-size:14px;color:var(--mute);line-height:1.45}.ck p.ckt b{color:var(--ink)}
@@ -334,7 +354,6 @@ body.reading .fab{display:none}
 .ckb button{min-height:40px;padding:0 16px;border-radius:999px;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
 .cka{background:var(--v);color:#fff;border:1px solid var(--v)}.ckn{background:none;color:var(--ink);border:1.5px solid var(--line)}
 .cklink{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer;min-height:44px}
-body.ckshow .fab{display:none}
 footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
 @media(max-width:900px){.hero,.lesson,.two,.lab{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.cons{grid-template-columns:minmax(0,1fr)}.tl>li{grid-template-columns:minmax(0,1fr);gap:0}.brand{font-size:18px}}
@@ -510,7 +529,17 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
     <a href="https://scholar.google.com/citations?user=siaSFcsAAAAJ&amp;hl=en"><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><span><small>Google Scholar</small><span class="u">Kanawat Klabklaydee</span></span><b>→</b></a>
   </div>
 </div></section>
-<a class="fab" href="#contact" aria-label="Contact"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="m3 7 9 7 9-7"/></svg><span data-l="th">ทักหาผม</span><span data-l="en">Say hi</span></a>
+<div class="cdock" id="cdock">
+ <div class="cbub" id="cbub" role="status"><button type="button" class="cbx" id="cbx" aria-label="Close">×</button><b><span data-l="th">สวัสดีครับ 👋</span><span data-l="en">Hi there 👋</span></b><span data-l="th">มีโจทย์ธุรกิจหรืออยากชวนไปบรรยาย คุยกับผมได้เลย</span><span data-l="en">Got a business challenge or a talk in mind? Let's chat.</span></div>
+ <div class="cpanel" id="cpanel" hidden>
+  <div class="cph"><img class="cpimg" alt=""><div><b><span data-l="th">อ.กณวรรธน์</span><span data-l="en">Kanawat</span></b><small><i class="cdot2"></i><span data-l="th">ตอบเองทุกข้อความ ภายใน 1–2 วันทำการ</span><span data-l="en">I reply personally within 1–2 business days</span></small></div></div>
+  <button type="button" class="cact" data-act="ask"><i>💡</i><span><b><span data-l="th">ปรึกษาเรื่องธุรกิจ</span><span data-l="en">Ask about your business</span></b><small><span data-l="th">ฝากโจทย์ไว้ในฟอร์มสั้น ๆ</span><span data-l="en">Leave your challenge in a short form</span></small></span></button>
+  <button type="button" class="cact" data-act="talk"><i>🎤</i><span><b><span data-l="th">เชิญบรรยาย / จัดอบรม</span><span data-l="en">Invite me to speak or train</span></b><small><span data-l="th">หัวข้อ วันที่ จำนวนคน</span><span data-l="en">Topic, date, audience size</span></small></span></button>
+  <button type="button" class="cact" data-act="mail"><i>✉️</i><span><b><span data-l="th">ส่งอีเมล</span><span data-l="en">Send an email</span></b><small class="em"></small></span></button>
+  <a class="cact" href="https://www.linkedin.com/in/kanawat/" target="_blank" rel="noopener noreferrer"><i>in</i><span><b>LinkedIn</b><small><span data-l="th">ติดตามและทักแชต</span><span data-l="en">Follow and message</span></small></span></a>
+ </div>
+ <button type="button" class="cfab" id="cfab" aria-expanded="false" aria-controls="cpanel"><span class="cav2"><img class="cpimg" alt=""><i class="cdot"></i></span><span class="clab"><span data-l="th">คุยกับผม</span><span data-l="en">Let's talk</span></span></button>
+</div>
 <div class="ck" id="ck" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
   <p class="ckt"><b><span data-l="th">คุกกี้</span><span data-l="en">Cookies</span></b> · <span data-l="th">เว็บไซต์นี้ใช้ที่จัดเก็บในเบราว์เซอร์เพื่อจำภาษาที่คุณเลือกเท่านั้น ไม่มีโฆษณาหรือการติดตามตัวบุคคล (PDPA)</span><span data-l="en">This site only stores your language choice in your browser. No ads or tracking (PDPA).</span></p>
   <div class="ckb"><button type="button" class="cka" id="ck-all"><span data-l="th">ยอมรับ</span><span data-l="en">Accept</span></button><button type="button" class="ckn" id="ck-nec"><span data-l="th">เฉพาะที่จำเป็น</span><span data-l="en">Necessary only</span></button></div>
@@ -1695,6 +1724,21 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserve
   if(/MLKEM|Kyber/i.test(k))set('การเชื่อมต่อของคุณตอนนี้ปลอดภัยแบบหลังควอนตัม ✓ ('+k+', '+tl+')','Your connection right now is post-quantum protected ✓ ('+k+', '+tl+')',1);
   else set('เชื่อมต่อแบบเข้ารหัส '+(tl||'TLS')+' ('+(k||'classical')+') — ใช้ Chrome, Edge หรือ Firefox รุ่นล่าสุดเพื่อเปิดโหมดหลังควอนตัม','Encrypted with '+(tl||'TLS')+' ('+(k||'classical')+') — use the latest Chrome, Edge or Firefox to get post-quantum mode')})
  .catch(()=>{})}
+/* ---------- contact dock ---------- */
+{const dk=document.getElementById('cdock'),fb=document.getElementById('cfab'),pn=document.getElementById('cpanel'),bub=document.getElementById('cbub');
+ const src=(document.querySelector('.cav')||{}).src;if(src)dk.querySelectorAll('.cpimg').forEach(i=>i.src=src);
+ const sk=k=>{try{return sessionStorage.getItem(k)}catch(e){return null}},ss=(k,v)=>{try{sessionStorage.setItem(k,v)}catch(e){}};
+ const ct=document.getElementById('contact');let inC=false;
+ const upd=()=>{const on=scrollY>320&&!inC;dk.classList.toggle('on',on);if(!on){pn.hidden=true;fb.setAttribute('aria-expanded','false')}};
+ addEventListener('scroll',upd,{passive:true});if(ct&&'IntersectionObserver' in window)new IntersectionObserver(e=>{inC=e[0].isIntersecting;upd()},{threshold:.25}).observe(ct);upd();
+ setTimeout(()=>{if(!sk('aob-bub')&&dk.classList.contains('on')&&pn.hidden)bub.classList.add('show')},7000);
+ document.getElementById('cbx').addEventListener('click',()=>{bub.classList.remove('show');ss('aob-bub','1')});
+ fb.addEventListener('click',()=>{const o=pn.hidden;pn.hidden=!o;fb.setAttribute('aria-expanded',o);bub.classList.remove('show');ss('aob-bub','1')});
+ document.addEventListener('click',e=>{if(!dk.contains(e.target)){pn.hidden=true;fb.setAttribute('aria-expanded','false')}});
+ pn.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;pn.hidden=true;
+  if(a=='ask'){const f=document.getElementById('ask');if(f){f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>f.elements.c&&f.elements.c.focus({preventScroll:true}),600)}}
+  else if(a=='talk')location.href='mailto:'+EM+'?subject='+encodeURIComponent('[AOBKLAB] เชิญบรรยาย / จัดอบรม')+'&body='+encodeURIComponent('หัวข้อ:\nวันที่:\nสถานที่ / ออนไลน์:\nจำนวนผู้เข้าร่วม:\nผู้ติดต่อ:\n');
+  else if(a=='mail')location.href='mailto:'+EM});}
 /* ---------- copy email ---------- */
 {const b=document.getElementById('cpy'),l=document.getElementById('cpyl');b.addEventListener('click',async()=>{const old=l.innerHTML;try{await navigator.clipboard.writeText(EM);l.innerHTML=T('คัดลอกแล้ว ✓','Copied ✓')}catch(e){l.innerHTML=T('คัดลอกไม่ได้ — '+EM,'Copy blocked — '+EM)}setTimeout(()=>l.innerHTML=old,2200)})}
 /* ---------- language ---------- */
