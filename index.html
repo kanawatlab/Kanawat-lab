@@ -11,7 +11,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-PFgHiO9qIenZA0/7mfZJ7yaigEajjsv8HZn4Cmwpudk=' 'sha256-tqJh2SR35aqEVvwARgwS6FSw5WLkjwGFraBcccrZbQg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-PFgHiO9qIenZA0/7mfZJ7yaigEajjsv8HZn4Cmwpudk=' 'sha256-eg12R9YTL4VkdEvRBdLtg+JGi9EF0lvPGEMJJpY+i98='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -490,6 +490,10 @@ body.mnopen{overflow:hidden}
 .tsf b{font-size:15.5px}.tsf span{color:var(--mute);font-size:14px;line-height:1.6}
 @media(max-width:800px){.tsg{grid-template-columns:1fr 1fr}.tsc{grid-template-columns:1fr}}
 [hidden]{display:none!important}
+.clm{margin-top:10px!important;color:var(--mute)!important}
+.clu{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--soft)}.clu>b{display:block;font-size:13px;color:var(--jade);margin-bottom:8px}
+.clu ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.clu li{font-size:14.5px;line-height:1.6;color:var(--ink)}
+.clu li .cli{font-style:normal;display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--v);margin-right:8px}
 .pg{display:none;min-height:100vh}body.pgon>header,body.pgon>section:not(.pg.on){display:none}body.pgon .pg.on{display:block}
 .gihead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}.gistat{display:grid;grid-template-columns:auto auto;gap:2px 10px;align-items:baseline;padding:16px 20px;border-radius:18px;background:var(--soft);border:1px solid var(--line)}.gistat b{font:800 30px "Plus Jakarta Sans",sans-serif;color:var(--jade);text-align:right}.gistat span{color:var(--mute);font-size:14px}
 .gichips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 20px}.gichips a{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;transition:border-color .2s,transform .2s}.gichips a:hover{border-color:var(--jade);transform:translateY(-2px)}
@@ -830,7 +834,7 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
 <section class="band pg cl" id="clinic"><div class="wrap"><a class="back pback" href="#top">← <span data-l="th">หน้าแรก</span><span data-l="en">Home</span></a>
   <div class="eyebrow">AI Clinic</div>
   <h1 class="sch"><span data-l="th">AI Clinic — ตอบทุกคำถามเรื่องการใช้ AI ในธุรกิจ</span><span data-l="en">AI Clinic — every question about using AI in business</span></h1>
-  <p class="mute sclead"><span data-l="th">รวม 99 คำถามที่ผู้บริหาร เจ้าของธุรกิจ และทีมงานถามบ่อยที่สุด ตั้งแต่จะเริ่มตรงไหน ใช้งบเท่าไร ไปจนถึง PDPA และความปลอดภัย ตอบสั้น ตรง และใช้ได้จริง</span><span data-l="en">99 questions executives, owners and teams ask most — where to start, what it costs, PDPA and security — answered briefly and practically.</span></p>
+  <p class="mute sclead"><span data-l="th">รวม 99 คำถามที่ผู้บริหาร เจ้าของธุรกิจ และทีมงานถามบ่อยที่สุด ตั้งแต่จะเริ่มตรงไหน ใช้งบเท่าไร ไปจนถึง PDPA และความปลอดภัย ตอบสั้น ตรง พร้อมรายละเอียดและตัวอย่างการใช้ในธุรกิจจริง</span><span data-l="en">99 questions executives, owners and teams ask most — where to start, what it costs, PDPA and security — answered practically, with detail and real business use cases.</span></p>
   <label class="clsr"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="cls" type="search" autocomplete="off" placeholder="พิมพ์คำถาม เช่น PDPA, งบ, แชตบอต · Search" aria-label="Search questions"></label>
   <div class="filters" id="clf"></div>
   <p class="clc mute" id="clc" aria-live="polite"></p>
@@ -1613,13 +1617,13 @@ let BK={"price": null, "deposit": null, "currency": "บาท", "promptpay": ""
 
 
 /* ---------- AI clinic (FAQ) ---------- */
-{let CL=null;const CLU="/data/clinic.8b8b635684.json";const clinit=()=>{const l=document.getElementById('cll'),f=document.getElementById('clf'),sr=document.getElementById('cls'),cn=document.getElementById('clc');let cf='all';
+{let CL=null;const CLU="/data/clinic.4daf4dd01d.json";const clinit=()=>{const l=document.getElementById('cll'),f=document.getElementById('clf'),sr=document.getElementById('cls'),cn=document.getElementById('clc');let cf='all';
  const CN=Object.fromEntries(CL.cats.map(c=>[c[0],[c[1],c[2]]]));
  f.innerHTML=[['all',T('ทั้งหมด','All')],...CL.cats.map(c=>[c[0],T(c[1],c[2])])].map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]=='all'}">${c[1]}</button>`).join('');
  const norm=x=>x.toLowerCase();
  const draw=()=>{const k=norm(sr.value.trim());f.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c==cf));
-  let n=0;const out=[];CL.q.forEach((x,i)=>{if(cf!='all'&&x[0]!=cf)return;if(k&&!norm(x.slice(1).join(' ')).includes(k))return;n++;
-   out.push(`<details class="clq"><summary><em>${String(i+1).padStart(2,'0')}</em><span>${T(esc(x[1]),esc(x[2]))}</span></summary><div class="cla"><p>${T(esc(x[3]),esc(x[4]))}</p><small>${T(esc(CN[x[0]][0]),esc(CN[x[0]][1]))}</small></div></details>`)});
+  let n=0;const out=[];CL.q.forEach((x,i)=>{if(cf!='all'&&x[0]!=cf)return;if(k&&!norm(JSON.stringify(x.slice(1))).includes(k))return;n++;
+   out.push(`<details class="clq"><summary><em>${String(i+1).padStart(2,'0')}</em><span>${T(esc(x[1]),esc(x[2]))}</span></summary><div class="cla"><p>${T(esc(x[3]),esc(x[4]))}</p>${x[5]?`<p class="clm">${T(esc(x[5][0]),esc(x[5][1]))}</p>`:''}${x[6]&&x[6].length?`<div class="clu"><b>${T('ตัวอย่างการใช้ในธุรกิจ','Business use cases')}</b><ul>${x[6].map(u=>`<li><em class="cli">${T(esc(u[0]),esc(u[1]))}</em>${T(esc(u[2]),esc(u[3]))}</li>`).join('')}</ul></div>`:''}<small>${T(esc(CN[x[0]][0]),esc(CN[x[0]][1]))}</small></div></details>`)});
   l.innerHTML=out.join('')||`<p class="mute">${T('ไม่พบคำถามที่ตรงกัน ลองคำอื่น หรือส่งคำถามมาได้เลยครับ','No matching question — try another word, or send me your question.')}</p>`;
   cn.innerHTML=T('พบ '+n+' คำถาม',n+' question'+(n==1?'':'s'))};
  f.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cf=b.dataset.c;draw()}});sr.addEventListener('input',draw);let on=0;const show=()=>{if(!on&&/^#(clinic|faq)$/.test(location.hash)){on=1;draw()}};addEventListener('hashchange',show);show()};
