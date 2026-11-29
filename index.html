@@ -11,7 +11,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-PFgHiO9qIenZA0/7mfZJ7yaigEajjsv8HZn4Cmwpudk=' 'sha256-PsstUm4Lv16UV4uU3siGFiGe25Qa8i54NeZFL6CmQMc='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-PFgHiO9qIenZA0/7mfZJ7yaigEajjsv8HZn4Cmwpudk=' 'sha256-p5/Hn2qPlwA5PP0ngJzP1bgioX8Ba45KoeXQxJs9h+4='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -543,7 +543,7 @@ body.mnopen{overflow:hidden}
 @media(max-width:1100px){.dlc{grid-template-columns:repeat(3,minmax(0,1fr))}.dlcs:nth-child(3)::after,.dlcs:nth-child(3)::before{display:none}}
 @media(max-width:640px){.dlc{grid-template-columns:1fr}.dlcs::after,.dlcs::before{display:none}.dlcs:not(:last-child){margin-bottom:6px}.dlcs:not(:last-child)>.dlch::after{content:"↓";position:absolute;left:50%;bottom:-17px;color:var(--jade);font-weight:800}}
 #chips{display:grid;gap:8px;flex-wrap:nowrap;overflow:hidden;max-width:100%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.mq{overflow:hidden}.mqt{display:flex;gap:6px;width:max-content;animation:mqx 38s linear infinite}.mqt.rev{animation-direction:reverse;animation-duration:44s}
+.mq{overflow:hidden}.mqt{display:flex;gap:6px;width:max-content;animation:mqx 70s linear infinite}.mqt.rev{animation-direction:reverse;animation-duration:44s}
 .mqt a{flex:none}#chips:hover .mqt,#chips:focus-within .mqt{animation-play-state:paused}
 @keyframes mqx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.mqt{animation:none;flex-wrap:wrap;width:auto}.mqt a[aria-hidden]{display:none}}
@@ -1112,8 +1112,8 @@ const EXP=[["Strategic Technology","Strategic Technology","#learn","strategy"],[
  ["Agile Process","Agile Process","#blog-agile"],["Lean Software Development","Lean Software Development","#blog-lean-software-development"],["Service Delivery","Service Delivery","#blog-service-delivery"],
  ["FinTech","FinTech","#learn","fintech"],["InsurTech","InsurTech","#learn","insurtech"],["CRM & Sales Pipeline","CRM & Sales Pipeline","#learn","crm"],
  ["WealthTech","WealthTech","#blog-wealth-management"],["ISO/IEC 27001","ISO/IEC 27001","#blog-iso-27001"],["ISO/IEC 29110","ISO/IEC 29110","#blog-iso-29110"],["ISO/IEC 42001","ISO/IEC 42001","#blog-iso-42001"]];
-{const ch=x=>`<a href="${x[2]}"${x[3]?` data-id="${x[3]}"`:''}>${T(x[0],x[1])}</a>`,dup=h=>h+h.replace(/<a /g,'<a tabindex="-1" aria-hidden="true" '),h=Math.ceil(EXP.length/2),r1=EXP.slice(0,h).map(ch).join(''),r2=EXP.slice(h).map(ch).join('');
- document.getElementById('chips').innerHTML=`<div class="mq"><div class="mqt">${dup(r1)}</div></div><div class="mq"><div class="mqt rev">${dup(r2)}</div></div>`}
+{const ch=x=>`<a href="${x[2]}"${x[3]?` data-id="${x[3]}"`:''}>${T(x[0],x[1])}</a>`,dup=h=>h+h.replace(/<a /g,'<a tabindex="-1" aria-hidden="true" '),r1=EXP.map(ch).join('');
+ document.getElementById('chips').innerHTML=`<div class="mq"><div class="mqt">${dup(r1)}</div></div>`}
 document.getElementById('chips').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.dataset.id)showL(a.dataset.id)});
 
 /* ---------- innovation adoption ---------- */
