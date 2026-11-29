@@ -10,7 +10,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-nYRpEnRsXYG1XqUye56+Qy0NwvMAma46vEkId3OKyLs='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-U0WTGZGjaGQhLusKQoTZBBcg/yG995r4MdMN8WlWn9Q='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -285,6 +285,18 @@ body.reading>header,body.reading>section:not(#post){display:none}
 .fpl{color:var(--mute);text-decoration:underline}.fpl:hover{color:var(--jade)}.ckp{font-size:13px;color:var(--v);align-self:center;margin-right:4px}
 .art table.pv{width:100%;border-collapse:collapse;margin:10px 0;font-size:14.5px}.art table.pv th,.art table.pv td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.art table.pv th{background:var(--soft)}
 .art .toc{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 6px}.art .toc a{padding:6px 12px;border-radius:999px;background:var(--soft);text-decoration:none;font-size:14px;color:var(--v)}
+.blogpg{max-width:1120px;margin:0 auto}.blogpg .crumb a{color:var(--v);text-decoration:none}
+.bhd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin:10px 0 22px}.bhd h1{margin:4px 0 10px;max-width:820px}.bhd .lead{max-width:640px;margin:0}
+.bst{display:flex;gap:12px}.bst>div{min-width:120px;padding:12px 16px;border-radius:14px;background:var(--soft);display:grid}.bst b{font-size:20px;color:var(--jade)}.bst span{font-size:13px;color:var(--mute)}
+.bft{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--bg);text-decoration:none;color:inherit;margin-bottom:22px;transition:box-shadow .35s,transform .35s}
+.bft:hover{transform:translateY(-3px);box-shadow:0 18px 40px -18px rgba(10,37,128,.35)}
+.bfv{min-height:240px;display:grid;place-items:center;background:radial-gradient(60% 70% at 30% 30%,rgba(20,163,122,.45),transparent 70%),linear-gradient(135deg,#0a2580,#1d4ed8);color:#fff;font-weight:800;font-size:22px}.bfv img{width:100%;height:100%;object-fit:cover}
+.bfc{padding:24px;display:grid;gap:8px;align-content:center}.bfc small{color:var(--jade);font-weight:700;font-size:13px}.bfc b{font-size:24px;line-height:1.3}.bfc i{font-style:normal;color:var(--mute);font-size:14px}.bfc p{margin:0;color:var(--mute);line-height:1.7}.bfc .rd{color:var(--v);font-weight:600}
+.btool{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.btool .filters{margin:0}.filters button em{font-style:normal;opacity:.7;font-size:12px;margin-left:2px}
+.bsrch input{height:40px;width:280px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:14px}.bsrch input:focus{outline:2px solid var(--jade)}
+.btags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}.btags button{border:0;background:var(--soft);color:var(--mute);border-radius:999px;padding:4px 10px;font:inherit;font-size:13px;cursor:pointer}.btags button[aria-pressed=true]{background:var(--jade);color:#fff}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-top:14px}.jtg{font-size:12.5px;color:var(--jade)}
+@media(max-width:760px){.bft{grid-template-columns:1fr}.bfv{min-height:150px}.bsrch input{width:100%}.bsrch{flex:1}}
 .art{max-width:760px;margin:0 auto}
 .art h1{margin:6px 0 10px}.art h2{font-size:clamp(20px,2.4vw,24px);margin:30px 0 8px}
 .art .chips{margin:6px 0 0}
@@ -395,7 +407,7 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
   <div class="links">
     <a href="#learn"><span data-l="th">คลังความรู้</span><span data-l="en">Knowledge</span></a>
     <a href="#try"><span data-l="th">นวัตกรรมสู่องค์กร</span><span data-l="en">Innovation</span></a>
-    <a href="#journal"><span data-l="th">บล็อก</span><span data-l="en">Blog</span></a>
+    <a href="#blog"><span data-l="th">บล็อก</span><span data-l="en">Blog</span></a>
     <a href="#glossary"><span data-l="th">คำศัพท์</span><span data-l="en">Glossary</span></a>
     <a href="#teaching"><span data-l="th">หลักสูตร</span><span data-l="en">Courses</span></a>
     <a href="#about"><span data-l="th">เกี่ยวกับผู้สอน</span><span data-l="en">About</span></a>
@@ -454,14 +466,6 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
     </form>
   </div></div></section>
 
-<section class="band" id="journal"><div class="wrap">
-  <div class="eyebrow"><span data-l="th">บล็อกของผม</span><span data-l="en">My blog</span></div>
-  <h2><span data-l="th">บันทึกการเรียนรู้ ทุกวันที่ได้ไปเติมความรู้</span><span data-l="en">A learning journal, one day at a time</span></h2>
-  <p class="mute"><span data-l="th">เรื่องเล่าจากการอบรม กิจกรรม และเวทีบรรยายที่ได้ไป พร้อมสิ่งที่ได้เรียนรู้ เก็บไว้เป็นเส้นทางชีวิตและแบ่งปันต่อ</span><span data-l="en">Stories from trainings, activities and talks — what I learned, kept as a record of the journey and shared forward.</span></p>
-  <div class="filters" id="jf"></div>
-  <div class="jl" id="jl"></div>
-  <div class="jmore"><button type="button" id="jm" hidden><span data-l="th">ดูบันทึกทั้งหมด</span><span data-l="en">Show all entries</span></button></div>
-</div></section>
 <section class="band" id="glossary"><div class="wrap">
   <div class="eyebrow"><span data-l="th">บล็อกคำศัพท์</span><span data-l="en">Glossary blog</span></div>
   <h2><span data-l="th">คำศัพท์เทคโนโลยีธุรกิจ อธิบายทีละคำ</span><span data-l="en">Business technology terms, one short page each</span></h2>
@@ -567,7 +571,7 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
 </div>
 <footer><div class="fwrap">
  <div class="fcol fmain"><span class="fbrand"><svg class="mk" viewBox="0 0 40 40" aria-hidden="true"><defs><radialGradient id="cg2" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#fff6c8"/><stop offset=".45" stop-color="#f5c542"/><stop offset="1" stop-color="#a8740c"/></radialGradient></defs><path d="M19 23V8" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round"/><path d="M19 2.6l3.6 3.6-3.6 3.6-3.6-3.6z" fill="#2563eb" stroke="#0a2580" stroke-width=".8"/><circle cx="19" cy="6.2" r="1.1" fill="#ffd34d"/><circle cx="19" cy="24" r="14" fill="url(#cg2)" stroke="#8a5e08" stroke-width="1"/><circle cx="19" cy="24" r="10.4" fill="none" stroke="#8a5e08" stroke-opacity=".6" stroke-width="1"/><rect x="15.4" y="20.4" width="7.2" height="7.2" rx=".6" fill="#0b2a8a" stroke="#8a5e08" stroke-width="1"/><g fill="#8a5e08"><circle cx="19" cy="16" r="1.4"/><circle cx="27" cy="24" r="1.4"/><circle cx="19" cy="32" r="1.4"/><circle cx="11" cy="24" r="1.4"/></g><path d="M10 18.5a10 10 0 0 1 5.5-4.6" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.4" stroke-linecap="round"/><path d="M34 6.5l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z" fill="#f5c542"/><path d="M5 9l.6 1.4 1.4.6-1.4.6L5 13l-.6-1.4L3 11l1.4-.6z" fill="#f5c542"/></svg><span class="fwm">AOB<i class="fsep">:</i><b>KLAB</b></span></span><span class="fdesc"><span data-l="th">รวบรวมเรื่องที่ผู้บริหารและคนทำงานยุคนี้ควรเข้าใจ ในยุคที่ AI เข้ามามีบทบาทในธุรกิจ จากประสบการณ์จริงด้านเทคโนโลยีสำหรับองค์กร ตลอดระยะเวลา 19 ปี ตั้งแต่การวางกลยุทธ์เทคโนโลยี การนำนวัตกรรมเข้าสู่องค์กร ไปจนถึงการส่งมอบระบบในธุรกิจการเงิน ประกันภัย และ CRM ทุกเรื่องเล่าด้วยภาษาธุรกิจที่เข้าใจง่าย พร้อมตัวอย่างจากงานจริง เพื่อให้ผู้อ่านนำไปปรับใช้ได้ทันที และเติบโตไปพร้อมกับการเปลี่ยนแปลงของเทคโนโลยี</span><span data-l="en">What managers and professionals need to understand as AI reshapes business — drawn from 19 years of hands-on enterprise technology experience, from technology strategy and bringing innovation into organisations to delivering systems in finance, insurance and CRM. Everything is explained in plain business language with real-world examples, so you can apply it right away and grow with every technology shift.</span></span><span class="ftag"><span data-l="th">เรียนรู้ · พัฒนา · แบ่งปัน</span><span data-l="en">Learn · Grow · Share</span></span></div>
- <div class="fcol" role="navigation" aria-label="Footer"><h4><span data-l="th">สำรวจ</span><span data-l="en">Explore</span></h4><a href="#learn"><span data-l="th">คลังความรู้</span><span data-l="en">Knowledge</span></a><a href="#journal"><span data-l="th">บล็อก</span><span data-l="en">Blog</span></a><a href="#glossary"><span data-l="th">คำศัพท์</span><span data-l="en">Glossary</span></a><a href="#teaching"><span data-l="th">หลักสูตร</span><span data-l="en">Courses</span></a><a href="#about"><span data-l="th">เกี่ยวกับผู้สอน</span><span data-l="en">About</span></a></div>
+ <div class="fcol" role="navigation" aria-label="Footer"><h4><span data-l="th">สำรวจ</span><span data-l="en">Explore</span></h4><a href="#learn"><span data-l="th">คลังความรู้</span><span data-l="en">Knowledge</span></a><a href="#blog"><span data-l="th">บล็อก</span><span data-l="en">Blog</span></a><a href="#glossary"><span data-l="th">คำศัพท์</span><span data-l="en">Glossary</span></a><a href="#teaching"><span data-l="th">หลักสูตร</span><span data-l="en">Courses</span></a><a href="#about"><span data-l="th">เกี่ยวกับผู้สอน</span><span data-l="en">About</span></a></div>
  <div class="fcol"><h4><span data-l="th">ติดต่อ</span><span data-l="en">Connect</span></h4><a data-mail="" href="#contact"><span class="em"></span></a><a href="https://www.linkedin.com/in/kanawat/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://medium.com/@aobklab" target="_blank" rel="noopener noreferrer">Medium</a><a href="https://futureskill.co/instructor/detail/429" target="_blank" rel="noopener noreferrer">FutureSkill</a><a href="https://community.pmi.org/profile/kanawat" target="_blank" rel="noopener noreferrer">PMI Community</a></div>
  <div class="fcol"><h4><span data-l="th">นโยบาย</span><span data-l="en">Policies</span></h4><a href="#privacy"><span data-l="th">ความเป็นส่วนตัว</span><span data-l="en">Privacy</span></a><a href="#terms"><span data-l="th">ข้อกำหนดการใช้งาน</span><span data-l="en">Terms of use</span></a><a href="#disclaimer"><span data-l="th">ข้อจำกัดความรับผิดชอบ</span><span data-l="en">Disclaimer</span></a><a href="#copyright"><span data-l="th">ลิขสิทธิ์ (CC BY-NC 4.0)</span><span data-l="en">Copyright (CC BY-NC 4.0)</span></a><a href="#ai-policy"><span data-l="th">การใช้ AI</span><span data-l="en">Use of AI</span></a></div>
 </div>
@@ -1544,21 +1548,35 @@ const jbody=s=>{const out=[];String(s||'').split(/\n\s*\n/).forEach(b=>{const li
   else if(/^!\[(.*?)\]\((.+?)\)$/.test(b.trim())){const m=b.trim().match(/^!\[(.*?)\]\((.+?)\)$/);if(!/^\s*javascript:/i.test(m[2]))out.push('<img class="jimg" src="'+esc(m[2])+'" alt="'+esc(m[1])+'" loading="lazy">')}
   else out.push('<p>'+esc(b).replace(/\n/g,'<br>')+'</p>')});return out.join('')};
 const jsorted=()=>[...JR].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
-const jfil=document.getElementById('jf'),jl=document.getElementById('jl'),jm=document.getElementById('jm');
-const showJL=()=>{const types=['all',...Object.keys(JT).filter(k=>JR.some(e=>e.type==k))];
- jfil.innerHTML=types.map(k=>`<button type="button" data-t="${k}" aria-pressed="${k==jf}">${k=='all'?T('ทั้งหมด','All'):T(JT[k][0],JT[k][1])}</button>`).join('');
- const r=jsorted().filter(e=>jf=='all'||e.type==jf),shown=jall?r:r.slice(0,6);jm.hidden=jall||r.length<=6;
- jl.innerHTML=shown.map(e=>{const ex=(e.body&&(e.body.th||e.body))||'';return `<a class="jc" href="#j-${esc(e.id)}">${e.cover?`<img src="${esc(e.cover)}" alt="" loading="lazy">`:''}<div class="jh"><span class="jt">${JT[e.type]?T(JT[e.type][0],JT[e.type][1]):esc(e.type||'')}</span><span>${jd(e.date)}</span></div><b>${L2(e.title)}</b>${e.org?`<small>${L2(e.org)}</small>`:''}<p>${T(esc(String((e.body&&e.body.th)||'').split('\n')[0].slice(0,110)),esc(String((e.body&&(e.body.en||e.body.th))||'').split('\n')[0].slice(0,120)))}…</p></a>`}).join('')||`<p class="empty">${T('ยังไม่มีบันทึก','No entries yet')}</p>`};
-jfil.addEventListener('click',e=>{const b=e.target.closest('button');if(b){jf=b.dataset.t;showJL()}});jm.addEventListener('click',()=>{jall=true;showJL()});
+let jq='',jtag='';
+const jcard=e=>`<a class="jc" href="#j-${esc(e.id)}">${e.cover?`<img src="${esc(e.cover)}" alt="" loading="lazy">`:''}<div class="jh"><span class="jt">${JT[e.type]?T(JT[e.type][0],JT[e.type][1]):esc(e.type||'')}</span><span>${jd(e.date)}</span></div><b>${L2(e.title)}</b>${e.org?`<small>${L2(e.org)}</small>`:''}<p>${T(esc(String((e.body&&e.body.th)||'').split('\n')[0].slice(0,110)),esc(String((e.body&&(e.body.en||e.body.th))||'').split('\n')[0].slice(0,120)))}…</p>${(e.tags||[]).length?`<span class="jtg">${e.tags.slice(0,3).map(x=>'#'+esc(x)).join(' ')}</span>`:''}</a>`;
+const jmatch=e=>{const s=jq.toLowerCase(),txt=[e.title&&e.title.th,e.title&&e.title.en,e.org&&e.org.th,e.org&&e.org.en,e.body&&e.body.th,e.body&&e.body.en,(e.tags||[]).join(' ')].join(' ').toLowerCase();return(jf=='all'||e.type==jf)&&(!jtag||(e.tags||[]).includes(jtag))&&(!s||txt.includes(s))};
+const showJL=()=>{const g=document.getElementById('bgrid');if(!g)return;const all=jsorted();
+ document.getElementById('bfil').innerHTML=['all',...Object.keys(JT).filter(k=>JR.some(e=>e.type==k))].map(k=>`<button type="button" data-t="${k}" aria-pressed="${k==jf}">${k=='all'?T('ทั้งหมด','All'):T(JT[k][0],JT[k][1])} <em>${k=='all'?JR.length:JR.filter(e=>e.type==k).length}</em></button>`).join('');
+ const tags=[...new Set(JR.flatMap(e=>e.tags||[]))];document.getElementById('btags').innerHTML=tags.map(x=>`<button type="button" data-tag="${esc(x)}" aria-pressed="${x==jtag}">#${esc(x)}</button>`).join('');
+ const filtering=jf!='all'||jtag||jq,r=all.filter(jmatch),ft=document.getElementById('bfeat');
+ if(!filtering&&r.length){const e=r[0];ft.hidden=false;ft.innerHTML=`<a class="bft" href="#j-${esc(e.id)}"><div class="bfv">${e.cover?`<img src="${esc(e.cover)}" alt="">`:`<span>${jd(e.date)}</span>`}</div><div class="bfc"><small>${T('บันทึกล่าสุด','Latest entry')} · ${JT[e.type]?T(JT[e.type][0],JT[e.type][1]):''}</small><b>${L2(e.title)}</b>${e.org?`<i>${L2(e.org)}</i>`:''}<p>${T(esc(String((e.body&&e.body.th)||'').split('\n')[0]),esc(String((e.body&&(e.body.en||e.body.th))||'').split('\n')[0]))}</p><span class="rd">${T('อ่านต่อ →','Read →')}</span></div></a>`}else ft.hidden=true;
+ const list=filtering?r:r.slice(1);g.innerHTML=list.map(jcard).join('')||(filtering?`<p class="empty">${T('ไม่พบบันทึกที่ตรงกัน','No matching entries')}</p>`:'')};
+const showBlog=()=>{const n=JR.length,last=jsorted()[0];
+ post.innerHTML=`<div class="blogpg"><div class="crumb"><a href="#top">${T('หน้าแรก','Home')}</a> / ${T('บล็อก','Blog')}</div>
+ <header class="bhd"><div><div class="eyebrow">${T('บล็อกของผม','My blog')}</div><h1>${T('บันทึกการเรียนรู้ ทุกวันที่ได้ไปเติมความรู้','A learning journal, one day at a time')}</h1>
+ <p class="lead">${T('เรื่องเล่าจากการอบรม กิจกรรม และเวทีบรรยายที่ได้ไป พร้อมสิ่งที่ได้เรียนรู้ เก็บไว้เป็นเส้นทางชีวิตและแบ่งปันต่อ','Stories from trainings, activities and talks — what I learned, kept as a record of the journey and shared forward.')}</p></div>
+ <div class="bst"><div><b>${n}</b><span>${T('บันทึก','entries')}</span></div><div><b>${last?jd(last.date):'-'}</b><span>${T('อัปเดตล่าสุด','last updated')}</span></div></div></header>
+ <div id="bfeat"></div>
+ <div class="btool"><div class="filters" id="bfil"></div><label class="bsrch"><input id="bq" type="search" placeholder="ค้นหาในบล็อก · Search the blog" value="${esc(jq)}" aria-label="Search blog"></label></div>
+ <div class="btags" id="btags"></div><div class="bgrid" id="bgrid"></div></div>`;
+ document.getElementById('bfil').addEventListener('click',e=>{const b=e.target.closest('button');if(b){jf=b.dataset.t;showJL()}});
+ document.getElementById('btags').addEventListener('click',e=>{const b=e.target.closest('button');if(b){jtag=jtag==b.dataset.tag?'':b.dataset.tag;showJL()}});
+ document.getElementById('bq').addEventListener('input',e=>{jq=e.target.value.trim();showJL()});
+ showJL();document.body.classList.add('reading');post.hidden=false;window.scrollTo(0,0);return true};
 const showJ=id=>{const s=jsorted(),i=s.findIndex(e=>e.id==id);if(i<0)return false;const e=s[i],pv=s[i+1],nx=s[i-1];
- post.innerHTML=`<div class="art"><a class="back" href="#journal">${T("← กลับไปหน้าบล็อก","← Back to the blog")}</a>
+ post.innerHTML=`<div class="art"><a class="back" href="#blog">${T("← กลับไปหน้าบล็อก","← Back to the blog")}</a>
  <div class="crumb">${T("บล็อกของผม","My blog")} · ${JT[e.type]?T(JT[e.type][0],JT[e.type][1]):''} · ${jd(e.date)}</div><h1>${L2(e.title)}</h1>${e.org?`<p class="lead">${L2(e.org)}</p>`:''}
  ${e.cover?`<img class="jimg" src="${esc(e.cover)}" alt="">`:''}${T(jbody(e.body&&e.body.th),jbody(e.body&&(e.body.en||e.body.th)))}
  ${(e.tags||[]).length?`<div class="jtags">${e.tags.map(x=>`<span>#${esc(x)}</span>`).join('')}</div>`:''}
  <div class="pn">${pv?`<a href="#j-${esc(pv.id)}"><small>${T("บันทึกก่อนหน้า","Older")}</small>${L2(pv.title)}</a>`:'<span></span>'}${nx?`<a href="#j-${esc(nx.id)}" style="text-align:right"><small>${T("บันทึกถัดไป","Newer")}</small>${L2(nx.title)}</a>`:''}</div></div>`;
  document.body.classList.add('reading');post.hidden=false;window.scrollTo(0,0);return true};
-showJL();
-fetch('journal.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(Array.isArray(d)){JR=d;showJL();const h=location.hash.slice(1);if(h.startsWith('j-'))showJ(h.slice(2))}}).catch(()=>{});
+fetch('journal.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(Array.isArray(d)){JR=d;const h=location.hash.slice(1);if(h=='blog')showBlog();else if(h.startsWith('j-'))showJ(h.slice(2))}}).catch(()=>{});
 /* ---------- privacy policy page (#privacy) ---------- */
 const PV={th:`<h1>นโยบายความเป็นส่วนตัว</h1><p class="lead">มีผลตั้งแต่วันที่ 29 พฤศจิกายน 2569 · เว็บไซต์ aobklab.com</p>
 <p>เว็บไซต์นี้เป็นเว็บไซต์ส่วนตัวของ อาจารย์กณวรรธน์ กลับกลายดี ("ผม") ซึ่งเป็นผู้ควบคุมข้อมูลส่วนบุคคลตาม พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA) นโยบายนี้อธิบายว่าเว็บไซต์เก็บและใช้ข้อมูลอะไรบ้าง ซึ่งมีน้อยมากโดยตั้งใจ</p>
@@ -1647,7 +1665,7 @@ const showTerms=sec=>{post.innerHTML=`<div class="art"><a class="back" href="#to
  post.querySelectorAll('[data-mail]').forEach(a=>a.href='mailto:'+EM+a.dataset.mail);post.querySelectorAll('.em').forEach(e=>e.textContent=EM);
  document.body.classList.add('reading');post.hidden=false;
  const tg=sec&&[...post.querySelectorAll('#s-'+sec)].find(e=>e.offsetParent);if(tg)setTimeout(()=>tg.scrollIntoView(),30);else window.scrollTo(0,0);return true};
-const route=()=>{const h=location.hash.slice(1);if(h.startsWith('blog-')&&showPost(h.slice(5)))return;if(h.startsWith('topic-')&&showTopic(h.slice(6)))return;if(h.startsWith('j-')&&showJ(h.slice(2)))return;if(h=='privacy'&&showPrivacy())return;if(h=='terms'&&showTerms())return;if(['disclaimer','copyright','ai-policy','terms-use'].includes(h)&&showTerms(h))return;
+const route=()=>{const h=location.hash.slice(1);if(h.startsWith('blog-')&&showPost(h.slice(5)))return;if(h.startsWith('topic-')&&showTopic(h.slice(6)))return;if(h.startsWith('j-')&&showJ(h.slice(2)))return;if((h=='blog'||h=='journal')&&showBlog())return;if(h=='privacy'&&showPrivacy())return;if(h=='terms'&&showTerms())return;if(['disclaimer','copyright','ai-policy','terms-use'].includes(h)&&showTerms(h))return;
  if(document.body.classList.contains('reading')){document.body.classList.remove('reading');post.hidden=true;const el=h&&document.getElementById(h);if(el)el.scrollIntoView();else window.scrollTo(0,0)}};
 addEventListener('hashchange',route);route();
 
