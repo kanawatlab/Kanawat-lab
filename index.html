@@ -10,7 +10,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-jg045AkAdd0jHpNyuykyb4rK8cV/KZb+buDlf4ehG2k='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-VbKhPYsUwKEoKP/gxwm1/bDJNDpQRW59+qO2ok2Ae0Q='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22cg%22%20cx%3D%22.35%22%20cy%3D%22.3%22%20r%3D%22.85%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff6c8%22/%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23f5c542%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a8740c%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath%20d%3D%22M19%2023V8%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M19%202.6l3.6%203.6-3.6%203.6-3.6-3.6z%22%20fill%3D%22%232563eb%22%20stroke%3D%22%230a2580%22%20stroke-width%3D%22.8%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%226.2%22%20r%3D%221.1%22%20fill%3D%22%23ffd34d%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2224%22%20r%3D%2214%22%20fill%3D%22url%28%23cg%29%22%20stroke%3D%22%238a5e08%22%20stroke-width%3D%221%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2224%22%20r%3D%2210.4%22%20fill%3D%22none%22%20stroke%3D%22%238a5e08%22%20stroke-opacity%3D%22.6%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2215.4%22%20y%3D%2220.4%22%20width%3D%227.2%22%20height%3D%227.2%22%20rx%3D%22.6%22%20fill%3D%22%230b2a8a%22%20stroke%3D%22%238a5e08%22%20stroke-width%3D%221%22/%3E%3Cg%20fill%3D%22%238a5e08%22%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2216%22%20r%3D%221.4%22/%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%2224%22%20r%3D%221.4%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2232%22%20r%3D%221.4%22/%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%2224%22%20r%3D%221.4%22/%3E%3C/g%3E%3Cpath%20d%3D%22M10%2018.5a10%2010%200%200%201%205.5-4.6%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.75%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M34%206.5l.9%202.3%202.3.9-2.3.9-.9%202.3-.9-2.3-2.3-.9%202.3-.9z%22%20fill%3D%22%23f5c542%22/%3E%3Cpath%20d%3D%22M5%209l.6%201.4%201.4.6-1.4.6L5%2013l-.6-1.4L3%2011l1.4-.6z%22%20fill%3D%22%23f5c542%22/%3E%3C/svg%3E">
@@ -172,6 +172,22 @@ html[lang=th] .lesson h3.big{font-family:"Anuphan",sans-serif}
 .rd{font-weight:600;color:var(--v);font-size:14px}
 body.reading>header,body.reading>section:not(#post){display:none}
 #post{min-height:70vh}
+.art p{line-height:1.8}.art h3.sub{font-size:17px;margin:20px 0 10px}
+.steps{counter-reset:st;list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.steps li{counter-increment:st;position:relative;padding:10px 14px 10px 48px;background:#f3f7fd;border:1px solid #dce6f5;border-radius:10px;line-height:1.6}
+.steps li::before{content:counter(st);position:absolute;left:12px;top:9px;width:24px;height:24px;border-radius:50%;background:#1d4ed8;color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+.uc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.uc div{border:1px solid #dce6f5;border-radius:12px;padding:14px;background:#fff;box-shadow:0 2px 8px rgba(15,40,90,.05)}
+.uc b{display:block;color:#0b2a5b;margin-bottom:4px}.uc span{font-size:14.5px;line-height:1.6;color:#3a4a63}
+.exb{margin:22px 0;padding:16px 18px;border-left:4px solid #c9a227;background:#fbf7ea;border-radius:0 12px 12px 0;line-height:1.75}
+.exb b{display:block;color:#8a6d12;margin-bottom:4px}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0}
+.pr>div{border:1px solid #dce6f5;border-radius:12px;padding:12px 16px}.pr h3{font-size:16px;margin:4px 0 6px}
+.pr>div:first-child h3{color:#15803d}.pr>div:last-child h3{color:#b45309}.pr ul{margin:0;padding-left:18px;line-height:1.7}
+.src{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}
+.src li{border:1px solid #dce6f5;border-radius:10px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.src a{font-weight:600;color:#1d4ed8}.src small{color:#6b7a90}
+@media(max-width:600px){.pr,.uc{grid-template-columns:1fr}}
 .art{max-width:760px;margin:0 auto}
 .art h1{margin:6px 0 10px}.art h2{font-size:clamp(20px,2.4vw,24px);margin:30px 0 8px}
 .art .chips{margin:6px 0 0}
@@ -658,12 +674,604 @@ const showG=()=>{const s=q.value.trim().toLowerCase();cf.querySelectorAll('butto
  gl.innerHTML=r.length?r.map(b=>`<a class="post" href="#blog-${b[0]}"><small>${T(CAT[b[2]][0],CAT[b[2]][1])}</small><b>${b[1]}</b><p>${T(b[3],b[4])}</p><span class="rd">${T("อ่านต่อ →","Read →")}</span></a>`).join(''):`<p class="empty">${T("ไม่พบคำนี้ ลองคำอื่น","No match — try another word")}</p>`};
 q.addEventListener('input',showG);cf.addEventListener('click',e=>{const b=e.target.closest('button');if(b){fc=b.dataset.c;showG()}});showG();
 const post=document.getElementById('post');
-const showPost=id=>{const b=byId[id];if(!b)return false;const i=B.indexOf(b),pv=B[(i-1+B.length)%B.length],nx=B[(i+1)%B.length];
+const BX={};
+Object.assign(BX,{
+"technology-roadmap":{
+m:["Technology Roadmap คือแผนที่เชื่อม “เป้าหมายธุรกิจ” เข้ากับ “การลงทุนเทคโนโลยี” ตามเส้นเวลา มันตอบคำถามง่าย ๆ ว่า ปีนี้ ปีหน้า และอีกสามปีข้างหน้า องค์กรจะลงทุนเทคโนโลยีอะไร เพื่อให้ได้ความสามารถใหม่อะไร และส่งผลต่อธุรกิจอย่างไร\nแนวคิดนี้มีมาตั้งแต่ยุคที่บริษัทอย่าง Motorola ใช้วางแผนผลิตภัณฑ์ร่วมกับเทคโนโลยีในทศวรรษ 1970 ปัจจุบันกลายเป็นเครื่องมือมาตรฐานของ CIO/CTO เพราะช่วยให้ผู้บริหารเห็นภาพรวมเดียวกัน ลดโครงการซ้ำซ้อน และกันไม่ให้ใช้งบไปกับของใหม่ที่ไม่ตอบโจทย์",
+"A technology roadmap links business goals to technology investments on a timeline. It answers a simple question: this year, next year and three years out, what will we invest in, what new capability will that give us, and how will it move the business?\nThe practice goes back to firms like Motorola planning products and technologies together in the 1970s. Today it is a standard CIO/CTO tool because it gives leaders one shared picture, removes duplicate projects and stops money flowing to shiny tools that don't serve the strategy."],
+s:[["ระบุเป้าหมายธุรกิจ 1–3 ปี เช่น ลดต้นทุนบริการ 20% หรือเปิดช่องทางดิจิทัลใหม่","Name the 1–3 year business goals, e.g. cut service cost 20% or open a new digital channel"],
+["แปลงเป้าหมายเป็น “ความสามารถ” ที่ต้องมี เช่น บริการตัวเองได้ 24 ชม. ข้อมูลลูกค้ารวมศูนย์","Translate goals into capabilities, e.g. 24/7 self-service, a single customer view"],
+["สำรวจระบบปัจจุบัน หาช่องว่างและหนี้ทางเทคนิค (Technical Debt)","Assess current systems, gaps and technical debt"],
+["จัดลำดับโครงการตามคุณค่า ความเสี่ยง และการพึ่งพากัน แล้ววางบนไทม์ไลน์ Now / Next / Later","Prioritise initiatives by value, risk and dependency; lay them out as Now / Next / Later"],
+["ทบทวนทุกไตรมาสหรือทุกปี ปรับตามตลาดและเทคโนโลยีใหม่","Review quarterly or yearly and adjust to market and technology shifts"]],
+u:[["ธนาคาร — วางลำดับการย้ายระบบ Core Banking ขึ้น Cloud ทีละโมดูล โดยไม่กระทบบริการลูกค้า","Bank — sequence a core-banking move to cloud module by module without disrupting customers"],
+["ประกันภัย — ทำแผน 3 ปีสู่การเคลมออนไลน์ เริ่มจาก OCR เอกสาร ตามด้วย AI ประเมินความเสียหาย","Insurer — a 3-year plan to online claims: document OCR first, then AI damage assessment"],
+["บริษัทซอฟต์แวร์ — กำหนดว่าจะลงทุน AI Coding Tools ช่วงไหน ควบคู่การฝึกทีมและปรับกระบวนการ","Software house — decide when to adopt AI coding tools alongside training and process change"],
+["หน่วยงานรัฐ — ใช้ Roadmap ประกอบคำของบประมาณรายปี ให้เห็นความต่อเนื่องของโครงการ","Public agency — use the roadmap to justify annual budget requests and show continuity"]],
+ex:["องค์กรด้านการเงินหลายแห่งในไทยวาง Roadmap แบบ “Mobile First → Data Platform → AI” คือทำแอปให้แข็งก่อน แล้วรวมข้อมูลลูกค้า จากนั้นจึงต่อยอดด้วยโมเดล AI เพราะ AI จะดีได้ก็ต่อเมื่อข้อมูลพร้อม","Many Thai financial firms follow a “mobile first → data platform → AI” roadmap: strengthen the app, unify customer data, then add AI models — because AI is only as good as the data under it."],
+pro:[["ทุกฝ่ายเห็นภาพเดียวกันว่าเงินไอทีไปที่ไหน","Everyone sees where technology money goes"],["ลดโครงการซ้ำซ้อนและลงทุนผิดจังหวะ","Fewer duplicate or mistimed projects"],["ใช้สื่อสารกับบอร์ดและนักลงทุนได้ดี","A strong story for boards and investors"]],
+risk:[["ทำละเอียดเกินไปจนแก้ไม่ได้ กลายเป็นเอกสารตาย","Over-detailed roadmaps turn into dead documents"],["เริ่มจากเทคโนโลยีแทนที่จะเริ่มจากปัญหาธุรกิจ","Starting from technology instead of business problems"],["ไม่มีเจ้าของ ไม่มีใครทบทวน","No owner, so nobody reviews it"]],
+src:[["Atlassian — What is a technology roadmap?","https://www.atlassian.com/agile/project-management/technology-roadmap"],["Wikipedia — Technology roadmap","https://en.wikipedia.org/wiki/Technology_roadmap"]]},
+
+"build-vs-buy":{
+m:["Build vs Buy คือการตัดสินใจว่าจะ “สร้างระบบเอง” หรือ “ซื้อ/เช่าซอฟต์แวร์สำเร็จรูป” (รวมถึง SaaS) เป็นหนึ่งในคำถามที่ผู้บริหารเทคโนโลยีต้องตอบบ่อยที่สุด และถ้าตอบผิด ต้นทุนจะตามมาอีกหลายปี\nหลักคิดที่ใช้กันแพร่หลายคือ อะไรที่เป็น “จุดแข็งที่ทำให้เราต่างจากคู่แข่ง” ควรพิจารณาสร้างเอง ส่วนงานมาตรฐานที่ทุกบริษัททำเหมือนกัน เช่น บัญชี เงินเดือน อีเมล ควรซื้อ ปัจจุบันยังมีทางเลือกที่สาม คือ Partner หรือ Compose — ซื้อแพลตฟอร์มแล้วต่อยอดเฉพาะส่วนที่สำคัญ",
+"Build vs buy is the decision to develop a system in-house or acquire ready-made software (including SaaS). Technology leaders face it constantly, and a wrong call keeps costing money for years.\nThe common rule: build what differentiates you from competitors, buy what everyone does the same way — accounting, payroll, email. A third path is now normal too: partner or compose — buy a platform and build only the parts that matter."],
+s:[["นิยามปัญหาและผลลัพธ์ที่ต้องการให้ชัดก่อนดูโซลูชัน","Define the problem and target outcome before looking at solutions"],
+["ถามว่าระบบนี้เป็นความได้เปรียบเชิงแข่งขันหรือไม่","Ask whether the capability is a competitive differentiator"],
+["คำนวณต้นทุนรวมตลอดอายุ (TCO) 3–5 ปี รวมคน ดูแลรักษา และค่าไลเซนส์","Estimate 3–5 year total cost of ownership: people, maintenance, licences"],
+["ประเมินเวลาออกสู่ตลาด ความเสี่ยง Vendor Lock-in และความปลอดภัยข้อมูล","Weigh time-to-market, vendor lock-in and data security"],
+["ตัดสินใจแล้วกำหนดจุดทบทวน เช่น เมื่อผู้ใช้เกิน 1 แสนราย","Decide, then set a review trigger, e.g. beyond 100k users"]],
+u:[["Fintech — ซื้อบริการ eKYC สำเร็จรูป แต่สร้างระบบแนะนำการลงทุนเอง เพราะเป็นจุดขาย","Fintech — buy eKYC as a service, build the investment-advice engine because it's the selling point"],
+["ค้าปลีก — ใช้ CRM แบบ SaaS แล้วพัฒนาส่วนโปรแกรมสะสมแต้มเฉพาะแบรนด์","Retail — SaaS CRM plus a custom loyalty module"],
+["โรงงาน — ซื้อ ERP มาตรฐาน แต่สร้าง Dashboard IoT ของสายการผลิตเอง","Factory — standard ERP, custom IoT production dashboard"],
+["สตาร์ทอัป — ซื้อเกือบทุกอย่างช่วงแรกเพื่อความเร็ว แล้วค่อยสร้างเองเมื่อธุรกิจโต","Startup — buy almost everything early for speed, build later as it scales"]],
+ex:["ตัวอย่างที่พบบ่อยในโครงการ AI: องค์กรเลือกใช้โมเดลภาษาของผู้ให้บริการ (Buy) แต่สร้างระบบ RAG ที่ต่อกับฐานความรู้ภายในเอง (Build) จึงได้ทั้งความเร็วและความเฉพาะตัว","A common AI pattern: use a provider's language model (buy) but build the RAG layer over internal knowledge (build) — speed plus differentiation."],
+pro:[["Buy: เร็ว ได้ฟีเจอร์ครบ มีผู้ดูแล","Buy: fast, feature-rich, supported"],["Build: ตรงความต้องการ เป็นทรัพย์สินของบริษัท","Build: exact fit, owned IP"],["Hybrid: ได้ทั้งสองด้านถ้าออกแบบดี","Hybrid: best of both if designed well"]],
+risk:[["Buy: ผูกติดผู้ขาย ค่าใช้จ่ายขึ้นทุกปี","Buy: lock-in and rising fees"],["Build: ใช้เวลานาน ต้องมีทีมดูแลตลอดไป","Build: slow, needs a permanent team"],["ประเมิน TCO ต่ำเกินจริง","Underestimating TCO"]],
+src:[["University of San Diego — Build vs. Buy decision framework","https://onlinedegrees.sandiego.edu/build-vs-buy-decision-framework/"],["CIO — When to build or buy enterprise software","https://www.cio.com/article/3001357/how-to-determine-when-to-build-or-buy-enterprise-software.html"]]},
+
+"digital-transformation":{
+m:["Digital Transformation คือการใช้เทคโนโลยีดิจิทัล “เปลี่ยนวิธีทำธุรกิจ” ไม่ใช่แค่เปลี่ยนเครื่องมือ มันครอบคลุมทั้งกระบวนการทำงาน ประสบการณ์ลูกค้า โมเดลรายได้ และวัฒนธรรมองค์กร\nควรแยกให้ออกระหว่าง 3 ระดับ: Digitization (เปลี่ยนกระดาษเป็นไฟล์), Digitalization (ทำกระบวนการให้เป็นดิจิทัล เช่น อนุมัติออนไลน์) และ Transformation (คิดธุรกิจใหม่ เช่น ธนาคารที่ลูกค้าไม่ต้องไปสาขาเลย) องค์กรส่วนใหญ่ติดอยู่ระดับสองเพราะลืมเรื่องคนและวัฒนธรรม",
+"Digital transformation uses digital technology to change how the business works, not just which tools it uses. It spans processes, customer experience, revenue models and culture.\nIt helps to separate three levels: digitization (paper to files), digitalization (digital processes such as online approvals) and transformation (rethinking the business — a bank customers never need to visit). Most organisations stall at level two because they forget people and culture."],
+s:[["กำหนดวิสัยทัศน์ว่าธุรกิจจะต่างไปอย่างไรใน 3–5 ปี","Set a vision of how the business will differ in 3–5 years"],
+["เลือกเส้นทางลูกค้าหรือกระบวนการที่เจ็บที่สุดมาเริ่มก่อน","Start with the most painful customer journey or process"],
+["วางรากฐานข้อมูล Cloud และ API ให้ระบบคุยกันได้","Lay foundations: data, cloud and APIs so systems connect"],
+["ทำเป็นรอบสั้น วัดผลด้วยตัวชี้วัดธุรกิจ ไม่ใช่จำนวนระบบที่ขึ้น","Work in short cycles; measure business KPIs, not systems launched"],
+["พัฒนาทักษะคนและปรับโครงสร้าง ให้ทีมธุรกิจกับไอทีทำงานร่วมกัน","Reskill people and restructure so business and IT work as one"]],
+u:[["ธนาคาร — เปิดบัญชีด้วยมือถือ อนุมัติสินเชื่อจากข้อมูลแบบเรียลไทม์","Banking — mobile account opening, real-time credit decisions"],
+["ประกันภัย — ซื้อกรมธรรม์และเคลมผ่านแอป ลดงานเอกสาร","Insurance — buy policies and claim in-app, less paperwork"],
+["ภาครัฐ — บริการประชาชนแบบ One Stop ผ่าน Digital ID","Government — one-stop citizen services via digital ID"],
+["การผลิต — โรงงานอัจฉริยะที่ใช้ IoT และ AI คาดการณ์การเสียของเครื่องจักร","Manufacturing — smart factories using IoT and AI for predictive maintenance"]],
+ex:["PromptPay เป็นตัวอย่างการเปลี่ยนผ่านระดับประเทศ: เมื่อโอนเงินด้วยเบอร์โทรได้ฟรี ร้านค้ารายย่อยจำนวนมากเปลี่ยนมารับ QR พฤติกรรมการใช้เงินสดของคนไทยเปลี่ยนไปภายในไม่กี่ปี","PromptPay is a national-scale example: once phone-number transfers became free, small merchants switched to QR and Thai cash habits shifted within a few years."],
+pro:[["ลดต้นทุนและเวลาทำงาน","Lower cost and cycle time"],["ประสบการณ์ลูกค้าดีขึ้น","Better customer experience"],["เปิดช่องทางรายได้ใหม่จากข้อมูล","New data-driven revenue"]],
+risk:[["ทำเป็นโครงการไอทีล้วน ไม่เปลี่ยนวิธีทำงาน","Treating it as a pure IT project"],["ผู้บริหารไม่สนับสนุนต่อเนื่อง","Fading executive sponsorship"],["ระบบเก่าและข้อมูลไม่พร้อม","Legacy systems and messy data"]],
+src:[["IBM — What is digital transformation?","https://www.ibm.com/think/topics/digital-transformation"],["IBM — Digital transformation in banking","https://www.ibm.com/think/topics/digital-transformation-banking"]]},
+
+"innovation-management":{
+m:["Innovation Management คือการบริหารนวัตกรรมให้เป็น “ระบบ” ไม่ใช่รอโชคหรือรอไอเดียจากคนเก่งไม่กี่คน ครอบคลุมตั้งแต่การหาไอเดีย คัดกรอง ทดลอง ลงทุน ไปจนถึงขยายผลเชิงพาณิชย์\nมีมาตรฐานสากลรองรับคือ ISO 56000 series ซึ่งวางแนวทางระบบบริหารนวัตกรรมคล้ายกับที่ ISO 9001 ทำกับคุณภาพ เครื่องมือที่นิยมใช้ร่วมกัน เช่น Design Thinking, Lean Startup และ Three Horizons ที่แบ่งการลงทุนเป็นธุรกิจหลัก ธุรกิจที่กำลังโต และโอกาสในอนาคต",
+"Innovation management turns innovation into a system rather than luck or a few bright individuals. It covers finding ideas, screening, experimenting, funding and scaling them commercially.\nThe ISO 56000 series provides international guidance for an innovation management system, much as ISO 9001 does for quality. Common companion tools include design thinking, lean startup and the Three Horizons model, which splits investment between the core business, emerging growth and future options."],
+s:[["กำหนดว่าองค์กรต้องการนวัตกรรมเรื่องอะไร (Innovation Thesis)","Define where you want innovation (an innovation thesis)"],
+["เปิดช่องทางรับไอเดียจากพนักงาน ลูกค้า และพันธมิตร","Open idea channels for staff, customers and partners"],
+["คัดกรองด้วยเกณฑ์ชัด: คุณค่า ความเป็นไปได้ ความเสี่ยง","Screen against clear criteria: value, feasibility, risk"],
+["ทดลองแบบเล็ก เร็ว ถูก ด้วย MVP แล้ววัดผล","Run small, fast, cheap MVP experiments and measure"],
+["ขยายผลสิ่งที่เวิร์ก ปิดสิ่งที่ไม่เวิร์กอย่างกล้าหาญ","Scale what works; kill what doesn't, decisively"]],
+u:[["ธนาคาร — ตั้ง Innovation Lab ทดลองบริการใหม่ก่อนนำเข้าระบบหลัก","Bank — an innovation lab testing services before core rollout"],
+["บริษัทซอฟต์แวร์ — จัด Hackathon ภายในเพื่อหาไอเดียใช้ AI กับลูกค้า","Software house — internal hackathons for client AI ideas"],
+["อุตสาหกรรม — ร่วมมือกับสตาร์ทอัป (Open Innovation) แทนการพัฒนาเองทั้งหมด","Industry — open innovation with startups instead of building everything"],
+["องค์กรรัฐ — ใช้ Sandbox ทดลองบริการดิจิทัลก่อนบังคับใช้ทั่วประเทศ","Public sector — sandboxes before national rollout"]],
+ex:["ธนาคารแห่งประเทศไทยใช้ Regulatory Sandbox ให้ผู้ให้บริการทดลองนวัตกรรมทางการเงินในวงจำกัดก่อน เป็นตัวอย่างการบริหารนวัตกรรมที่สมดุลระหว่างความเร็วกับการคุมความเสี่ยง","The Bank of Thailand's regulatory sandbox lets providers trial financial innovations in a limited setting first — innovation management that balances speed with risk control."],
+pro:[["ไอเดียกลายเป็นรายได้ได้จริง","Ideas actually reach revenue"],["กระจายความเสี่ยงการลงทุน","Spreads investment risk"],["สร้างวัฒนธรรมกล้าลอง","Builds a culture of experimentation"]],
+risk:[["ทำ Innovation Theater — จัดงานเยอะแต่ไม่มีผล","Innovation theatre — events without results"],["ไม่มีงบและเจ้าของต่อเนื่อง","No sustained budget or owner"],["วัดผลนวัตกรรมด้วยเกณฑ์ธุรกิจหลักเร็วเกินไป","Judging early bets by core-business metrics"]],
+src:[["TechTarget — Innovation management definition","https://www.techtarget.com/searchcio/definition/innovation-management"],["ISO — ISO 56002 Innovation management system","https://www.iso.org/standard/68221.html"]]},
+
+"api":{
+m:["API (Application Programming Interface) คือ “ข้อตกลงการคุย” ระหว่างซอฟต์แวร์สองระบบ เปรียบเหมือนพนักงานเสิร์ฟที่รับออร์เดอร์จากลูกค้าไปบอกครัว แล้วนำอาหารกลับมา โดยลูกค้าไม่ต้องรู้ว่าครัวทำงานอย่างไร\nAPI ที่ใช้มากที่สุดวันนี้คือ REST API ซึ่งส่งข้อมูลผ่าน HTTP ในรูปแบบ JSON องค์กรยุคใหม่มองว่า API คือ “สินค้า” ชนิดหนึ่ง เพราะช่วยให้พันธมิตรนำบริการไปต่อยอดได้ — แนวคิดนี้เรียกว่า API Economy",
+"An API (application programming interface) is an agreed way for two pieces of software to talk. Think of a waiter taking your order to the kitchen and bringing food back — you never need to know how the kitchen works.\nThe most common style today is the REST API, exchanging JSON over HTTP. Modern firms treat APIs as products because partners can build on them — the so-called API economy."],
+s:[["ระบบผู้เรียก (Client) ส่งคำขอ เช่น “ขอยอดคงเหลือบัญชีนี้”","The client sends a request, e.g. “balance for this account”"],
+["คำขอผ่าน API Gateway ที่ตรวจสิทธิ์ (Token/OAuth) และจำกัดปริมาณ","An API gateway checks credentials (token/OAuth) and rate limits"],
+["ระบบปลายทางประมวลผลและดึงข้อมูล","The back-end processes and fetches data"],
+["ส่งผลลัพธ์กลับในรูปแบบมาตรฐาน พร้อมรหัสสถานะ","It returns a standard response with a status code"],
+["บันทึก Log และวัดผลการใช้งานเพื่อดูแลและคิดค่าบริการ","Calls are logged and metered for operations and billing"]],
+u:[["ธนาคาร — เปิด API ให้แอปพาร์ตเนอร์ตรวจสอบการชำระเงินแบบเรียลไทม์","Banking — partner apps confirm payments in real time"],
+["ประกันภัย — ตัวแทนออกใบเสนอราคาผ่าน API จากระบบของบริษัทประกัน","Insurance — agents quote via the insurer's API"],
+["อีคอมเมิร์ซ — เชื่อมระบบขนส่งเพื่อติดตามพัสดุอัตโนมัติ","E-commerce — courier APIs for automatic tracking"],
+["AI — เรียกใช้โมเดลภาษาผ่าน API แทนการติดตั้งโมเดลเอง","AI — call language models via API instead of hosting them"]],
+ex:["เมื่อคุณสแกน QR จ่ายเงินในแอปร้านอาหาร เบื้องหลังมี API หลายตัวทำงานต่อกัน — แอปร้านขอสร้าง QR จากธนาคาร ธนาคารยืนยันยอด แล้วส่ง Callback กลับไปบอกร้านว่าจ่ายแล้ว","When you pay by QR in a food app, several APIs fire in sequence: the app asks the bank for a QR, the bank confirms the transfer, then a callback tells the merchant it's paid."],
+pro:[["เชื่อมระบบได้เร็ว ไม่ต้องรื้อของเดิม","Fast integration without rebuilding"],["สร้างรายได้จากพันธมิตร","Partner-driven revenue"],["แยกส่วนระบบ ดูแลง่าย","Modular, easier to maintain"]],
+risk:[["ช่องโหว่ความปลอดภัยถ้าตรวจสิทธิ์ไม่ดี","Security holes from weak auth"],["เปลี่ยนเวอร์ชันแล้วพาร์ตเนอร์พัง","Breaking partners when versions change"],["ไม่มีเอกสารที่ดี คนเลยไม่ใช้","Poor docs mean low adoption"]],
+src:[["AWS — What is an API?","https://aws.amazon.com/what-is/api/"],["OWASP — API Security Top 10","https://owasp.org/API-Security/"]]},
+
+"ocr":{
+m:["OCR (Optical Character Recognition) คือเทคโนโลยีที่อ่านตัวอักษรจากภาพหรือเอกสารสแกน แล้วแปลงเป็นข้อความที่คอมพิวเตอร์ค้นหาและแก้ไขได้ เช่น อ่านชื่อและเลขที่จากบัตรประชาชน หรือยอดเงินจากใบแจ้งหนี้\nOCR ยุคใหม่ใช้ Deep Learning ทำให้อ่านภาษาไทยที่มีวรรณยุกต์และสระซ้อนได้แม่นขึ้นมาก และมักทำงานร่วมกับ IDP (Intelligent Document Processing) ที่ไม่ได้แค่อ่าน แต่ “เข้าใจ” ว่าช่องไหนคือชื่อ วันที่ หรือยอดรวม",
+"OCR (optical character recognition) reads text from images or scans and turns it into searchable, editable text — names and numbers from ID cards, amounts from invoices.\nModern OCR uses deep learning, which greatly improves accuracy for Thai with its stacked vowels and tone marks. It often runs inside IDP (intelligent document processing), which not only reads but understands which field is a name, a date or a total."],
+s:[["รับภาพหรือไฟล์ PDF จากกล้อง สแกนเนอร์ หรืออีเมล","Capture an image or PDF from camera, scanner or email"],
+["ปรับภาพ: หมุนตรง ลดเงา เพิ่มความคมชัด","Pre-process: deskew, remove shadows, sharpen"],
+["ตรวจหาตำแหน่งข้อความ แล้วจดจำตัวอักษรด้วยโมเดล","Detect text regions and recognise characters with a model"],
+["ดึงค่าตามฟิลด์ (Key-Value) และตรวจความถูกต้อง เช่น เลขบัตรต้องมี 13 หลัก","Extract fields and validate, e.g. ID must be 13 digits"],
+["ส่งข้อมูลเข้าระบบปลายทาง ส่วนที่ไม่มั่นใจส่งให้คนตรวจ","Push data downstream; route low-confidence items to a human"]],
+u:[["eKYC — อ่านบัตรประชาชนตอนเปิดบัญชีออนไลน์","eKYC — read ID cards during online onboarding"],
+["บัญชี — อ่านใบกำกับภาษีและใบเสร็จเข้าระบบอัตโนมัติ","Accounting — auto-capture tax invoices and receipts"],
+["ประกันภัย — อ่านใบเสร็จโรงพยาบาลเพื่อเร่งการเคลม","Insurance — read hospital bills to speed up claims"],
+["ภาครัฐ — แปลงเอกสารเก่าเป็นดิจิทัลให้ค้นหาได้","Government — digitise archives for search"]],
+ex:["งานคีย์ข้อมูลใบแจ้งหนี้ที่เคยใช้คนหลายคน สามารถลดเหลือการตรวจเฉพาะรายการที่โมเดลไม่มั่นใจ ซึ่งมักเหลือเพียงส่วนน้อยของเอกสารทั้งหมด ทำให้ทีมไปทำงานวิเคราะห์ที่มีคุณค่ามากกว่า","Invoice data entry that once took several people can shrink to reviewing only the items the model isn't sure of — usually a small share — freeing the team for higher-value analysis."],
+pro:[["ลดงานคีย์ข้อมูลและความผิดพลาด","Less manual entry and fewer errors"],["บริการลูกค้าเร็วขึ้น","Faster customer service"],["เอกสารค้นหาได้","Searchable documents"]],
+risk:[["ภาพไม่ชัดทำให้อ่านผิด","Poor images cause misreads"],["ข้อมูลส่วนบุคคลต้องคุ้มครองตาม PDPA","Personal data must be protected under PDPA"],["เชื่อผลลัพธ์ 100% โดยไม่มีจุดตรวจ","Trusting output without checkpoints"]],
+src:[["IBM — What is OCR?","https://www.ibm.com/topics/optical-character-recognition"],["AWS — What is OCR?","https://aws.amazon.com/what-is/ocr/"]]},
+
+"iot":{
+m:["IoT (Internet of Things) คือการเชื่อมต่ออุปกรณ์ในโลกจริง — เซนเซอร์ เครื่องจักร รถยนต์ เครื่องใช้ไฟฟ้า — เข้ากับอินเทอร์เน็ต ให้ส่งข้อมูลและรับคำสั่งได้เอง คำนี้ถูกตั้งโดย Kevin Ashton ผู้บุกเบิกเทคโนโลยี RFID ในปี 1999\nคุณค่าของ IoT ไม่ได้อยู่ที่ตัวอุปกรณ์ แต่อยู่ที่ “ข้อมูล” ที่ไหลกลับมาให้วิเคราะห์ เมื่อผนวกกับ AI จะช่วยให้คาดการณ์ล่วงหน้าได้ เช่น รู้ว่ามอเตอร์จะเสียก่อนที่มันจะหยุดสายการผลิต",
+"IoT (Internet of Things) connects physical things — sensors, machines, vehicles, appliances — to the internet so they send data and take commands on their own. RFID pioneer Kevin Ashton coined the term in 1999.\nThe value isn't the device but the data that flows back. Combined with AI it becomes predictive — knowing a motor will fail before it stops the line."],
+s:[["อุปกรณ์/เซนเซอร์วัดค่า เช่น อุณหภูมิ แรงสั่น ตำแหน่ง","Devices or sensors measure temperature, vibration, location"],
+["ส่งข้อมูลผ่านเครือข่าย (Wi-Fi, 4G/5G, LoRaWAN) ด้วยโปรโตคอลเบา เช่น MQTT","Send data over Wi-Fi, 4G/5G or LoRaWAN using light protocols like MQTT"],
+["Edge หรือ Cloud รับข้อมูล กรอง และเก็บ","Edge or cloud ingests, filters and stores it"],
+["วิเคราะห์และแสดงบน Dashboard ตั้งเงื่อนไขแจ้งเตือน","Analyse, visualise on dashboards, trigger alerts"],
+["สั่งงานกลับไปที่อุปกรณ์ เช่น ปิดวาล์ว ปรับแอร์","Send commands back — close a valve, adjust cooling"]],
+u:[["โรงงาน — Predictive Maintenance ลดเวลาเครื่องจักรหยุด","Factory — predictive maintenance to cut downtime"],
+["เกษตร — Smart Farm วัดความชื้นดินและสั่งรดน้ำอัตโนมัติ","Agriculture — smart farms measuring soil moisture and auto-watering"],
+["ประกันภัย — ติดอุปกรณ์ในรถคิดเบี้ยตามพฤติกรรมการขับ (Usage-Based Insurance)","Insurance — telematics for usage-based premiums"],
+["อาคาร — ระบบจัดการพลังงานลดค่าไฟ","Buildings — energy management to cut power bills"]],
+ex:["ห้องเย็นเก็บอาหารหรือยาสามารถติดเซนเซอร์อุณหภูมิที่ส่งข้อมูลทุกนาที เมื่ออุณหภูมิเกินเกณฑ์ระบบแจ้งเตือนทาง LINE ทันที ช่วยป้องกันสินค้าเสียหายมูลค่าสูงได้ด้วยต้นทุนอุปกรณ์ไม่มาก","Cold rooms for food or medicine can use temperature sensors reporting every minute; breaches trigger an instant LINE alert, protecting high-value stock for little hardware cost."],
+pro:[["เห็นสถานะจริงแบบเรียลไทม์","Real-time visibility"],["คาดการณ์และป้องกันปัญหา","Predict and prevent problems"],["สร้างบริการใหม่จากข้อมูล","New data-based services"]],
+risk:[["อุปกรณ์จำนวนมากเป็นจุดโจมตีทางไซเบอร์","Many devices widen the attack surface"],["ค่าใช้จ่ายดูแลอุปกรณ์ภาคสนาม","Field maintenance costs"],["ข้อมูลเยอะแต่ไม่ได้ใช้","Lots of data, little use"]],
+src:[["AWS — What is IoT?","https://aws.amazon.com/what-is/iot/"],["AWS IoT Lens — Definitions","https://docs.aws.amazon.com/wellarchitected/latest/iot-lens/definitions.html"]]}
+});
+Object.assign(BX,{
+"ekyc":{
+m:["eKYC (Electronic Know Your Customer) คือการยืนยันตัวตนลูกค้าแบบออนไลน์ แทนการไปแสดงบัตรที่สาขา ใช้ในการเปิดบัญชีธนาคาร บัญชีหลักทรัพย์ กระเป๋าเงินอิเล็กทรอนิกส์ หรือสมัครสินเชื่อ\nในไทย ธนาคารแห่งประเทศไทยอนุญาตให้ใช้การเทียบใบหน้า (Facial Biometrics) ในกระบวนการ eKYC ตั้งแต่ปี 2563 และมีโครงข่าย NDID (National Digital ID) ที่ให้ลูกค้ายืนยันตัวตนข้ามสถาบันได้ เช่น ใช้แอปธนาคารที่มีอยู่แล้วยืนยันตัวตนเพื่อเปิดบัญชีกับบริษัทหลักทรัพย์",
+"eKYC (electronic know-your-customer) verifies a customer's identity online instead of at a branch — for bank and brokerage accounts, e-wallets and loans.\nIn Thailand the Bank of Thailand has allowed facial biometrics in eKYC since 2020, and the NDID (National Digital ID) network lets customers verify across institutions — for example, using an existing bank app to confirm identity when opening a brokerage account."],
+s:[["ลูกค้าถ่ายภาพบัตรประชาชน ระบบใช้ OCR อ่านข้อมูล","The customer photographs their ID; OCR reads it"],
+["ตรวจความแท้ของบัตรและตรวจกับฐานข้อมูลทางการ (Dopa)","Check card authenticity and verify against official records"],
+["ถ่ายเซลฟีพร้อม Liveness Detection ป้องกันการใช้รูปหรือวิดีโอปลอม","Take a selfie with liveness detection to block photos or deepfakes"],
+["เทียบใบหน้ากับภาพบนบัตร (Face Match) ได้คะแนนความเหมือน","Match the face to the ID photo and score similarity"],
+["ประเมินความเสี่ยง (AML/CFT) แล้วอนุมัติหรือส่งให้เจ้าหน้าที่ตรวจ","Run AML/CFT risk checks; approve or route to staff"]],
+u:[["ธนาคาร — เปิดบัญชีออมทรัพย์ผ่านแอปภายในไม่กี่นาที","Banking — open a savings account in minutes in-app"],
+["หลักทรัพย์ — เปิดพอร์ตลงทุนโดยยืนยันตัวผ่าน NDID","Brokerage — open accounts via NDID"],
+["ประกันภัย — ยืนยันตัวผู้เอาประกันก่อนออกกรมธรรม์ออนไลน์","Insurance — verify policyholders before issuing online"],
+["สินเชื่อดิจิทัล — ตรวจตัวตนก่อนพิจารณาวงเงิน","Digital lending — verify identity before credit decisions"]],
+ex:["ก่อนมี eKYC การเปิดบัญชีหลักทรัพย์อาจต้องส่งเอกสารและรอหลายวัน ปัจจุบันลูกค้าจำนวนมากเปิดบัญชีและเริ่มลงทุนได้ภายในวันเดียว ซึ่งเป็นปัจจัยสำคัญที่ทำให้นักลงทุนรายใหม่เพิ่มขึ้นอย่างรวดเร็ว","Before eKYC, opening a brokerage account could mean posting documents and waiting days; now many customers open and trade on the same day — a key driver of rapid growth in new investors."],
+pro:[["ลูกค้าสมัครได้ทุกที่ทุกเวลา","Sign up anywhere, anytime"],["ลดต้นทุนสาขาและงานเอกสาร","Lower branch and paperwork cost"],["ตรวจสอบได้ย้อนหลัง","Full audit trail"]],
+risk:[["Deepfake และการปลอมแปลงบัตร","Deepfakes and forged IDs"],["ข้อมูลชีวมิติเป็นข้อมูลอ่อนไหวตาม PDPA","Biometrics are sensitive data under PDPA"],["ขั้นตอนยากเกินไป ลูกค้าเลิกกลางทาง","Too much friction causes drop-off"]],
+src:[["Bangkok Post — Launch of e-KYC for deposits","https://www.bangkokpost.com/business/1852349/launch-of-e-kyc-for-deposits"],["Biometric Update — Bank of Thailand authorizes facial biometrics for eKYC","https://www.biometricupdate.com/202002/bank-of-thailand-authorizes-facial-biometrics-for-ekyc-checks"]]},
+
+"promptpay":{
+m:["พร้อมเพย์ (PromptPay) คือบริการโอนและรับเงินของไทยที่ผูกบัญชีธนาคารกับเบอร์มือถือ เลขบัตรประชาชน หรือเลขผู้เสียภาษี ทำให้โอนเงินได้โดยไม่ต้องรู้เลขบัญชี เป็นส่วนหนึ่งของแผนยุทธศาสตร์ National e-Payment และเปิดให้บริการตั้งแต่ปี 2560\nต่อยอดเป็น Thai QR Payment ที่ร้านค้าทุกขนาดใช้รับเงิน และเชื่อมการโอนข้ามประเทศ เช่น การเชื่อมกับ PayNow ของสิงคโปร์ ทำให้โอนเงินระหว่างประเทศด้วยเบอร์มือถือได้",
+"PromptPay is Thailand's transfer service that links a bank account to a mobile number, national ID or tax ID, so money moves without knowing an account number. Part of the National e-Payment master plan, it launched in 2017.\nIt grew into Thai QR Payment, used by merchants of every size, and into cross-border links such as the connection with Singapore's PayNow for phone-number transfers between the two countries."],
+s:[["ผู้ใช้ลงทะเบียนผูกเบอร์มือถือหรือเลขบัตรกับบัญชีธนาคาร","Users link a phone number or ID to a bank account"],
+["ผู้โอนกรอกเบอร์/เลขบัตร หรือสแกน Thai QR","The payer enters the number or scans a Thai QR"],
+["ระบบกลาง (ITMX) ค้นหาว่าเลขนี้ผูกกับธนาคารใด","The central switch (ITMX) looks up which bank holds it"],
+["โอนเงินแบบเรียลไทม์ระหว่างธนาคาร","Funds move bank-to-bank in real time"],
+["ทั้งสองฝ่ายได้รับการแจ้งเตือน ร้านค้ารับ Callback ยืนยันอัตโนมัติ","Both sides are notified; merchants get automatic callbacks"]],
+u:[["ร้านค้ารายย่อย — รับเงินด้วย QR ไม่ต้องมีเครื่องรูดบัตร","Small merchants — accept QR with no card terminal"],
+["ภาครัฐ — จ่ายเงินช่วยเหลือและคืนภาษีเข้าพร้อมเพย์ที่ผูกเลขบัตร","Government — welfare and tax refunds to ID-linked PromptPay"],
+["อีคอมเมิร์ซ — สร้าง Dynamic QR ต่อออร์เดอร์ ตรวจยอดอัตโนมัติ","E-commerce — dynamic QR per order with auto reconciliation"],
+["ท่องเที่ยว — นักท่องเที่ยวต่างชาติสแกนจ่ายผ่านการเชื่อม QR ข้ามประเทศ","Tourism — visitors pay via cross-border QR links"]],
+ex:["โครงการช่วยเหลือของรัฐหลายโครงการโอนเงินเข้าพร้อมเพย์ที่ผูกกับเลขบัตรประชาชนโดยตรง ลดต้นทุนการจ่ายและลดเวลาที่ประชาชนจะได้รับเงิน","Several state relief schemes paid directly into ID-linked PromptPay accounts, cutting distribution cost and getting money to people faster."],
+pro:[["โอนรายย่อยฟรี เร็ว","Free, instant small transfers"],["ร้านค้าเริ่มรับเงินดิจิทัลได้ง่าย","Easy digital acceptance for merchants"],["ลดการใช้เงินสด","Less cash handling"]],
+risk:[["มิจฉาชีพหลอกให้โอน (Social Engineering)","Scams that trick people into transferring"],["สลิปปลอม — ร้านควรตรวจยอดจริง","Fake slips — merchants must verify receipts"],["พึ่งพาระบบกลาง ต้องมีแผนสำรอง","Dependence on a central switch needs fallbacks"]],
+src:[["ธนาคารแห่งประเทศไทย — พร้อมเพย์","https://www.bot.or.th/th/financial-innovation/digital-finance/digital-payment/promptpay.html"],["Bank of Thailand — PromptPay (EN)","https://www.bot.or.th/en/financial-innovation/digital-finance/digital-payment/promptpay.html"]]},
+
+"robo-advisor":{
+m:["Robo-Advisor คือบริการแนะนำและบริหารการลงทุนอัตโนมัติด้วยอัลกอริทึม ลูกค้าตอบแบบประเมินความเสี่ยง ระบบจะจัดพอร์ต (มักเป็นกองทุนดัชนีหรือ ETF) และปรับสมดุลให้เองเมื่อสัดส่วนเบี่ยงจากเป้าหมาย\nบริการแนวนี้เติบโตในสหรัฐฯ หลังวิกฤตการเงินปี 2008 จุดเด่นคือค่าธรรมเนียมต่ำและเงินลงทุนขั้นต่ำน้อย ทำให้คนทั่วไปเข้าถึงการจัดพอร์ตแบบมืออาชีพได้ ในไทยผู้ให้บริการต้องได้รับอนุญาตและอยู่ภายใต้การกำกับของ ก.ล.ต.",
+"A robo-advisor provides automated, algorithm-driven investment advice and management. Customers answer a risk questionnaire; the system builds a portfolio (often index funds or ETFs) and rebalances when weights drift.\nThe model grew in the US after the 2008 financial crisis. Low fees and small minimums bring professional-style allocation to ordinary investors. In Thailand, providers must be licensed and are supervised by the SEC."],
+s:[["ลูกค้าทำแบบประเมินความเสี่ยงและระบุเป้าหมาย เช่น เกษียณ ซื้อบ้าน","The customer completes a risk profile and goal, e.g. retirement or a home"],
+["อัลกอริทึมจัดสรรสินทรัพย์ (Asset Allocation) ตามหลัก Modern Portfolio Theory","An algorithm allocates assets, typically using modern portfolio theory"],
+["ระบบเลือกกองทุน/ETF และส่งคำสั่งซื้อ","It selects funds/ETFs and places orders"],
+["ติดตามพอร์ตและปรับสมดุลอัตโนมัติ (Rebalancing)","It monitors and rebalances automatically"],
+["รายงานผลและแนะนำเมื่อเป้าหมายหรือความเสี่ยงของลูกค้าเปลี่ยน","It reports performance and prompts updates when goals change"]],
+u:[["บลจ./โบรกเกอร์ — เปิดบริการจัดพอร์ตอัตโนมัติสำหรับนักลงทุนรายย่อย","Asset managers — automated portfolios for retail investors"],
+["ธนาคาร — ผสาน Robo เข้ากับแอปเพื่อแนะนำกองทุนตามโปรไฟล์","Banks — robo features inside the app to suggest funds"],
+["Hybrid Advice — Robo ทำงานประจำ ที่ปรึกษาตัวจริงดูแลเรื่องซับซ้อน","Hybrid advice — robo for routine, humans for complex needs"],
+["สวัสดิการพนักงาน — แนะนำการลงทุนกองทุนสำรองเลี้ยงชีพ","Employee benefits — provident-fund allocation guidance"]],
+ex:["ประสบการณ์จากการออกแบบระบบ Robo-Advisor: ส่วนที่ยากที่สุดไม่ใช่สูตรคำนวณ แต่เป็นการออกแบบแบบประเมินความเสี่ยงที่ลูกค้าเข้าใจ และการอธิบายว่า “ทำไมระบบแนะนำแบบนี้” ให้ทั้งลูกค้าและหน่วยงานกำกับเชื่อมั่น","From designing robo-advisor systems: the hardest part isn't the maths but a risk questionnaire customers understand and a clear “why this recommendation” that satisfies both customers and regulators."],
+pro:[["ค่าธรรมเนียมต่ำ เริ่มลงทุนด้วยเงินน้อย","Low fees, low minimums"],["มีวินัย ไม่ใช้อารมณ์","Disciplined, emotion-free"],["บริการได้ลูกค้าจำนวนมาก","Scales to many customers"]],
+risk:[["ประเมินความเสี่ยงลูกค้าผิด","Mis-profiling customer risk"],["ลูกค้าไม่เข้าใจว่าระบบทำอะไร","Customers not understanding the logic"],["ตลาดผันผวนรุนแรงเกินสมมติฐานโมเดล","Extreme markets beyond model assumptions"]],
+src:[["Investor.gov — Robo-adviser","https://www.investor.gov/introduction-investing/investing-basics/glossary/robo-adviser"],["Wikipedia — Robo-advisor","https://en.wikipedia.org/wiki/Robo-advisor"]]},
+
+"open-banking":{
+m:["Open Banking คือแนวคิดที่ให้ลูกค้าเป็นเจ้าของข้อมูลการเงินของตัวเอง และสามารถ “ยินยอม” ให้ธนาคารหรือผู้ให้บริการรายอื่นเข้าถึงข้อมูลนั้นผ่าน API ที่ปลอดภัย เพื่อรับบริการที่ดีขึ้น เช่น สินเชื่อดอกเบี้ยต่ำลง หรือแอปที่รวมทุกบัญชีไว้ในที่เดียว\nสหราชอาณาจักรและสหภาพยุโรป (PSD2) เป็นผู้บุกเบิก ในไทยธนาคารแห่งประเทศไทยผลักดันโครงการ “Your Data” ให้ประชาชนส่งต่อข้อมูลของตนเองระหว่างผู้ให้บริการได้ ซึ่งต่อยอดไปถึงแนวคิด Open Data ที่กว้างกว่าภาคการเงิน",
+"Open banking treats customers as owners of their financial data, able to consent to share it with other banks or providers through secure APIs — for better deals such as cheaper loans or apps that show every account in one place.\nThe UK and EU (PSD2) pioneered it. In Thailand the Bank of Thailand is driving the “Your Data” initiative so people can move their own data between providers — a step toward broader open data beyond finance."],
+s:[["ลูกค้าเลือกบริการใหม่และกดยินยอมแชร์ข้อมูลที่ระบุ","The customer picks a service and consents to share specific data"],
+["ผู้ให้บริการรายใหม่ขอข้อมูลผ่าน API มาตรฐาน","The new provider requests data via a standard API"],
+["ธนาคารต้นทางยืนยันตัวตนลูกค้าและความยินยอม","The source bank authenticates the customer and checks consent"],
+["ส่งข้อมูลเฉพาะที่ยินยอม ในระยะเวลาที่กำหนด","Only consented data is sent, for a set period"],
+["ลูกค้าเพิกถอนความยินยอมได้ตลอดเวลา","Consent can be revoked anytime"]],
+u:[["สินเชื่อ — ใช้ข้อมูลเดินบัญชีจริงพิจารณาวงเงินให้ร้านค้ารายย่อย","Lending — real cash-flow data to underwrite small merchants"],
+["บริหารเงินส่วนบุคคล — แอปรวมทุกบัญชีและวิเคราะห์ค่าใช้จ่าย","Personal finance — aggregate accounts and analyse spending"],
+["การชำระเงิน — สั่งจ่ายตรงจากบัญชีโดยไม่ผ่านบัตร","Payments — account-to-account payment initiation"],
+["ประกันภัย — ใช้ข้อมูลเสนอผลิตภัณฑ์ที่เหมาะกับลูกค้า","Insurance — tailored offers from shared data"]],
+ex:["ผู้ประกอบการรายเล็กที่ไม่มีหลักทรัพย์ค้ำประกัน เมื่อยินยอมให้ดูประวัติรายรับจากแอปขายของหรือบัญชีธนาคาร ผู้ให้สินเชื่อจะประเมินความสามารถชำระหนี้ได้แม่นขึ้น โอกาสได้สินเชื่อในระบบจึงสูงขึ้น","Small business owners without collateral who share their sales or bank history let lenders judge repayment ability more accurately — improving their chances of formal credit."],
+pro:[["ลูกค้าได้ข้อเสนอที่ดีขึ้น","Better offers for customers"],["เกิดการแข่งขันและนวัตกรรม","More competition and innovation"],["ลดการกรอกข้อมูลซ้ำ","Less repeated data entry"]],
+risk:[["ความปลอดภัยของ API และการรั่วไหล","API security and leaks"],["ลูกค้าไม่เข้าใจว่ายินยอมอะไร","Customers unclear what they consented to"],["มาตรฐานไม่ตรงกันระหว่างสถาบัน","Inconsistent standards across institutions"]],
+src:[["Thai PBS Policy Watch — Your Data / Open Data","https://policywatch.thaipbs.or.th/article/government-67"],["Wikipedia — Open banking","https://en.wikipedia.org/wiki/Open_banking"]]}
+});
+Object.assign(BX,{
+"crm":{
+m:["CRM (Customer Relationship Management) คือทั้งแนวคิดและระบบสำหรับบริหารความสัมพันธ์กับลูกค้าตลอดเส้นทาง ตั้งแต่เป็นผู้สนใจ (Lead) ซื้อครั้งแรก ไปจนถึงกลับมาซื้อซ้ำ ระบบ CRM เก็บข้อมูลติดต่อ ประวัติการคุย ดีลที่กำลังขาย และเรื่องร้องเรียนไว้ในที่เดียว\nCRM ที่ดีไม่ใช่แค่สมุดรายชื่อ แต่เป็น “ความจำร่วม” ของทั้งองค์กร พนักงานขายลาออกข้อมูลก็ไม่หาย ทีมบริการรู้ว่าลูกค้าเพิ่งซื้ออะไร และผู้บริหารเห็นยอดขายที่คาดการณ์ได้แม่นขึ้น ปัจจุบัน CRM หลายระบบฝัง AI ช่วยสรุปการคุยและแนะนำว่าควรติดต่อลูกค้ารายไหนก่อน",
+"CRM (customer relationship management) is both a discipline and a system for managing customer relationships across the journey — from lead to first purchase to repeat business. A CRM holds contacts, conversation history, open deals and service cases in one place.\nGood CRM is more than an address book: it is the organisation's shared memory. Data survives when a salesperson leaves, service knows what a customer just bought, and leaders get more reliable forecasts. Many CRMs now embed AI to summarise conversations and suggest who to contact next."],
+s:[["รวบรวมข้อมูลลูกค้าจากทุกช่องทาง: เว็บ แชต โทรศัพท์ หน้าร้าน","Capture customer data from web, chat, phone and store"],
+["บันทึกทุกการติดต่อและผูกกับลูกค้าหรือดีล","Log every interaction against a contact or deal"],
+["บริหาร Pipeline การขาย และมอบหมายงานให้ทีม","Manage the sales pipeline and assign tasks"],
+["ทำแคมเปญการตลาดและบริการหลังขายจากข้อมูลเดียวกัน","Run marketing and service from the same data"],
+["วิเคราะห์รายงาน: ยอดขาย Win Rate อัตราการเลิกใช้","Report on revenue, win rate and churn"]],
+u:[["B2B Software — ติดตามดีลยาว 3–6 เดือนกับลูกค้าองค์กร","B2B software — track 3–6 month enterprise deals"],
+["ประกันภัย — ตัวแทนเห็นกรมธรรม์ที่ใกล้ครบกำหนดต่ออายุ","Insurance — agents see policies due for renewal"],
+["ค้าปลีก — ส่งโปรโมชันตามประวัติการซื้อ","Retail — promotions based on purchase history"],
+["Call Center — เห็นประวัติลูกค้าทันทีที่รับสาย","Call centre — full history the moment a call connects"]],
+ex:["บริษัทที่ย้ายจาก Excel มาใช้ CRM มักพบว่าดีลที่ “หายเงียบ” ลดลงชัดเจน เพราะระบบเตือนเมื่อไม่มีการติดตามลูกค้าเกินจำนวนวันที่กำหนด","Firms moving from spreadsheets to CRM usually see far fewer deals go quiet, because the system flags any deal with no follow-up beyond a set number of days."],
+pro:[["ข้อมูลลูกค้าอยู่ที่เดียว","One source of customer truth"],["คาดการณ์ยอดขายแม่นขึ้น","More accurate forecasts"],["บริการลูกค้าต่อเนื่อง","Consistent customer service"]],
+risk:[["ทีมไม่บันทึกข้อมูล ระบบจึงว่างเปล่า","Low adoption leaves the system empty"],["ปรับแต่งมากเกินจนอัปเกรดยาก","Over-customisation blocks upgrades"],["ข้อมูลซ้ำซ้อนและไม่สะอาด","Duplicate, dirty data"]],
+src:[["Salesforce — What is CRM?","https://www.salesforce.com/crm/what-is-crm/"],["Wikipedia — Customer relationship management","https://en.wikipedia.org/wiki/Customer_relationship_management"]]},
+
+"pipeline":{
+m:["Sales Pipeline คือภาพรวมของดีลทั้งหมดที่กำลังขาย จัดเรียงตามขั้นตอน เช่น ผู้สนใจ → ยืนยันความต้องการ → นำเสนอ → เจรจา → ปิดการขาย ช่วยให้รู้ว่ามีโอกาสอยู่เท่าไร ติดอยู่ตรงไหน และเดือนหน้าน่าจะได้ยอดเท่าไร\nต่างจาก Sales Funnel ที่มองจากมุมลูกค้าว่าผ่านแต่ละขั้นกี่คน Pipeline มองจากมุมทีมขายว่า “ต้องทำอะไรต่อ” กับดีลแต่ละดีล ตัวชี้วัดสำคัญมี 4 ตัว คือ จำนวนดีล มูลค่าเฉลี่ย Win Rate และระยะเวลาขาย ซึ่งรวมกันเป็น Sales Velocity",
+"A sales pipeline is a view of every deal in progress, arranged by stage — lead → qualified → proposal → negotiation → closed. It shows how much opportunity exists, where deals stall and what next month will likely bring.\nUnlike a funnel, which counts how many customers pass each stage, a pipeline asks what the team must do next on each deal. Four metrics matter: number of deals, average value, win rate and sales-cycle length — together they form sales velocity."],
+s:[["กำหนดขั้นตอนการขายให้ตรงกับวิธีที่ลูกค้าซื้อจริง","Define stages that match how customers actually buy"],
+["ตั้งเกณฑ์ชัดว่าเมื่อไรดีลเลื่อนขั้นได้ (Exit Criteria)","Set clear exit criteria for each stage"],
+["ใส่มูลค่าและวันที่คาดว่าจะปิดให้ทุกดีล","Give every deal a value and expected close date"],
+["ประชุม Pipeline Review รายสัปดาห์ ดูดีลที่ค้าง","Hold weekly pipeline reviews on stalled deals"],
+["คาดการณ์ยอดจากมูลค่า × โอกาสปิดของแต่ละขั้น","Forecast from value × stage probability"]],
+u:[["บริษัทซอฟต์แวร์ — ดูว่าต้องมี Pipeline กี่เท่าของเป้า (เช่น 3 เท่า) จึงจะถึงยอด","Software firm — check pipeline coverage (e.g. 3× target)"],
+["งานโครงการรัฐ — แยกขั้นตอนตาม TOR ประกาศ ยื่นซอง และประกาศผล","Public tenders — stages around TOR, bid and award"],
+["ประกัน/การเงิน — ติดตามลีดจากแคมเปญจนถึงการออกกรมธรรม์","Insurance/finance — leads from campaign to policy"],
+["ผู้บริหาร — วางแผนกำลังคนและการเงินจากยอดคาดการณ์","Leadership — plan staffing and cash from the forecast"]],
+ex:["ถ้าเป้าไตรมาสคือ 10 ล้านบาทและ Win Rate เฉลี่ย 30% ทีมควรมี Pipeline ที่มีคุณภาพราว 33 ล้านบาท หากต่ำกว่านี้ต้องเร่งหาลีดตั้งแต่ต้นไตรมาส ไม่ใช่รอถึงเดือนสุดท้าย","With a 10M baht quarterly target and a 30% average win rate, the team needs roughly 33M baht of qualified pipeline. Below that, prospecting must start at the beginning of the quarter, not the last month."],
+pro:[["เห็นปัญหาก่อนพลาดเป้า","Spot shortfalls early"],["โฟกัสดีลที่มีโอกาสสูง","Focus on winnable deals"],["คาดการณ์รายได้ได้","Predictable revenue"]],
+risk:[["ดีลค้างนานทำให้ตัวเลขดูดีเกินจริง","Stale deals inflate the numbers"],["ขั้นตอนไม่ตรงพฤติกรรมลูกค้า","Stages that don't match buying behaviour"],["พนักงานกรอกข้อมูลไม่ครบ","Incomplete data entry"]],
+src:[["HubSpot — Sales pipeline","https://blog.hubspot.com/sales/sales-pipeline"],["Salesforce — Sales pipeline stages","https://www.salesforce.com/sales/pipeline/stages/"]]},
+
+"win-rate":{
+m:["Win Rate คือสัดส่วนดีลที่ปิดการขายได้ เทียบกับดีลที่จบแล้วทั้งหมด สูตรพื้นฐานคือ ดีลที่ชนะ ÷ (ดีลที่ชนะ + ดีลที่แพ้) × 100 บางองค์กรนับเฉพาะดีลที่ผ่านการคัดกรองแล้ว เพื่อให้ตัวเลขสะท้อนฝีมือการขายจริง\nWin Rate บอกได้มากกว่าความเก่งของพนักงานขาย มันสะท้อนว่าสินค้าตรงตลาดไหม ราคาแข่งได้ไหม และเราเลือกลูกค้าเป้าหมายถูกหรือไม่ การวิเคราะห์ “ทำไมแพ้” (Win/Loss Analysis) จึงมีค่าพอ ๆ กับการฉลองดีลที่ชนะ",
+"Win rate is the share of closed deals you actually win: won ÷ (won + lost) × 100. Some teams count only qualified deals so the figure reflects real selling skill.\nIt says more than how good the sellers are: it reflects product-market fit, price competitiveness and whether you target the right customers. That's why win/loss analysis — understanding why you lost — is as valuable as celebrating wins."],
+s:[["กำหนดนิยามให้ชัด: นับดีลแบบไหน ช่วงเวลาไหน","Define precisely which deals and which period count"],
+["บันทึกผลทุกดีลพร้อมเหตุผลที่ชนะหรือแพ้","Record every outcome with the reason"],
+["แยกวิเคราะห์ตามกลุ่มลูกค้า สินค้า พนักงาน และแหล่งลีด","Slice by segment, product, rep and lead source"],
+["สัมภาษณ์ลูกค้าที่เลือกคู่แข่ง หาสาเหตุเชิงลึก","Interview lost customers for root causes"],
+["ปรับข้อเสนอ ราคา หรือกลุ่มเป้าหมาย แล้ววัดใหม่","Adjust offer, price or targeting and remeasure"]],
+u:[["หัวหน้าทีมขาย — โค้ชพนักงานที่ Win Rate ต่ำในขั้นนำเสนอ","Sales leaders — coach reps weak at proposal stage"],
+["การตลาด — ดูว่าลีดจากช่องทางไหนปิดได้จริง","Marketing — see which channels produce winnable leads"],
+["ผู้บริหารผลิตภัณฑ์ — รู้ว่าแพ้เพราะฟีเจอร์ขาดตัวไหน","Product — learn which missing features lose deals"],
+["งานประมูล — วัดอัตราชนะต่อประเภทหน่วยงาน","Tenders — win rate by agency type"]],
+ex:["ทีมที่ Win Rate รวม 25% อาจพบว่ากลุ่มธุรกิจการเงินชนะถึง 45% แต่กลุ่มค้าปลีกเพียง 10% การย้ายเวลาไปโฟกัสกลุ่มที่ถนัดมักเพิ่มยอดได้เร็วกว่าการเพิ่มจำนวนลีด","A team at 25% overall may find it wins 45% in finance but 10% in retail. Shifting effort to the strong segment often grows revenue faster than adding leads."],
+pro:[["วัดประสิทธิภาพการขายได้ชัด","Clear measure of sales effectiveness"],["ช่วยคาดการณ์ยอด","Improves forecasting"],["ชี้จุดที่ต้องพัฒนา","Pinpoints what to fix"]],
+risk:[["ตัวเลขสูงเพราะเลือกแต่ดีลง่าย","High rates from cherry-picking easy deals"],["นิยามไม่ตรงกันระหว่างทีม","Inconsistent definitions across teams"],["ไม่บันทึกเหตุผลที่แพ้","No loss reasons recorded"]],
+src:[["HubSpot — Win rate","https://blog.hubspot.com/sales/win-rate"],["Zendesk — Win rate","https://www.zendesk.com/blog/win-rate/"]]},
+
+"churn":{
+m:["Churn หรืออัตราการเลิกใช้ คือสัดส่วนลูกค้าที่หยุดใช้บริการหรือไม่ต่ออายุในช่วงเวลาหนึ่ง สูตรพื้นฐานคือ ลูกค้าที่หายไป ÷ ลูกค้าต้นงวด × 100 สำคัญมากในธุรกิจสมาชิก SaaS ประกันภัย โทรคมนาคม และธนาคาร\nการหาลูกค้าใหม่มักมีต้นทุนสูงกว่าการรักษาลูกค้าเดิมหลายเท่า การลด Churn เพียงเล็กน้อยจึงส่งผลต่อกำไรระยะยาวอย่างมาก ควรแยก Churn เป็นสองแบบ: แบบตั้งใจ (ไม่พอใจ ย้ายไปคู่แข่ง) และแบบไม่ตั้งใจ (บัตรหมดอายุ จ่ายเงินไม่ผ่าน) ซึ่งแก้ด้วยวิธีต่างกัน",
+"Churn is the share of customers who stop using or don't renew in a period: customers lost ÷ customers at start × 100. It matters most in subscriptions, SaaS, insurance, telecoms and banking.\nWinning new customers usually costs several times more than keeping existing ones, so even small churn reductions lift long-term profit. Separate voluntary churn (unhappy, switching) from involuntary churn (expired card, failed payment) — the fixes differ."],
+s:[["วัด Churn รายเดือน/รายปี แยกตามกลุ่มลูกค้า","Measure monthly/annual churn by segment"],
+["หาสัญญาณเตือน: ใช้งานลดลง ร้องเรียนบ่อย ไม่เปิดอีเมล","Find warning signs: falling usage, complaints, ignored emails"],
+["สร้าง Health Score หรือโมเดล AI ทำนายลูกค้าที่เสี่ยง","Build a health score or AI model to predict at-risk customers"],
+["ลงมือก่อน: โทรหา เสนอช่วยเหลือ ปรับแพ็กเกจ","Intervene early: call, help, adjust plans"],
+["สัมภาษณ์ลูกค้าที่ออกไปแล้ว นำข้อมูลกลับไปแก้ที่ต้นเหตุ","Interview leavers and fix root causes"]],
+u:[["SaaS — ทีม Customer Success ติดต่อลูกค้าที่ไม่ล็อกอิน 30 วัน","SaaS — customer success contacts accounts idle for 30 days"],
+["ประกันภัย — เตือนและเสนอทางเลือกก่อนกรมธรรม์ขาดต่ออายุ","Insurance — reminders and options before lapse"],
+["โทรคมนาคม — ข้อเสนอพิเศษให้ลูกค้าที่โมเดลทำนายว่าจะย้ายค่าย","Telecom — retention offers for predicted switchers"],
+["ธนาคาร — ดูบัญชีที่เงินเข้าน้อยลงต่อเนื่อง","Banking — watch accounts with declining inflows"]],
+ex:["ธุรกิจสมาชิกที่มี Churn 5% ต่อเดือน จะเสียลูกค้าเกือบครึ่งในหนึ่งปี หากลดเหลือ 3% ต่อเดือน ฐานลูกค้าที่เหลือเมื่อสิ้นปีจะต่างกันอย่างมาก โดยไม่ต้องเพิ่มงบการตลาดเลย","A subscription business at 5% monthly churn loses almost half its customers in a year; at 3% the year-end base is dramatically larger — with no extra marketing spend."],
+pro:[["เพิ่มกำไรโดยไม่ต้องหาลูกค้าใหม่","Profit growth without new acquisition"],["เข้าใจปัญหาสินค้าและบริการ","Reveals product and service gaps"],["CLV สูงขึ้น","Higher lifetime value"]],
+risk:[["วัดช้า รู้ตัวเมื่อลูกค้าไปแล้ว","Measuring too late"],["แจกส่วนลดอย่างเดียวโดยไม่แก้ต้นเหตุ","Discounting without fixing causes"],["นิยาม “เลิกใช้” ไม่ชัด","Unclear definition of churn"]],
+src:[["IBM — What is customer churn?","https://www.ibm.com/think/topics/customer-churn"],["HubSpot — What is customer churn?","https://blog.hubspot.com/service/what-is-customer-churn"]]},
+
+"clv":{
+m:["CLV (Customer Lifetime Value) คือมูลค่ารวมที่ลูกค้าหนึ่งรายน่าจะสร้างให้ธุรกิจตลอดช่วงที่ยังเป็นลูกค้า สูตรอย่างง่ายคือ มูลค่าซื้อเฉลี่ยต่อครั้ง × ความถี่ในการซื้อต่อปี × จำนวนปีที่เป็นลูกค้า (ถ้าคิดจากกำไรขั้นต้นจะสะท้อนความจริงได้ดีกว่า)\nCLV เปลี่ยนวิธีคิดจาก “ขายครั้งนี้ได้เท่าไร” เป็น “ความสัมพันธ์นี้มีค่าแค่ไหน” ใช้ร่วมกับ CAC (ต้นทุนหาลูกค้าใหม่) เกณฑ์ที่อ้างอิงกันบ่อยคือ CLV ควรสูงกว่า CAC ราว 3 เท่า ถ้าต่ำกว่านี้แปลว่าเราจ่ายแพงเกินไปเพื่อได้ลูกค้ามา",
+"CLV (customer lifetime value) is the total value a customer is expected to bring over the relationship. A simple formula: average order value × purchases per year × years as a customer (using gross margin is more realistic).\nCLV shifts thinking from “what did this sale make” to “what is this relationship worth”. Paired with CAC (customer acquisition cost), a commonly cited benchmark is CLV around 3× CAC — below that, you're overpaying to win customers."],
+s:[["รวบรวมข้อมูลการซื้อย้อนหลังต่อลูกค้า","Gather purchase history per customer"],
+["คำนวณมูลค่าเฉลี่ย ความถี่ และอายุลูกค้า (หรืออัตรา Churn)","Compute average value, frequency and lifespan (or churn)"],
+["หักต้นทุนให้ได้ CLV เชิงกำไร","Subtract costs for margin-based CLV"],
+["แบ่งกลุ่มลูกค้าตาม CLV สูง กลาง ต่ำ","Segment customers into high, mid and low CLV"],
+["จัดสรรงบการตลาดและบริการตามมูลค่าของแต่ละกลุ่ม","Allocate marketing and service effort by value"]],
+u:[["ธนาคาร — ให้บริการ Wealth แก่ลูกค้าที่ CLV สูง","Banking — wealth services for high-CLV clients"],
+["อีคอมเมิร์ซ — กำหนดงบโฆษณาสูงสุดต่อลูกค้าใหม่จาก CLV","E-commerce — cap acquisition spend using CLV"],
+["ประกันภัย — ลงทุนรักษาลูกค้าที่ถือหลายกรมธรรม์","Insurance — invest in retaining multi-policy customers"],
+["SaaS — ออกแบบแพ็กเกจ Upsell เพื่อเพิ่ม CLV","SaaS — upsell paths to raise CLV"]],
+ex:["ร้านกาแฟที่ลูกค้าซื้อแก้วละ 70 บาท สัปดาห์ละ 3 ครั้ง เป็นเวลา 3 ปี มี CLV เชิงรายได้ราว 32,000 บาท มุมมองนี้ทำให้รู้ว่าการแจกกาแฟฟรีหนึ่งแก้วเพื่อเรียกลูกค้าใหม่นั้นคุ้มมาก","A coffee customer buying a 70-baht cup three times a week for three years is worth about 32,000 baht in revenue — making a free first cup an obvious bargain."],
+pro:[["ตัดสินใจลงทุนการตลาดได้มีเหตุผล","Rational marketing investment"],["โฟกัสลูกค้าที่มีค่าที่สุด","Focus on the most valuable customers"],["ใช้คู่กับ CAC ดูสุขภาพธุรกิจ","Shows business health with CAC"]],
+risk:[["สมมติฐานอายุลูกค้าเกินจริง","Overestimated customer lifespan"],["ใช้รายได้แทนกำไร","Using revenue instead of margin"],["ละเลยลูกค้า CLV ต่ำที่อาจโตได้","Ignoring low-CLV customers who could grow"]],
+src:[["IBM — Customer lifetime value","https://www.ibm.com/think/topics/customer-lifetime-value"],["Salesforce — Customer lifetime value","https://www.salesforce.com/uk/blog/customer-lifetime-value/"]]},
+
+"cdp":{
+m:["CDP (Customer Data Platform) คือระบบที่รวมข้อมูลลูกค้าจากทุกแหล่ง — เว็บไซต์ แอป CRM ระบบขาย อีเมล โซเชียล — มาสร้างเป็น “โปรไฟล์เดียวของลูกค้าแต่ละคน” (Single Customer View) ที่ระบบอื่นเรียกใช้ได้ คำนี้ถูกใช้แพร่หลายโดย David Raab ราวปี 2013\nความต่างจาก CRM คือ CRM เน้นบันทึกการติดต่อของทีมขาย/บริการ ส่วน CDP เน้นรวมข้อมูลพฤติกรรมจำนวนมาก โดยเฉพาะข้อมูล First-party ที่ลูกค้าให้กับเราเอง ซึ่งยิ่งสำคัญเมื่อ Third-party Cookie ถูกจำกัด และต้องจัดการความยินยอมตาม PDPA ให้ถูกต้อง",
+"A CDP (customer data platform) unifies customer data from every source — website, app, CRM, POS, email, social — into one profile per person (a single customer view) that other systems can use. David Raab popularised the term around 2013.\nUnlike CRM, which records sales and service interactions, a CDP gathers large volumes of behavioural data, especially first-party data customers give you directly — more important as third-party cookies fade, and it must manage consent properly under PDPA."],
+s:[["เชื่อมแหล่งข้อมูล (Collect) ผ่าน SDK, API และไฟล์","Collect data via SDKs, APIs and files"],
+["รวมตัวตน (Identity Resolution) ว่าอีเมล เบอร์ และอุปกรณ์ต่าง ๆ คือคนเดียวกัน","Resolve identity across email, phone and devices"],
+["สร้างโปรไฟล์และคุณลักษณะ เช่น ยอดซื้อรวม ความสนใจ","Build profiles and traits — total spend, interests"],
+["แบ่งกลุ่ม (Segment) และทำนายพฤติกรรมด้วย AI","Segment and predict with AI"],
+["ส่งกลุ่มไปใช้ในระบบโฆษณา อีเมล แอป และ Call Center","Activate segments in ads, email, app and call centre"]],
+u:[["ค้าปลีก — ส่งโปรโมชันเฉพาะคนที่ดูสินค้าแต่ยังไม่ซื้อ","Retail — offers to browsers who didn't buy"],
+["ธนาคาร — เสนอผลิตภัณฑ์ตามช่วงชีวิตลูกค้า","Banking — life-stage product offers"],
+["ประกันภัย — รวมข้อมูลตัวแทน แอป และศูนย์บริการเป็นภาพเดียว","Insurance — unify agent, app and service data"],
+["สื่อ/บันเทิง — แนะนำคอนเทนต์ส่วนบุคคล","Media — personalised content recommendations"]],
+ex:["ลูกค้าคนเดียวอาจมีข้อมูลกระจายใน 5–6 ระบบโดยไม่มีใครรู้ว่าเป็นคนเดียวกัน CDP ทำให้รู้ว่าคนที่เพิ่งร้องเรียนทาง Call Center คือลูกค้าคนเดียวกับที่กำลังจะได้รับอีเมลขายของ — จึงหยุดส่งข้อความที่ไม่เหมาะสมได้ทัน","One customer can be scattered across five or six systems with nobody linking them. A CDP shows that the person who just complained to the call centre is the same one about to get a sales email — so you can pause it in time."],
+pro:[["เห็นลูกค้าครบในภาพเดียว","Complete single view"],["Personalization แม่นขึ้น","Sharper personalisation"],["ลดการพึ่งพาข้อมูลบุคคลที่สาม","Less reliance on third-party data"]],
+risk:[["โครงการใหญ่ ใช้เวลารวมข้อมูลนาน","Large, slow integration effort"],["ต้องจัดการความยินยอมตาม PDPA อย่างเข้มงวด","Strict PDPA consent management"],["มีข้อมูลแต่ไม่มีทีมนำไปใช้","Data without people to use it"]],
+src:[["TechTarget — Customer data platform (CDP)","https://www.techtarget.com/enterprise-software/definition/customer-data-platform-CDP"],["Oracle — What is a CDP?","https://www.oracle.com/cx/customer-data-platform/what-is-cdp/"],["Salesforce — What is a customer data platform?","https://www.salesforce.com/marketing/data/what-is-a-customer-data-platform/"]]}
+});
+Object.assign(BX,{
+"llm":{
+m:["LLM (Large Language Model) คือโมเดล AI ที่ฝึกจากข้อความจำนวนมหาศาล — หนังสือ บทความ เว็บไซต์ และโค้ด — จนเข้าใจและสร้างภาษามนุษย์ได้ หลักการพื้นฐานคือ “ทำนายคำถัดไป” ซ้ำแล้วซ้ำอีกในระดับที่ใหญ่มาก จนสามารถตอบคำถาม สรุปเอกสาร แปลภาษา และเขียนโค้ดได้\nเบื้องหลังคือสถาปัตยกรรม Transformer ที่ใช้กลไก Attention ดูความสัมพันธ์ของคำทั้งประโยคพร้อมกัน ตัวเลข “พารามิเตอร์” หลักพันล้านถึงล้านล้านคือค่าน้ำหนักภายในที่โมเดลเรียนรู้ สิ่งที่ผู้บริหารควรรู้คือ LLM เก่งเรื่องภาษาแต่ไม่ได้ “รู้ความจริง” เสมอไป จึงอาจตอบผิดอย่างมั่นใจ (Hallucination) ได้",
+"An LLM (large language model) is an AI model trained on enormous amounts of text — books, articles, websites and code — until it can understand and generate human language. At its core it predicts the next token, repeated at vast scale, which lets it answer questions, summarise, translate and write code.\nIt runs on the Transformer architecture, whose attention mechanism weighs relationships across a whole passage at once. Billions to trillions of parameters are the internal weights it learns. Leaders should remember: LLMs are fluent, not always factual — they can be confidently wrong (hallucination)."],
+s:[["Pre-training — อ่านข้อความจำนวนมหาศาลเพื่อเรียนรู้โครงสร้างภาษาและความรู้ทั่วไป","Pre-training — read vast text to learn language and general knowledge"],
+["Fine-tuning — ฝึกต่อกับข้อมูลเฉพาะทาง หรือฝึกให้ทำตามคำสั่ง","Fine-tuning — further training on specialised or instruction data"],
+["Alignment — ปรับด้วยความคิดเห็นมนุษย์ให้ตอบอย่างปลอดภัยและเป็นประโยชน์","Alignment — tune with human feedback for safe, helpful answers"],
+["Inference — ผู้ใช้ส่ง Prompt แบ่งเป็น Token แล้วโมเดลสร้างคำตอบทีละ Token","Inference — the prompt is tokenised and the answer generated token by token"],
+["Context Window — โมเดลพิจารณาข้อความได้จำกัดต่อครั้ง เปรียบเหมือนความจำระยะสั้น","Context window — a limited amount of text per request, like short-term memory"]],
+u:[["บริการลูกค้า — แชตบอตตอบคำถามภาษาไทยได้เป็นธรรมชาติ","Customer service — natural Thai-language chatbots"],
+["งานเอกสาร — สรุปรายงานยาว ร่างอีเมล ร่างสัญญาเบื้องต้น","Documents — summarise reports, draft emails and contracts"],
+["พัฒนาซอฟต์แวร์ — ช่วยเขียนโค้ด เขียนเทสต์ อธิบายโค้ดเก่า","Software — write code and tests, explain legacy code"],
+["วิเคราะห์ข้อมูล — ถามข้อมูลเป็นภาษาธรรมชาติแล้วได้ตารางหรือกราฟ","Analytics — ask questions in plain language, get tables or charts"]],
+ex:["ทีมขายที่ต้องเตรียมข้อเสนอให้ลูกค้าองค์กร สามารถให้ LLM ร่างเอกสารจากข้อมูลโครงการเก่าภายในไม่กี่นาที แล้วให้คนปรับเฉพาะส่วนราคาและเงื่อนไข ลดเวลาเตรียมงานได้มาก — แต่ต้องตรวจตัวเลขทุกครั้ง","A sales team preparing enterprise proposals can have an LLM draft from past project material in minutes, leaving people to refine pricing and terms — a big time saving, but every number must be checked."],
+pro:[["ทำงานภาษาได้หลากหลายด้วยโมเดลเดียว","One model, many language tasks"],["ใช้ภาษาธรรมชาติ ไม่ต้องเขียนโปรแกรม","Natural language, no coding needed"],["เพิ่มผลิตภาพงานความรู้","Boosts knowledge-work productivity"]],
+risk:[["Hallucination — ตอบผิดอย่างมั่นใจ","Hallucination — confident errors"],["ข้อมูลลับรั่วถ้าใช้เครื่องมือไม่ได้รับอนุญาต","Data leaks via unapproved tools"],["อคติจากข้อมูลฝึก","Bias inherited from training data"]],
+src:[["IBM — What are large language models?","https://www.ibm.com/think/topics/large-language-models"],["Cloudflare — What is a large language model?","https://www.cloudflare.com/learning/ai/what-is-large-language-model/"]]},
+
+"rag":{
+m:["RAG (Retrieval-Augmented Generation) คือเทคนิคที่ให้ LLM “ค้นหาข้อมูลก่อนตอบ” จากแหล่งความรู้ภายนอก เช่น คู่มือบริษัท นโยบาย สัญญา หรือฐานข้อมูลสินค้า แล้วนำข้อมูลที่ค้นเจอมาประกอบคำตอบ เหมือนให้ AI สอบแบบเปิดตำรา\nข้อดีใหญ่คือไม่ต้องฝึกโมเดลใหม่ทุกครั้งที่ข้อมูลเปลี่ยน แค่อัปเดตเอกสารในคลัง คำตอบก็ทันสมัยขึ้นทันที และยังอ้างอิงแหล่งที่มาได้ จึงช่วยลด Hallucination และเหมาะกับงานองค์กรที่ต้องตรวจสอบได้",
+"RAG (retrieval-augmented generation) has an LLM look things up before answering — in company manuals, policies, contracts or product databases — and ground its answer in what it finds. It's an open-book exam for AI.\nThe big win: no retraining when data changes. Update the documents and answers update immediately, with citations. That reduces hallucination and suits enterprise work that must be auditable."],
+s:[["Ingest — นำเอกสารเข้า แบ่งเป็นชิ้น (Chunk) ตามย่อหน้าหรือหัวข้อ","Ingest — split documents into chunks by paragraph or section"],
+["Embed — แปลงแต่ละชิ้นเป็นเวกเตอร์ที่แทนความหมาย เก็บใน Vector Database","Embed — turn chunks into meaning vectors in a vector database"],
+["Retrieve — เมื่อมีคำถาม ค้นชิ้นที่ความหมายใกล้เคียงที่สุด (Semantic + Keyword Search)","Retrieve — find the most relevant chunks via semantic and keyword search"],
+["Rerank — จัดลำดับใหม่ให้ชิ้นที่ตรงที่สุดอยู่บนสุด","Rerank — reorder so the best matches come first"],
+["Generate — ส่งคำถามพร้อมข้อมูลที่ค้นได้ให้ LLM ตอบ และแนบแหล่งอ้างอิง","Generate — the LLM answers from the retrieved context, with citations"]],
+u:[["HR — แชตบอตตอบคำถามสวัสดิการจากคู่มือพนักงาน","HR — a benefits chatbot over the employee handbook"],
+["ประกันภัย — ค้นเงื่อนไขกรมธรรม์ให้เจ้าหน้าที่เคลม","Insurance — policy wording lookup for claims staff"],
+["ธนาคาร — ผู้ช่วย Compliance ค้นประกาศของหน่วยงานกำกับ","Banking — compliance assistant over regulatory notices"],
+["IT Support — ตอบปัญหาจากฐานความรู้และ Ticket เก่า","IT support — answers from knowledge base and past tickets"]],
+ex:["องค์กรที่มีคู่มือหลายร้อยหน้า เมื่อทำ RAG ให้พนักงานถาม เช่น “ลาคลอดได้กี่วัน” ระบบจะตอบพร้อมแนบหน้าที่มาในคู่มือ พนักงานตรวจสอบได้เองทันที ฝ่าย HR ลดคำถามซ้ำได้มาก","An organisation with hundreds of manual pages can let staff ask “how many days of maternity leave?” and get an answer with the exact page cited — instantly verifiable, and far fewer repeat questions for HR."],
+pro:[["ข้อมูลทันสมัยโดยไม่ต้องฝึกโมเดลใหม่","Fresh answers without retraining"],["อ้างอิงแหล่งที่มาได้","Cites sources"],["ลด Hallucination","Fewer hallucinations"]],
+risk:[["เอกสารต้นทางผิดหรือเก่า คำตอบก็ผิด","Bad or stale source docs give bad answers"],["ต้องคุมสิทธิ์ว่าใครเห็นเอกสารไหน","Access control per document is essential"],["แบ่ง Chunk ไม่ดี ค้นไม่เจอ","Poor chunking hurts retrieval"]],
+src:[["IBM — What is retrieval-augmented generation?","https://www.ibm.com/topics/retrieval-augmented-generation"],["NVIDIA — What is RAG?","https://www.nvidia.com/en-us/glossary/retrieval-augmented-generation/"],["Salesforce — What is RAG?","https://www.salesforce.com/agentforce/what-is-rag/"]]},
+
+"ai-agent":{
+m:["AI Agent คือระบบ AI ที่ไม่ได้แค่ตอบคำถาม แต่ “ลงมือทำงาน” ได้เอง — รับเป้าหมาย วางแผนเป็นขั้นตอน เรียกใช้เครื่องมือ (ค้นข้อมูล เปิดระบบ ส่งอีเมล) ตรวจผลลัพธ์ และปรับแผนจนงานเสร็จ โดยมี LLM ทำหน้าที่เป็น “สมอง”\nเมื่อหลาย Agent ทำงานร่วมกันเรียกว่า Multi-Agent System เช่น Agent หนึ่งค้นข้อมูล อีกตัวเขียนรายงาน อีกตัวตรวจทาน ระดับความเป็นอิสระ (Autonomy) ควรถูกกำหนดโดยมนุษย์ เหมือนรับพนักงานใหม่ ให้สิทธิ์น้อยก่อน แล้วเพิ่มเมื่อพิสูจน์ได้ว่าทำงานได้ดี",
+"An AI agent doesn't just answer — it acts. It takes a goal, plans steps, calls tools (search, enterprise systems, email), checks results and adjusts until the task is done, with an LLM as its “brain”.\nSeveral agents working together form a multi-agent system — one researches, one drafts, one reviews. Humans should set the level of autonomy, as with a new hire: start with limited permissions and widen them as reliability is proven."],
+s:[["รับเป้าหมายจากผู้ใช้ เช่น “สรุปสถานะเคลมที่ค้างเกิน 7 วัน”","Receive a goal, e.g. “summarise claims pending over 7 days”"],
+["วางแผน (Plan) แตกเป็นงานย่อย","Plan and break it into sub-tasks"],
+["ลงมือ (Act) ด้วยเครื่องมือที่อนุญาต เช่น API ฐานข้อมูล","Act using permitted tools such as APIs and databases"],
+["สังเกตผล (Observe) แล้วตัดสินใจขั้นต่อไป วนจนเสร็จ","Observe results and decide the next step, looping until done"],
+["ขออนุมัติจากมนุษย์ก่อนทำงานที่มีผลกระทบสูง (Human-in-the-loop)","Ask a human before high-impact actions (human-in-the-loop)"]],
+u:[["บริการลูกค้า — ตรวจสถานะพัสดุกับระบบขนส่งแล้วแจ้งลูกค้าเอง","Customer service — check courier status and update the customer"],
+["การเงิน — กระทบยอดบัญชีและแจ้งรายการผิดปกติ","Finance — reconcile accounts and flag anomalies"],
+["ขาย — ค้นข้อมูลลูกค้าเป้าหมายและร่างอีเมลแนะนำตัว","Sales — research prospects and draft outreach"],
+["พัฒนาซอฟต์แวร์ — Coding Agent แก้บั๊ก รันเทสต์ และเปิด Pull Request","Software — coding agents fix bugs, run tests, open pull requests"]],
+ex:["Agent ด้านบริการลูกค้าที่ถูกถามว่า “ของผมถึงไหนแล้ว” จะค้นเลขออร์เดอร์ เรียก API ขนส่งดูสถานะ คำนวณวันถึงโดยประมาณ แล้วตอบลูกค้า — งานที่เคยต้องเปิด 3 ระบบ ทำเสร็จในไม่กี่วินาที","Asked “where's my order?”, a service agent looks up the order, calls the courier API, estimates arrival and replies — a three-system task done in seconds."],
+pro:[["ทำงานหลายขั้นตอนอัตโนมัติ","Automates multi-step work"],["ทำงานได้ 24 ชม.","Works around the clock"],["ปลดคนจากงานซ้ำซาก","Frees people from repetitive tasks"]],
+risk:[["ทำผิดแล้วลุกลามเพราะมีสิทธิ์ลงมือจริง","Errors compound because agents act for real"],["ช่องโหว่ Prompt Injection จากข้อมูลภายนอก","Prompt injection via external content"],["ตรวจสอบย้อนหลังยาก ถ้าไม่มี Log","Hard to audit without logs"]],
+src:[["Oracle — What are AI agents?","https://www.oracle.com/artificial-intelligence/ai-agents/"],["IBM — What are AI agents?","https://www.ibm.com/think/topics/ai-agents"]]},
+
+"prompt":{
+m:["Prompt คือคำสั่งหรือข้อความที่เราส่งให้ AI ส่วน Prompt Engineering คือทักษะการออกแบบและปรับคำสั่งให้ AI ให้ผลลัพธ์ที่ตรงความต้องการ แม่นยำ และปลอดภัย คุณภาพของคำตอบขึ้นกับคุณภาพของคำถามโดยตรง\nไม่ต้องเขียนโปรแกรมเป็นก็ฝึกได้ เพราะใช้ภาษาธรรมชาติ หลักง่าย ๆ คือคิดว่ากำลังมอบหมายงานให้ผู้ช่วยเก่งที่ยังไม่รู้จักบริษัทเรา ต้องบอกบริบท เป้าหมาย รูปแบบที่ต้องการ และตัวอย่าง ในระดับองค์กร Prompt ที่ดีจะถูกเก็บเป็น “แม่แบบ” ให้ทีมใช้ซ้ำและปรับปรุงต่อ",
+"A prompt is the instruction you give an AI. Prompt engineering is the skill of designing and refining prompts so outputs are on-target, accurate and safe — answer quality tracks question quality.\nNo coding is required; it's natural language. Treat it like briefing a brilliant assistant who doesn't know your company: give context, goal, desired format and examples. In organisations, good prompts become shared templates the team reuses and improves."],
+s:[["บทบาท (Role) — “คุณคือนักวิเคราะห์สินเชื่อ…”","Role — “You are a credit analyst…”"],
+["บริบท (Context) — ข้อมูลพื้นหลัง กลุ่มผู้อ่าน ข้อจำกัด","Context — background, audience, constraints"],
+["งาน (Task) — ใช้คำกริยาชัด เช่น สรุป เปรียบเทียบ จัดลำดับ","Task — clear verbs: summarise, compare, rank"],
+["รูปแบบ (Format) — ตาราง หัวข้อ จำนวนคำ ภาษา","Format — table, bullets, length, language"],
+["ตัวอย่างและการวนปรับ (Few-shot + Iterate) — ให้ตัวอย่าง แล้วปรับจากผลลัพธ์","Examples and iteration — give few-shot examples, then refine"]],
+u:[["การตลาด — สร้างแคปชันหลายแบบแล้วเลือกตามกลุ่มเป้าหมาย","Marketing — generate caption variants per audience"],
+["ผู้บริหาร — สรุปรายงาน 50 หน้าเป็นประเด็นตัดสินใจ 1 หน้า","Executives — turn a 50-page report into a one-page decision brief"],
+["ครูและวิทยากร — ออกข้อสอบและเฉลยตามระดับผู้เรียน","Teaching — create quizzes and answer keys by level"],
+["นักพัฒนา — กำหนดสเปกให้ AI สร้างโค้ดตามมาตรฐานทีม","Developers — specs that make AI code to team standards"]],
+ex:["เปลี่ยนจาก “สรุปรายงานนี้” เป็น “สรุปรายงานนี้ให้ CEO ที่มีเวลา 2 นาที เป็น 5 ข้อ ระบุความเสี่ยงและสิ่งที่ต้องตัดสินใจ ใช้ภาษาไทยกระชับ” — ผลลัพธ์จะนำไปใช้ได้ทันทีโดยแทบไม่ต้องแก้","Swap “summarise this report” for “summarise this for a CEO with two minutes: five bullets, risks and decisions needed, concise Thai” — the output is usable almost as is."],
+pro:[["ได้ผลลัพธ์ดีขึ้นทันทีโดยไม่เสียเงินเพิ่ม","Better results at no extra cost"],["ทุกคนในองค์กรเรียนได้","Anyone can learn it"],["ทำเป็นแม่แบบใช้ซ้ำได้","Reusable templates"]],
+risk:[["ใส่ข้อมูลลับลงในเครื่องมือสาธารณะ","Pasting confidential data into public tools"],["เชื่อผลลัพธ์โดยไม่ตรวจ","Trusting output unchecked"],["Prompt ยาวเกินจนสับสน","Overlong prompts that confuse"]],
+src:[["Google Cloud — Prompt engineering overview and guide","https://cloud.google.com/discover/what-is-prompt-engineering"],["Anthropic — Prompt engineering overview","https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview"]]},
+
+"vibe-coding":{
+m:["Vibe Coding คือการสร้างซอฟต์แวร์ด้วยการ “บอก AI ว่าอยากได้อะไร” เป็นภาษาธรรมชาติ แล้วให้ AI เขียนโค้ด รัน และแก้ไขให้ ผู้ใช้ดูผลลัพธ์แล้วสั่งปรับต่อ โดยแทบไม่ได้อ่านโค้ดเอง คำนี้ถูกตั้งโดย Andrej Karpathy ผู้ร่วมก่อตั้ง OpenAI ในเดือนกุมภาพันธ์ 2025\nจุดแข็งคือทำให้คนที่ไม่ใช่โปรแกรมเมอร์ — เจ้าของธุรกิจ นักการตลาด อาจารย์ — สร้างต้นแบบ (Prototype) ได้ในไม่กี่ชั่วโมง เหมาะกับการทดสอบไอเดีย แต่สำหรับระบบที่ใช้จริงกับลูกค้าหรือมีข้อมูลสำคัญ ยังต้องมีวิศวกรตรวจทานเรื่องความปลอดภัยและการดูแลระยะยาว",
+"Vibe coding means building software by telling an AI what you want in plain language and letting it write, run and fix the code; you judge the result and ask for changes, barely reading the code. OpenAI co-founder Andrej Karpathy coined the term in February 2025.\nIts strength is letting non-programmers — business owners, marketers, teachers — build a working prototype in hours, ideal for testing ideas. For production systems with customers or sensitive data, engineers still need to review security and long-term maintainability."],
+s:[["เล่าไอเดียและผู้ใช้เป้าหมายให้ AI ฟัง","Describe the idea and target users to the AI"],
+["ให้ AI สร้างหน้าจอและฟังก์ชันแรก","Let the AI generate the first screens and features"],
+["ลองใช้จริง แล้วสั่งแก้ด้วยภาษาธรรมชาติ","Try it and request changes in plain language"],
+["เมื่อเจอ Error คัดลอกข้อความให้ AI แก้","Paste errors back for the AI to fix"],
+["เมื่อไอเดียผ่านการทดสอบ ส่งต่อให้ทีมวิศวกรรมทำให้แข็งแรงก่อนใช้งานจริง","Once validated, hand to engineers to harden before production"]],
+u:[["สตาร์ทอัป — ทำ MVP ไปทดสอบกับลูกค้าก่อนระดมทุน","Startups — build an MVP to test before fundraising"],
+["นักศึกษา — สร้าง Demo App ประกอบการ Pitch โปรเจกต์","Students — demo apps for project pitches"],
+["ทีมธุรกิจ — ทำเครื่องมือภายในเล็ก ๆ เช่น ฟอร์มคำนวณ Dashboard ง่าย ๆ","Business teams — small internal tools, calculators, simple dashboards"],
+["ผู้บริหารผลิตภัณฑ์ — สร้างต้นแบบให้ลูกค้าเห็นภาพก่อนเขียนสเปก","Product managers — clickable prototypes before writing specs"]],
+ex:["ในวิชา FinTech ผู้เรียนที่ไม่เคยเขียนโปรแกรมสามารถสร้างแอปต้นแบบ เช่น แอปออมเงินที่มีกราฟและการแจ้งเตือน เพื่อนำไป Pitch ได้ภายในไม่กี่วัน ทำให้โฟกัสที่ “ปัญหาและคุณค่าทางธุรกิจ” ได้มากขึ้น","In a FinTech course, students with no programming background can build a prototype — say, a savings app with charts and reminders — within days to pitch, keeping focus on the business problem and value."],
+pro:[["จากไอเดียถึงต้นแบบเร็วมาก","Idea to prototype very fast"],["ไม่ต้องเขียนโปรแกรมเป็น","No coding skills required"],["ทดสอบตลาดได้ถูก","Cheap market testing"]],
+risk:[["โค้ดอาจมีช่องโหว่ความปลอดภัย","Code may contain security holes"],["ดูแลต่อยากเมื่อระบบใหญ่ขึ้น","Hard to maintain as it grows"],["ไม่มีใครเข้าใจโค้ดเมื่อเกิดปัญหา","Nobody understands the code when it breaks"]],
+src:[["MIT Technology Review — What is vibe coding, exactly?","https://www.technologyreview.com/2025/04/16/1115135/what-is-vibe-coding-exactly/"],["IBM — What is vibe coding?","https://www.ibm.com/think/topics/vibe-coding"],["OpenSSF Glossary — Vibe coding","https://glossary.openssf.org/vibe-coding/"]]}
+});
+Object.assign(BX,{
+"pdpa":{
+m:["PDPA หรือ พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 คือกฎหมายไทยที่กำหนดว่าองค์กรจะเก็บ ใช้ และเปิดเผยข้อมูลส่วนบุคคลได้อย่างไร และให้สิทธิ์เจ้าของข้อมูลควบคุมข้อมูลของตนเอง ประกาศในราชกิจจานุเบกษาเมื่อ 27 พฤษภาคม 2562 และบังคับใช้เต็มรูปแบบตั้งแต่ 1 มิถุนายน 2565 โดยมีสำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (สคส.) เป็นหน่วยงานกำกับ\nบทบาทหลักมี 3 ฝ่าย คือ เจ้าของข้อมูล (Data Subject) ผู้ควบคุมข้อมูล (Data Controller) ที่ตัดสินใจว่าจะใช้ข้อมูลเพื่ออะไร และผู้ประมวลผลข้อมูล (Data Processor) ที่ทำตามคำสั่ง ข้อมูลอ่อนไหว เช่น ศาสนา สุขภาพ ข้อมูลชีวมิติ ได้รับการคุ้มครองเข้มกว่าข้อมูลทั่วไป และการฝ่าฝืนมีโทษทั้งทางแพ่ง อาญา และปกครอง",
+"PDPA — Thailand's Personal Data Protection Act B.E. 2562 (2019) — governs how organisations collect, use and disclose personal data, and gives individuals control over it. Published on 27 May 2019, it took full effect on 1 June 2022, overseen by the Personal Data Protection Committee office (PDPC).\nThree roles matter: the data subject, the data controller who decides why data is used, and the data processor who acts on instructions. Sensitive data — religion, health, biometrics — gets stricter protection, and breaches carry civil, criminal and administrative penalties."],
+s:[["ทำบัญชีข้อมูล (Data Inventory/RoPA) ว่าเก็บข้อมูลอะไร จากใคร เพื่ออะไร","Build a data inventory / record of processing: what, from whom, why"],
+["เลือกฐานทางกฎหมาย (Lawful Basis) เช่น สัญญา หน้าที่ตามกฎหมาย หรือความยินยอม","Choose a lawful basis — contract, legal obligation, consent and others"],
+["แจ้ง Privacy Notice และขอความยินยอมเมื่อจำเป็น","Publish privacy notices and get consent where required"],
+["รองรับสิทธิ์เจ้าของข้อมูล: เข้าถึง แก้ไข ลบ คัดค้าน โอนย้าย","Handle subject rights: access, correction, deletion, objection, portability"],
+["วางมาตรการความปลอดภัย และแจ้ง สคส. เมื่อข้อมูลรั่วภายใน 72 ชั่วโมงในกรณีที่มีความเสี่ยง","Secure data and notify the PDPC within 72 hours of a risky breach"]],
+u:[["ธนาคาร/ประกัน — จัดการความยินยอมก่อนนำข้อมูลไปทำการตลาด","Banking/insurance — consent before marketing use"],
+["HR — เก็บข้อมูลพนักงานและผู้สมัครงานอย่างถูกต้อง","HR — lawful handling of staff and applicant data"],
+["เว็บไซต์ — Cookie Consent และนโยบายความเป็นส่วนตัว","Websites — cookie consent and privacy policies"],
+["โครงการ AI — ตรวจว่าข้อมูลที่ใช้ฝึกหรือส่งเข้าโมเดลมีฐานทางกฎหมายรองรับ","AI projects — confirm a lawful basis for training or prompt data"]],
+ex:["เมื่อพัฒนาระบบ eKYC หรือ CDP ให้ลูกค้า ควรออกแบบตามหลัก Privacy by Design ตั้งแต่แรก — เก็บเฉพาะที่จำเป็น เข้ารหัสข้อมูลชีวมิติ กำหนดระยะเวลาเก็บ และมีหน้าจอให้ลูกค้าถอนความยินยอมได้เอง ซึ่งถูกกว่าการแก้ทีหลังมาก","When building eKYC or a CDP for clients, apply privacy by design from day one — collect only what's needed, encrypt biometrics, set retention periods and give customers a self-service way to withdraw consent. Far cheaper than retrofitting."],
+pro:[["สร้างความเชื่อมั่นให้ลูกค้า","Builds customer trust"],["ลดความเสี่ยงค่าปรับและคดี","Reduces fines and litigation risk"],["บังคับให้จัดระเบียบข้อมูล","Forces better data hygiene"]],
+risk:[["ขอความยินยอมพร่ำเพรื่อแทนใช้ฐานที่ถูกต้อง","Over-relying on consent instead of the right basis"],["ส่งข้อมูลให้ผู้ประมวลผลโดยไม่มีสัญญา (DPA)","Sharing with processors without a data processing agreement"],["ไม่มี DPO หรือผู้รับผิดชอบชัดเจน","No DPO or clear owner"]],
+src:[["สคส. (PDPC Thailand)","https://www.pdpc.or.th/"],["ก.ล.ต. — เอกสารบรรยาย พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคล","https://www.sec.or.th/TH/Documents/Seminars/20200305-Presentation-PDPA.pdf"]]},
+
+"iso-27001":{
+m:["ISO/IEC 27001 คือมาตรฐานสากลด้านระบบบริหารความมั่นคงปลอดภัยสารสนเทศ (ISMS) ที่ได้รับการยอมรับมากที่สุดในโลก กำหนดข้อกำหนดในการจัดตั้ง ดำเนินการ รักษา และปรับปรุงระบบอย่างต่อเนื่อง เพื่อปกป้องความลับ (Confidentiality) ความถูกต้อง (Integrity) และความพร้อมใช้ (Availability) ของข้อมูล\nฉบับปัจจุบันคือ ISO/IEC 27001:2022 ซึ่งมีมาตรการควบคุมใน Annex A 93 ข้อ จัดเป็น 4 หมวด ได้แก่ องค์กร บุคคล กายภาพ และเทคโนโลยี หัวใจของมาตรฐานคือ “การบริหารความเสี่ยง” ไม่ใช่การติดตั้งเครื่องมือ การขอใบรับรองเป็นความสมัครใจ แต่ลูกค้าองค์กรและภาครัฐมักใช้เป็นเงื่อนไขในการจัดซื้อ",
+"ISO/IEC 27001 is the world's best-known standard for an information security management system (ISMS). It sets requirements to establish, operate, maintain and continually improve that system to protect the confidentiality, integrity and availability of information.\nThe current edition, ISO/IEC 27001:2022, lists 93 Annex A controls in four themes: organisational, people, physical and technological. Its core is risk management, not tools. Certification is voluntary, but enterprise and government buyers often require it."],
+s:[["กำหนดขอบเขต (Scope) ว่าระบบ สถานที่ และกระบวนการใดอยู่ใน ISMS","Define the ISMS scope — systems, sites, processes"],
+["ประเมินความเสี่ยง: ทรัพย์สิน ภัยคุกคาม ช่องโหว่ และผลกระทบ","Assess risk: assets, threats, vulnerabilities, impact"],
+["เลือกมาตรการจาก Annex A และจัดทำ Statement of Applicability (SoA)","Select Annex A controls and produce a Statement of Applicability"],
+["ปฏิบัติ ฝึกอบรม เก็บหลักฐาน และตรวจประเมินภายใน","Implement, train, keep evidence and run internal audits"],
+["ผู้บริหารทบทวน แล้วให้หน่วยรับรองภายนอกตรวจ วนตามวงจร PDCA","Management review, external certification audit, then the PDCA cycle"]],
+u:[["บริษัทซอฟต์แวร์ — ใช้ใบรับรองเป็นเงื่อนไขในการรับงานธนาคาร","Software firms — certification to win banking work"],
+["Cloud/SaaS — แสดงความน่าเชื่อถือให้ลูกค้าองค์กร","Cloud/SaaS — demonstrate trust to enterprise clients"],
+["หน่วยงานรัฐ — วางกรอบป้องกันข้อมูลประชาชน","Public sector — protect citizen data"],
+["โรงพยาบาล — ปกป้องเวชระเบียนและระบบที่ต้องทำงานตลอดเวลา","Hospitals — protect records and always-on systems"]],
+ex:["เมื่อบริษัทรับพัฒนาระบบให้สถาบันการเงิน ลูกค้ามักส่งแบบสอบถามด้านความปลอดภัยหลายสิบข้อ การมี ISMS ตาม ISO 27001 ทำให้ตอบได้ครบพร้อมหลักฐาน และย่นเวลาผ่านการคัดเลือกผู้ขาย (Vendor Assessment) ได้มาก","Software vendors serving financial institutions face long security questionnaires. An ISO 27001 ISMS lets them answer fully with evidence and shortens vendor assessment considerably."],
+pro:[["ยกระดับความปลอดภัยอย่างเป็นระบบ","Systematic security uplift"],["เพิ่มโอกาสชนะงานองค์กรใหญ่","Wins enterprise deals"],["สอดคล้องกับ PDPA และกฎหมายไซเบอร์","Supports PDPA and cyber law compliance"]],
+risk:[["ทำเอกสารเพื่อสอบผ่าน แต่ไม่ได้ปฏิบัติจริง","Paper compliance without practice"],["ขอบเขตแคบเกินจนไม่สะท้อนความเสี่ยงจริง","Scope too narrow to matter"],["ไม่ได้รับการสนับสนุนจากผู้บริหาร","Lack of leadership support"]],
+src:[["ISO — ISO/IEC 27001 Information security management systems","https://www.iso.org/standard/27001"],["TechTarget — What is ISO 27001?","https://www.techtarget.com/whatis/definition/ISO-27001"]]},
+
+"ai-governance":{
+m:["AI Governance คือกรอบการกำกับดูแลการพัฒนาและใช้ AI ในองค์กร ให้ปลอดภัย โปร่งใส เป็นธรรม และตรวจสอบได้ ครอบคลุมนโยบาย บทบาทความรับผิดชอบ การประเมินความเสี่ยง การควบคุมข้อมูล และการติดตามผลหลังใช้งาน\nมาตรฐานและกฎหมายสำคัญ ได้แก่ ISO/IEC 42001:2023 ซึ่งเป็นมาตรฐานระบบบริหารจัดการ AI ฉบับแรกของโลก, NIST AI Risk Management Framework ของสหรัฐฯ และ EU AI Act ที่จัดระดับความเสี่ยงของระบบ AI สำหรับไทย ETDA ได้เผยแพร่แนวทางธรรมาภิบาล AI สำหรับองค์กร เป้าหมายไม่ใช่ห้ามใช้ AI แต่ทำให้องค์กรใช้ AI ได้เร็วอย่างมั่นใจ",
+"AI governance is the framework for developing and using AI in an organisation safely, transparently, fairly and accountably. It spans policy, roles, risk assessment, data controls and post-deployment monitoring.\nKey references include ISO/IEC 42001:2023, the world's first AI management system standard; the US NIST AI Risk Management Framework; and the EU AI Act, which tiers AI systems by risk. In Thailand, ETDA has published AI governance guidelines for organisations. The aim isn't to block AI but to let organisations adopt it quickly and confidently."],
+s:[["ทำบัญชีการใช้ AI ทั้งหมด รวมถึงเครื่องมือที่พนักงานใช้เอง (Shadow AI)","Inventory all AI use, including staff-adopted tools (shadow AI)"],
+["จัดระดับความเสี่ยงของแต่ละ Use Case: ต่ำ กลาง สูง","Classify each use case's risk: low, medium, high"],
+["กำหนดนโยบาย: ข้อมูลอะไรห้ามใส่ ใครอนุมัติ ต้องมีคนตรวจเมื่อไร","Set policy: forbidden data, approvers, when humans must review"],
+["ตั้งคณะกรรมการหรือผู้รับผิดชอบ AI ร่วมกับฝ่ายกฎหมาย ความเสี่ยง และไอที","Create an AI committee or owner with legal, risk and IT"],
+["ติดตามผล: ความแม่นยำ อคติ เหตุการณ์ผิดพลาด แล้วทบทวนสม่ำเสมอ","Monitor accuracy, bias and incidents; review regularly"]],
+u:[["ธนาคาร — ตรวจโมเดลอนุมัติสินเชื่อว่าไม่เลือกปฏิบัติ","Banking — test credit models for unfair bias"],
+["ประกันภัย — กำหนดให้คนตรวจทุกการปฏิเสธเคลมที่ AI แนะนำ","Insurance — human review of every AI-suggested claim denial"],
+["บริษัทซอฟต์แวร์ — นโยบายการใช้ AI Coding Tools กับโค้ดลูกค้า","Software — policy for AI coding tools on client code"],
+["HR — ควบคุมการใช้ AI คัดกรองผู้สมัครงาน","HR — controls on AI résumé screening"]],
+ex:["องค์กรที่ประกาศ “AI Use Policy” หนึ่งหน้า ระบุชัดว่าเครื่องมือไหนใช้ได้ ข้อมูลระดับใดห้ามใส่ และงานไหนต้องให้คนตรวจ มักพบว่าพนักงานกล้าใช้ AI มากขึ้น เพราะรู้ขอบเขตที่ปลอดภัย","Organisations that issue a one-page AI use policy — approved tools, forbidden data classes, tasks needing human review — often see staff use AI more, because the safe boundary is clear."],
+pro:[["ใช้ AI ได้เร็วและมั่นใจ","Faster, confident adoption"],["ลดความเสี่ยงด้านกฎหมายและชื่อเสียง","Lower legal and reputational risk"],["สร้างความเชื่อมั่นกับลูกค้าและหน่วยงานกำกับ","Trust with customers and regulators"]],
+risk:[["เข้มงวดเกินจนไม่มีใครใช้ AI","Overly strict rules stall adoption"],["นโยบายบนกระดาษ ไม่มีการติดตาม","Policy on paper, no monitoring"],["ตามกฎหมายต่างประเทศไม่ทัน","Falling behind fast-changing regulation"]],
+src:[["ISO — ISO/IEC 42001 AI management systems","https://www.iso.org/standard/42001"],["NIST — AI Risk Management Framework","https://www.nist.gov/itl/ai-risk-management-framework"],["ISO — AI management systems: what businesses need to know","https://www.iso.org/artificial-intelligence/ai-management-systems"]]}
+});
+Object.assign(BX,{
+"agile":{
+m:["Agile คือแนวคิดการทำงานที่ส่งมอบคุณค่าเป็นรอบสั้น ๆ รับฟังผู้ใช้ตลอดทาง และพร้อมปรับแผนเมื่อสถานการณ์เปลี่ยน ต่างจาก Waterfall ที่วางแผนทั้งหมดก่อนแล้วค่อยส่งมอบตอนจบ จุดเริ่มต้นคือ Agile Manifesto ที่นักพัฒนาซอฟต์แวร์ 17 คนร่วมกันเขียนที่ Snowbird รัฐยูทาห์ เมื่อปี 2001\nManifesto มี 4 คุณค่าหลัก: ให้ความสำคัญกับคนและการสื่อสารมากกว่ากระบวนการและเครื่องมือ, ซอฟต์แวร์ที่ใช้ได้จริงมากกว่าเอกสารที่ครบถ้วน, ความร่วมมือกับลูกค้ามากกว่าการต่อรองสัญญา และการตอบสนองต่อการเปลี่ยนแปลงมากกว่าการทำตามแผน พร้อม 12 หลักการ Agile ไม่ใช่เครื่องมือ แต่เป็นวิธีคิด ส่วน Scrum และ Kanban คือกรอบการทำงานที่นำวิธีคิดนี้ไปใช้",
+"Agile is a way of working that delivers value in short cycles, listens to users throughout and adapts the plan as things change — unlike waterfall, which plans everything up front and delivers at the end. It began with the Agile Manifesto, written by 17 software practitioners at Snowbird, Utah, in 2001.\nThe manifesto states four values — individuals and interactions over processes and tools; working software over comprehensive documentation; customer collaboration over contract negotiation; responding to change over following a plan — plus 12 principles. Agile is a mindset; Scrum and Kanban are frameworks that put it into practice."],
+s:[["รวบรวมความต้องการเป็น Backlog และเรียงตามคุณค่า","Capture needs as a backlog ordered by value"],
+["วางแผนรอบสั้น (1–4 สัปดาห์) เลือกงานที่สำคัญที่สุด","Plan a short cycle (1–4 weeks) with the most valuable items"],
+["ทีมข้ามสายงานทำงานร่วมกัน มีประชุมสั้นรายวัน","A cross-functional team works together with a short daily sync"],
+["สาธิตผลงานที่ใช้ได้จริงให้ผู้ใช้ดูและให้ความเห็น","Demo working results and gather feedback"],
+["ทบทวนวิธีทำงาน (Retrospective) แล้วปรับรอบถัดไป","Run a retrospective and improve the next cycle"]],
+u:[["พัฒนาแอปมือถือ — ปล่อยฟีเจอร์ใหม่ทุก 2 สัปดาห์","Mobile apps — ship features every two weeks"],
+["โครงการดิจิทัลธนาคาร — ทำงานร่วมกับฝ่ายธุรกิจแบบ Squad","Bank digital programmes — business-IT squads"],
+["การตลาด — วางแคมเปญเป็นรอบ ทดสอบและปรับจากผลจริง","Marketing — campaigns in cycles, tuned by results"],
+["งานโครงการลูกค้า — ให้ลูกค้าเห็นความคืบหน้าทุกรอบ ลดความเสี่ยงเซอร์ไพรส์ตอนส่งมอบ","Client projects — visible progress every cycle, no end-of-project surprises"]],
+ex:["โครงการที่ลูกค้าเห็นระบบจริงทุก 2 สัปดาห์ มักพบความเข้าใจคลาดเคลื่อนตั้งแต่เดือนแรก แทนที่จะไปเจอตอน UAT ในเดือนที่หก ซึ่งตอนนั้นการแก้มีต้นทุนสูงกว่ามาก","When clients see working software every two weeks, misunderstandings surface in month one instead of at UAT in month six, when fixing them costs far more."],
+pro:[["ส่งมอบคุณค่าเร็วและต่อเนื่อง","Fast, continuous value"],["รับมือความไม่แน่นอนได้ดี","Handles uncertainty well"],["ลูกค้ามีส่วนร่วมตลอด","Customers stay involved"]],
+risk:[["ทำพิธีกรรมครบแต่ไม่ได้ส่งมอบจริง (Fake Agile)","Ceremonies without delivery (“fake agile”)"],["สัญญาแบบราคาเหมาขัดกับการปรับขอบเขต","Fixed-scope contracts clash with change"],["ลูกค้าไม่มีเวลาร่วมรีวิว","Clients too busy to review"]],
+src:[["Manifesto for Agile Software Development","https://agilemanifesto.org/"],["Principles behind the Agile Manifesto","https://agilemanifesto.org/principles.html"],["Atlassian — Agile Manifesto","https://www.atlassian.com/agile/manifesto"]]},
+
+"lean-software-development":{
+m:["Lean Software Development คือการนำหลักคิดแบบ Lean จากระบบการผลิตของโตโยต้ามาใช้กับการพัฒนาซอฟต์แวร์ เผยแพร่โดย Mary และ Tom Poppendieck ในหนังสือ Lean Software Development: An Agile Toolkit ปี 2003 หัวใจคือ “ส่งมอบคุณค่าให้เร็ว โดยตัดทุกอย่างที่ไม่สร้างคุณค่าออก”\nมี 7 หลักการ: กำจัดความสูญเปล่า, สร้างคุณภาพไว้ในกระบวนการ, สร้างความรู้, ตัดสินใจให้ช้าที่สุดเท่าที่ทำได้ (Defer Commitment), ส่งมอบให้เร็ว, เคารพคน และมองภาพรวมทั้งระบบ ความสูญเปล่าในงานซอฟต์แวร์ เช่น ฟีเจอร์ที่ไม่มีใครใช้ งานที่ทำค้างครึ่งเดียว การรออนุมัติ และการสลับงานไปมา",
+"Lean software development applies Toyota Production System thinking to software. Mary and Tom Poppendieck set it out in Lean Software Development: An Agile Toolkit (2003). The core idea: deliver value fast by removing everything that doesn't create it.\nIts seven principles: eliminate waste, build quality in, create knowledge, defer commitment, deliver fast, respect people and optimise the whole. Software waste includes unused features, half-done work, waiting for approvals and task switching."],
+s:[["ทำ Value Stream Map ตั้งแต่ไอเดียจนถึงผู้ใช้ได้ใช้","Map the value stream from idea to user"],
+["หาจุดรอและงานค้าง (Wait Time, WIP) ที่ทำให้ช้า","Find waiting and work-in-progress that slow flow"],
+["จำกัดงานที่ทำพร้อมกัน (WIP Limit) ด้วยบอร์ด Kanban","Limit WIP with a Kanban board"],
+["สร้างคุณภาพตั้งแต่ต้น: Automated Test, Code Review, CI/CD","Build quality in: automated tests, code review, CI/CD"],
+["วัด Lead Time และ Cycle Time แล้วปรับปรุงต่อเนื่อง (Kaizen)","Measure lead and cycle time; improve continuously (kaizen)"]],
+u:[["ทีม Support — ลดเวลาแก้ Ticket ด้วยการจำกัดงานค้าง","Support teams — cut ticket time by limiting WIP"],
+["ทีมพัฒนาผลิตภัณฑ์ — ตัดฟีเจอร์ที่ข้อมูลบอกว่าไม่มีคนใช้","Product teams — remove features data shows nobody uses"],
+["องค์กรใหญ่ — ลดขั้นตอนอนุมัติที่ซ้ำซ้อนก่อนขึ้นระบบ","Large firms — strip duplicate release approvals"],
+["โครงการ AI — ทดลองเล็กก่อน ตัดสินใจลงทุนใหญ่เมื่อมีข้อมูลพอ","AI projects — small experiments before big commitments"]],
+ex:["ทีมที่วัดเวลาจริงมักพบว่างานหนึ่งชิ้นใช้เวลา “ทำ” เพียง 2 วัน แต่ใช้เวลา “รอ” — รอรีวิว รอทดสอบ รออนุมัติ — อีก 10 วัน การลดเวลารอจึงเร่งการส่งมอบได้มากกว่าการเร่งให้คนทำงานหนักขึ้น","Teams measuring real flow often find an item takes two days of work but ten days of waiting — for review, testing, approval. Cutting the wait speeds delivery more than pushing people harder."],
+pro:[["ส่งมอบเร็วขึ้นโดยไม่เพิ่มคน","Faster delivery without more headcount"],["คุณภาพดีขึ้น บั๊กน้อยลง","Higher quality, fewer bugs"],["ทีมมีส่วนร่วมปรับปรุง","Teams own improvement"]],
+risk:[["ตีความ Lean เป็นการลดคน","Mistaking lean for headcount cuts"],["เน้นวัดตัวเลขจนลืมคุณค่าลูกค้า","Metric obsession over customer value"],["ปรับเฉพาะทีม ไม่ปรับทั้งระบบ","Local optimisation, not the whole"]],
+src:[["Wikipedia — Lean software development","https://en.wikipedia.org/wiki/Lean_software_development"],["Planview — 7 Lean development principles","https://www.planview.com/resources/articles/lean-principles-101/"]]},
+
+"ai-dlc":{
+m:["AI-DLC (AI-Driven Development Lifecycle) คือวิธีการพัฒนาซอฟต์แวร์ที่ AWS นำเสนอในปี 2025 โดยวาง AI เป็น “เพื่อนร่วมทีมหลัก” ตลอดวงจรการพัฒนา ไม่ใช่แค่ผู้ช่วยเขียนโค้ด แนวคิดหลักคือ AI เป็นผู้ร่างแผน ข้อกำหนด โค้ด เทสต์ และการตั้งค่าระบบ ส่วนมนุษย์เป็นผู้ตรวจทาน ตัดสินใจ และอนุมัติในจุดสำคัญ\nAI-DLC แบ่งเป็น 3 ระยะ: Inception (ทำความเข้าใจความต้องการและออกแบบ), Construction (สร้างและทดสอบ) และ Operations (นำขึ้นใช้งานและดูแล) มีแนวปฏิบัติใหม่ เช่น Mob Elaboration ที่ทีมธุรกิจและเทคนิคนั่งทบทวนข้อกำหนดที่ AI ร่างพร้อมกัน และรอบการทำงานที่สั้นเป็นชั่วโมงหรือวันแทนสัปดาห์",
+"AI-DLC (AI-Driven Development Lifecycle) is a software development method AWS introduced in 2025 that makes AI a central teammate across the whole lifecycle, not just a coding assistant. AI drafts plans, requirements, code, tests and infrastructure; humans review, decide and approve at key points.\nIt has three phases — Inception (understand and design), Construction (build and test) and Operations (deploy and run) — and new rituals such as mob elaboration, where business and technical people review AI-drafted requirements together, with cycles measured in hours or days instead of weeks."],
+s:[["เริ่มจาก “Intent” — ความตั้งใจทางธุรกิจที่เขียนเป็นภาษาธรรมชาติ","Start with an intent — the business goal in plain language"],
+["AI ถามคำถามกลับ แล้วร่าง User Story ข้อกำหนด และแบ่งงานเป็นหน่วย","AI asks clarifying questions, drafts stories and splits work into units"],
+["ทีมทบทวนร่วมกัน (Mob Elaboration) ยืนยันหรือแก้ไข","The team reviews together (mob elaboration) and approves or corrects"],
+["AI สร้างแบบ โค้ด และเทสต์ทีละหน่วย มนุษย์ตรวจและอนุมัติก่อนไปต่อ","AI generates design, code and tests per unit; humans approve each step"],
+["นำขึ้นระบบ ติดตามผล แล้วนำข้อมูลการใช้งานกลับมาปรับรอบใหม่","Deploy, monitor and feed operational data into the next cycle"]],
+u:[["บริษัทรับพัฒนาซอฟต์แวร์ — ย่นเวลาเก็บความต้องการและทำต้นแบบให้ลูกค้า","Software services — compress requirements and prototyping for clients"],
+["สถาบันการเงิน — ใช้ AI เร่งงานแต่คงจุดอนุมัติตามกฎเกณฑ์","Financial services — AI speed with regulated approval gates"],
+["ปรับปรุงระบบเก่า (Modernization) — ให้ AI อ่านโค้ดเก่าและเสนอแผนย้าย","Legacy modernisation — AI reads old code and proposes migration"],
+["ทีม Product — เปลี่ยนไอเดียเป็นสเปกและต้นแบบภายในวัน","Product teams — idea to spec and prototype in a day"]],
+ex:["ในเวิร์กช็อปแบบ Mob Elaboration ทีมลูกค้าและทีมพัฒนาสามารถเปลี่ยนโจทย์ธุรกิจเป็น User Story พร้อมเกณฑ์การยอมรับได้ภายในครึ่งวัน จากเดิมที่ต้องประชุมเก็บความต้องการหลายสัปดาห์ — สิ่งสำคัญคือต้องมีคนที่รู้ธุรกิจจริงอยู่ในห้อง","In a mob elaboration workshop, client and delivery teams can turn a business problem into user stories with acceptance criteria in half a day, instead of weeks of requirement meetings — provided real domain experts are in the room."],
+pro:[["เร็วขึ้นมากตลอดวงจร ไม่ใช่แค่ตอนเขียนโค้ด","Speed across the lifecycle, not only coding"],["เอกสารและเทสต์ครบขึ้น","Better documentation and tests"],["มนุษย์ยังคุมการตัดสินใจสำคัญ","Humans keep control of key decisions"]],
+risk:[["ทีมยังทำงานแบบเดิม แค่เพิ่มเครื่องมือ","Old process with new tools bolted on"],["ตรวจทานผลงาน AI ไม่ละเอียด","Shallow review of AI output"],["ต้องปรับบทบาทและทักษะทีม","Requires new roles and skills"]],
+src:[["AWS DevOps Blog — AI-Driven Development Life Cycle","https://aws.amazon.com/blogs/devops/ai-driven-development-life-cycle/"],["IBM — The AI-DLC explained","https://www.ibm.com/think/topics/ai-dlc"],["AWS for Industries — AI-DLC for financial services","https://aws.amazon.com/blogs/industries/ai-driven-development-lifecycle-for-financial-services/"]]},
+
+"ai-project-management":{
+m:["AI Project Management มีสองความหมายที่ควรแยกกัน: (1) การบริหาร “โครงการ AI” ซึ่งต่างจากโครงการซอฟต์แวร์ทั่วไปเพราะผลลัพธ์ไม่แน่นอน ขึ้นกับคุณภาพข้อมูล และต้องทดลองวนซ้ำ และ (2) การ “ใช้ AI ช่วยบริหารโครงการ” เช่น สรุปการประชุม คาดการณ์ความเสี่ยง และจัดทำรายงานสถานะอัตโนมัติ\nPMI มีกรอบ CPMAI สำหรับโครงการ AI แบ่งเป็น 6 ระยะ: เข้าใจธุรกิจ, เข้าใจข้อมูล, เตรียมข้อมูล, พัฒนาโมเดล, ประเมินโมเดล และนำไปใช้งาน บทเรียนสำคัญคือโครงการ AI ส่วนใหญ่ล้มเหลวไม่ใช่เพราะเทคโนโลยี แต่เพราะโจทย์ธุรกิจไม่ชัด ข้อมูลไม่พร้อม หรือไม่มีแผนหลังขึ้นระบบ",
+"AI project management has two meanings: (1) managing AI projects, which differ from ordinary software because outcomes are uncertain, depend on data quality and need iteration; and (2) using AI to manage projects — meeting summaries, risk prediction, automated status reports.\nPMI's CPMAI framework defines six phases: business understanding, data understanding, data preparation, model development, model evaluation and operationalisation. Most AI projects fail not on technology but on an unclear business problem, unready data or no plan for life after launch."],
+s:[["นิยามปัญหาธุรกิจและตัวชี้วัดความสำเร็จก่อนเลือกเทคโนโลยี","Define the business problem and success metrics before technology"],
+["ประเมินความพร้อมข้อมูล: มีไหม สะอาดไหม ใช้ได้ตาม PDPA ไหม","Assess data readiness: available, clean, PDPA-compliant?"],
+["ทำ Proof of Concept ระยะสั้น ตั้งเกณฑ์ Go/No-Go","Run a short proof of concept with go/no-go criteria"],
+["พัฒนาและประเมินเป็นรอบ พร้อมคนตรวจผลลัพธ์","Build and evaluate iteratively with human review"],
+["วางแผนการใช้งานจริง: ติดตามความแม่นยำ ฝึกผู้ใช้ และบริหารการเปลี่ยนแปลง","Plan operations: monitor accuracy, train users, manage change"]],
+u:[["ประกันภัย — โครงการ AI ประเมินความเสียหายรถจากภาพถ่าย","Insurance — AI damage assessment from photos"],
+["ธนาคาร — โมเดลตรวจจับธุรกรรมฉ้อโกง","Banking — fraud-detection models"],
+["PMO — ใช้ AI สรุปสถานะหลายโครงการให้ผู้บริหารทุกสัปดาห์","PMO — weekly AI-generated portfolio status for executives"],
+["บริษัทซอฟต์แวร์ — ใช้ AI ช่วยประมาณการงานและจัดสรรทีม","Software firms — AI-assisted estimation and staffing"]],
+ex:["โครงการ Chatbot ที่ตั้งเป้าว่า “ตอบได้ทุกเรื่อง” มักไม่จบ ส่วนโครงการที่ตั้งเป้าว่า “ตอบ 20 คำถามที่พบบ่อยที่สุดได้ถูกต้อง 90% ภายใน 8 สัปดาห์” วัดผลได้ ส่งมอบได้ และขยายต่อได้","A chatbot project aiming to “answer everything” rarely finishes; one aiming to “answer the 20 most common questions with 90% accuracy within 8 weeks” is measurable, deliverable and extendable."],
+pro:[["ลดอัตราล้มเหลวของโครงการ AI","Lower AI project failure rates"],["ธุรกิจกับทีมเทคนิคเข้าใจตรงกัน","Business and tech aligned"],["ผู้บริหารเห็นคุณค่าที่วัดได้","Measurable value for leadership"]],
+risk:[["สัญญาผลลัพธ์ตายตัวกับงานที่ไม่แน่นอน","Promising fixed outcomes on uncertain work"],["ละเลยต้นทุนดูแลหลังขึ้นระบบ","Ignoring post-launch running costs"],["ไม่มีเจ้าของฝั่งธุรกิจ","No business owner"]],
+src:[["PMI — 6 stages to run a successful AI project","https://www.pmi.org/blog/6-stages-to-run-a-successful-ai-project"],["PMI — Leading & Managing AI Projects guide","https://www.pmi.org/standards/leading-and-managing-ai-projects-digital-guide"],["PMI — Skills for AI project managers","https://www.pmi.org/blog/skills-for-ai-project-managers"]]},
+
+"service-delivery":{
+m:["Service Delivery คือการส่งมอบบริการให้ลูกค้าได้ตามคุณภาพและระดับที่ตกลงกันไว้ อย่างสม่ำเสมอ ไม่ใช่เฉพาะวันส่งมอบโครงการ แต่รวมถึงการดูแลหลังขึ้นระบบ การแก้ปัญหา และการปรับปรุงต่อเนื่อง ในโลกไอทีมักอ้างอิงแนวปฏิบัติ ITIL\nเครื่องมือสำคัญคือ SLA (Service Level Agreement) ข้อตกลงระหว่างผู้ให้บริการกับลูกค้า เช่น ระบบพร้อมใช้ 99.9% หรือแก้ปัญหาร้ายแรงภายใน 4 ชั่วโมง ร่วมกับ OLA (ข้อตกลงระหว่างทีมภายใน) และ Service Catalog ที่บอกว่ามีบริการอะไรบ้าง SLA ที่ดีต้องเฉพาะเจาะจง วัดได้ และทำได้จริง",
+"Service delivery means providing a service at the quality and level agreed, consistently — not only on go-live day but through support, problem fixing and continual improvement afterwards. In IT it usually follows ITIL practice.\nThe key tool is the SLA (service level agreement) between provider and customer — e.g. 99.9% availability or critical issues fixed within four hours — backed by OLAs between internal teams and a service catalogue of what's offered. Good SLAs are specific, measurable and achievable."],
+s:[["จัดทำ Service Catalog ระบุบริการ ขอบเขต และช่องทางติดต่อ","Define a service catalogue: services, scope, contact channels"],
+["ตกลง SLA กับลูกค้า: เวลาตอบสนอง เวลาแก้ไข ความพร้อมใช้","Agree SLAs: response, resolution, availability"],
+["จัดลำดับความรุนแรง (P1–P4) และขั้นตอนยกระดับปัญหา (Escalation)","Set severity levels (P1–P4) and escalation paths"],
+["ติดตามตัวชี้วัด เช่น MTTR, % ตาม SLA, ความพึงพอใจลูกค้า","Track MTTR, SLA attainment and customer satisfaction"],
+["ทบทวนรายเดือนกับลูกค้า หาสาเหตุราก (Problem Management) และปรับปรุง","Review monthly, run problem management, improve"]],
+u:[["บริษัทซอฟต์แวร์ — สัญญา MA ดูแลระบบหลังส่งมอบ","Software firms — post-go-live maintenance contracts"],
+["ธนาคาร — กำหนด SLA ระบบชำระเงินที่ต้องพร้อมตลอด 24 ชม.","Banking — SLAs for always-on payment systems"],
+["Outsourcing — บริหารทีมที่ส่งไปประจำลูกค้าให้ได้มาตรฐานเดียวกัน","Outsourcing — consistent standards for embedded teams"],
+["ภาครัฐ — วัดคุณภาพบริการดิจิทัลแก่ประชาชน","Government — measure digital citizen services"]],
+ex:["ลูกค้าองค์กรมักไม่ได้จดจำว่าเราขึ้นระบบตรงเวลาไหม แต่จำว่า “ตอนระบบล่ม เราตอบเร็วแค่ไหน และสื่อสารชัดเจนไหม” Service Delivery ที่ดีจึงเป็นตัวตัดสินว่าลูกค้าจะต่อสัญญาหรือไม่","Enterprise clients rarely remember whether go-live was on time — they remember how fast and clearly you responded when the system went down. Service delivery decides renewals."],
+pro:[["ลูกค้าเชื่อมั่นและต่อสัญญา","Client trust and renewals"],["ทีมรู้ลำดับความสำคัญชัดเจน","Clear priorities for the team"],["เป็นรายได้ประจำ (Recurring Revenue)","Recurring revenue"]],
+risk:[["รับปาก SLA เกินกำลังทีม","SLAs beyond team capacity"],["วัดแต่ตัวเลข ไม่ดูความพอใจจริง","Green metrics, unhappy clients (watermelon SLA)"],["ไม่แยกงานบริการกับงานพัฒนาใหม่","Mixing support with new development"]],
+src:[["Fortra — What is ITIL Service Delivery?","https://www.fortra.com/solutions/automation/infrastructure/itil/itil-version-2/service-delivery"],["BMC — SLA best practices","https://www.bmc.com/blogs/sla-best-practices/"]]},
+
+"tor-brs":{
+m:["TOR (Terms of Reference) และ BRS/BRD (Business Requirements Specification/Document) คือเอกสารที่บอกว่า “ต้องการอะไร” ก่อนเริ่มโครงการ ในไทย TOR หรือ “ขอบเขตของงาน” เป็นเอกสารสำคัญของการจัดซื้อจัดจ้างภาครัฐตาม พ.ร.บ.การจัดซื้อจัดจ้างและการบริหารพัสดุภาครัฐ พ.ศ. 2560 ใช้กำหนดคุณสมบัติผู้ยื่น ขอบเขตงาน สิ่งส่งมอบ และเกณฑ์ตัดสิน\nBRD เน้นความต้องการเชิงธุรกิจ — ปัญหาคืออะไร เป้าหมาย ขอบเขต ผู้เกี่ยวข้อง และตัวชี้วัด — ส่วนรายละเอียดว่าระบบต้องทำงานอย่างไรจะอยู่ใน FRD/SRS เอกสารที่ดีช่วยให้ทุกฝ่ายเข้าใจตรงกัน ลดข้อพิพาท และเป็นฐานในการบริหารการเปลี่ยนแปลงขอบเขต (Change Request)",
+"TOR (terms of reference) and BRS/BRD (business requirements specification/document) define what is needed before a project starts. In Thailand, the TOR (“scope of work”) is central to public procurement under the Government Procurement and Supplies Management Act B.E. 2560 (2017), setting bidder qualifications, scope, deliverables and evaluation criteria.\nA BRD focuses on business needs — the problem, goals, scope, stakeholders and measures — while detail on how the system behaves goes in an FRD/SRS. Good documents align everyone, reduce disputes and anchor change-request management."],
+s:[["สัมภาษณ์ผู้เกี่ยวข้อง เก็บปัญหาและเป้าหมายทางธุรกิจ","Interview stakeholders on problems and goals"],
+["กำหนดขอบเขต: อะไรอยู่ในและไม่อยู่ในโครงการ","Define scope — in and out"],
+["เขียนความต้องการให้วัดได้ พร้อมลำดับความสำคัญ (Must/Should/Could)","Write measurable, prioritised requirements (MoSCoW)"],
+["ระบุสิ่งส่งมอบ ระยะเวลา เกณฑ์การตรวจรับ และงบประมาณ","Specify deliverables, timeline, acceptance criteria and budget"],
+["ทบทวนและลงนามอนุมัติ แล้วใช้เป็นฐาน Change Request","Review, sign off and use as the change-request baseline"]],
+u:[["ภาครัฐ — ประกาศ TOR เพื่อจัดหาระบบสารสนเทศ","Government — publish a TOR to procure an IT system"],
+["บริษัทรับพัฒนาซอฟต์แวร์ — อ่าน TOR เพื่อประเมินต้นทุนและความเสี่ยงก่อนยื่นราคา","Vendors — read the TOR to price risk before bidding"],
+["องค์กรเอกชน — เขียน BRD ก่อนเลือกผู้ขายหรือเริ่มพัฒนา","Enterprises — BRD before vendor selection or build"],
+["โครงการ AI — ระบุเกณฑ์ความแม่นยำที่ยอมรับได้ไว้ในเอกสาร","AI projects — state acceptable accuracy thresholds"]],
+ex:["TOR ที่เขียนว่า “ระบบต้องใช้งานง่าย” ตรวจรับไม่ได้ แต่ “ผู้ใช้ใหม่ทำรายการขอเบิกได้สำเร็จภายใน 3 นาทีโดยไม่ต้องอบรม” วัดได้ชัด ช่วยทั้งผู้ซื้อและผู้ขาย และลดข้อโต้แย้งตอนตรวจรับงาน","A TOR saying “the system must be easy to use” can't be accepted against; “a new user completes a reimbursement request within three minutes without training” can — helping buyer and vendor and cutting acceptance disputes."],
+pro:[["ทุกฝ่ายเข้าใจตรงกันตั้งแต่ต้น","Shared understanding from the start"],["ประมาณการต้นทุนได้แม่นขึ้น","Better cost estimates"],["มีฐานในการตรวจรับและเปลี่ยนแปลง","Basis for acceptance and change"]],
+risk:[["เขียนกว้างหรือคลุมเครือ ตีความต่างกัน","Vague wording, conflicting interpretations"],["ล็อกสเปกเฉพาะยี่ห้อ","Specs locked to one brand"],["ไม่เปิดช่องให้ปรับเมื่อความต้องการเปลี่ยน","No room for change"]],
+src:[["Wikipedia — Business requirements","https://en.wikipedia.org/wiki/Business_requirements"],["Wrike — How to write a business requirements document","https://www.wrike.com/blog/how-write-business-requirements-document/"],["กรมบัญชีกลาง — ระบบจัดซื้อจัดจ้างภาครัฐ","https://www.gprocurement.go.th/"]]},
+
+"sprint":{
+m:["Sprint คือรอบการทำงานระยะสั้นที่กำหนดความยาวตายตัว ไม่เกินหนึ่งเดือน (ส่วนใหญ่ 2 สัปดาห์) ในกรอบการทำงาน Scrum ทุก Sprint มีเป้าหมาย (Sprint Goal) และต้องได้ผลงานที่ใช้ได้จริง (Increment) ตามนิยามคำว่า “เสร็จ” (Definition of Done) ที่ทีมตกลงกัน\nScrum Guide ซึ่งเขียนโดย Ken Schwaber และ Jeff Sutherland อธิบายว่า Sprint คือ “หัวใจ” ของ Scrum เพราะทุกกิจกรรมอยู่ภายใน Sprint ได้แก่ Sprint Planning, Daily Scrum, Sprint Review และ Sprint Retrospective การมีจังหวะสม่ำเสมอทำให้ทีมและลูกค้าคาดการณ์ได้ และตรวจสอบปรับแผนได้บ่อย",
+"A sprint is a fixed-length work cycle of one month or less (usually two weeks) in Scrum. Each sprint has a sprint goal and must produce a usable increment that meets the team's definition of done.\nThe Scrum Guide by Ken Schwaber and Jeff Sutherland calls sprints the heartbeat of Scrum: all other events — sprint planning, daily scrum, sprint review and retrospective — happen inside one. A steady rhythm makes progress predictable and allows frequent inspection and adaptation."],
+s:[["Sprint Planning — เลือกงานจาก Product Backlog และตั้ง Sprint Goal","Sprint planning — pick backlog items and set a sprint goal"],
+["Daily Scrum — ประชุม 15 นาทีทุกวัน ดูความคืบหน้าและอุปสรรค","Daily scrum — 15 minutes on progress and blockers"],
+["ทำงานจนได้ Increment ที่ผ่าน Definition of Done","Build an increment that meets the definition of done"],
+["Sprint Review — สาธิตผลงานให้ผู้เกี่ยวข้องและรับความเห็น","Sprint review — demo to stakeholders and gather feedback"],
+["Sprint Retrospective — ทบทวนวิธีทำงานและเลือกสิ่งที่จะปรับ","Retrospective — reflect and choose improvements"]],
+u:[["ทีมพัฒนาแอป — ส่งมอบฟีเจอร์ทุก 2 สัปดาห์","App teams — features every two weeks"],
+["โครงการลูกค้า — ใช้ Sprint Review เป็นจุดตรวจรับย่อย","Client projects — sprint reviews as mini acceptance points"],
+["ทีมข้อมูล/AI — แต่ละ Sprint ทดลองปรับโมเดลหนึ่งรอบ","Data/AI teams — one model experiment per sprint"],
+["ทีมการตลาด — วางแคมเปญเป็น Sprint และวัดผลทุกรอบ","Marketing — campaigns run in sprints"]],
+ex:["การวัด Velocity (จำนวนงานที่ทำเสร็จต่อ Sprint) ต่อเนื่องหลายรอบ ช่วยให้ผู้จัดการโครงการบอกลูกค้าได้อย่างมีหลักฐานว่าฟีเจอร์ที่เหลือน่าจะเสร็จในอีกกี่ Sprint แทนการเดา","Tracking velocity over several sprints lets a project manager tell a client, with evidence, how many sprints the remaining features will likely take — instead of guessing."],
+pro:[["มีจังหวะและเป้าหมายชัด","Clear rhythm and goals"],["เห็นผลงานจริงบ่อย","Frequent working results"],["ปรับแผนได้เร็ว","Fast course correction"]],
+risk:[["ใส่งานเกินกำลังทุก Sprint","Overloading every sprint"],["เปลี่ยนเป้าหมายกลาง Sprint บ่อย","Changing goals mid-sprint"],["Review กลายเป็นแค่รายงาน ไม่มีผู้ใช้จริงมาดู","Reviews without real users"]],
+src:[["The Scrum Guide (2020)","https://scrumguides.org/scrum-guide.html"],["Scrum.org — What is a Sprint?","https://www.scrum.org/resources/what-is-a-sprint-in-scrum"]]},
+
+"mvp":{
+m:["MVP (Minimum Viable Product) คือผลิตภัณฑ์เวอร์ชันที่เล็กที่สุดที่ยังส่งมอบคุณค่าให้ผู้ใช้กลุ่มแรกได้ และช่วยให้ทีม “เรียนรู้เกี่ยวกับลูกค้าได้มากที่สุดโดยใช้แรงน้อยที่สุด” คำนี้ใช้ครั้งแรกโดย Frank Robinson ราวปี 2001 และเป็นที่รู้จักกว้างขวางจากแนวคิด Lean Startup ของ Eric Ries\nMVP ไม่ได้แปลว่า “ของไม่เสร็จ” หรือ “ของคุณภาพต่ำ” แต่หมายถึงตัดฟีเจอร์ให้เหลือเฉพาะสิ่งที่จำเป็นต่อการทดสอบสมมติฐานสำคัญ แล้ววนตามวงจร Build → Measure → Learn บางครั้ง MVP อาจไม่ต้องเขียนโปรแกรมเลย เช่น หน้าเว็บให้ลงทะเบียนความสนใจ หรือวิดีโอสาธิต",
+"An MVP (minimum viable product) is the smallest version of a product that still delivers value to early users and lets the team learn the most about customers with the least effort. Frank Robinson used the term around 2001; Eric Ries's Lean Startup made it widely known.\nMVP doesn't mean unfinished or low quality — it means cutting features to what's needed to test the key hypothesis, then looping build → measure → learn. Sometimes an MVP needs no code at all: a sign-up landing page or a demo video."],
+s:[["ระบุสมมติฐานที่เสี่ยงที่สุด เช่น “ลูกค้ายอมจ่ายเงินเพื่อสิ่งนี้”","Name the riskiest assumption, e.g. “customers will pay for this”"],
+["ออกแบบการทดลองที่เล็กที่สุดที่พิสูจน์ได้","Design the smallest experiment that can test it"],
+["สร้าง MVP และกำหนดตัวชี้วัดล่วงหน้า","Build it and set success metrics in advance"],
+["ปล่อยให้กลุ่มผู้ใช้จริง วัดผลการใช้งาน","Release to real users and measure"],
+["ตัดสินใจ: ไปต่อ (Persevere) ปรับทิศ (Pivot) หรือหยุด","Decide: persevere, pivot or stop"]],
+u:[["สตาร์ทอัป — ทดสอบตลาดก่อนระดมทุน","Startups — test the market before raising money"],
+["องค์กรใหญ่ — ทดลองบริการดิจิทัลใหม่กับลูกค้ากลุ่มเล็ก","Corporates — pilot new digital services with a small segment"],
+["นักศึกษา — สร้าง Demo App ประกอบการ Pitch","Students — demo apps for pitches"],
+["โครงการ AI — เริ่มจาก Use Case เดียวที่วัดผลได้","AI projects — start with one measurable use case"]],
+ex:["Dropbox ทดสอบความต้องการด้วยวิดีโอสาธิตสั้น ๆ ก่อนที่ระบบจะเสร็จ และได้รายชื่อผู้สนใจจำนวนมาก — พิสูจน์ได้ว่าตลาดต้องการโดยยังไม่ต้องลงทุนสร้างระบบเต็มรูปแบบ","Dropbox tested demand with a short demo video before the product was finished and gathered a large waitlist — proving demand without building the full system."],
+pro:[["ลดความเสี่ยงสร้างของที่ไม่มีใครใช้","Avoids building what nobody wants"],["ได้ข้อมูลจริงจากผู้ใช้เร็ว","Real user data, fast"],["ประหยัดงบและเวลา","Saves budget and time"]],
+risk:[["MVP เล็กเกินจนไม่มีคุณค่าให้ทดสอบ","Too minimal to show real value"],["ใส่ฟีเจอร์มากเกินจนไม่ใช่ MVP","Feature creep defeats the purpose"],["ไม่กำหนดตัวชี้วัด เลยไม่ได้เรียนรู้อะไร","No metrics, no learning"]],
+src:[["Agile Alliance — Minimum Viable Product","https://www.agilealliance.org/glossary/mvp/"],["MIT — What is a Minimum Viable Product?","https://orbit-kb.mit.edu/hc/en-us/articles/206440733-What-is-a-Minimum-Viable-Product-MVP"],["ProductPlan — Minimum viable product","https://www.productplan.com/glossary/minimum-viable-product/"]]},
+
+"uat":{
+m:["UAT (User Acceptance Testing) คือการทดสอบโดยผู้ใช้งานจริงหรือตัวแทนฝ่ายธุรกิจ เพื่อยืนยันว่าระบบ “ใช้ทำงานจริงได้และตรงความต้องการ” ก่อนนำขึ้นใช้งาน มักเป็นการทดสอบขั้นสุดท้าย หลังผ่าน Unit Test, System Test และ Integration Test มาแล้ว\nความต่างสำคัญคือ การทดสอบก่อนหน้าถามว่า “ระบบทำงานถูกตามที่สร้างไหม” แต่ UAT ถามว่า “สร้างถูกสิ่งไหม” ในงานโครงการ UAT มักผูกกับการตรวจรับงานและงวดการจ่ายเงิน จึงต้องตกลงเกณฑ์การยอมรับ (Acceptance Criteria) ให้ชัดตั้งแต่ตอนเขียน TOR หรือ BRD",
+"UAT (user acceptance testing) is testing by real users or business representatives to confirm the system works for real work and meets requirements before go-live. It usually comes last, after unit, system and integration testing.\nThe key difference: earlier tests ask “did we build it right?”; UAT asks “did we build the right thing?”. In client projects UAT is often tied to acceptance and payment milestones, so acceptance criteria must be agreed clearly in the TOR or BRD."],
+s:[["วางแผน UAT: ขอบเขต ผู้ทดสอบ ระยะเวลา และสภาพแวดล้อมทดสอบ","Plan scope, testers, timeline and test environment"],
+["เขียน Test Scenario จากกระบวนการธุรกิจจริง ตั้งแต่ต้นจนจบ","Write end-to-end scenarios from real business processes"],
+["เตรียมข้อมูลทดสอบที่ใกล้ของจริง (ปกปิดข้อมูลส่วนบุคคล)","Prepare realistic, masked test data"],
+["ผู้ใช้ทดสอบ บันทึกปัญหา จัดระดับความรุนแรง แล้วทีมแก้และทดสอบซ้ำ","Users test and log defects by severity; the team fixes and retests"],
+["สรุปผลและลงนาม Sign-off เพื่ออนุมัติขึ้นระบบ","Summarise results and sign off for go-live"]],
+u:[["ระบบธนาคาร — ทดสอบการเปิดบัญชีและโอนเงินตามขั้นตอนจริงของสาขา","Banking — test onboarding and transfers as branches really work"],
+["ERP — ฝ่ายบัญชีทดสอบปิดงบรายเดือนในระบบใหม่","ERP — finance tests month-end close in the new system"],
+["โครงการภาครัฐ — UAT เป็นส่วนหนึ่งของการตรวจรับงานตาม TOR","Government — UAT as part of TOR acceptance"],
+["ระบบ AI — ผู้เชี่ยวชาญตรวจคำตอบของ AI กับกรณีจริงก่อนเปิดใช้","AI systems — experts check AI answers on real cases before launch"]],
+ex:["ระบบที่ผ่านเทสต์เทคนิคครบอาจยังล้มใน UAT เพราะพนักงานหน้างานต้องกรอกข้อมูลตามลำดับที่ต่างจากหน้าจอที่ออกแบบไว้ การเชิญผู้ใช้จริงมาลองตั้งแต่ Sprint Review ช่วยลดปัญหานี้ก่อนถึงวัน UAT","A system that passes every technical test can still fail UAT because front-line staff enter data in a different order than the screens assume. Inviting real users to sprint reviews catches this long before UAT day."],
+pro:[["มั่นใจว่าระบบใช้งานได้จริง","Confidence it works in practice"],["ผู้ใช้ยอมรับและพร้อมใช้","User buy-in and readiness"],["เป็นหลักฐานการตรวจรับ","Formal acceptance evidence"]],
+risk:[["ผู้ใช้ไม่มีเวลาทดสอบจริงจัง","Users lack time to test properly"],["เกณฑ์การยอมรับไม่ชัด ถกเถียงไม่จบ","Unclear criteria cause endless debate"],["ขอฟีเจอร์ใหม่ระหว่าง UAT (Scope Creep)","New feature requests during UAT"]],
+src:[["TechTarget — What is user acceptance testing (UAT)?","https://www.techtarget.com/searchsoftwarequality/definition/user-acceptance-testing-UAT"],["Splunk — UAT definition, types & best practices","https://www.splunk.com/en_us/blog/learn/user-acceptance-testing-uat.html"]]}
+});
+const showPost=id=>{const b=byId[id];if(!b)return false;const i=B.indexOf(b),pv=B[(i-1+B.length)%B.length],nx=B[(i+1)%B.length],x=BX[id]||{};
+ const L=a=>T(a[0],a[1]),P=s=>s.split('\n').map(p=>`<p>${p}</p>`).join('');
+ const mins=Math.max(3,Math.round(((x.m?x.m[0].length:0)+(x.u||[]).join('').length/2+600)/450));
  post.innerHTML=`<div class="art"><a class="back" href="#glossary">${T("← กลับไปหน้าบล็อก","← Back to the blog")}</a>
- <div class="crumb">${T("บล็อกคำศัพท์","Glossary blog")} · ${T(CAT[b[2]][0],CAT[b[2]][1])}</div><h1>${b[1]}</h1><p class="lead">${T(b[3],b[4])}</p>
- <h2>${T("ทำงานอย่างไร","How it works")}</h2><p>${T(b[5],b[6])}</p>
- <h2>${T("ใช้ในธุรกิจอย่างไร","Where it's used")}</h2><p>${T(b[7],b[8])}</p>
+ <div class="crumb">${T("บล็อกคำศัพท์","Glossary blog")} · ${T(CAT[b[2]][0],CAT[b[2]][1])} · ${T("อ่าน "+mins+" นาที",mins+" min read")}</div><h1>${b[1]}</h1><p class="lead">${T(b[3],b[4])}</p>
+ ${x.m?`<h2>${T("คืออะไร","What it is")}</h2>${T(P(x.m[0]),P(x.m[1]))}`:''}
+ <h2>${T("ทำงานอย่างไร","How it works")}</h2><p>${T(b[5],b[6])}</p>${x.s?`<ol class="steps">${x.s.map(s=>`<li>${L(s)}</li>`).join('')}</ol>`:''}
+ <h2>${T("ใช้ในธุรกิจอย่างไร","How business uses it")}</h2><p>${T(b[7],b[8])}</p>
+ ${x.u?`<h3 class="sub">${T("Use Case การใช้งาน","Use cases")}</h3><div class="uc">${x.u.map(u=>{const s=L(u),k=s.indexOf(' — ');return `<div><b>${k>0?s.slice(0,k):''}</b><span>${k>0?s.slice(k+3):s}</span></div>`}).join('')}</div>`:''}
+ ${x.ex?`<div class="exb"><b>${T("ตัวอย่างจากสถานการณ์จริง","Real-world example")}</b>${L(x.ex)}</div>`:''}
+ ${x.pro?`<div class="pr"><div><h3>${T("ข้อดี","Benefits")}</h3><ul>${x.pro.map(p=>`<li>${L(p)}</li>`).join('')}</ul></div><div><h3>${T("ข้อควรระวัง","Watch-outs")}</h3><ul>${x.risk.map(p=>`<li>${L(p)}</li>`).join('')}</ul></div></div>`:''}
  <div class="why"><b>${T("ข้อแนะนำ","Tip")}</b>${T(b[9],b[10])}</div>
+ ${x.src?`<h2>${T("บทความที่เกี่ยวข้อง","Further reading")}</h2><ul class="src">${x.src.map(s=>`<li><a href="${s[1]}" target="_blank" rel="noopener noreferrer">${s[0]}</a><small>${new URL(s[1]).hostname.replace('www.','')}</small></li>`).join('')}</ul>`:''}
  <h2>${T("คำที่เกี่ยวข้อง","Related terms")}</h2><div class="chips">${b[11].map(r=>`<a href="#blog-${r}">${byId[r][1]}</a>`).join('')}</div>
  <div class="pn"><a href="#blog-${pv[0]}"><small>${T("ก่อนหน้า","Previous")}</small>${pv[1]}</a><a href="#blog-${nx[0]}" style="text-align:right"><small>${T("ถัดไป","Next")}</small>${nx[1]}</a></div></div>`;
  document.body.classList.add('reading');post.hidden=false;window.scrollTo(0,0);return true};
