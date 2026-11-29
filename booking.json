@@ -1,23 +1,28 @@
 {
-  "price": null,
-  "deposit": null,
-  "currency": "บาท",
-  "promptpay": "",
-  "bank": {"name": "", "account_name": "", "account_no": ""},
-  "lead_days": 7,
-  "weeks_ahead": 12,
-  "booked": [],
-  "blocked": [],
-  "terms": {
-    "th": [
-      "การจองจะยืนยันเมื่อได้รับการโอนเงินและแจ้งสลิปทางอีเมล",
-      "เลื่อนวันได้ 1 ครั้ง โดยแจ้งล่วงหน้าอย่างน้อย 7 วัน",
-      "ยกเลิกล่วงหน้าอย่างน้อย 7 วัน คืนเงินเต็มจำนวน หากน้อยกว่านั้นขอสงวนสิทธิ์ไม่คืนเงิน"
-    ],
-    "en": [
-      "Your booking is confirmed once payment is received and the slip is emailed.",
-      "You may reschedule once with at least 7 days' notice.",
-      "Cancel at least 7 days ahead for a full refund; later cancellations are non-refundable."
-    ]
-  }
+ "price": 9000,
+ "deposit": null,
+ "currency": "บาท",
+ "promptpay": "",
+ "bank": {
+  "name": "",
+  "account_name": "",
+  "account_no": ""
+ },
+ "lead_days": 7,
+ "weeks_ahead": 12,
+ "booked": [],
+ "blocked": [],
+ "terms": {
+  "th": [
+   "การจองจะยืนยันเมื่อได้รับการโอนเงินและแจ้งสลิปทางอีเมล",
+   "เลื่อนวันได้ 1 ครั้ง โดยแจ้งล่วงหน้าอย่างน้อย 7 วัน",
+   "ยกเลิกล่วงหน้าอย่างน้อย 7 วัน คืนเงินเต็มจำนวน หากน้อยกว่านั้นขอสงวนสิทธิ์ไม่คืนเงิน"
+  ],
+  "en": [
+   "Your booking is confirmed once payment is received and the slip is emailed.",
+   "You may reschedule once with at least 7 days' notice.",
+   "Cancel at least 7 days ahead for a full refund; later cancellations are non-refundable."
+  ]
+ },
+ "full_price": 15000
 }
