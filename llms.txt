@@ -73,7 +73,7 @@
 - [UAT](https://aobklab.com/#blog-uat): User acceptance testing before sign-off. — การทดสอบโดยผู้ใช้จริงก่อนรับมอบระบบ
 
 ## Contact / ติดต่อ
-- Email: kanawat.lab@gmail.com
+- Contact form: https://aobklab.com/#contact
 - LinkedIn: https://www.linkedin.com/in/kanawat/
 - Medium: https://medium.com/@aobklab
 - FutureSkill: https://futureskill.co/instructor/detail/429
