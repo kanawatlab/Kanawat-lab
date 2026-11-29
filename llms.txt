@@ -35,6 +35,7 @@ Also known as / ชื่อที่ใช้: กณวรรธน์ กล�
 - [AI-DLC](https://aobklab.com/topics/ai-dlc/)
 
 ## Courses 2027 / หลักสูตรปี 2027
+- AI for Business: From Business Problems to Real Results (AI สำหรับธุรกิจ): Pick the work AI can really help with, size the return and start a measurable pilot within 90 days
 - Strategic Technology for Executives (กลยุทธ์เทคโนโลยีสำหรับผู้บริหาร): Build a technology roadmap tied to business goals and make principled investment decisions
 - Innovation Management in Practice (การบริหารนวัตกรรมในองค์กร): Set up a system that turns ideas into scaled innovation, repeatedly
 - AI Agents for Business Operations (AI Agent สำหรับงานธุรกิจ): Design multi-step AI agents that work, with human checkpoints
