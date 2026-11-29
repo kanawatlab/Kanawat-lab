@@ -10,7 +10,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-+ZbGh8nC1xkUDbfQJ8EESTNZxqcjcw17wT7ajLivwDQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-G1EcVgT9gGfUoTS18UxEPo8M1Ya1WN7xArH38qNWATQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2040%2040%22%3E%3Cdefs%3E%3CradialGradient%20id%3D%22cg%22%20cx%3D%22.35%22%20cy%3D%22.3%22%20r%3D%22.85%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff6c8%22/%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23f5c542%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a8740c%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath%20d%3D%22M19%2023V8%22%20stroke%3D%22%231d4ed8%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M19%202.6l3.6%203.6-3.6%203.6-3.6-3.6z%22%20fill%3D%22%232563eb%22%20stroke%3D%22%230a2580%22%20stroke-width%3D%22.8%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%226.2%22%20r%3D%221.1%22%20fill%3D%22%23ffd34d%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2224%22%20r%3D%2214%22%20fill%3D%22url%28%23cg%29%22%20stroke%3D%22%238a5e08%22%20stroke-width%3D%221%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2224%22%20r%3D%2210.4%22%20fill%3D%22none%22%20stroke%3D%22%238a5e08%22%20stroke-opacity%3D%22.6%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2215.4%22%20y%3D%2220.4%22%20width%3D%227.2%22%20height%3D%227.2%22%20rx%3D%22.6%22%20fill%3D%22%230b2a8a%22%20stroke%3D%22%238a5e08%22%20stroke-width%3D%221%22/%3E%3Cg%20fill%3D%22%238a5e08%22%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2216%22%20r%3D%221.4%22/%3E%3Ccircle%20cx%3D%2227%22%20cy%3D%2224%22%20r%3D%221.4%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2232%22%20r%3D%221.4%22/%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%2224%22%20r%3D%221.4%22/%3E%3C/g%3E%3Cpath%20d%3D%22M10%2018.5a10%2010%200%200%201%205.5-4.6%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.75%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M34%206.5l.9%202.3%202.3.9-2.3.9-.9%202.3-.9-2.3-2.3-.9%202.3-.9z%22%20fill%3D%22%23f5c542%22/%3E%3Cpath%20d%3D%22M5%209l.6%201.4%201.4.6-1.4.6L5%2013l-.6-1.4L3%2011l1.4-.6z%22%20fill%3D%22%23f5c542%22/%3E%3C/svg%3E">
@@ -235,8 +235,12 @@ body.reading>header,body.reading>section:not(#post){display:none}
 .talks b{color:var(--v)}
 details{border:1px solid var(--line);border-radius:14px;padding:0 18px;margin-top:14px;background:var(--bg)}
 summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-weight:600}
-.certs{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 18px}
-.certs span{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));align-items:start;gap:12px;padding:6px 0 18px}
+.czc{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff}
+.czh{display:flex;gap:12px;align-items:center;margin-bottom:8px}.czh b{display:block;font-size:14.5px;line-height:1.35}.czh small{color:#6b7a90;font-size:12.5px}
+.czm{flex:none;display:grid;place-items:center;min-width:46px;height:46px;padding:0 6px;border-radius:12px;background:linear-gradient(135deg,#0a2580,#1d4ed8);color:#f5c542;font-weight:800;font-size:13px;letter-spacing:.02em}
+.czc ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}.czc li{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;line-height:1.45;border-top:1px dashed var(--line);padding-top:6px}
+.czc li em{font-style:normal;color:#1d4ed8;font-weight:600;flex:none}
 .abhead{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;margin-bottom:32px}
 .portrait{margin:0;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:1;background:#0a2580;box-shadow:0 20px 40px -20px rgba(10,37,128,.6),0 0 0 6px var(--soft)}
 .portrait img{width:100%;height:100%;object-fit:cover;display:block}
@@ -417,7 +421,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
     <div><h3 style="margin-bottom:12px"><span data-l="th">เวทีบรรยายที่ผ่านมา</span><span data-l="en">Selected talks</span></h3><ul class="talks" id="talks"></ul>
     </div>
   </div>
-  <details><summary><span data-l="th">ใบรับรองและการอบรม (19)</span><span data-l="en">Certificates and training (19)</span></summary><div class="certs" id="certs"></div></details>
+  <details><summary><span data-l="th">ใบรับรองและการอบรม (19 ใบ · 13 องค์กร)</span><span data-l="en">Certificates and training (19 · 13 issuers)</span></summary><div class="certs" id="certs"></div></details>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap">
@@ -1456,7 +1460,21 @@ const K=[["2026",T("Business 10X Productivity — FutureSkill","Business 10X Pro
  ["2019",T("Chatbot for Insurance — Thailand Insurance CIO Forum","Chatbot for Insurance — Thailand Insurance CIO Forum")],
  ["2019",T("การพัฒนาศักยภาพคน — จ.พิษณุโลก","Developing people's potential — Phitsanulok")]];
 document.getElementById('talks').innerHTML=K.map(k=>`<li><b>${k[0]}</b><span>${k[1]}</span></li>`).join('');
-document.getElementById('certs').innerHTML=["AI Ethics","AI for Data Entry Specialists","Gemini Certified Educator","Gemini","Project Management (PMI)","Project Planning and Management","Project Assessment and Tracking","Requirement Management & Change","Jira Learning Path","ISO/IEC 27001","PDPA / PDPC","Website Security Standard","NCSA Cybersecurity","Digital ID","GCIO","Thai Startup Globalization","Green Innovation","INNO Productivity","Wealth Management"].map(c=>`<span>${c}</span>`).join('');
+const CI=[
+["BSI",["บีเอสไอ กรุ๊ป (ประเทศไทย)","BSI Group (Thailand)"],["ความมั่นคงปลอดภัยสารสนเทศ","Information security"],[["ISO/IEC 27001:2022 Implementation",2025]]],
+["PMI",["สถาบันการจัดการโครงการ (PMI)","Project Management Institute (PMI)"],["บริหารโครงการ","Project management"],[["PMI Project Management Ready®",2024]]],
+["depa",["สำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa)","Digital Economy Promotion Agency (depa)"],["มาตรฐาน ISO/IEC 29110 · AI","ISO/IEC 29110 · AI"],[["Project Planning and Management · ร่วมกับ สภาอุตสาหกรรมฯ",2024],["Project Assessment and Tracking · ร่วมกับ สภาอุตสาหกรรมฯ",2024],["Requirement Management and Change · ร่วมกับ สภาอุตสาหกรรมฯ",2024],["AI for Data Entry Specialist · ร่วมกับ Software Park Thailand และ สวทช.",2026]]],
+["NSTDA",["สำนักงานพัฒนาวิทยาศาสตร์และเทคโนโลยีแห่งชาติ (สวทช.)","National Science and Technology Development Agency (NSTDA)"],["จริยธรรม AI","AI ethics"],[["Artificial Intelligence Ethics · ร่วมกับ วช.",2026]]],
+["G",["Google for Education","Google for Education"],["AI ในการศึกษา","AI in education"],[["Gemini Certified Educator",2025],["Gemini Certification for Educators — ผ่านการประเมิน 84%",2025]]],
+["NCSA",["สำนักงานคณะกรรมการการรักษาความมั่นคงปลอดภัยไซเบอร์แห่งชาติ (สกมช.)","National Cyber Security Agency (NCSA)"],["ความปลอดภัยไซเบอร์","Cybersecurity"],[["มาตรฐานความปลอดภัยเว็บไซต์ (Website Security Standards 1.0)",2026],["ประกาศนียบัตรรับรองพื้นฐานความมั่นคงปลอดภัยไซเบอร์",2025]]],
+["PDPC",["สำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (สคส.)","Personal Data Protection Committee Office (PDPC)"],["PDPA","PDPA"],[["การปฏิบัติหน้าที่ของผู้ควบคุม/ผู้ประมวลผลข้อมูล และ DPO",2026]]],
+["ETDA",["สำนักงานพัฒนาธุรกรรมทางอิเล็กทรอนิกส์ (ETDA)","Electronic Transactions Development Agency (ETDA)"],["Digital ID · e-Signature","Digital ID · e-Signature"],[["Transformation: e-Signature & Digital ID Series",2024]]],
+["ONDE",["สำนักงานคณะกรรมการดิจิทัลเพื่อเศรษฐกิจและสังคมแห่งชาติ","Office of the National Digital Economy and Society Commission"],["สถาปัตยกรรมองค์กร","Enterprise architecture"],[["Enterprise Architecture Governance for GCIO (DG900)",2025]]],
+["NIA",["สำนักงานนวัตกรรมแห่งชาติ (NIA)","National Innovation Agency (NIA)"],["นวัตกรรมองค์กร","Corporate innovation"],[["INNOProductivity for SMEs",2025],["Green Innovation — Play to Learn",2026]]],
+["DITP",["กรมส่งเสริมการค้าระหว่างประเทศ (DITP)","Department of International Trade Promotion (DITP)"],["สตาร์ทอัปสู่ตลาดโลก","Startup globalisation"],[["Thai Startup Globalization Training Program 2026",2026]]],
+["TIBFA",["สมาคมสถาบันการศึกษาการธนาคารและการเงินไทย","Thai Institute of Banking and Finance Association"],["การบริหารความมั่งคั่ง","Wealth management"],[["Wealth (Asset) Management Program รุ่นที่ 2",2025]]],
+["ATL",["Atlassian","Atlassian"],["Agile tools","Agile tools"],[["Get the most out of Jira — Learning Path",2025]]]];
+document.getElementById('certs').innerHTML=CI.map(c=>`<div class="czc"><div class="czh"><span class="czm" aria-hidden="true">${c[0]}</span><div><b>${T(c[1][0],c[1][1])}</b><small>${T(c[2][0],c[2][1])}</small></div></div><ul>${c[3].map(x=>`<li><span>${x[0]}</span><em>${x[1]}</em></li>`).join('')}</ul></div>`).join('');
 
 
 /* ---------- hero: AI neural network in the shape of a spinning Chinese coin ---------- */
