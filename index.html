@@ -152,7 +152,7 @@ html[lang=th] .lesson h3.big{font-family:"Anuphan",sans-serif}
 .dd{position:relative;flex:none}
 .dd>button{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font:inherit;font-weight:600;font-size:15px;cursor:pointer}
 .dd>button svg{transition:transform .2s}.dd.open>button svg{transform:rotate(180deg)}
-.ddm{display:none;position:absolute;top:calc(100% + 8px);left:0;z-index:40;width:min(560px,calc(100vw - 32px));grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:10px;background:var(--bg);border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 50px -20px rgba(10,37,128,.45)}
+.ddm{display:none;position:absolute;top:calc(100% + 8px);left:auto;right:0;z-index:40;width:min(560px,calc(100vw - 32px));grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:10px;background:var(--bg);border:1px solid var(--line);border-radius:16px;box-shadow:0 24px 50px -20px rgba(10,37,128,.45)}
 .dd.open .ddm{display:grid}
 .ddm a{display:block;padding:10px 12px;border-radius:10px;text-decoration:none;min-height:44px}
 .ddm a:hover,.ddm a:focus-visible{background:var(--soft)}
@@ -325,7 +325,6 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
 <body>
 <nav><div class="in">
   <a class="brand" href="#top" aria-label="AOBKLAB"><svg class="mk" viewBox="0 0 40 40" aria-hidden="true"><defs><radialGradient id="cg1" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#fff6c8"/><stop offset=".45" stop-color="#f5c542"/><stop offset="1" stop-color="#a8740c"/></radialGradient></defs><path d="M19 23V8" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round"/><path d="M19 2.6l3.6 3.6-3.6 3.6-3.6-3.6z" fill="#2563eb" stroke="#0a2580" stroke-width=".8"/><circle cx="19" cy="6.2" r="1.1" fill="#ffd34d"/><circle cx="19" cy="24" r="14" fill="url(#cg1)" stroke="#8a5e08" stroke-width="1"/><circle cx="19" cy="24" r="10.4" fill="none" stroke="#8a5e08" stroke-opacity=".6" stroke-width="1"/><rect x="15.4" y="20.4" width="7.2" height="7.2" rx=".6" fill="#0b2a8a" stroke="#8a5e08" stroke-width="1"/><g fill="#8a5e08"><circle cx="19" cy="16" r="1.4"/><circle cx="27" cy="24" r="1.4"/><circle cx="19" cy="32" r="1.4"/><circle cx="11" cy="24" r="1.4"/></g><path d="M10 18.5a10 10 0 0 1 5.5-4.6" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.4" stroke-linecap="round"/><path d="M34 6.5l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z" fill="#f5c542"/><path d="M5 9l.6 1.4 1.4.6-1.4.6L5 13l-.6-1.4L3 11l1.4-.6z" fill="#f5c542"/></svg><span class="wm">AOB<b>KLAB</b></span></a>
-  <div class="dd" id="dd"><button type="button" id="ddb" aria-expanded="false" aria-controls="ddm"><span data-l="th">หัวข้อความรู้</span><span data-l="en">Topics</span> <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button><div class="ddm" id="ddm"></div></div>
   <div class="links">
     <a href="#learn"><span data-l="th">คลังความรู้</span><span data-l="en">Knowledge</span></a>
     <a href="#try"><span data-l="th">นวัตกรรมสู่องค์กร</span><span data-l="en">Innovation</span></a>
@@ -334,6 +333,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);border-top:1p
     <a href="#about"><span data-l="th">เกี่ยวกับผู้สอน</span><span data-l="en">About</span></a>
     <a href="#contact"><span data-l="th">ติดต่อ</span><span data-l="en">Contact</span></a>
   </div>
+  <div class="dd" id="dd"><button type="button" id="ddb" aria-expanded="false" aria-controls="ddm"><span data-l="th">หัวข้อความรู้</span><span data-l="en">Topics</span> <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button><div class="ddm" id="ddm"></div></div>
   <div class="lang" role="group" aria-label="Language">
     <button id="b-th" type="button" aria-pressed="true">TH</button>
     <button id="b-en" type="button" aria-pressed="false">EN</button>
