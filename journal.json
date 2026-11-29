@@ -1,0 +1,86 @@
+[
+  {
+    "id": "2026-08-ai-ethics",
+    "date": "2026-08-26",
+    "type": "training",
+    "title": {"th": "อบรมจริยธรรมปัญญาประดิษฐ์ (AI Ethics)", "en": "Artificial Intelligence Ethics course"},
+    "org": {"th": "สวทช. ร่วมกับ วช.", "en": "NSTDA with NRCT"},
+    "tags": ["AI", "AI Governance"],
+    "body": {
+      "th": "ผ่านการอบรมออนไลน์หลักสูตร Artificial Intelligence Ethics ของสำนักงานพัฒนาวิทยาศาสตร์และเทคโนโลยีแห่งชาติ (สวทช.) ร่วมกับสำนักงานการวิจัยแห่งชาติ (วช.)\n\nเนื้อหาเกี่ยวกับหลักจริยธรรมในการพัฒนาและใช้งาน AI ซึ่งเชื่อมโยงกับงานด้านธรรมาภิบาล AI ที่สอนและให้คำปรึกษาอยู่",
+      "en": "Completed the online Artificial Intelligence Ethics course by NSTDA with the National Research Council of Thailand.\n\nThe course covers ethical principles for building and using AI, closely tied to the AI governance work I teach and advise on."
+    }
+  },
+  {
+    "id": "2026-04-green-innovation",
+    "date": "2026-04-28",
+    "type": "training",
+    "title": {"th": "Green Innovation — Play to Learn", "en": "Green Innovation — Play to Learn"},
+    "org": {"th": "สำนักงานนวัตกรรมแห่งชาติ (NIA)", "en": "National Innovation Agency (NIA)"},
+    "tags": ["นวัตกรรม", "SME"],
+    "body": {
+      "th": "เข้าร่วมหลักสูตรเพิ่มขีดความสามารถผู้ประกอบการด้านนวัตกรรมสู่ความยั่งยืน รูปแบบ Play to Learn ของสำนักงานนวัตกรรมแห่งชาติ ระหว่างวันที่ 28–29 เมษายน 2569",
+      "en": "Joined NIA's Play to Learn programme on sustainability-focused innovation for entrepreneurs, 28–29 April 2026."
+    }
+  },
+  {
+    "id": "2026-03-ai-data-entry",
+    "date": "2026-03-25",
+    "type": "training",
+    "title": {"th": "AI for Data Entry Specialist", "en": "AI for Data Entry Specialist"},
+    "org": {"th": "depa ร่วมกับ Software Park Thailand และ สวทช.", "en": "depa with Software Park Thailand and NSTDA"},
+    "tags": ["AI", "Automation"],
+    "body": {
+      "th": "อบรมหลักสูตร AI for Data Entry Specialist ระหว่างวันที่ 25–27 มีนาคม 2569 จัดโดยสำนักงานส่งเสริมเศรษฐกิจดิจิทัล (depa) ร่วมกับ Software Park Thailand และ สวทช.\n\nหัวข้อเกี่ยวกับการใช้ AI ช่วยงานบันทึกและจัดการข้อมูล ซึ่งใกล้กับงาน OCR และระบบอัตโนมัติที่ทำให้ลูกค้า",
+      "en": "Attended AI for Data Entry Specialist, 25–27 March 2026, by depa with Software Park Thailand and NSTDA.\n\nFocused on using AI for data capture and handling — close to the OCR and automation work I deliver for clients."
+    }
+  },
+  {
+    "id": "2026-03-startup-globalization",
+    "date": "2026-03-04",
+    "type": "training",
+    "title": {"th": "Thai Startup Globalization Training Program 2026", "en": "Thai Startup Globalization Training Program 2026"},
+    "org": {"th": "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)", "en": "Department of International Trade Promotion (DITP)"},
+    "tags": ["สตาร์ทอัป", "ตลาดต่างประเทศ"],
+    "body": {
+      "th": "เข้าร่วมโครงการฝึกอบรมบ่มเพาะสตาร์ทอัพไทยสู่ตลาดโลก ระหว่างวันที่ 4–6 มีนาคม 2569 ในนามบริษัท โค้ดฟิน จำกัด",
+      "en": "Took part in DITP's programme preparing Thai startups for global markets, 4–6 March 2026, representing Codefin Co., Ltd."
+    }
+  },
+  {
+    "id": "2026-01-pdpa",
+    "date": "2026-01-30",
+    "type": "training",
+    "title": {"th": "หลักสูตรหน้าที่ผู้ควบคุม ผู้ประมวลผลข้อมูล และ DPO", "en": "Duties of data controllers, processors and DPOs"},
+    "org": {"th": "สำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (สคส.)", "en": "PDPC Thailand"},
+    "tags": ["PDPA"],
+    "body": {
+      "th": "ผ่านการอบรมออนไลน์หลักสูตรการปฏิบัติหน้าที่ของผู้ควบคุมข้อมูลส่วนบุคคล ผู้ประมวลผลข้อมูลส่วนบุคคล เจ้าหน้าที่คุ้มครองข้อมูลส่วนบุคคล ลูกจ้าง และผู้รับจ้าง ของ สคส.",
+      "en": "Completed PDPC's online course on the duties of data controllers, data processors, DPOs, employees and contractors under PDPA."
+    }
+  },
+  {
+    "id": "2026-01-website-security",
+    "date": "2026-01-20",
+    "type": "training",
+    "title": {"th": "มาตรฐานความปลอดภัยเว็บไซต์ (Website Security Standards 1.0)", "en": "Website Security Standards 1.0"},
+    "org": {"th": "สำนักงานคณะกรรมการการรักษาความมั่นคงปลอดภัยไซเบอร์แห่งชาติ (สกมช.)", "en": "National Cyber Security Agency (NCSA)"},
+    "tags": ["Cybersecurity"],
+    "body": {
+      "th": "ผ่านการอบรมมาตรฐานความปลอดภัยเว็บไซต์ (Website Security Standards 1.0) ของ สกมช.\n\nหลายแนวทางจากหลักสูตรนี้ถูกนำมาใช้กับเว็บไซต์นี้เอง เช่น การล็อกสคริปต์ด้วย Content Security Policy",
+      "en": "Completed NCSA's Website Security Standards 1.0 course.\n\nSeveral of its practices are used on this very site, such as locking scripts with a Content Security Policy."
+    }
+  },
+  {
+    "id": "2025-11-gcio",
+    "date": "2025-11-13",
+    "type": "training",
+    "title": {"th": "การกำกับการใช้งานสถาปัตยกรรมองค์กรสำหรับ GCIO", "en": "Enterprise Architecture Governance for GCIO"},
+    "org": {"th": "สำนักงานคณะกรรมการดิจิทัลเพื่อเศรษฐกิจและสังคมแห่งชาติ", "en": "Office of the National Digital Economy and Society Commission"},
+    "tags": ["Enterprise Architecture", "ภาครัฐ"],
+    "body": {
+      "th": "อบรมหลักสูตร Enterprise Architecture Governance for GCIO (DG900) ระยะเวลา 3 ชั่วโมง ว่าด้วยการกำกับการใช้สถาปัตยกรรมองค์กรในหน่วยงานภาครัฐ",
+      "en": "Attended the 3-hour Enterprise Architecture Governance for GCIO (DG900) course on governing enterprise architecture in public agencies."
+    }
+  }
+]
