@@ -828,6 +828,750 @@ Glossary blog · Projects & delivery · 3 min readUATUser acceptance testing bef
  Further readingTechTarget — What is user acceptance testing (UAT)?techtarget.comSplunk — UAT definition, types & best practicessplunk.com
  Related termsTOR / BRSPDPA
 
+## Business Model Canvas — https://aobklab.com/glossary/business-model-canvas/
+
+บล็อกคำศัพท์ · พัฒนาธุรกิจและนวัตกรรม · อ่าน 3 นาทีBusiness Model Canvasแผนภาพหน้าเดียว 9 ช่อง อธิบายว่าธุรกิจสร้าง ส่งมอบ และเก็บเกี่ยวคุณค่าอย่างไร
+ คืออะไรBusiness Model Canvas คือเครื่องมือที่ Alexander Osterwalder พัฒนาขึ้น ใช้สรุปโมเดลธุรกิจทั้งหมดให้อยู่ในกระดาษแผ่นเดียว แบ่งเป็น 9 ช่อง ตั้งแต่ลูกค้าคือใคร เราเสนอคุณค่าอะไร ไปจนถึงรายได้และต้นทุนมาจากไหนจุดเด่นคือทำให้คนจากหลายฝ่ายคุยกันด้วยภาษาเดียว ไม่ต้องเขียนแผนธุรกิจหนาหลายสิบหน้าก่อนเริ่ม ช่องขวาเป็นเรื่องลูกค้าและรายได้ ช่องซ้ายเป็นเรื่องการทำงานและต้นทุน
+ ทำงานอย่างไรเติม 9 ช่อง: ลูกค้า คุณค่าที่เสนอ ช่องทาง ความสัมพันธ์ รายได้ ทรัพยากร กิจกรรม พันธมิตร ต้นทุนเริ่มจากกลุ่มลูกค้า (Customer Segments) ให้ชัดที่สุดเขียนคุณค่าที่เสนอ (Value Proposition) ที่แก้ปัญหาของลูกค้ากลุ่มนั้นเติมช่องทาง ความสัมพันธ์ และรายได้ ฝั่งลูกค้าเติมทรัพยากร กิจกรรม พันธมิตร และต้นทุน ฝั่งการทำงานเลือกสมมติฐานที่เสี่ยงที่สุด แล้วออกแบบการทดลองพิสูจน์
+ ใช้ในธุรกิจอย่างไรใช้คุยโมเดลธุรกิจใหม่ หรือรีวิวธุรกิจเดิมให้ทั้งทีมเห็นภาพเดียวกัน
+ Use Case การใช้งานสตาร์ทอัพสรุปโมเดลก่อน Pitch นักลงทุนธนาคารออกแบบบริการดิจิทัลใหม่ เช่น สินเชื่อออนไลน์ สำหรับ SMEบริษัทซอฟต์แวร์เปรียบเทียบโมเดลขายไลเซนส์กับ SaaS รายเดือนห้องเรียนนักศึกษาใช้วางโครงงาน Startup ก่อนทำแอปตัวอย่าง
+ ตัวอย่างจากสถานการณ์จริงในวิชา FinTech นักศึกษาที่เริ่มจาก Canvas มักตอบคำถามกรรมการได้ดีกว่า เพราะคิดเรื่องรายได้และช่องทางไว้ตั้งแต่แรก ไม่ใช่มีแค่แอปสวย
+ ข้อดีเห็นทั้งธุรกิจในหน้าเดียวแก้ไขง่าย ทดลองหลายแบบได้เร็วทุกฝ่ายคุยภาษาเดียวกันข้อควรระวังเติมช่องให้ครบแต่ไม่เคยไปพิสูจน์กับลูกค้าเขียนกว้างเกินไปจนไม่ช่วยตัดสินใจลืมว่าต้นทุนต้องสัมพันธ์กับรายได้
+ ข้อแนะนำเขียนเป็นสมมติฐาน แล้วออกไปพิสูจน์กับลูกค้าจริง
+ บทความที่เกี่ยวข้องStrategyzer — The Business Model Canvasstrategyzer.comWikipedia — Business Model Canvasen.wikipedia.org
+ คำที่เกี่ยวข้องValue PropositionLean StartupGo-to-Market (GTM)
+
+Glossary blog · Business development & innovation · 3 min readBusiness Model CanvasA one-page, nine-block picture of how a business creates, delivers and captures value.
+ What it isThe Business Model Canvas, created by Alexander Osterwalder, condenses a whole business model onto one sheet in nine blocks — from who the customer is and what value you offer to where revenue and costs come from.Its strength is a shared language across functions without a 40-page business plan. The right side is about customers and revenue; the left side is about operations and cost.
+ How it worksFill nine blocks: segments, value proposition, channels, relationships, revenue, resources, activities, partners, costs.Start with the customer segment, as specific as possibleWrite the value proposition that solves that segment's problemFill channels, relationships and revenue streamsFill key resources, activities, partners and cost structurePick the riskiest assumption and design a test for it
+ How business uses itUsed to design a new model or review an existing one with the whole team on one page.
+ Use casesสรุปโมเดลก่อน Pitch นักลงทุนStartup — summarise the model before pitching investorsออกแบบบริการดิจิทัลใหม่ เช่น สินเชื่อออนไลน์ สำหรับ SMEBank — design a new digital service such as online SME lendingเปรียบเทียบโมเดลขายไลเซนส์กับ SaaS รายเดือนSoftware firm — compare licence sales with monthly SaaSนักศึกษาใช้วางโครงงาน Startup ก่อนทำแอปตัวอย่างClassroom — students frame a startup project before building the demo app
+ Real-world exampleIn FinTech classes, students who start from a canvas handle panel questions better — they have thought about revenue and channels, not just a nice app.
+ BenefitsWhole business on one pageEasy to change and compare optionsOne shared language across teamsWatch-outsFilling every box but never testing with customersToo vague to drive decisionsIgnoring whether costs fit the revenue model
+ TipTreat every sticky note as a hypothesis to test with real customers.
+ Further readingStrategyzer — The Business Model Canvasstrategyzer.comWikipedia — Business Model Canvasen.wikipedia.org
+ Related termsValue PropositionLean StartupGo-to-Market (GTM)
+
+## Value Proposition — https://aobklab.com/glossary/value-proposition/
+
+บล็อกคำศัพท์ · พัฒนาธุรกิจและนวัตกรรม · อ่าน 3 นาทีValue Propositionเหตุผลที่ลูกค้าควรเลือกเรา — ประโยชน์ที่เราให้ เทียบกับปัญหาที่ลูกค้ามี
+ คืออะไรValue Proposition คือคำสัญญาว่าลูกค้าจะได้อะไรจากเรา และทำไมต้องเป็นเรามากกว่าคู่แข่ง คุณค่าที่ดีไม่ได้พูดถึงฟีเจอร์ แต่พูดถึงผลลัพธ์ที่ลูกค้าได้ เช่น ประหยัดเวลา ลดความเสี่ยง หรือเพิ่มรายได้เครื่องมือที่นิยมคือ Value Proposition Canvas ซึ่งแยกฝั่งลูกค้า (งานที่ต้องทำ ความเจ็บปวด สิ่งที่อยากได้) ออกจากฝั่งสินค้า แล้วตรวจว่าทั้งสองฝั่งเข้ากันจริงหรือไม่
+ ทำงานอย่างไรจับคู่ งานที่ลูกค้าต้องทำ ความเจ็บปวด และสิ่งที่อยากได้ กับสินค้า ตัวลดความเจ็บปวด และตัวสร้างประโยชน์เลือกลูกค้ากลุ่มเดียวก่อนสัมภาษณ์เพื่อหางาน ความเจ็บปวด และสิ่งที่อยากได้ของเขาจับคู่ฟีเจอร์กับความเจ็บปวดที่สำคัญที่สุด 2–3 ข้อเขียนเป็นประโยคเดียว: ช่วย [ใคร] ให้ [ผลลัพธ์] ด้วย [วิธี]ทดสอบข้อความกับลูกค้าจริง ดูว่าเขาเข้าใจและสนใจไหม
+ ใช้ในธุรกิจอย่างไรใช้เขียนข้อความขาย หน้าเว็บ และ Pitch ให้ตรงใจลูกค้า
+ Use Case การใช้งานInsurTech'เคลมได้ใน LINE ไม่ต้องโทรหาใคร'B2B SaaS'ลดเวลาปิดงบเดือนจาก 5 วันเหลือ 1 วัน'ธนาคารสินเชื่อ SME อนุมัติใน 24 ชั่วโมง
+ ตัวอย่างจากสถานการณ์จริงโครงงาน LINE LifeCare ในวิชา InsurTech ตั้ง Value Proposition ว่า 'บริการประกันที่ใช้ง่ายผ่านแอปที่ลูกค้าใช้อยู่ทุกวัน' แทนการบอกว่าเป็นแอปใหม่อีกแอป ข้อความนี้ทำให้ผู้บริหารเห็นประโยชน์ทันที
+ ข้อดีข้อความขายชัดและสม่ำเสมอช่วยตัดฟีเจอร์ที่ไม่จำเป็นทำให้ราคาสัมพันธ์กับคุณค่าข้อควรระวังพูดถึงฟีเจอร์แทนผลลัพธ์พยายามโดนใจทุกคนไม่เคยทดสอบกับลูกค้า
+ ข้อแนะนำถ้าอธิบายไม่ได้ในประโยคเดียว แปลว่ายังไม่ชัด
+ บทความที่เกี่ยวข้องStrategyzer — Value Proposition Canvasstrategyzer.comWikipedia — Value propositionen.wikipedia.org
+ คำที่เกี่ยวข้องBusiness Model CanvasProduct-Market FitGo-to-Market (GTM)
+
+Glossary blog · Business development & innovation · 3 min readValue PropositionWhy a customer should choose you — the benefit you deliver against the problem they have.
+ What it isA value proposition is the promise of what customers get and why you rather than a competitor. Good ones talk about outcomes — time saved, risk reduced, revenue gained — not features.The Value Proposition Canvas separates the customer side (jobs, pains, gains) from the product side and checks whether they really fit.
+ How it worksMatch customer jobs, pains and gains with your products, pain relievers and gain creators.Pick one customer segmentInterview to find their jobs, pains and gainsMap features to the top 2–3 painsWrite one line: helps [who] achieve [outcome] by [how]Test the line with real customers
+ How business uses itDrives sales messaging, landing pages and pitches.
+ Use cases'เคลมได้ใน LINE ไม่ต้องโทรหาใคร'InsurTech — 'claim inside LINE, no phone calls''ลดเวลาปิดงบเดือนจาก 5 วันเหลือ 1 วัน'B2B SaaS — 'close the books in 1 day instead of 5'สินเชื่อ SME อนุมัติใน 24 ชั่วโมงBank — SME loans approved within 24 hours
+ Real-world exampleThe LINE LifeCare InsurTech project framed its proposition as 'insurance made simple in the app customers already use every day' rather than 'another new app' — executives saw the benefit immediately.
+ BenefitsClear, consistent messagingHelps cut unnecessary featuresLinks price to valueWatch-outsTalking features instead of outcomesTrying to appeal to everyoneNever tested with customers
+ TipIf you can't say it in one sentence, it isn't clear yet.
+ Further readingStrategyzer — Value Proposition Canvasstrategyzer.comWikipedia — Value propositionen.wikipedia.org
+ Related termsBusiness Model CanvasProduct-Market FitGo-to-Market (GTM)
+
+## Go-to-Market (GTM) — https://aobklab.com/glossary/go-to-market/
+
+บล็อกคำศัพท์ · พัฒนาธุรกิจและนวัตกรรม · อ่าน 3 นาทีGo-to-Market (GTM)แผนนำสินค้าออกสู่ตลาด: ขายใคร ผ่านช่องทางไหน ราคาเท่าไร และวัดผลอย่างไร
+ คืออะไรGo-to-Market Strategy คือแผนว่าจะพาสินค้าหรือบริการไปถึงมือลูกค้าอย่างไร ไม่ใช่แค่การตลาด แต่รวมการขาย ราคา ช่องทาง พันธมิตร และการดูแลหลังการขาย สินค้าดีแต่ GTM ไม่ชัด มักขายไม่ออกโมเดล GTM หลัก ๆ มี 3 แบบ คือ Sales-led (ทีมขายเป็นหลัก เหมาะกับองค์กรใหญ่) Marketing-led และ Product-led (ให้ลูกค้าลองใช้เองแล้วอัปเกรด) หลายบริษัทผสมกัน
+ ทำงานอย่างไรกำหนดลูกค้าเป้าหมาย ข้อความ ราคา ช่องทาง ทีมขาย และตัวชี้วัดเลือกกลุ่มลูกค้าแรก (Beachhead) ที่เจ็บปวดที่สุดและเข้าถึงได้กำหนดข้อความและราคาให้สัมพันธ์กับคุณค่าเลือกช่องทาง: ทีมขาย ออนไลน์ พันธมิตร หรือผสมตั้งเป้าและตัวชี้วัด เช่น CAC, Win Rate, เวลาปิดการขายทบทวนทุกไตรมาส ขยายไปกลุ่มถัดไปเมื่อกลุ่มแรกชนะ
+ ใช้ในธุรกิจอย่างไรใช้ตอนเปิดสินค้าใหม่ เข้าตลาดใหม่ หรือเปลี่ยนโมเดลขาย
+ Use Case การใช้งานบริษัทซอฟต์แวร์ขายระบบบริหารโครงการให้ทีมพัฒนาก่อน แล้วขยายไปฝ่ายอื่นFinTechร่วมกับร้านค้าออนไลน์เพื่อเสนอสินเชื่อ ณ จุดขายประกันภัยขายผ่านแพลตฟอร์มพันธมิตรแทนตัวแทนอย่างเดียว
+ ตัวอย่างจากสถานการณ์จริงระบบ SaaS สำหรับ B2B ในไทยหลายรายเลือก GTM แบบผสม: ทดลองใช้ฟรีให้ทีมเล็ก แล้วให้ทีมขายเข้าคุยเมื่อองค์กรเริ่มใช้หลายแผนก
+ ข้อดีทุกฝ่ายเดินไปทางเดียวใช้งบการตลาดได้คุ้มเห็นตัวเลขที่ต้องวัดข้อควรระวังขายทุกกลุ่มพร้อมกันจนไม่ชนะสักกลุ่มต้นทุนหาลูกค้า (CAC) สูงกว่ามูลค่าลูกค้าไม่มีแผนดูแลหลังการขาย
+ ข้อแนะนำเริ่มจากกลุ่มเล็กที่ชนะได้ก่อน แล้วค่อยขยาย
+ บทความที่เกี่ยวข้องWikipedia — Go-to-market strategyen.wikipedia.org
+ คำที่เกี่ยวข้องValue PropositionProduct-Market FitSales Pipeline
+
+Glossary blog · Business development & innovation · 3 min readGo-to-Market (GTM)The plan for bringing a product to market: who, through which channels, at what price, measured how.
+ What it isGo-to-market is how a product reaches customers — not just marketing but sales, pricing, channels, partners and post-sale care. Great products with fuzzy GTM rarely sell.The main motions are sales-led (for enterprise), marketing-led and product-led (try it, then upgrade). Many firms blend them.
+ How it worksDefine target customers, messaging, pricing, channels, sales motion and metrics.Pick a beachhead segment with sharp pain and easy accessSet messaging and price to match valueChoose channels: direct sales, online, partners or a mixSet targets and metrics such as CAC, win rate, sales cycleReview quarterly and expand once the first segment is won
+ How business uses itUsed for launches, new markets or a new sales model.
+ Use casesขายระบบบริหารโครงการให้ทีมพัฒนาก่อน แล้วขยายไปฝ่ายอื่นSoftware firm — sell project-management software to dev teams first, then other functionsร่วมกับร้านค้าออนไลน์เพื่อเสนอสินเชื่อ ณ จุดขายFinTech — partner with online shops to offer point-of-sale creditขายผ่านแพลตฟอร์มพันธมิตรแทนตัวแทนอย่างเดียวInsurer — sell through partner platforms, not only agents
+ Real-world exampleMany Thai B2B SaaS firms blend motions: free trials for small teams, then sales steps in once usage spreads across departments.
+ BenefitsAligns every teamBetter use of marketing spendClear metrics to trackWatch-outsSelling to everyone and winning no oneCAC higher than customer valueNo post-sale plan
+ TipWin a small beachhead first, then expand.
+ Further readingWikipedia — Go-to-market strategyen.wikipedia.org
+ Related termsValue PropositionProduct-Market FitSales Pipeline
+
+## Product-Market Fit — https://aobklab.com/glossary/product-market-fit/
+
+บล็อกคำศัพท์ · พัฒนาธุรกิจและนวัตกรรม · อ่าน 3 นาทีProduct-Market Fitจุดที่สินค้าตอบโจทย์ตลาดจนลูกค้าอยากใช้และบอกต่อเอง
+ คืออะไรProduct-Market Fit (PMF) คือสภาวะที่สินค้าแก้ปัญหาที่ตลาดต้องการจริง ลูกค้าใช้ซ้ำ จ่ายเงิน และแนะนำต่อโดยไม่ต้องผลักดันมาก Marc Andreessen นักลงทุนชื่อดังเป็นผู้ทำให้คำนี้แพร่หลาย และบอกว่าเป็นสิ่งเดียวที่สตาร์ทอัพต้องสนใจในช่วงแรกวิธีวัดที่นิยมคือการทดสอบของ Sean Ellis: ถามผู้ใช้ว่าจะรู้สึกอย่างไรถ้าใช้สินค้านี้ไม่ได้อีก หากเกิน 40% ตอบว่า 'เสียดายมาก' ถือว่าใกล้ถึง PMF ควบคู่กับดูอัตราการใช้งานซ้ำที่คงที่
+ ทำงานอย่างไรวัดจากการใช้งานซ้ำ การบอกต่อ และคำถามว่าลูกค้าจะเสียดายแค่ไหนถ้าไม่มีสินค้านี้ปล่อย MVP ให้กลุ่มลูกค้าเป้าหมายติดตามการใช้งานซ้ำรายสัปดาห์หรือรายเดือนสำรวจด้วยคำถาม 'เสียดายแค่ไหนถ้าไม่มี'คุยกับกลุ่มที่ชอบมากที่สุด ว่าเขาได้ประโยชน์อะไรปรับสินค้าให้ตรงกลุ่มนั้นก่อนขยาย
+ ใช้ในธุรกิจอย่างไรใช้ตัดสินใจว่าควรเร่งขยายหรือยังต้องปรับสินค้า
+ Use Case การใช้งานแอปการเงินดูว่าผู้ใช้กลับมาเช็กยอดทุกสัปดาห์ไหมB2Bลูกค้าต่อสัญญาและขอเพิ่มผู้ใช้เองบริการประกันลูกค้าแนะนำเพื่อนผ่านลิงก์
+ ตัวอย่างจากสถานการณ์จริงสตาร์ทอัพหลายรายพบว่าสินค้าถึง PMF กับลูกค้ากลุ่มเล็กกว่าที่ตั้งใจไว้ เช่น ตั้งใจขายทุก SME แต่คนที่ใช้จริงคือร้านค้าออนไลน์ การโฟกัสกลุ่มนั้นทำให้โตเร็วขึ้น
+ ข้อดีรู้ว่าเมื่อไรควรเร่งลงทุนลดการเผาเงินกับฟีเจอร์ที่ไม่มีใครใช้เรื่องเล่าที่ดีสำหรับนักลงทุนข้อควรระวังดูยอดดาวน์โหลดแทนการใช้งานซ้ำเข้าใจผิดว่าถึง PMF จากโปรโมชันแจกฟรีตลาดเปลี่ยน PMF อาจหายได้
+ ข้อแนะนำอย่าเร่งขยายก่อนถึงจุดนี้ เพราะจะเผาเงินเร็ว
+ บทความที่เกี่ยวข้องWikipedia — Product-market fiten.wikipedia.org
+ คำที่เกี่ยวข้องMVPLean StartupChurn
+
+Glossary blog · Business development & innovation · 3 min readProduct-Market FitThe point where a product meets real market demand and customers pull it.
+ What it isProduct-market fit is when a product solves a problem the market truly has — customers return, pay and refer others without much pushing. Investor Marc Andreessen popularised the term as the only thing that matters early on.A common test from Sean Ellis asks users how they'd feel if they could no longer use the product; above 40% 'very disappointed' signals fit, alongside a retention curve that flattens rather than falls to zero.
+ How it worksMeasured by retention, referrals and how disappointed users would be without it.Ship an MVP to the target segmentTrack weekly or monthly retentionSurvey with the 'how disappointed' questionInterview the biggest fans about the benefit they getSharpen the product for that group before scaling
+ How business uses itDecides whether to scale or keep iterating.
+ Use casesดูว่าผู้ใช้กลับมาเช็กยอดทุกสัปดาห์ไหมFinance app — do users come back weekly?ลูกค้าต่อสัญญาและขอเพิ่มผู้ใช้เองB2B — customers renew and add seats on their ownลูกค้าแนะนำเพื่อนผ่านลิงก์Insurance — customers refer friends via links
+ Real-world exampleMany startups find fit in a narrower group than planned — aiming at all SMEs but discovering online sellers are the real users. Focusing there speeds growth.
+ BenefitsKnow when to invest in growthLess spend on unused featuresA strong investor storyWatch-outsWatching downloads instead of retentionMistaking promo-driven spikes for fitFit can be lost when the market shifts
+ TipScaling before fit burns cash fast.
+ Further readingWikipedia — Product-market fiten.wikipedia.org
+ Related termsMVPLean StartupChurn
+
+## Design Thinking — https://aobklab.com/glossary/design-thinking/
+
+บล็อกคำศัพท์ · พัฒนาธุรกิจและนวัตกรรม · อ่าน 3 นาทีDesign Thinkingวิธีแก้ปัญหาที่เริ่มจากความเข้าใจผู้ใช้ แล้วทดลองแก้ด้วยต้นแบบเร็ว ๆ
+ คืออะไรDesign Thinking คือกระบวนการคิดแก้ปัญหาที่มีมนุษย์เป็นศูนย์กลาง ได้รับความนิยมจาก IDEO และ d.school ของมหาวิทยาลัยสแตนฟอร์ด แนวคิดคือ อย่าเพิ่งรีบหาคำตอบ ให้เข้าใจผู้ใช้และนิยามปัญหาให้ถูกก่อน แล้วทดลองหลายทางเลือกด้วยต้นแบบราคาถูกเหมาะกับปัญหาที่ยังไม่ชัด เช่น ทำไมลูกค้าไม่ใช้แอป หรือจะออกแบบบริการใหม่อย่างไร โดยเฉพาะเมื่อใช้ร่วมกับ Agile สำหรับการพัฒนาต่อ
+ ทำงานอย่างไร5 ขั้น: Empathize, Define, Ideate, Prototype, Test วนซ้ำได้Empathize — สัมภาษณ์ สังเกต และลองใช้บริการแบบลูกค้าDefine — สรุปเป็นโจทย์ 'เราจะช่วย [ใคร] ให้ [ทำอะไร] ได้อย่างไร'Ideate — ระดมไอเดียจำนวนมากก่อนคัดPrototype — ทำต้นแบบง่าย ๆ เช่น กระดาษหรือหน้าจอจำลองTest — ให้ผู้ใช้จริงลอง แล้วกลับไปปรับ
+ ใช้ในธุรกิจอย่างไรใช้ออกแบบบริการ สินค้าดิจิทัล และกระบวนการทำงานใหม่
+ Use Case การใช้งานประกันภัยออกแบบขั้นตอนเคลมใหม่จากมุมลูกค้าที่เพิ่งประสบเหตุธนาคารปรับหน้าสมัครบัญชีให้ผู้สูงอายุใช้ได้องค์กรออกแบบการ Onboard พนักงานใหม่
+ ตัวอย่างจากสถานการณ์จริงทีมที่ทำโครงงาน InsurTech โดยเริ่มจากสัมภาษณ์ลูกค้าจริงก่อน มักพบว่าปัญหาไม่ใช่ 'ไม่มีแอป' แต่คือ 'ไม่รู้ว่าความคุ้มครองครอบคลุมอะไร' และออกแบบบริการได้ตรงกว่า
+ ข้อดีลดความเสี่ยงสร้างของที่ไม่มีใครใช้ได้ไอเดียหลากหลายทีมข้ามสายงานทำงานร่วมกันง่ายข้อควรระวังทำเวิร์กช็อปสนุกแต่ไม่มีการลงมือต่อสัมภาษณ์น้อยเกินไปแล้วสรุปเร็วไม่เชื่อมกับเป้าหมายธุรกิจ
+ ข้อแนะนำอย่าข้ามขั้นเข้าใจผู้ใช้ เพราะคือหัวใจของวิธีนี้
+ บทความที่เกี่ยวข้องWikipedia — Design thinkingen.wikipedia.orgIDEO U — What is design thinking?ideou.com
+ คำที่เกี่ยวข้องInnovation ManagementMVPLean Startup
+
+Glossary blog · Business development & innovation · 3 min readDesign ThinkingProblem solving that starts from user empathy and tests ideas with quick prototypes.
+ What it isDesign thinking is human-centred problem solving popularised by IDEO and Stanford's d.school. Don't rush to answers: understand users, frame the right problem, then explore options with cheap prototypes.It suits fuzzy problems — why customers ignore the app, how to design a new service — and pairs well with Agile for the build.
+ How it worksFive stages — empathise, define, ideate, prototype, test — repeated as needed.Empathise — interview, observe, walk in the customer's shoesDefine — frame 'How might we help [who] to [do what]?'Ideate — generate many ideas before choosingPrototype — paper or clickable mock-upsTest — real users try it; loop back
+ How business uses itUsed for services, digital products and process redesign.
+ Use casesออกแบบขั้นตอนเคลมใหม่จากมุมลูกค้าที่เพิ่งประสบเหตุInsurer — redesign claims from the view of a customer just after an accidentปรับหน้าสมัครบัญชีให้ผู้สูงอายุใช้ได้Bank — make account opening work for older usersออกแบบการ Onboard พนักงานใหม่Company — redesign new-hire onboarding
+ Real-world exampleInsurTech project teams that interview real customers first often find the issue isn't 'no app' but 'I don't know what I'm covered for' — and design something far more useful.
+ BenefitsLess risk of building the wrong thingBroader range of ideasEasy cross-functional collaborationWatch-outsFun workshops with no follow-throughToo few interviews, conclusions too fastDisconnected from business goals
+ TipNever skip empathy — it's the heart of the method.
+ Further readingWikipedia — Design thinkingen.wikipedia.orgIDEO U — What is design thinking?ideou.com
+ Related termsInnovation ManagementMVPLean Startup
+
+## Lean Startup — https://aobklab.com/glossary/lean-startup/
+
+บล็อกคำศัพท์ · พัฒนาธุรกิจและนวัตกรรม · อ่าน 3 นาทีLean Startupวิธีสร้างธุรกิจใหม่ด้วยการทดลองเร็ว วัดผล และเรียนรู้ ก่อนลงทุนก้อนใหญ่
+ คืออะไรLean Startup เป็นแนวคิดที่ Eric Ries เผยแพร่ในหนังสือชื่อเดียวกันปี 2011 โดยนำหลักการ Lean จากโรงงานมาใช้กับการสร้างธุรกิจใหม่ หัวใจคือ ธุรกิจใหม่อยู่ภายใต้ความไม่แน่นอนสูง จึงควรเรียนรู้ให้เร็วที่สุดด้วยต้นทุนต่ำที่สุด แทนการวางแผนละเอียดแล้วลงทุนทีเดียวเครื่องมือสำคัญคือ MVP การวัดด้วยตัวเลขที่มีความหมาย (ไม่ใช่ตัวเลขดูดี) และการตัดสินใจ Pivot หรือ Persevere อย่างมีหลักฐาน
+ ทำงานอย่างไรวงจร Build–Measure–Learn: สร้าง MVP วัดพฤติกรรมจริง แล้วตัดสินใจไปต่อหรือเปลี่ยนทาง (Pivot)เขียนสมมติฐานธุรกิจ และเลือกข้อที่เสี่ยงที่สุดสร้าง MVP ที่เล็กที่สุดเพื่อทดสอบข้อนั้นวัดพฤติกรรมจริง เช่น สมัคร จ่ายเงิน ใช้ซ้ำสรุปการเรียนรู้ แล้วตัดสินใจไปต่อหรือ Pivotวนรอบให้สั้นลงเรื่อย ๆ
+ ใช้ในธุรกิจอย่างไรใช้กับสตาร์ทอัพและโครงการนวัตกรรมในองค์กร
+ Use Case การใช้งานสตาร์ทอัพทดสอบความต้องการด้วยหน้าเว็บรับลงทะเบียนก่อนสร้างระบบจริงธนาคารนำร่องบริการใหม่กับลูกค้ากลุ่มเล็กในสาขาเดียวทีมนวัตกรรมองค์กรใช้งบทดลองก้อนเล็กหลายก้อนแทนก้อนใหญ่ก้อนเดียว
+ ตัวอย่างจากสถานการณ์จริงDropbox ทดสอบความต้องการด้วยวิดีโอสาธิตสั้น ๆ ก่อนระบบจะเสร็จ และได้รายชื่อผู้สนใจจำนวนมากในชั่วข้ามคืน ตัวอย่างนี้ถูกยกในหนังสือ The Lean Startup
+ ข้อดีลดการลงทุนผิดทางได้ข้อมูลจากลูกค้าจริงเร็ววัฒนธรรมทดลองในองค์กรข้อควรระวังMVP คุณภาพต่ำเกินไปจนทำลายแบรนด์วัดตัวเลขดูดี (Vanity Metrics)Pivot บ่อยจนไม่มีทิศทาง
+ ข้อแนะนำทดลองสมมติฐานที่เสี่ยงที่สุดก่อน
+ บทความที่เกี่ยวข้องThe Lean Startup — Principlestheleanstartup.comWikipedia — Lean startupen.wikipedia.org
+ คำที่เกี่ยวข้องMVPProduct-Market FitDesign Thinking
+
+Glossary blog · Business development & innovation · 3 min readLean StartupBuilding new ventures through fast experiments, measurement and learning before big investment.
+ What it isLean Startup, set out by Eric Ries in his 2011 book, applies lean manufacturing ideas to new ventures. New businesses face extreme uncertainty, so learn as fast and cheaply as possible rather than plan in detail and bet everything at once.The key tools are the MVP, actionable (not vanity) metrics and evidence-based decisions to pivot or persevere.
+ How it worksBuild–measure–learn: ship an MVP, measure real behaviour, then persevere or pivot.Write business hypotheses; pick the riskiestBuild the smallest MVP that tests itMeasure real behaviour — sign-ups, payments, repeat useCapture learning; persevere or pivotKeep shortening the loop
+ How business uses itUsed by startups and corporate innovation teams.
+ Use casesทดสอบความต้องการด้วยหน้าเว็บรับลงทะเบียนก่อนสร้างระบบจริงStartup — test demand with a sign-up page before buildingนำร่องบริการใหม่กับลูกค้ากลุ่มเล็กในสาขาเดียวBank — pilot a service with a small group at one branchใช้งบทดลองก้อนเล็กหลายก้อนแทนก้อนใหญ่ก้อนเดียวCorporate innovation — many small experiment budgets instead of one big one
+ Real-world exampleDropbox validated demand with a short demo video before the product was finished and gathered a huge waiting list overnight — a story told in The Lean Startup.
+ BenefitsLess money on the wrong pathReal customer evidence earlyBuilds an experimenting cultureWatch-outsMVP so poor it hurts the brandChasing vanity metricsPivoting so often there is no direction
+ TipTest the riskiest assumption first.
+ Further readingThe Lean Startup — Principlestheleanstartup.comWikipedia — Lean startupen.wikipedia.org
+ Related termsMVPProduct-Market FitDesign Thinking
+
+## OKR — https://aobklab.com/glossary/okr/
+
+บล็อกคำศัพท์ · กลยุทธ์ · อ่าน 3 นาทีOKRObjectives and Key Results — ตั้งเป้าหมายที่ท้าทาย พร้อมผลลัพธ์ที่วัดได้
+ คืออะไรOKR เป็นระบบตั้งเป้าหมายที่ Andy Grove ใช้ที่ Intel และ John Doerr นำไปเผยแพร่ที่ Google ประกอบด้วย Objective (อยากไปถึงไหน เขียนให้จูงใจ) และ Key Results (รู้ได้อย่างไรว่าไปถึง วัดเป็นตัวเลข)ต่างจาก KPI ตรงที่ OKR เน้นการเปลี่ยนแปลงและความท้าทาย ทำได้ 70% ก็ถือว่าดี และเปิดเผยให้ทุกคนเห็นเพื่อให้ทีมต่าง ๆ ประสานกันเอง
+ ทำงานอย่างไร1 Objective เชิงคุณภาพ + 3–5 Key Results ที่เป็นตัวเลข ทบทวนรายไตรมาสกำหนด Objective ระดับองค์กร 3–5 ข้อจากกลยุทธ์แต่ละ Objective มี Key Results 3–5 ข้อที่วัดได้ทีมย่อยตั้ง OKR ที่ส่งเสริม OKR ใหญ่เช็กความคืบหน้าทุกสัปดาห์หรือทุกสองสัปดาห์สรุปและให้คะแนนปลายไตรมาส แล้วตั้งรอบใหม่
+ ใช้ในธุรกิจอย่างไรใช้ทำให้ทุกทีมเดินไปทางเดียวกับกลยุทธ์องค์กร
+ Use Case การใช้งานบริษัทซอฟต์แวร์'ทำให้ลูกค้ารักผลิตภัณฑ์' KR: NPS จาก 20 เป็น 40ฝ่ายขาย'เปิดตลาดประกันใหม่' KR: ลูกค้าองค์กรใหม่ 10 รายทีมไอที'ระบบเสถียร' KR: Uptime 99.9%
+ ตัวอย่างจากสถานการณ์จริงGoogle ใช้ OKR ตั้งแต่ยุคบริษัทยังเล็ก และเปิดให้พนักงานเห็น OKR ของกันและกัน ทำให้ทีมจำนวนมากประสานงานได้โดยไม่ต้องสั่งการทุกเรื่องจากบนลงล่าง
+ ข้อดีทุกคนเห็นเป้าเดียวกันกระตุ้นให้คิดการใหญ่รอบสั้น ปรับตัวได้เร็วข้อควรระวังผูก OKR กับโบนัสโดยตรงจนคนตั้งเป้าต่ำเขียน KR เป็นงาน ไม่ใช่ผลลัพธ์มี OKR มากเกินไป
+ ข้อแนะนำKey Result ต้องเป็นผลลัพธ์ ไม่ใช่รายการงาน
+ บทความที่เกี่ยวข้องWhat Matters — What is an OKR?whatmatters.comWikipedia — OKRen.wikipedia.org
+ คำที่เกี่ยวข้องBalanced ScorecardSWOT AnalysisTechnology Roadmap
+
+Glossary blog · Strategy · 3 min readOKRObjectives and key results — ambitious goals with measurable outcomes.
+ What it isOKRs were used by Andy Grove at Intel and spread by John Doerr to Google. An objective says where you want to go (inspiring); key results say how you'll know you got there (measurable).Unlike KPIs, OKRs target change and stretch — hitting 70% is good — and are visible to everyone so teams can align themselves.
+ How it worksOne qualitative objective plus 3–5 numeric key results, reviewed quarterly.Set 3–5 company objectives from strategyGive each 3–5 measurable key resultsTeams set OKRs that support the company onesCheck progress weekly or bi-weeklyScore at quarter end and reset
+ How business uses itAligns every team with company strategy.
+ Use cases'ทำให้ลูกค้ารักผลิตภัณฑ์' KR: NPS จาก 20 เป็น 40Software firm — 'make customers love the product'; KR: NPS 20 → 40'เปิดตลาดประกันใหม่' KR: ลูกค้าองค์กรใหม่ 10 รายSales — 'open the insurance market'; KR: 10 new enterprise clients'ระบบเสถียร' KR: Uptime 99.9%IT — 'rock-solid systems'; KR: 99.9% uptime
+ Real-world exampleGoogle adopted OKRs when it was still small and made them visible company-wide, letting many teams coordinate without top-down orders for everything.
+ BenefitsEveryone sees the same goalsEncourages ambitionShort cycles, quick adjustmentWatch-outsTying OKRs to bonuses so people sandbagWriting tasks as key resultsToo many OKRs
+ TipKey results are outcomes, not task lists.
+ Further readingWhat Matters — What is an OKR?whatmatters.comWikipedia — OKRen.wikipedia.org
+ Related termsBalanced ScorecardSWOT AnalysisTechnology Roadmap
+
+## SWOT Analysis — https://aobklab.com/glossary/swot/
+
+บล็อกคำศัพท์ · กลยุทธ์ · อ่าน 3 นาทีSWOT Analysisวิเคราะห์จุดแข็ง จุดอ่อน โอกาส และอุปสรรค เพื่อวางกลยุทธ์
+ คืออะไรSWOT เป็นเครื่องมือวางแผนกลยุทธ์ที่ใช้กันแพร่หลายที่สุด แบ่งการวิเคราะห์เป็น 4 ช่อง จุดแข็ง (Strengths) และจุดอ่อน (Weaknesses) คือสิ่งที่องค์กรควบคุมได้ ส่วนโอกาส (Opportunities) และอุปสรรค (Threats) มาจากภายนอก เช่น เทคโนโลยี กฎหมาย คู่แข่งคุณค่าที่แท้จริงอยู่ที่ขั้นต่อไป คือ TOWS Matrix: ใช้จุดแข็งคว้าโอกาส (SO) แก้จุดอ่อนด้วยโอกาส (WO) ใช้จุดแข็งรับมืออุปสรรค (ST) และลดความเสี่ยงที่จุดอ่อนเจออุปสรรค (WT)
+ ทำงานอย่างไรS/W เป็นปัจจัยภายใน O/T เป็นปัจจัยภายนอก แล้วจับคู่เป็นกลยุทธ์ด้วย TOWSรวบรวมข้อมูลจริง: ตัวเลขธุรกิจ ความเห็นลูกค้า ข้อมูลตลาดระดมความเห็นจากหลายฝ่าย เติม 4 ช่องคัดเหลือข้อที่สำคัญที่สุดช่องละ 3–5 ข้อจับคู่เป็นกลยุทธ์ SO, WO, ST, WTแปลงเป็นโครงการ เจ้าของ และตัวชี้วัด
+ ใช้ในธุรกิจอย่างไรใช้ตั้งต้นแผนกลยุทธ์ แผนธุรกิจ และการตัดสินใจลงทุน
+ Use Case การใช้งานธนาคารขนาดกลางจุดแข็งฐานลูกค้า SME + โอกาส Open Banking → บริการสินเชื่อดิจิทัลบริษัทประกันอุปสรรค InsurTech รายใหม่ → จับมือพันธมิตรแทนการแข่งSMEจุดอ่อนไม่มีทีมไอที → ใช้ SaaS แทนพัฒนาเอง
+ ตัวอย่างจากสถานการณ์จริงบริษัทซอฟต์แวร์ขนาดเล็กที่มีจุดแข็งด้านความเข้าใจธุรกิจการเงิน มักใช้ SWOT แล้วพบกลยุทธ์ SO ที่ชัดคือ เจาะลูกค้าสถาบันการเงินที่ต้องปรับตัวตามกฎหมายใหม่ แทนการแข่งราคากับบริษัทใหญ่
+ ข้อดีง่าย ใช้ได้ทุกระดับเห็นทั้งภายในและภายนอกเป็นจุดเริ่มคุยกลยุทธ์ที่ดีข้อควรระวังเขียนกว้างจนไม่มีประโยชน์ใช้ความเห็นแทนข้อมูลไม่แปลงเป็นการกระทำ
+ ข้อแนะนำอย่าหยุดที่ตาราง 4 ช่อง ต้องแปลงเป็นการกระทำ
+ บทความที่เกี่ยวข้องWikipedia — SWOT analysisen.wikipedia.org
+ คำที่เกี่ยวข้องOKRBalanced ScorecardBusiness Model Canvas
+
+Glossary blog · Strategy · 3 min readSWOT AnalysisAnalysing strengths, weaknesses, opportunities and threats to shape strategy.
+ What it isSWOT is the most widely used strategy tool. Strengths and weaknesses are internal and controllable; opportunities and threats come from outside — technology, regulation, competitors.The real value comes next, in the TOWS matrix: use strengths to seize opportunities (SO), fix weaknesses with opportunities (WO), use strengths against threats (ST) and limit exposure where weaknesses meet threats (WT).
+ How it worksS/W are internal, O/T external; pair them into strategies with a TOWS matrix.Gather facts: business numbers, customer feedback, market dataFill the four boxes with input from several functionsKeep the top 3–5 per boxPair into SO, WO, ST, WT strategiesTurn into initiatives with owners and metrics
+ How business uses itA starting point for strategy, business plans and investment decisions.
+ Use casesจุดแข็งฐานลูกค้า SME + โอกาส Open Banking → บริการสินเชื่อดิจิทัลMid-size bank — strong SME base + open banking → digital lendingอุปสรรค InsurTech รายใหม่ → จับมือพันธมิตรแทนการแข่งInsurer — new InsurTech threat → partner rather than fightจุดอ่อนไม่มีทีมไอที → ใช้ SaaS แทนพัฒนาเองSME — no IT team → use SaaS instead of building
+ Real-world exampleSmall software firms strong in financial-services know-how often find a clear SO play: target institutions that must adapt to new regulation rather than compete on price with big vendors.
+ BenefitsSimple, works at any levelCovers inside and outsideA good strategy conversation starterWatch-outsToo generic to be usefulOpinions instead of evidenceNever turned into action
+ TipDon't stop at the 2×2 — turn it into actions.
+ Further readingWikipedia — SWOT analysisen.wikipedia.org
+ Related termsOKRBalanced ScorecardBusiness Model Canvas
+
+## Balanced Scorecard — https://aobklab.com/glossary/balanced-scorecard/
+
+บล็อกคำศัพท์ · กลยุทธ์ · อ่าน 3 นาทีBalanced Scorecardวัดผลองค์กร 4 มุม: การเงิน ลูกค้า กระบวนการภายใน และการเรียนรู้
+ คืออะไรBalanced Scorecard พัฒนาโดย Robert Kaplan และ David Norton ตีพิมพ์ใน Harvard Business Review ปี 1992 แนวคิดคือ ตัวเลขการเงินบอกแค่อดีต องค์กรต้องวัดสิ่งที่จะสร้างผลการเงินในอนาคตด้วย จึงแบ่งการวัดเป็น 4 มุมมุมการเรียนรู้ (คน ระบบ ข้อมูล) ส่งผลต่อกระบวนการภายใน ซึ่งส่งผลต่อความพึงพอใจลูกค้า และสุดท้ายคือผลการเงิน ความเชื่อมโยงนี้วาดเป็น Strategy Map
+ ทำงานอย่างไรเชื่อมกลยุทธ์ด้วย Strategy Map แล้วตั้ง KPI และเป้าหมายแต่ละมุมสรุปกลยุทธ์หลักขององค์กรวาด Strategy Map เชื่อม 4 มุมตั้ง KPI และเป้าหมายในแต่ละมุมกำหนดโครงการที่ช่วยให้ถึงเป้าทบทวนรายเดือนหรือรายไตรมาสในที่ประชุมผู้บริหาร
+ ใช้ในธุรกิจอย่างไรใช้แปลงกลยุทธ์ให้วัดได้ และติดตามผลระดับผู้บริหาร
+ Use Case การใช้งานบริษัทซอฟต์แวร์การเงิน: กำไรต่อโครงการ / ลูกค้า: NPS / ภายใน: ส่งงานตรงเวลา / เรียนรู้: ทักษะ AI ของทีมโรงพยาบาลวัดเวลารอคอยและความพึงพอใจ ควบคู่ต้นทุนหน่วยงานรัฐใช้ติดตามแผนยุทธศาสตร์
+ ตัวอย่างจากสถานการณ์จริงองค์กรที่ลงทุน AI แต่ไม่เห็นผลการเงินทันที สามารถใช้มุม 'การเรียนรู้และกระบวนการ' แสดงความคืบหน้า เช่น สัดส่วนงานที่ทำอัตโนมัติ ก่อนผลจะสะท้อนไปที่กำไร
+ ข้อดีมองผลงานรอบด้าน ไม่ใช่แค่การเงินเชื่อมกลยุทธ์กับงานประจำวันใช้สื่อสารกับบอร์ดได้ดีข้อควรระวังตัวชี้วัดมากเกินไปวัดสิ่งที่วัดง่าย ไม่ใช่สิ่งสำคัญทำครั้งเดียวแล้วไม่ทบทวน
+ ข้อแนะนำแต่ละมุมไม่ควรเกิน 3–5 ตัวชี้วัด
+ บทความที่เกี่ยวข้องWikipedia — Balanced scorecarden.wikipedia.org
+ คำที่เกี่ยวข้องOKRSWOT AnalysisTechnology Roadmap
+
+Glossary blog · Strategy · 3 min readBalanced ScorecardMeasuring performance from four angles: financial, customer, internal process, learning and growth.
+ What it isThe balanced scorecard, from Robert Kaplan and David Norton in Harvard Business Review (1992), argues that financials only show the past; organisations must also measure what drives future results, across four perspectives.Learning and growth (people, systems, data) drives internal processes, which drive customer outcomes, which drive financial results — drawn as a strategy map.
+ How it worksLink strategy with a strategy map, then set KPIs and targets per perspective.Summarise the strategyDraw a strategy map across the four perspectivesSet KPIs and targets per perspectiveDefine initiatives to hit the targetsReview monthly or quarterly at executive level
+ How business uses itTurns strategy into measures executives track.
+ Use casesการเงิน: กำไรต่อโครงการ / ลูกค้า: NPS / ภายใน: ส่งงานตรงเวลา / เรียนรู้: ทักษะ AI ของทีมSoftware firm — margin per project / NPS / on-time delivery / AI skillsวัดเวลารอคอยและความพึงพอใจ ควบคู่ต้นทุนHospital — waiting time and satisfaction alongside costใช้ติดตามแผนยุทธศาสตร์Public agency — tracking the strategic plan
+ Real-world exampleFirms investing in AI without immediate financial payoff can show progress in the learning and process perspectives — e.g. share of work automated — before it reaches profit.
+ BenefitsLooks beyond financialsConnects strategy to daily workGood for board communicationWatch-outsToo many measuresMeasuring the easy, not the importantBuilt once, never reviewed
+ TipKeep 3–5 measures per perspective.
+ Further readingWikipedia — Balanced scorecarden.wikipedia.org
+ Related termsOKRSWOT AnalysisTechnology Roadmap
+
+## Regulatory Sandbox — https://aobklab.com/glossary/regulatory-sandbox/
+
+บล็อกคำศัพท์ · FinTech · อ่าน 3 นาทีRegulatory Sandboxพื้นที่ทดสอบนวัตกรรมการเงินภายใต้การกำกับของผู้กำกับดูแล ด้วยเงื่อนไขที่ผ่อนปรน
+ คืออะไรRegulatory Sandbox คือกลไกที่ผู้กำกับดูแลเปิดให้บริษัททดสอบนวัตกรรมกับลูกค้าจริงในวงจำกัด โดยผ่อนปรนกฎบางข้อ แต่มีการติดตามใกล้ชิดและมาตรการคุ้มครองผู้บริโภค เพื่อให้ทั้งผู้ประกอบการและผู้กำกับเรียนรู้ไปพร้อมกันในไทยมี Sandbox หลายแห่ง เช่น ของธนาคารแห่งประเทศไทย (ธปท.) สำหรับบริการการเงิน สำนักงาน ก.ล.ต. สำหรับตลาดทุน สำนักงาน คปภ. สำหรับประกันภัย และ ETDA Digital Service Sandbox สำหรับบริการ Digital ID ระบบ NDID เองก็เคยผ่าน Sandbox ของ ธปท. ก่อนใช้งานแพร่หลาย
+ ทำงานอย่างไรยื่นขอเข้าทดสอบ กำหนดขอบเขต ลูกค้า ระยะเวลา และมาตรการคุ้มครอง แล้วรายงานผลต่อผู้กำกับตรวจว่านวัตกรรมเข้าข่ายและติดกฎข้อใดยื่นแผนทดสอบ: ขอบเขต จำนวนลูกค้า ระยะเวลาวางมาตรการคุ้มครองลูกค้าและความเสี่ยงทดสอบและรายงานผลตามรอบออกจาก Sandbox: ขอใบอนุญาตเต็ม ปรับ หรือหยุด
+ ใช้ในธุรกิจอย่างไรใช้ทดลองบริการใหม่ เช่น eKYC, Digital ID, การชำระเงินรูปแบบใหม่ ก่อนเปิดจริง
+ Use Case การใช้งานFinTechทดสอบการเปิดบัญชีด้วย eKYC และ Digital IDธนาคารบริการโอนเงินข้ามประเทศด้วย QRประกันภัยผลิตภัณฑ์ประกันรูปแบบใหม่ผ่านแพลตฟอร์มดิจิทัลผู้ให้บริการ Digital IDทดสอบใน ETDA Sandbox ก่อนขอใบอนุญาต
+ ตัวอย่างจากสถานการณ์จริงการยืนยันตัวตนผ่าน NDID เพื่อเปิดบัญชีข้ามธนาคาร เริ่มจากการทดสอบใน Regulatory Sandbox ของ ธปท. ก่อนพัฒนาเป็นบริการที่ธนาคารหลายแห่งใช้ร่วมกัน
+ ข้อดีทดลองกับลูกค้าจริงได้เร็วผู้กำกับเข้าใจนวัตกรรมตั้งแต่ต้นลดความเสี่ยงทางกฎหมายข้อควรระวังขอบเขตจำกัดจนวัดผลเชิงธุรกิจไม่ได้ค่าใช้จ่ายด้านรายงานและการปฏิบัติตามไม่มีแผนหลังออกจาก Sandbox
+ ข้อแนะนำเตรียมแผนออกจาก Sandbox ตั้งแต่วันแรก
+ บทความที่เกี่ยวข้องBank of Thailand — Regulatory Sandboxbot.or.thWikipedia — Regulatory sandboxen.wikipedia.org
+ คำที่เกี่ยวข้องeKYCDigital ID (NDID)Open Banking
+
+Glossary blog · FinTech · 3 min readRegulatory SandboxA supervised space to test financial innovation under relaxed, controlled rules.
+ What it isA regulatory sandbox lets firms test innovations with real customers on a limited scale, with some rules relaxed but close monitoring and consumer safeguards, so firms and regulators learn together.Thailand has several: the Bank of Thailand for financial services, the SEC for capital markets, the OIC for insurance and ETDA's Digital Service Sandbox for digital ID. NDID itself went through the Bank of Thailand sandbox before broad use.
+ How it worksApply, agree scope, customers, duration and safeguards, then report results to the regulator.Check eligibility and which rules block youSubmit a test plan: scope, customer cap, durationSet customer protection and risk controlsRun the test and report on scheduleExit: full licence, adjust or stop
+ How business uses itUsed to trial services like eKYC, digital ID or new payments before full launch.
+ Use casesทดสอบการเปิดบัญชีด้วย eKYC และ Digital IDFinTech — testing account opening with eKYC and digital IDบริการโอนเงินข้ามประเทศด้วย QRBank — cross-border QR paymentsผลิตภัณฑ์ประกันรูปแบบใหม่ผ่านแพลตฟอร์มดิจิทัลInsurer — new digital insurance productsทดสอบใน ETDA Sandbox ก่อนขอใบอนุญาตDigital ID provider — ETDA sandbox before licensing
+ Real-world exampleCross-bank identity verification via NDID started in the Bank of Thailand's sandbox before becoming a shared service across many banks.
+ BenefitsReal-customer testing soonerRegulators understand the innovation earlyLower legal riskWatch-outsScope too small to prove business valueReporting and compliance overheadNo plan after exit
+ TipPlan your sandbox exit from day one.
+ Further readingBank of Thailand — Regulatory Sandboxbot.or.thWikipedia — Regulatory sandboxen.wikipedia.org
+ Related termseKYCDigital ID (NDID)Open Banking
+
+## Digital ID (NDID) — https://aobklab.com/glossary/digital-id/
+
+บล็อกคำศัพท์ · FinTech · อ่าน 3 นาทีDigital ID (NDID)การพิสูจน์และยืนยันตัวตนทางดิจิทัล ให้ทำธุรกรรมออนไลน์ได้โดยไม่ต้องพบตัว
+ คืออะไรDigital ID คือการพิสูจน์และยืนยันตัวตนทางดิจิทัล มี 2 ขั้น ขั้นแรกคือ 'พิสูจน์ตัวตน' (Identity Proofing) ว่าเป็นคนนั้นจริง เช่น ตรวจบัตรประชาชนและเทียบใบหน้า วัดเป็นระดับ IAL ขั้นที่สองคือ 'ยืนยันตัวตน' (Authentication) ทุกครั้งที่ใช้งาน เช่น รหัสผ่าน OTP หรือชีวมิติ วัดเป็นระดับ AALในไทย ETDA ออกมาตรฐาน มธอ. 11-2566 ว่าด้วยการพิสูจน์และยืนยันตัวตนทางดิจิทัล และกำกับธุรกิจบริการ Digital ID ตาม พ.ร.ฎ. ปี 2565 บริษัท เนชั่นแนลดิจิทัลไอดี (NDID) ให้บริการแพลตฟอร์มแลกเปลี่ยนข้อมูล ให้ลูกค้าที่เคยพิสูจน์ตัวตนกับธนาคารหนึ่ง ใช้ยืนยันตัวตนกับผู้ให้บริการอื่นได้
+ ทำงานอย่างไรพิสูจน์ตัวตนครั้งแรก (IAL) แล้วยืนยันตัวตนทุกครั้งที่ใช้งาน (AAL) ผ่านแพลตฟอร์มแลกเปลี่ยนข้อมูล เช่น NDIDผู้ใช้พิสูจน์ตัวตนกับผู้ให้บริการที่เชื่อถือได้ (IdP) เช่น ธนาคารบริการใหม่ (RP) ขอยืนยันตัวตนผ่านแพลตฟอร์มผู้ใช้ยืนยันด้วยแอปของ IdP เช่น สแกนหน้า หรือ PINแพลตฟอร์มส่งผลยืนยันและข้อมูลที่ผู้ใช้ยินยอมบริการใหม่เปิดบัญชีหรือทำธุรกรรมต่อ
+ ใช้ในธุรกิจอย่างไรใช้เปิดบัญชี สมัครสินเชื่อ ซื้อประกัน และบริการรัฐออนไลน์
+ Use Case การใช้งานธนาคารเปิดบัญชีออนไลน์ข้ามธนาคารหลักทรัพย์เปิดบัญชีซื้อขายหุ้นโดยไม่ต้องส่งเอกสารประกันภัยซื้อประกันและเคลมออนไลน์ภาครัฐใช้ยืนยันตัวตนเข้าบริการ e-Service
+ ตัวอย่างจากสถานการณ์จริงณ ปี 2567 รายชื่อผู้ได้รับใบอนุญาตธุรกิจบริการ Digital ID จาก ETDA มีทั้ง NDID (บริการแลกเปลี่ยนข้อมูล) และธนาคารพาณิชย์หลายแห่ง (บริการพิสูจน์และยืนยันตัวตน)
+ ข้อดีลูกค้าไม่ต้องไปสาขาลดการปลอมแปลงตัวตนลดต้นทุนการรับลูกค้าใหม่ข้อควรระวังผู้ใช้กลุ่มสูงวัยใช้ยากต้องคุ้มครองข้อมูลส่วนบุคคลเข้มงวดระบบล่มกระทบหลายบริการพร้อมกัน
+ ข้อแนะนำเลือกระดับความน่าเชื่อถือให้เหมาะกับความเสี่ยงของธุรกรรม
+ บทความที่เกี่ยวข้องETDA — Digital IDetda.or.thNDID — National Digital IDndid.co.th
+ คำที่เกี่ยวข้องeKYCe-SignatureKYC / AML
+
+Glossary blog · FinTech · 3 min readDigital ID (NDID)Digital identity proofing and authentication so people can transact online without meeting in person.
+ What it isDigital ID has two steps. Identity proofing confirms you are who you claim — checking an ID card and matching your face — measured as IAL. Authentication confirms it is you each time — password, OTP or biometrics — measured as AAL.In Thailand, ETDA's standard (ETDA Recommendation 11-2566) covers digital identity proofing and authentication, and digital ID services are licensed under a 2022 royal decree. National Digital ID Co. (NDID) runs an exchange platform so a customer proofed by one bank can verify identity with other providers.
+ How it worksProve identity once (IAL), then authenticate each use (AAL), via an exchange platform such as NDID.The user is proofed by a trusted identity provider such as a bankA new service (relying party) requests verification via the platformThe user confirms in the IdP app — face scan or PINThe platform returns the result and consented dataThe service completes onboarding or the transaction
+ How business uses itUsed for account opening, loans, insurance and online public services.
+ Use casesเปิดบัญชีออนไลน์ข้ามธนาคารBank — open accounts online across banksเปิดบัญชีซื้อขายหุ้นโดยไม่ต้องส่งเอกสารBrokerage — open trading accounts without paperworkซื้อประกันและเคลมออนไลน์Insurer — buy policies and claim onlineใช้ยืนยันตัวตนเข้าบริการ e-ServiceGovernment — sign in to e-services
+ Real-world exampleAs of 2024, ETDA's list of licensed digital ID providers included NDID (data exchange) and several commercial banks (proofing and authentication).
+ BenefitsNo branch visit neededLess identity fraudLower onboarding costWatch-outsHard for some older usersStrict personal-data protection neededOutages affect many services at once
+ TipMatch assurance level to transaction risk.
+ Further readingETDA — Digital IDetda.or.thNDID — National Digital IDndid.co.th
+ Related termseKYCe-SignatureKYC / AML
+
+## e-Signature — https://aobklab.com/glossary/e-signature/
+
+บล็อกคำศัพท์ · FinTech · อ่าน 3 นาทีe-Signatureลายมือชื่ออิเล็กทรอนิกส์ ที่มีผลทางกฎหมายเหมือนเซ็นบนกระดาษ
+ คืออะไรe-Signature หรือลายมือชื่ออิเล็กทรอนิกส์ ได้รับการรับรองตาม พ.ร.บ.ว่าด้วยธุรกรรมทางอิเล็กทรอนิกส์ พ.ศ. 2544 มาตรา 9 วางหลักว่าลายมือชื่ออิเล็กทรอนิกส์ใช้แทนการลงลายมือชื่อได้ หากระบุตัวผู้ลงนามและแสดงเจตนาได้ด้วยวิธีที่เชื่อถือได้ ส่วนมาตรา 26 กำหนดลายมือชื่ออิเล็กทรอนิกส์ที่เชื่อถือได้ ซึ่งกฎหมายสันนิษฐานว่าน่าเชื่อถือในทางปฏิบัติมีหลายระดับ ตั้งแต่การพิมพ์ชื่อหรือกดยอมรับ ไปจนถึงลายเซ็นดิจิทัลที่ใช้ใบรับรองจากผู้ให้บริการออกใบรับรอง (CA) ซึ่งตรวจได้ว่าเอกสารไม่ถูกแก้ไขหลังลงนาม
+ ทำงานอย่างไรระบุตัวผู้ลงนามและแสดงเจตนา ระดับเชื่อถือได้ใช้ใบรับรองดิจิทัลและการเข้ารหัสกำหนดว่าเอกสารใดต้องใช้ลายเซ็นระดับไหนยืนยันตัวตนผู้ลงนาม เช่น ผ่าน Digital ID หรือ OTPลงนามบนแพลตฟอร์มที่บันทึกหลักฐานและเวลาจัดเก็บเอกสารอิเล็กทรอนิกส์ตามมาตรฐานการเก็บรักษาตรวจสอบลายเซ็นได้ภายหลังเมื่อมีข้อโต้แย้ง
+ ใช้ในธุรกิจอย่างไรใช้เซ็นสัญญา ใบสมัคร เอกสารอนุมัติ และเอกสารภาครัฐออนไลน์
+ Use Case การใช้งานHRเซ็นสัญญาจ้างพนักงานออนไลน์ธนาคารเซ็นสัญญาสินเชื่อในแอปบริษัทซอฟต์แวร์อนุมัติ TOR และใบส่งมอบงานโดยไม่ต้องพิมพ์ภาครัฐเอกสารราชการอิเล็กทรอนิกส์
+ ตัวอย่างจากสถานการณ์จริงบริษัทที่เปลี่ยนการเซ็นใบส่งมอบงาน (UAT Sign-off) มาเป็น e-Signature ลดเวลาจากหลายวันที่ต้องส่งเอกสารไปมาเหลือไม่กี่ชั่วโมง และมีหลักฐานครบเมื่อต้องตรวจสอบ
+ ข้อดีเร็ว ไม่ต้องพิมพ์และส่งเอกสารตรวจสอบย้อนหลังได้ลดต้นทุนกระดาษและการจัดเก็บข้อควรระวังใช้ลายเซ็นระดับต่ำกับเอกสารสำคัญยืนยันตัวตนผู้ลงนามไม่ดีพอเอกสารบางประเภทกฎหมายยังกำหนดวิธีเฉพาะ
+ ข้อแนะนำเลือกประเภทลายเซ็นให้เหมาะกับความสำคัญของเอกสาร
+ บทความที่เกี่ยวข้องETDA — Electronic Transactionsetda.or.thWikipedia — Electronic signatureen.wikipedia.org
+ คำที่เกี่ยวข้องDigital ID (NDID)eKYCPDPA
+
+Glossary blog · FinTech · 3 min reade-SignatureAn electronic signature with the same legal effect as signing on paper.
+ What it isElectronic signatures are recognised under Thailand's Electronic Transactions Act B.E. 2544 (2001). Section 9 lets an electronic signature replace a handwritten one if it reliably identifies the signer and shows intent; section 26 defines a reliable electronic signature, which the law presumes trustworthy.In practice there are levels — from typing a name or clicking 'accept' to digital signatures backed by a certificate authority, which also prove the document wasn't changed after signing.
+ How it worksIdentifies the signer and shows intent; reliable types use digital certificates and cryptography.Decide which documents need which levelVerify the signer, e.g. via digital ID or OTPSign on a platform that records evidence and timestampsStore documents to e-retention standardsVerify signatures later if disputed
+ How business uses itUsed for contracts, applications, approvals and public-sector forms.
+ Use casesเซ็นสัญญาจ้างพนักงานออนไลน์HR — sign employment contracts onlineเซ็นสัญญาสินเชื่อในแอปBank — sign loan agreements in-appอนุมัติ TOR และใบส่งมอบงานโดยไม่ต้องพิมพ์Software firm — approve TORs and delivery sign-offs without printingเอกสารราชการอิเล็กทรอนิกส์Government — electronic official documents
+ Real-world exampleFirms that moved UAT sign-off to e-signature cut days of document shuttling to hours, with a complete audit trail.
+ BenefitsFast — no printing or couriersAuditableLess paper and storage costWatch-outsLow-assurance signatures on critical documentsWeak signer verificationSome documents still need specific legal formalities
+ TipChoose the signature type by document risk.
+ Further readingETDA — Electronic Transactionsetda.or.thWikipedia — Electronic signatureen.wikipedia.org
+ Related termsDigital ID (NDID)eKYCPDPA
+
+## KYC / AML — https://aobklab.com/glossary/kyc-aml/
+
+บล็อกคำศัพท์ · FinTech · อ่าน 3 นาทีKYC / AMLการรู้จักลูกค้าและการป้องกันการฟอกเงิน — หน้าที่พื้นฐานของสถาบันการเงิน
+ คืออะไรKYC (Know Your Customer) คือการรู้จักลูกค้า ตั้งแต่ระบุตัวตน พิสูจน์ว่าเป็นคนนั้นจริง ไปจนถึงเข้าใจว่าลูกค้าทำธุรกรรมเพื่ออะไร ส่วน AML (Anti-Money Laundering) คือมาตรการป้องกันการฟอกเงิน ซึ่ง KYC เป็นส่วนหนึ่งในไทยอยู่ภายใต้ พ.ร.บ.ป้องกันและปราบปรามการฟอกเงิน และกำกับโดยสำนักงาน ปปง. สถาบันการเงิน บริษัทประกัน และผู้ประกอบธุรกิจที่กำหนด ต้องทำการตรวจสอบเพื่อทราบข้อเท็จจริงเกี่ยวกับลูกค้า (CDD) ตามระดับความเสี่ยง และรายงานธุรกรรมที่มีเหตุอันควรสงสัย eKYC คือการทำ KYC ผ่านช่องทางดิจิทัล
+ ทำงานอย่างไรระบุและพิสูจน์ตัวตน ประเมินความเสี่ยง (CDD) ติดตามธุรกรรม และรายงานธุรกรรมที่น่าสงสัยระบุตัวตน: ชื่อ เลขบัตร ที่อยู่ อาชีพพิสูจน์ตัวตน: ตรวจเอกสาร เทียบใบหน้า หรือผ่าน Digital IDประเมินความเสี่ยง: ปกติ สูง หรือบุคคลที่มีสถานภาพทางการเมือง (PEP)ติดตามธุรกรรมต่อเนื่องด้วยกฎหรือ AIรายงานธุรกรรมที่น่าสงสัยตามกฎหมาย
+ ใช้ในธุรกิจอย่างไรใช้ตอนรับลูกค้าใหม่และตลอดความสัมพันธ์ เพื่อป้องกันการฟอกเงินและการฉ้อโกง
+ Use Case การใช้งานธนาคารคัดกรองลูกค้าใหม่และตรวจธุรกรรมผิดปกติFinTech/e-Walletจำกัดวงเงินตามระดับการยืนยันตัวตนประกันชีวิตตรวจผู้ซื้อกรมธรรม์มูลค่าสูงสินทรัพย์ดิจิทัลตรวจแหล่งที่มาของเงิน
+ ตัวอย่างจากสถานการณ์จริงปัญหาบัญชีม้าทำให้สถาบันการเงินไทยเข้มงวด KYC และการติดตามธุรกรรมมากขึ้น เช่น ใช้การยืนยันใบหน้าก่อนทำธุรกรรมวงเงินสูง และใช้ AI จับรูปแบบการโอนผิดปกติ
+ ข้อดีป้องกันการฉ้อโกงและฟอกเงินปฏิบัติตามกฎหมาย ลดโทษปรับสร้างความเชื่อมั่นให้ระบบการเงินข้อควรระวังขั้นตอนยุ่งยากจนลูกค้าเลิกสมัครแจ้งเตือนผิดพลาดมาก ทีมตรวจไม่ทันต้องคุ้มครองข้อมูลส่วนบุคคลที่เก็บ
+ ข้อแนะนำระดับการตรวจสอบควรเข้มตามความเสี่ยงของลูกค้า
+ บทความที่เกี่ยวข้องWikipedia — Know your customeren.wikipedia.orgAMLO — สำนักงาน ปปง.amlo.go.th
+ คำที่เกี่ยวข้องeKYCDigital ID (NDID)PDPA
+
+Glossary blog · FinTech · 3 min readKYC / AMLKnow your customer and anti-money laundering — core duties of financial institutions.
+ What it isKYC means knowing your customer — identifying them, verifying they are real and understanding the purpose of their transactions. AML is the wider set of anti-money-laundering controls that KYC belongs to.In Thailand this falls under the Anti-Money Laundering Act, supervised by AMLO. Financial institutions, insurers and designated businesses must perform risk-based customer due diligence (CDD) and report suspicious transactions. eKYC is KYC done digitally.
+ How it worksIdentify and verify, assess risk (CDD), monitor transactions and report suspicious activity.Identify: name, ID number, address, occupationVerify: documents, face match or digital IDAssess risk: standard, high or politically exposed (PEP)Monitor transactions with rules or AIReport suspicious transactions as required
+ How business uses itApplied at onboarding and throughout the relationship to prevent laundering and fraud.
+ Use casesคัดกรองลูกค้าใหม่และตรวจธุรกรรมผิดปกติBank — screen new customers and flag unusual activityจำกัดวงเงินตามระดับการยืนยันตัวตนFinTech / e-wallet — limits by verification levelตรวจผู้ซื้อกรมธรรม์มูลค่าสูงLife insurer — check high-value policy buyersตรวจแหล่งที่มาของเงินDigital assets — check source of funds
+ Real-world exampleThailand's mule-account problem pushed institutions to tighten KYC and monitoring — face verification for high-value transfers and AI to spot abnormal patterns.
+ BenefitsPrevents fraud and launderingRegulatory compliance, fewer finesBuilds trust in the systemWatch-outsFriction causes drop-offToo many false alertsMust protect the personal data collected
+ TipScale checks to customer risk.
+ Further readingWikipedia — Know your customeren.wikipedia.orgAMLO — สำนักงาน ปปง.amlo.go.th
+ Related termseKYCDigital ID (NDID)PDPA
+
+## Buy Now, Pay Later (BNPL) — https://aobklab.com/glossary/bnpl/
+
+บล็อกคำศัพท์ · FinTech · อ่าน 3 นาทีBuy Now, Pay Later (BNPL)ซื้อก่อน จ่ายทีหลัง — แบ่งจ่ายเป็นงวดสั้น ๆ ณ จุดขาย
+ คืออะไรBNPL คือบริการสินเชื่อ ณ จุดขาย ให้ลูกค้าซื้อสินค้าแล้วแบ่งจ่ายเป็นงวด มักไม่มีดอกเบี้ยถ้าจ่ายตรงเวลา รายได้ของผู้ให้บริการมาจากค่าธรรมเนียมที่ร้านค้าจ่าย และค่าปรับกรณีจ่ายช้าความต่างจากบัตรเครดิตคือ สมัครง่าย อนุมัติในไม่กี่วินาทีระหว่างชำระเงิน และใช้ข้อมูลทางเลือก เช่น พฤติกรรมการซื้อ ในการประเมินเครดิต ในไทยมีบริการลักษณะนี้ผ่านแอปช้อปปิ้งและ e-Wallet และอยู่ภายใต้การกำกับของ ธปท. ในฐานะสินเชื่อรายย่อย
+ ทำงานอย่างไรผู้ให้บริการจ่ายร้านค้าก่อน ลูกค้าผ่อนเป็นงวด อนุมัติเร็วด้วยข้อมูลทางเลือกและ AIลูกค้าเลือก BNPL ตอนชำระเงินระบบยืนยันตัวตนและประเมินเครดิตทันทีผู้ให้บริการจ่ายเงินร้านค้าเต็มจำนวนลูกค้าผ่อนจ่ายตามงวดระบบเตือนก่อนครบกำหนดและติดตามหนี้
+ ใช้ในธุรกิจอย่างไรใช้เพิ่มยอดขายร้านค้าออนไลน์ และเข้าถึงลูกค้าที่ไม่มีบัตรเครดิต
+ Use Case การใช้งานร้านค้าออนไลน์เพิ่มอัตราการปิดการขายสินค้าราคาสูงe-Walletขยายบริการจากชำระเงินสู่สินเชื่อธนาคารร่วมกับแพลตฟอร์มช้อปปิ้งปล่อยสินเชื่อ
+ ตัวอย่างจากสถานการณ์จริงผู้ให้บริการ BNPL ระดับโลกอย่าง Klarna และ Afterpay เติบโตจากความร่วมมือกับร้านค้าออนไลน์ แต่หลายประเทศเริ่มออกกฎคุ้มครองผู้บริโภคเพิ่ม เพราะผู้ใช้บางส่วนผ่อนหลายเจ้าพร้อมกันเกินกำลัง
+ ข้อดีลูกค้าเข้าถึงสินเชื่อง่ายร้านค้าขายได้มากขึ้นประสบการณ์ชำระเงินลื่นไหลข้อควรระวังลูกค้าก่อหนี้เกินตัวหนี้เสียสูงเมื่อเศรษฐกิจชะลอกฎหมายคุ้มครองผู้บริโภคเข้มขึ้น
+ ข้อแนะนำระวังการก่อหนี้เกินตัว ต้องให้ข้อมูลค่าธรรมเนียมชัดเจน
+ บทความที่เกี่ยวข้องWikipedia — Buy now, pay lateren.wikipedia.org
+ คำที่เกี่ยวข้องOpen BankingKYC / AMLPromptPay
+
+Glossary blog · FinTech · 3 min readBuy Now, Pay Later (BNPL)Buy now, pay later — short instalments offered at checkout.
+ What it isBNPL is point-of-sale credit: buy now, pay in instalments, often interest-free if paid on time. Providers earn from merchant fees and late charges.Unlike credit cards, sign-up is quick, approval happens in seconds at checkout and credit decisions can use alternative data such as purchase behaviour. In Thailand similar services run inside shopping apps and e-wallets, supervised by the Bank of Thailand as consumer credit.
+ How it worksThe provider pays the merchant; the customer pays in instalments, approved fast with alternative data and AI.The customer chooses BNPL at checkoutInstant identity and credit checkThe provider pays the merchant in fullThe customer pays instalmentsReminders and collections
+ How business uses itLifts online sales and reaches people without credit cards.
+ Use casesเพิ่มอัตราการปิดการขายสินค้าราคาสูงOnline store — higher conversion on big-ticket itemsขยายบริการจากชำระเงินสู่สินเชื่อE-wallet — expand from payments into creditร่วมกับแพลตฟอร์มช้อปปิ้งปล่อยสินเชื่อBank — lend through shopping platforms
+ Real-world exampleGlobal players like Klarna and Afterpay grew through merchant partnerships, but many countries added consumer rules as some users stacked plans beyond their means.
+ BenefitsEasy access to creditMore merchant salesSmooth checkoutWatch-outsConsumer over-indebtednessBad debt rises in downturnsTighter consumer regulation
+ TipWatch over-indebtedness; disclose fees clearly.
+ Further readingWikipedia — Buy now, pay lateren.wikipedia.org
+ Related termsOpen BankingKYC / AMLPromptPay
+
+## Embedded Insurance — https://aobklab.com/glossary/embedded-insurance/
+
+บล็อกคำศัพท์ · InsurTech และประกันภัย · อ่าน 3 นาทีEmbedded Insuranceประกันที่ฝังอยู่ในการซื้อสินค้าหรือบริการ ให้ลูกค้าซื้อได้ในจังหวะที่ต้องการ
+ คืออะไรEmbedded Insurance คือการนำประกันไปฝังไว้ในเส้นทางการซื้อของลูกค้า เช่น ซื้อตั๋วเครื่องบินแล้วมีตัวเลือกประกันการเดินทาง ซื้อโทรศัพท์แล้วมีประกันจอแตก หรือสั่งของแล้วมีประกันการจัดส่ง ลูกค้าไม่ต้องไปหาซื้อประกันแยกเบื้องหลังคือ API ที่เชื่อมระบบบริษัทประกันกับแพลตฟอร์มพันธมิตร ให้ออกกรมธรรม์ได้ทันที เป็นช่องทางขายที่เติบโตเร็ว เพราะเสนอประกันในจังหวะที่ลูกค้าเห็นความเสี่ยงชัดที่สุด
+ ทำงานอย่างไรบริษัทประกันเชื่อม API กับแพลตฟอร์มพันธมิตร เสนอความคุ้มครองตอนชำระเงินเลือกพันธมิตรที่ลูกค้ามีความเสี่ยงชัดเจน เช่น ท่องเที่ยว อีคอมเมิร์ซออกแบบผลิตภัณฑ์เรียบง่าย เบี้ยต่ำเชื่อม API ออกกรมธรรม์และรับชำระเงินทำเคลมให้ง่ายในแอปเดียวกันแบ่งรายได้และวัดอัตราการซื้อร่วม
+ ใช้ในธุรกิจอย่างไรใช้ขายประกันการเดินทาง ประกันสินค้า ประกันการจัดส่ง ผ่านแอปพันธมิตร
+ Use Case การใช้งานสายการบิน/OTAประกันการเดินทางร้านมือถือประกันจอแตกและสูญหายแพลตฟอร์มส่งของประกันพัสดุแอปเรียกรถประกันอุบัติเหตุต่อเที่ยว
+ ตัวอย่างจากสถานการณ์จริงบริษัทประกันในไทยหลายแห่งร่วมกับแอปท่องเที่ยวและอีคอมเมิร์ซ เสนอประกันที่กดเพิ่มได้ในหน้าชำระเงิน ทำให้ได้ลูกค้ากลุ่มที่ไม่เคยติดต่อตัวแทนประกันมาก่อน
+ ข้อดีเข้าถึงลูกค้าใหม่จำนวนมากต้นทุนการขายต่อกรมธรรม์ต่ำลูกค้าได้ความคุ้มครองตรงจังหวะข้อควรระวังลูกค้าไม่เข้าใจความคุ้มครองแล้วร้องเรียนพึ่งพาพันธมิตรมากต้องปฏิบัติตามกฎการเสนอขายของ คปภ.
+ ข้อแนะนำความคุ้มครองต้องเข้าใจง่ายในไม่กี่วินาที
+ บทความที่เกี่ยวข้องWikipedia — Insurtechen.wikipedia.org
+ คำที่เกี่ยวข้องUsage-Based Insurance (UBI)APIGo-to-Market (GTM)
+
+Glossary blog · InsurTech & insurance · 3 min readEmbedded InsuranceInsurance offered inside the purchase of another product, at the moment the customer needs it.
+ What it isEmbedded insurance places cover inside the customer's purchase journey — travel insurance when buying a flight, screen cover with a phone, delivery cover with an order — so nobody has to shop for insurance separately.Behind it are APIs linking the insurer to partner platforms to issue policies instantly. It grows fast because cover is offered exactly when the risk feels most real.
+ How it worksInsurers connect by API to partner platforms and offer cover at checkout.Pick partners where risk is obvious — travel, e-commerceDesign a simple, low-premium productConnect APIs for issuance and paymentMake claims easy inside the same appShare revenue and measure attach rate
+ How business uses itTravel, product and delivery cover sold inside partner apps.
+ Use casesประกันการเดินทางAirline / OTA — travel insuranceประกันจอแตกและสูญหายPhone retailer — screen and theft coverประกันพัสดุDelivery platform — parcel coverประกันอุบัติเหตุต่อเที่ยวRide-hailing — per-trip accident cover
+ Real-world exampleSeveral Thai insurers partner with travel and e-commerce apps to offer one-tap cover at checkout, reaching customers who never deal with agents.
+ BenefitsReach many new customersLow cost per policyCover at the right momentWatch-outsMisunderstood cover leads to complaintsDependence on partnersMust follow OIC sales rules
+ TipCoverage must be understandable in seconds.
+ Further readingWikipedia — Insurtechen.wikipedia.org
+ Related termsUsage-Based Insurance (UBI)APIGo-to-Market (GTM)
+
+## Usage-Based Insurance (UBI) — https://aobklab.com/glossary/usage-based-insurance/
+
+บล็อกคำศัพท์ · InsurTech และประกันภัย · อ่าน 3 นาทีUsage-Based Insurance (UBI)ประกันที่คิดเบี้ยตามการใช้งานหรือพฤติกรรมจริง เช่น ระยะทางและการขับขี่
+ คืออะไรUsage-Based Insurance (UBI) คือประกันที่เบี้ยขึ้นกับการใช้งานจริง แทนที่จะคิดจากข้อมูลทั่วไปอย่างอายุหรือรุ่นรถเท่านั้น มี 2 แบบหลัก คือ Pay-As-You-Drive (จ่ายตามระยะทาง) และ Pay-How-You-Drive (จ่ายตามพฤติกรรม เช่น เบรกกะทันหัน ขับเร็ว ขับกลางคืน)เทคโนโลยีเบื้องหลังคือ Telematics และ IoT ที่ส่งข้อมูลการขับขี่ให้บริษัทประกันวิเคราะห์ ในไทยมีประกันรถยนต์แบบคิดเบี้ยตามระยะทางให้เลือกแล้ว แนวคิดเดียวกันขยายไปถึงประกันสุขภาพที่ลดเบี้ยให้คนที่ออกกำลังกายสม่ำเสมอ
+ ทำงานอย่างไรเก็บข้อมูลจากอุปกรณ์ติดรถ แอปมือถือ หรือรถเชื่อมต่อ แล้วคำนวณเบี้ยตามความเสี่ยงจริงลูกค้าสมัครและให้ความยินยอมเก็บข้อมูลติดตั้งอุปกรณ์หรือแอปเก็บข้อมูลการใช้งานระบบวิเคราะห์ระยะทางและพฤติกรรมคำนวณเบี้ยหรือส่วนลดตามรอบแนะนำลูกค้าให้ขับขี่หรือใช้ชีวิตปลอดภัยขึ้น
+ ใช้ในธุรกิจอย่างไรใช้กับประกันรถยนต์ ประกันสุขภาพที่ให้รางวัลการออกกำลังกาย
+ Use Case การใช้งานประกันรถยนต์จ่ายตามกิโลเมตรสำหรับคนขับน้อยรถบริษัทติดตามพฤติกรรมพนักงานขับรถประกันสุขภาพส่วนลดเมื่อเดินครบเป้าหมาย
+ ตัวอย่างจากสถานการณ์จริงคนที่ทำงานจากบ้านและใช้รถเฉพาะวันหยุด เป็นกลุ่มที่ได้ประโยชน์ชัดจากประกันแบบจ่ายตามระยะทาง เพราะเบี้ยสะท้อนความเสี่ยงที่ต่ำกว่าคนขับทุกวัน
+ ข้อดีเบี้ยยุติธรรมตามความเสี่ยงจริงจูงใจให้ขับขี่ปลอดภัยบริษัทประกันได้ข้อมูลประเมินความเสี่ยงดีขึ้นข้อควรระวังความกังวลเรื่องความเป็นส่วนตัวข้อมูลจากอุปกรณ์คลาดเคลื่อนลูกค้าเสี่ยงสูงอาจถูกเก็บเบี้ยแพงขึ้น
+ ข้อแนะนำต้องได้รับความยินยอมและอธิบายการใช้ข้อมูลอย่างชัดเจน
+ บทความที่เกี่ยวข้องWikipedia — Usage-based insuranceen.wikipedia.org
+ คำที่เกี่ยวข้องEmbedded InsuranceIoTPDPA
+
+Glossary blog · InsurTech & insurance · 3 min readUsage-Based Insurance (UBI)Insurance priced on actual usage or behaviour, such as distance and driving style.
+ What it isUsage-based insurance prices premiums on actual use rather than only age or car model. The two main forms are pay-as-you-drive (distance) and pay-how-you-drive (behaviour — harsh braking, speeding, night driving).Telematics and IoT feed driving data to the insurer. Distance-based motor policies are already offered in Thailand, and the same idea extends to health plans that cut premiums for people who exercise regularly.
+ How it worksData from telematics devices, phone apps or connected cars drives risk-based pricing.The customer signs up and consentsInstall a device or app to collect usageAnalyse distance and behaviourAdjust premium or discount per periodCoach the customer towards safer habits
+ How business uses itUsed in motor cover and health plans that reward activity.
+ Use casesจ่ายตามกิโลเมตรสำหรับคนขับน้อยMotor — pay per kilometre for low-mileage driversติดตามพฤติกรรมพนักงานขับรถFleet — monitor company driversส่วนลดเมื่อเดินครบเป้าหมายHealth — discounts for hitting step goals
+ Real-world exampleHybrid workers who drive only at weekends benefit clearly from distance-based cover, since the premium reflects lower risk than daily commuters.
+ BenefitsFairer, risk-based premiumsEncourages safer behaviourBetter risk data for insurersWatch-outsPrivacy concernsDevice data errorsHigher premiums for high-risk users
+ TipGet clear consent and explain data use.
+ Further readingWikipedia — Usage-based insuranceen.wikipedia.org
+ Related termsEmbedded InsuranceIoTPDPA
+
+## Parametric Insurance — https://aobklab.com/glossary/parametric-insurance/
+
+บล็อกคำศัพท์ · InsurTech และประกันภัย · อ่าน 3 นาทีParametric Insuranceประกันที่จ่ายเงินอัตโนมัติเมื่อเกิดเหตุตามดัชนีที่ตกลงไว้ ไม่ต้องประเมินความเสียหาย
+ คืออะไรParametric Insurance หรือประกันแบบอิงดัชนี จ่ายค่าสินไหมตามเหตุการณ์ที่วัดได้ ไม่ใช่ตามความเสียหายที่ประเมินภายหลัง เช่น ถ้าฝนตกน้อยกว่าที่กำหนดในฤดูเพาะปลูก หรือเที่ยวบินล่าช้าเกิน 2 ชั่วโมง ระบบจ่ายเงินทันทีตามที่ตกลงจุดเด่นคือจ่ายเร็ว โปร่งใส ต้นทุนเคลมต่ำ เพราะใช้ข้อมูลจากแหล่งอิสระ เช่น สถานีตรวจอากาศหรือข้อมูลเที่ยวบิน ความท้าทายคือ Basis Risk — ลูกค้าเสียหายจริงแต่ดัชนีไม่ถึงเกณฑ์ หรือกลับกัน
+ ทำงานอย่างไรกำหนดดัชนีและเกณฑ์ เช่น ปริมาณฝน ความแรงแผ่นดินไหว เมื่อข้อมูลถึงเกณฑ์ก็จ่ายทันทีเลือกภัยที่วัดได้ชัดกำหนดดัชนี แหล่งข้อมูล และเกณฑ์จ่ายคำนวณเบี้ยจากข้อมูลย้อนหลังเชื่อมระบบรับข้อมูลอัตโนมัติจ่ายเงินอัตโนมัติเมื่อถึงเกณฑ์ เช่น ผ่านพร้อมเพย์
+ ใช้ในธุรกิจอย่างไรใช้กับเกษตรกร ภัยธรรมชาติ ความล่าช้าของเที่ยวบิน
+ Use Case การใช้งานเกษตรกรประกันภัยแล้งตามปริมาณฝนผู้เดินทางเที่ยวบินล่าช้าจ่ายอัตโนมัติภาครัฐ/องค์กรประกันภัยพิบัติจ่ายเร็วหลังแผ่นดินไหว
+ ตัวอย่างจากสถานการณ์จริงประกันพืชผลแบบอิงดัชนีถูกใช้ในหลายประเทศกำลังพัฒนา เพราะส่งเจ้าหน้าที่ไปประเมินไร่นาทีละแปลงมีต้นทุนสูง การจ่ายตามข้อมูลสภาพอากาศทำให้เกษตรกรได้เงินเร็วพอจะลงทุนรอบถัดไป
+ ข้อดีจ่ายเร็วมากโปร่งใส ไม่ต้องโต้แย้งเรื่องความเสียหายต้นทุนจัดการเคลมต่ำข้อควรระวังBasis Risk — ดัชนีไม่ตรงความเสียหายจริงต้องมีข้อมูลที่เชื่อถือได้ลูกค้าต้องเข้าใจเงื่อนไขชัดเจน
+ ข้อแนะนำออกแบบดัชนีให้สัมพันธ์กับความเสียหายจริงมากที่สุด
+ บทความที่เกี่ยวข้องWikipedia — Parametric insuranceen.wikipedia.org
+ คำที่เกี่ยวข้องUsage-Based Insurance (UBI)Embedded InsuranceIoT
+
+Glossary blog · InsurTech & insurance · 3 min readParametric InsuranceInsurance that pays automatically when an agreed index is triggered, without loss assessment.
+ What it isParametric (index-based) insurance pays on a measurable event rather than an assessed loss — too little rain in the growing season, a flight delayed more than two hours — and pays at once as agreed.It is fast, transparent and cheap to administer because it relies on independent data such as weather stations or flight feeds. The challenge is basis risk: a real loss without the trigger, or the reverse.
+ How it worksSet an index and threshold — rainfall, quake magnitude — and pay when data crosses it.Choose a clearly measurable perilDefine index, data source and payout thresholdPrice from historical dataAutomate data feedsPay automatically on trigger, e.g. via PromptPay
+ How business uses itUsed for farmers, natural catastrophes and flight delays.
+ Use casesประกันภัยแล้งตามปริมาณฝนFarmers — drought cover based on rainfallเที่ยวบินล่าช้าจ่ายอัตโนมัติTravellers — automatic flight-delay payoutsประกันภัยพิบัติจ่ายเร็วหลังแผ่นดินไหวGovernments / firms — fast catastrophe payouts after quakes
+ Real-world exampleIndex-based crop cover is used in many developing countries because inspecting each plot is costly; weather-based payouts reach farmers fast enough to fund the next season.
+ BenefitsVery fast payoutsTransparent, no loss disputesLow claims costWatch-outsBasis risk — index ≠ real lossNeeds reliable dataCustomers must understand the trigger
+ TipDesign the index to track real losses as closely as possible.
+ Further readingWikipedia — Parametric insuranceen.wikipedia.org
+ Related termsUsage-Based Insurance (UBI)Embedded InsuranceIoT
+
+## Wealth Management — https://aobklab.com/glossary/wealth-management/
+
+บล็อกคำศัพท์ · Wealth Management · อ่าน 3 นาทีWealth Managementบริการบริหารความมั่งคั่งแบบองค์รวม: ลงทุน ภาษี ประกัน เกษียณ และส่งต่อมรดก
+ คืออะไรWealth Management คือการดูแลความมั่งคั่งของลูกค้าทุกมิติ ไม่ใช่แค่แนะนำหุ้นหรือกองทุน แต่รวมการวางแผนภาษี การประกันความเสี่ยง การเกษียณ และการส่งต่อทรัพย์สินให้ทายาท โดยเริ่มจากเป้าหมายชีวิตของลูกค้าเดิมเป็นบริการสำหรับลูกค้าที่มีทรัพย์สินสูง ปัจจุบันเทคโนโลยีอย่าง Robo-Advisor และ AI ช่วยให้คนทั่วไปเข้าถึงคำแนะนำในต้นทุนต่ำลง ขณะที่ผู้แนะนำการลงทุนต้องมีใบอนุญาตและปฏิบัติตามหลักการแนะนำที่เหมาะสมกับลูกค้า (Suitability)
+ ทำงานอย่างไรเริ่มจากเป้าหมายชีวิตและความเสี่ยงที่รับได้ แล้ววางแผนการเงินและพอร์ตลงทุนให้สอดคล้องทำความรู้จักลูกค้า: เป้าหมาย รายได้ ภาระ และระดับความเสี่ยงที่รับได้จัดทำแผนการเงินองค์รวมจัดสรรสินทรัพย์และเลือกผลิตภัณฑ์ที่เหมาะสมวางแผนภาษี ประกัน และมรดกติดตาม ปรับสมดุลพอร์ต และทบทวนแผนทุกปี
+ ใช้ในธุรกิจอย่างไรธนาคาร บริษัทหลักทรัพย์ และ FinTech ใช้ดูแลลูกค้าที่มีทรัพย์สินสูงและกลุ่มที่กำลังเติบโต
+ Use Case การใช้งานธนาคารบริการ Private Banking สำหรับลูกค้ารายใหญ่บริษัทหลักทรัพย์ที่ปรึกษาการลงทุนพร้อมแอปติดตามพอร์ตFinTechRobo-Advisor สำหรับคนเริ่มลงทุนบริษัทประกันวางแผนเกษียณด้วยประกันบำนาญ
+ ตัวอย่างจากสถานการณ์จริงธนาคารหลายแห่งในไทยใช้ข้อมูลลูกค้าใน CRM ร่วมกับ AI เพื่อแนะนำผู้แนะนำการลงทุนว่าลูกค้ารายใดถึงเวลาทบทวนพอร์ต เช่น เมื่อมีเงินฝากก้อนใหญ่เข้ามา หรือใกล้อายุเกษียณ
+ ข้อดีลูกค้าเห็นภาพการเงินครบลดการตัดสินใจลงทุนตามอารมณ์สร้างความสัมพันธ์ระยะยาวกับลูกค้าข้อควรระวังผลประโยชน์ทับซ้อนจากค่าคอมมิชชันแนะนำผลิตภัณฑ์ไม่เหมาะกับลูกค้าข้อมูลลูกค้าอ่อนไหว ต้องคุ้มครองเข้มงวด
+ ข้อแนะนำแผนที่ดีต้องทบทวนเมื่อชีวิตเปลี่ยน
+ บทความที่เกี่ยวข้องWikipedia — Wealth managementen.wikipedia.org
+ คำที่เกี่ยวข้องAsset AllocationRobo-AdvisorKYC / AML
+
+Glossary blog · Wealth management · 3 min readWealth ManagementHolistic wealth services: investment, tax, insurance, retirement and estate planning.
+ What it isWealth management looks after every dimension of a client's wealth — not just picking stocks or funds but tax planning, insurance, retirement and passing assets on, all starting from the client's life goals.Once reserved for high-net-worth clients, it is reaching wider audiences through robo-advisors and AI at lower cost, while licensed advisers must still follow suitability rules.
+ How it worksStart from life goals and risk tolerance, then build a financial plan and portfolio.Know the client: goals, income, obligations and risk toleranceBuild a holistic financial planAllocate assets and choose suitable productsPlan tax, insurance and estateMonitor, rebalance and review yearly
+ How business uses itBanks, brokers and FinTechs serve affluent and emerging-affluent clients.
+ Use casesบริการ Private Banking สำหรับลูกค้ารายใหญ่Bank — private banking for wealthy clientsที่ปรึกษาการลงทุนพร้อมแอปติดตามพอร์ตBroker — advisers plus portfolio-tracking appRobo-Advisor สำหรับคนเริ่มลงทุนFinTech — robo-advice for new investorsวางแผนเกษียณด้วยประกันบำนาญInsurer — retirement planning with annuities
+ Real-world exampleThai banks combine CRM data with AI to prompt advisers when a client is due a review — a large deposit arrives or retirement approaches.
+ BenefitsA complete financial pictureFewer emotional decisionsLong-term client relationshipsWatch-outsCommission conflicts of interestUnsuitable recommendationsHighly sensitive client data
+ TipRevisit the plan when life changes.
+ Further readingWikipedia — Wealth managementen.wikipedia.org
+ Related termsAsset AllocationRobo-AdvisorKYC / AML
+
+## Asset Allocation — https://aobklab.com/glossary/asset-allocation/
+
+บล็อกคำศัพท์ · Wealth Management · อ่าน 3 นาทีAsset Allocationการจัดสัดส่วนเงินลงทุนในสินทรัพย์ต่างประเภท ให้เหมาะกับเป้าหมายและความเสี่ยง
+ คืออะไรAsset Allocation คือการตัดสินใจว่าจะแบ่งเงินลงทุนไปในสินทรัพย์ประเภทใดบ้าง ในสัดส่วนเท่าไร เพราะสินทรัพย์แต่ละประเภทให้ผลตอบแทนและความเสี่ยงต่างกัน และมักขึ้นลงไม่พร้อมกัน การกระจายจึงช่วยลดความผันผวนของพอร์ตโดยรวมงานวิจัยคลาสสิกของ Brinson, Hood และ Beebower (1986) พบว่าความผันผวนของผลตอบแทนกองทุนส่วนใหญ่ อธิบายได้ด้วยนโยบายการจัดสรรสินทรัพย์ มากกว่าการเลือกหลักทรัพย์รายตัวหรือการจับจังหวะตลาด
+ ทำงานอย่างไรแบ่งเงินระหว่างหุ้น ตราสารหนี้ เงินฝาก ทองคำ อสังหาฯ แล้วปรับสมดุลตามรอบกำหนดเป้าหมายและระยะเวลาลงทุนประเมินระดับความเสี่ยงที่รับได้กำหนดสัดส่วนเป้าหมาย เช่น หุ้น 60% ตราสารหนี้ 40%เลือกกองทุนหรือหลักทรัพย์ในแต่ละประเภทปรับสมดุล (Rebalance) เมื่อสัดส่วนเบี่ยงจากเป้า
+ ใช้ในธุรกิจอย่างไรเป็นหัวใจของการวางแผนลงทุนและ Robo-Advisor
+ Use Case การใช้งานคนวัยทำงานสัดส่วนหุ้นสูงเพราะมีเวลายาวใกล้เกษียณเพิ่มตราสารหนี้และเงินสดRobo-Advisorจัดพอร์ตอัตโนมัติตามแบบประเมินความเสี่ยง
+ ตัวอย่างจากสถานการณ์จริงในปีที่ตลาดหุ้นตกแรง พอร์ตที่จัดสรรสินทรัพย์ไว้ล่วงหน้าและปรับสมดุลตามรอบ มักฟื้นตัวได้ดีกว่าพอร์ตที่ขายหนีตามอารมณ์ เพราะระบบบังคับให้ซื้อเพิ่มตอนราคาถูก
+ ข้อดีลดความผันผวนของพอร์ตมีวินัยในการลงทุนสอดคล้องกับเป้าหมายชีวิตข้อควรระวังกระจายมากเกินไปจนผลตอบแทนต่ำไม่ปรับสมดุลตามรอบประเมินความเสี่ยงที่รับได้สูงเกินจริง
+ ข้อแนะนำการจัดสัดส่วนสำคัญกว่าการเลือกหุ้นตัวเดียว
+ บทความที่เกี่ยวข้องWikipedia — Asset allocationen.wikipedia.org
+ คำที่เกี่ยวข้องWealth ManagementRobo-Advisor
+
+Glossary blog · Wealth management · 3 min readAsset AllocationSplitting investments across asset classes to fit goals and risk.
+ What it isAsset allocation decides how to split money across asset classes, each with different return and risk and often moving differently, so diversification smooths the whole portfolio.A classic study by Brinson, Hood and Beebower (1986) found most of the variation in fund returns was explained by allocation policy rather than security selection or market timing.
+ How it worksDivide money among equities, bonds, cash, gold and property, then rebalance periodically.Set goals and time horizonAssess risk toleranceSet target weights, e.g. 60/40 equities/bondsChoose funds or securities per classRebalance when weights drift
+ How business uses itThe core of investment planning and robo-advice.
+ Use casesสัดส่วนหุ้นสูงเพราะมีเวลายาวYoung professional — more equities for a long horizonเพิ่มตราสารหนี้และเงินสดNear retirement — more bonds and cashจัดพอร์ตอัตโนมัติตามแบบประเมินความเสี่ยงRobo-advisor — automatic portfolios from a risk questionnaire
+ Real-world exampleIn sharp market falls, portfolios with a set allocation and scheduled rebalancing usually recover better than panic sellers, because the rule forces buying when prices are low.
+ BenefitsLower portfolio volatilityInvestment disciplineAligned with life goalsWatch-outsOver-diversification dilutes returnsNever rebalancingOverstating risk tolerance
+ TipAllocation matters more than picking single stocks.
+ Further readingWikipedia — Asset allocationen.wikipedia.org
+ Related termsWealth ManagementRobo-Advisor
+
+## ISO/IEC 29110 — https://aobklab.com/glossary/iso-29110/
+
+บล็อกคำศัพท์ · ธรรมาภิบาลและความปลอดภัย · อ่าน 3 นาทีISO/IEC 29110มาตรฐานกระบวนการพัฒนาซอฟต์แวร์สำหรับองค์กรขนาดเล็กมาก (VSE)
+ คืออะไรISO/IEC 29110 เป็นชุดมาตรฐานด้านวิศวกรรมซอฟต์แวร์และระบบ ออกแบบมาสำหรับองค์กรขนาดเล็กมาก (Very Small Entities: VSE) ที่มีคนไม่เกิน 25 คน ซึ่งมาตรฐานใหญ่อย่าง CMMI มักหนักเกินไปโปรไฟล์ที่ใช้มากที่สุดคือ Basic Profile ประกอบด้วย 2 กระบวนการ คือ Project Management (วางแผน ติดตาม ควบคุมโครงการ) และ Software Implementation (ความต้องการ ออกแบบ สร้าง ทดสอบ ส่งมอบ) ในไทย depa ร่วมกับสภาอุตสาหกรรมแห่งประเทศไทย มีโครงการส่งเสริมให้ผู้ประกอบการซอฟต์แวร์ได้รับมาตรฐานนี้ รวมถึงอบรมหัวข้ออย่าง Requirement Management and Change
+ ทำงานอย่างไรใช้ Basic Profile 2 กระบวนการหลัก: การบริหารโครงการ (PM) และการพัฒนาซอฟต์แวร์ (SI)ประเมินกระบวนการปัจจุบันเทียบกับ Basic Profileกำหนดแม่แบบเอกสาร: แผนโครงการ ความต้องการ การทดสอบใช้กระบวนการจริงกับโครงการนำร่องเก็บหลักฐาน: การประชุม Change Request ผลทดสอบ การส่งมอบตรวจประเมินโดยหน่วยรับรอง
+ ใช้ในธุรกิจอย่างไรช่วยบริษัทซอฟต์แวร์ขนาดเล็กมีกระบวนการที่ตรวจสอบได้ และเพิ่มความน่าเชื่อถือในการรับงาน
+ Use Case การใช้งานบริษัทซอฟต์แวร์ขนาดเล็กใช้แสดงคุณภาพเมื่อยื่นงานภาครัฐหรือธนาคารทีมพัฒนาในองค์กรจัดระเบียบการรับ Change Requestสตาร์ทอัพวางพื้นฐานกระบวนการก่อนขยายทีม
+ ตัวอย่างจากสถานการณ์จริงปัญหาที่พบบ่อยในโครงการรับจ้างพัฒนาคือ ขอบเขตงานบานปลายจากการเปลี่ยนความต้องการโดยไม่มีบันทึก กระบวนการ Requirement Management and Change ใน ISO/IEC 29110 กำหนดให้ทุกการเปลี่ยนแปลงต้องบันทึก ประเมินผลกระทบ และอนุมัติ ช่วยปกป้องทั้งผู้รับจ้างและลูกค้า
+ ข้อดีเหมาะกับบริษัทเล็ก ต้นทุนต่ำกว่ามาตรฐานใหญ่เพิ่มความน่าเชื่อถือในการรับงานลดปัญหาขอบเขตงานบานปลายข้อควรระวังทำเอกสารเพื่อผ่านการตรวจแต่ไม่ใช้จริงไม่ปรับให้เข้ากับวิธีทำงานแบบ Agileขาดการรักษามาตรฐานหลังได้รับรอง
+ ข้อแนะนำเริ่มจากเอกสารและหลักฐานที่ใช้จริงในโครงการ ไม่ต้องสร้างเอกสารเกินจำเป็น
+ บทความที่เกี่ยวข้องWikipedia — ISO/IEC 29110en.wikipedia.org
+ คำที่เกี่ยวข้องISO/IEC 27001AI Project ManagementTOR / BRS
+
+Glossary blog · Governance & security · 3 min readISO/IEC 29110The software-engineering process standard for very small entities (VSEs).
+ What it isISO/IEC 29110 is a family of software and systems engineering standards for very small entities (VSEs) — organisations of up to 25 people — for whom heavyweight models like CMMI are too much.The most used Basic Profile has two processes: project management (plan, monitor, control) and software implementation (requirements, design, build, test, deliver). In Thailand, depa and the Federation of Thai Industries run a programme helping software firms achieve it, including training such as requirement management and change.
+ How it worksThe Basic Profile covers two processes: project management (PM) and software implementation (SI).Gap-assess current practice against the Basic ProfileSet templates: project plan, requirements, testsApply the processes on a pilot projectKeep evidence: meetings, change requests, test results, sign-offUndergo assessment by a certification body
+ How business uses itGives small software firms auditable processes and credibility when bidding.
+ Use casesใช้แสดงคุณภาพเมื่อยื่นงานภาครัฐหรือธนาคารSmall software house — prove quality when bidding to government or banksจัดระเบียบการรับ Change RequestIn-house dev team — formalise change requestsวางพื้นฐานกระบวนการก่อนขยายทีมStartup — set process foundations before scaling
+ Real-world exampleA frequent problem in outsourced projects is scope creep from undocumented changes. ISO/IEC 29110's requirement management and change process makes every change logged, impact-assessed and approved — protecting both vendor and client.
+ BenefitsFits small firms, cheaper than big modelsMore credibility in bidsLess scope creepWatch-outsPaperwork for audits, not for workNot adapted to Agile ways of workingLapses after certification
+ TipUse real project artefacts; avoid paperwork for its own sake.
+ Further readingWikipedia — ISO/IEC 29110en.wikipedia.org
+ Related termsISO/IEC 27001AI Project ManagementTOR / BRS
+
+## ISO/IEC 42001 — https://aobklab.com/glossary/iso-42001/
+
+บล็อกคำศัพท์ · ธรรมาภิบาลและความปลอดภัย · อ่าน 3 นาทีISO/IEC 42001มาตรฐานสากลฉบับแรกของระบบการจัดการ AI (AI Management System)
+ คืออะไรISO/IEC 42001:2023 คือมาตรฐานสากลฉบับแรกของโลกสำหรับระบบการจัดการปัญญาประดิษฐ์ (AIMS) เผยแพร่ปลายปี 2023 กำหนดกรอบให้องค์กรพัฒนาและใช้ AI อย่างรับผิดชอบ ครอบคลุมความเสี่ยง จริยธรรม ความโปร่งใส และการกำกับดูแลโดยมนุษย์โครงสร้างคล้าย ISO/IEC 27001 (ระบบการจัดการความมั่นคงปลอดภัยสารสนเทศ) จึงใช้ร่วมกันได้ดี มาตรฐานนี้ถูกอ้างอิงในแนวทางด้านความมั่นคงปลอดภัยของ AI ในไทย เคียงคู่กับ ISO/IEC 23894 (การบริหารความเสี่ยง AI) และใช้จับคู่กับภัยคุกคามอย่าง Data Poisoning, Prompt Injection, Shadow AI และ Model Drift
+ ทำงานอย่างไรวางนโยบาย ประเมินความเสี่ยงและผลกระทบของ AI กำหนดมาตรการควบคุม และปรับปรุงต่อเนื่องแบบ PDCAกำหนดขอบเขต: ระบบ AI ใดบ้าง องค์กรเป็นผู้พัฒนาหรือผู้ใช้วางนโยบาย AI และบทบาทความรับผิดชอบ เช่น AI Governance Boardประเมินความเสี่ยงและผลกระทบของ AI ต่อบุคคลและสังคมใช้มาตรการควบคุม: คุณภาพข้อมูล การกำกับโดยมนุษย์ การบันทึกและติดตามตรวจประเมินภายใน ทบทวนโดยผู้บริหาร และปรับปรุงต่อเนื่อง
+ ใช้ในธุรกิจอย่างไรใช้แสดงว่าองค์กรพัฒนาและใช้ AI อย่างรับผิดชอบ ตรวจสอบได้
+ Use Case การใช้งานธนาคารกำกับโมเดล AI อนุมัติสินเชื่อให้อธิบายได้และไม่มีอคติบริษัทซอฟต์แวร์แสดงลูกค้าว่าผลิตภัณฑ์ที่มี AI ถูกพัฒนาอย่างรับผิดชอบองค์กรทั่วไปควบคุม Shadow AI และการใช้ LLM ของพนักงาน
+ ตัวอย่างจากสถานการณ์จริงบริษัทที่ขายระบบ AI ให้สถาบันการเงิน เริ่มถูกถามในขั้นตอนจัดซื้อว่ามีกรอบกำกับดูแล AI หรือไม่ การได้รับรอง ISO/IEC 42001 กลายเป็นหลักฐานที่ช่วยตอบคำถามนี้ได้ในครั้งเดียว
+ ข้อดีสร้างความเชื่อมั่นให้ลูกค้าและผู้กำกับจัดการความเสี่ยง AI อย่างเป็นระบบต่อยอดจาก ISO/IEC 27001 ได้ข้อควรระวังทำเป็นเอกสารแต่ไม่กำกับจริงขาดคนที่เข้าใจทั้ง AI และการบริหารความเสี่ยงเทคโนโลยี AI เปลี่ยนเร็วกว่าการทบทวน
+ ข้อแนะนำถ้ามี ISO/IEC 27001 อยู่แล้ว ต่อยอดได้ง่าย เพราะโครงสร้างคล้ายกัน
+ บทความที่เกี่ยวข้องISO — ISO/IEC 42001:2023iso.orgWikipedia — ISO/IEC 42001en.wikipedia.org
+ คำที่เกี่ยวข้องISO/IEC 27001PDPAAI Agent
+
+Glossary blog · Governance & security · 3 min readISO/IEC 42001The first international standard for an AI management system.
+ What it isISO/IEC 42001:2023 is the world's first international standard for an AI management system (AIMS), published in late 2023. It gives organisations a framework to build and use AI responsibly — covering risk, ethics, transparency and human oversight.Its structure mirrors ISO/IEC 27001, so the two work well together. It is cited in Thai AI security guidelines alongside ISO/IEC 23894 (AI risk management) and mapped to threats such as data poisoning, prompt injection, shadow AI and model drift.
+ How it worksSet policy, assess AI risks and impacts, apply controls and improve continuously (PDCA).Scope: which AI systems; are you a developer or user?Set AI policy and roles, e.g. an AI governance boardAssess AI risks and impacts on people and societyApply controls: data quality, human oversight, logging and monitoringInternal audit, management review, continual improvement
+ How business uses itShows an organisation builds and uses AI responsibly and auditably.
+ Use casesกำกับโมเดล AI อนุมัติสินเชื่อให้อธิบายได้และไม่มีอคติBank — govern credit-scoring AI for explainability and fairnessแสดงลูกค้าว่าผลิตภัณฑ์ที่มี AI ถูกพัฒนาอย่างรับผิดชอบSoftware vendor — show clients AI features are built responsiblyควบคุม Shadow AI และการใช้ LLM ของพนักงานAny firm — control shadow AI and staff LLM use
+ Real-world exampleVendors selling AI to financial institutions are increasingly asked in procurement about AI governance; ISO/IEC 42001 certification answers it in one go.
+ BenefitsTrust with clients and regulatorsSystematic AI risk managementBuilds on ISO/IEC 27001Watch-outsPaper compliance without real governanceFew people know both AI and riskAI changes faster than reviews
+ TipIf you have ISO/IEC 27001, extending is easier — the structure is similar.
+ Further readingISO — ISO/IEC 42001:2023iso.orgWikipedia — ISO/IEC 42001en.wikipedia.org
+ Related termsISO/IEC 27001PDPAAI Agent
+
+## DPO (Data Protection Officer) — https://aobklab.com/glossary/dpo/
+
+บล็อกคำศัพท์ · ธรรมาภิบาลและความปลอดภัย · อ่าน 3 นาทีDPO (Data Protection Officer)เจ้าหน้าที่คุ้มครองข้อมูลส่วนบุคคล ผู้ดูแลให้องค์กรปฏิบัติตาม PDPA
+ คืออะไรDPO หรือเจ้าหน้าที่คุ้มครองข้อมูลส่วนบุคคล เป็นตำแหน่งที่ พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA) มาตรา 41 กำหนดให้บางองค์กรต้องแต่งตั้ง ได้แก่ หน่วยงานรัฐตามที่คณะกรรมการกำหนด องค์กรที่มีกิจกรรมหลักเป็นการเก็บรวบรวมหรือใช้ข้อมูลจำนวนมากที่ต้องตรวจสอบสม่ำเสมอ และองค์กรที่มีกิจกรรมหลักเกี่ยวกับข้อมูลอ่อนไหวหน้าที่หลักคือ ให้คำแนะนำองค์กรและพนักงาน ตรวจสอบการปฏิบัติตามกฎหมาย ประสานงานกับสำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (สคส.) และรักษาความลับของข้อมูลที่รู้มาจากหน้าที่ องค์กรต้องไม่ลงโทษหรือเลิกจ้าง DPO เพราะปฏิบัติหน้าที่
+ ทำงานอย่างไรให้คำแนะนำ ตรวจสอบการปฏิบัติงาน ประสานงานกับ สคส. และรักษาความลับตรวจว่าองค์กรเข้าเกณฑ์ต้องแต่งตั้ง DPO หรือไม่แต่งตั้งจากพนักงานหรือผู้ให้บริการภายนอกแจ้งข้อมูล DPO ให้เจ้าของข้อมูลและ สคส. ทราบจัดทำบันทึกกิจกรรมการประมวลผล (RoPA) และนโยบายอบรมพนักงาน ตรวจสอบ และรับมือเหตุข้อมูลรั่วไหล
+ ใช้ในธุรกิจอย่างไรองค์กรที่ประมวลผลข้อมูลจำนวนมากหรือข้อมูลอ่อนไหวเป็นกิจกรรมหลักต้องแต่งตั้ง
+ Use Case การใช้งานโรงพยาบาลดูแลข้อมูลสุขภาพซึ่งเป็นข้อมูลอ่อนไหวธนาคาร/ประกันข้อมูลลูกค้าจำนวนมากบริษัทซอฟต์แวร์ให้คำปรึกษาเมื่อพัฒนาระบบที่ใช้ข้อมูลส่วนบุคคลหน่วยงานรัฐตามที่คณะกรรมการกำหนด
+ ตัวอย่างจากสถานการณ์จริงเมื่อองค์กรเริ่มใช้ AI กับข้อมูลลูกค้า DPO มีบทบาทมากขึ้น เช่น ตรวจว่าการนำข้อมูลไปเทรนโมเดลมีฐานทางกฎหมายรองรับ และพนักงานไม่นำข้อมูลส่วนบุคคลไปใส่เครื่องมือ AI ภายนอก
+ ข้อดีลดความเสี่ยงโทษปรับตาม PDPAมีผู้รับผิดชอบเรื่องข้อมูลชัดเจนสร้างความเชื่อมั่นให้ลูกค้าข้อควรระวังแต่งตั้งเพื่อให้ครบแต่ไม่มีอำนาจจริงDPO มีบทบาทขัดกันกับงานอื่นขาดทรัพยากรและการสนับสนุน
+ ข้อแนะนำDPO ต้องเป็นอิสระและรายงานตรงถึงผู้บริหารสูงสุด
+ บทความที่เกี่ยวข้องPDPC — สำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคลpdpc.or.thWikipedia — Data protection officeren.wikipedia.org
+ คำที่เกี่ยวข้องPDPAISO/IEC 27001KYC / AML
+
+Glossary blog · Governance & security · 3 min readDPO (Data Protection Officer)Data protection officer — the person who keeps an organisation compliant with PDPA.
+ What it isA DPO is required by section 41 of Thailand's Personal Data Protection Act B.E. 2562 (2019) for public authorities as specified, organisations whose core activities involve large-scale data needing regular monitoring, and those whose core activities involve sensitive data.The DPO advises the organisation and staff, monitors compliance, coordinates with the PDPC Office and keeps information learned in the role confidential. The organisation may not penalise or dismiss the DPO for doing the job.
+ How it worksAdvises, monitors compliance, liaises with the PDPC and keeps confidentiality.Check whether you must appoint a DPOAppoint internally or outsourcePublish DPO contact details to data subjects and the PDPCMaintain records of processing (RoPA) and policiesTrain staff, audit and handle breaches
+ How business uses itRequired for organisations whose core activities involve large-scale or sensitive data.
+ Use casesดูแลข้อมูลสุขภาพซึ่งเป็นข้อมูลอ่อนไหวHospital — health data is sensitiveข้อมูลลูกค้าจำนวนมากBank / insurer — large-scale customer dataให้คำปรึกษาเมื่อพัฒนาระบบที่ใช้ข้อมูลส่วนบุคคลSoftware firm — advise when building systems that use personal dataตามที่คณะกรรมการกำหนดPublic bodies — as specified
+ Real-world exampleAs firms apply AI to customer data, the DPO's role grows — checking there is a legal basis for training models and that staff don't paste personal data into external AI tools.
+ BenefitsLower PDPA penalty riskClear ownership of data protectionCustomer trustWatch-outsAppointed in name onlyConflicting rolesLack of resources
+ TipThe DPO must be independent and report to top management.
+ Further readingPDPC — สำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคลpdpc.or.thWikipedia — Data protection officeren.wikipedia.org
+ Related termsPDPAISO/IEC 27001KYC / AML
+
+## Project Charter — https://aobklab.com/glossary/project-charter/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีProject Charterเอกสารเริ่มโครงการที่อนุมัติอย่างเป็นทางการ ระบุเป้าหมาย ขอบเขต ทีม และผู้สนับสนุน
+ คืออะไรProject Charter คือเอกสารที่ทำให้โครงการเกิดขึ้นอย่างเป็นทางการ ตามแนวทาง PMI (PMBOK Guide) ผู้สนับสนุนโครงการ (Sponsor) เป็นผู้อนุมัติ และให้อำนาจผู้จัดการโครงการในการใช้ทรัพยากรขององค์กรเนื้อหาหลักมักประกอบด้วย คำอธิบายและขอบเขตโครงการ เหตุผลทางธุรกิจ (Case for Change) ตัวชี้วัดผลงานพร้อมค่าตั้งต้นและเป้าหมาย Milestone ข้อจำกัด ผู้มีส่วนได้ส่วนเสีย ทีมงาน ทรัพยากรที่ต้องการ และลายเซ็นอนุมัติ
+ ทำงานอย่างไรระบุปัญหาธุรกิจ ขอบเขต ตัวชี้วัด Milestone ข้อจำกัด ผู้มีส่วนได้ส่วนเสีย และลายเซ็นอนุมัติเขียนปัญหาธุรกิจและเหตุผลที่ต้องทำโครงการกำหนดขอบเขต สิ่งที่ทำและไม่ทำตั้งตัวชี้วัด: ค่าตั้งต้นและเป้าหมายระบุ Milestone ข้อจำกัด ผู้มีส่วนได้ส่วนเสีย และทีมให้ผู้สนับสนุนอนุมัติและลงนาม
+ ใช้ในธุรกิจอย่างไรใช้เริ่มโครงการให้ทุกฝ่ายเข้าใจตรงกัน และให้อำนาจผู้จัดการโครงการ
+ Use Case การใช้งานบริษัทซอฟต์แวร์เริ่มโครงการพัฒนาระบบให้ลูกค้าหลังเซ็นสัญญาธนาคารเริ่มโครงการ Digital Wallet ภายในโรงเรียน/มหาวิทยาลัยโครงงานนักศึกษา
+ ตัวอย่างจากสถานการณ์จริงตัวอย่างในเทมเพลตหลักสูตร PMI Project Management Ready มีตัวชี้วัดค่าตั้งต้น 350 เป้าหมาย 500 และ Milestone 'App Digital Wallet' วันที่ 31 มี.ค. แสดงให้เห็นว่า Charter ที่ดีต้องวัดผลได้และมีวันส่งมอบชัด
+ ข้อดีทุกฝ่ายเข้าใจเป้าหมายตรงกันผู้จัดการโครงการมีอำนาจชัดเจนใช้อ้างอิงเมื่อมีข้อขัดแย้งเรื่องขอบเขตข้อควรระวังไม่มีผู้สนับสนุนตัวจริงขอบเขตกว้างเกินไปเขียนแล้วไม่มีใครอ่านอีก
+ ข้อแนะนำสั้น 1–2 หน้าพอ แต่ต้องมีผู้สนับสนุนเซ็น
+ บทความที่เกี่ยวข้องWikipedia — Project charteren.wikipedia.orgPMI — PMBOK Guidepmi.org
+ คำที่เกี่ยวข้องWBS (Work Breakdown Structure)RACI MatrixRisk Register
+
+Glossary blog · Projects & delivery · 3 min readProject CharterThe document that formally authorises a project — goals, scope, team and sponsor.
+ What it isA project charter formally brings a project into existence. In PMI practice (the PMBOK Guide) the sponsor approves it and gives the project manager authority to use organisational resources.Typical contents: project description and scope, the business case (case for change), performance measures with baseline and goal, milestones, constraints, stakeholders, team, extra resources and approval signatures.
+ How it worksStates the business case, scope, measures, milestones, constraints, stakeholders and approval signatures.Write the business problem and case for changeDefine scope — in and outSet measures: baseline and goalList milestones, constraints, stakeholders and teamGet the sponsor to approve and sign
+ How business uses itStarts the project with shared understanding and gives the PM authority.
+ Use casesเริ่มโครงการพัฒนาระบบให้ลูกค้าหลังเซ็นสัญญาSoftware firm — kick off a client build after contract signatureเริ่มโครงการ Digital Wallet ภายในBank — launch an internal digital-wallet projectโครงงานนักศึกษาUniversity — student projects
+ Real-world exampleThe PMI Project Management Ready template example sets a baseline of 350 and a goal of 500, with an 'app digital wallet' milestone on 31 March — a good charter is measurable and dated.
+ BenefitsShared understanding of goalsClear PM authorityReference point for scope disputesWatch-outsNo real sponsorScope too broadWritten and forgotten
+ TipOne or two pages is enough — but get the sponsor's signature.
+ Further readingWikipedia — Project charteren.wikipedia.orgPMI — PMBOK Guidepmi.org
+ Related termsWBS (Work Breakdown Structure)RACI MatrixRisk Register
+
+## WBS (Work Breakdown Structure) — https://aobklab.com/glossary/wbs/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีWBS (Work Breakdown Structure)การแตกงานทั้งโครงการเป็นชิ้นย่อยเป็นลำดับชั้น จนประมาณการและมอบหมายได้
+ คืออะไรWBS หรือโครงสร้างการแบ่งงาน คือการแตกงานทั้งหมดของโครงการออกเป็นลำดับชั้น ตั้งแต่สิ่งส่งมอบใหญ่ลงไปจนถึง Work Package ที่เล็กพอจะประมาณเวลา ต้นทุน และมอบหมายผู้รับผิดชอบได้ เป็นเครื่องมือหลักในการบริหารขอบเขตตามแนวทาง PMIหลักสำคัญคือ 'กฎ 100%' — ผลรวมของงานย่อยต้องเท่ากับงานทั้งหมดพอดี ไม่ขาดไม่เกิน เมื่อมี WBS แล้วจึงนำไปทำ Gantt Chart, RACI และงบประมาณต่อ
+ ทำงานอย่างไรแตกจากสิ่งส่งมอบหลักลงไปเป็นงานย่อย (Work Package) ตามกฎ 100%เริ่มจากสิ่งส่งมอบหลักใน Scope Statementแตกแต่ละสิ่งส่งมอบเป็นส่วนย่อยแตกต่อจนถึง Work Package ที่ใช้เวลาไม่กี่วันถึงสองสัปดาห์ตรวจกฎ 100% ว่าไม่มีงานตกหล่นใส่รหัส ผู้รับผิดชอบ และประมาณการ แล้วนำไปทำแผนเวลา
+ ใช้ในธุรกิจอย่างไรใช้เป็นฐานของแผนงาน งบประมาณ Gantt Chart และการมอบหมายงาน
+ Use Case การใช้งานโครงการพัฒนาระบบแตกเป็น ความต้องการ ออกแบบ พัฒนา ทดสอบ ส่งมอบ อบรมงานสัมมนาสถานที่ วิทยากร การตลาด ลงทะเบียนโครงการ Agileใช้คู่กับ Product Backlog ระดับ Epic
+ ตัวอย่างจากสถานการณ์จริงโครงการรับจ้างพัฒนาที่ประมาณราคาจาก WBS ละเอียด มักพลาดน้อยกว่าการประมาณจากความรู้สึก เพราะเห็นงานแฝงอย่างการย้ายข้อมูล การอบรม และการทดสอบร่วมกับลูกค้า (UAT) ตั้งแต่ต้น
+ ข้อดีไม่ลืมงานประมาณการแม่นขึ้นมอบหมายงานชัดข้อควรระวังแตกละเอียดเกินจนจัดการยากแตกตามกิจกรรมแทนสิ่งส่งมอบไม่ปรับเมื่อขอบเขตเปลี่ยน
+ ข้อแนะนำแตกตามสิ่งส่งมอบ ไม่ใช่ตามแผนก
+ บทความที่เกี่ยวข้องWikipedia — Work breakdown structureen.wikipedia.org
+ คำที่เกี่ยวข้องProject CharterRACI MatrixSprint
+
+Glossary blog · Projects & delivery · 3 min readWBS (Work Breakdown Structure)Breaking all project work into a hierarchy of smaller pieces you can estimate and assign.
+ What it isA work breakdown structure decomposes all project work into a hierarchy, from major deliverables down to work packages small enough to estimate, cost and assign. It is the core scope tool in PMI practice.The key principle is the 100% rule: the children must add up to exactly the parent's work — nothing missing, nothing extra. The WBS then feeds the Gantt chart, RACI and budget.
+ How it worksDecompose from major deliverables to work packages, following the 100% rule.Start from major deliverables in the scope statementBreak each into componentsContinue to work packages of days to two weeksCheck the 100% ruleAdd IDs, owners and estimates; build the schedule
+ How business uses itThe base for schedules, budgets, Gantt charts and assignments.
+ Use casesแตกเป็น ความต้องการ ออกแบบ พัฒนา ทดสอบ ส่งมอบ อบรมSystem build — requirements, design, build, test, deploy, trainingสถานที่ วิทยากร การตลาด ลงทะเบียนEvent — venue, speakers, marketing, registrationใช้คู่กับ Product Backlog ระดับ EpicAgile — alongside an epic-level backlog
+ Real-world exampleOutsourced builds priced from a detailed WBS miss less than gut-feel estimates, because hidden work — data migration, training, UAT — shows up early.
+ BenefitsNothing forgottenBetter estimatesClear assignmentsWatch-outsToo granular to manageActivities instead of deliverablesNot updated when scope changes
+ TipDecompose by deliverable, not by department.
+ Further readingWikipedia — Work breakdown structureen.wikipedia.org
+ Related termsProject CharterRACI MatrixSprint
+
+## RACI Matrix — https://aobklab.com/glossary/raci/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีRACI Matrixตารางกำหนดบทบาท: ใครทำ ใครรับผิดชอบสูงสุด ใครให้คำปรึกษา ใครรับทราบ
+ คืออะไรRACI เป็นรูปแบบที่นิยมที่สุดของ Responsibility Assignment Matrix (RAM) ที่ PMBOK Guide ของ PMI กล่าวถึง และใช้แพร่หลายใน COBIT ของ ISACA และ ITIL ตัวอักษรแต่ละตัวมีความหมายต่างกันR (Responsible) คือผู้ลงมือทำ มีได้หลายคน, A (Accountable) คือผู้รับผิดชอบสูงสุดและอนุมัติงาน ต้องมีเพียงคนเดียวต่อกิจกรรม, C (Consulted) คือผู้ที่ต้องปรึกษาก่อนทำ เป็นการสื่อสารสองทาง, I (Informed) คือผู้ที่ต้องได้รับแจ้งผลหลังทำ เป็นการสื่อสารทางเดียว
+ ทำงานอย่างไรแถวเป็นกิจกรรม คอลัมน์เป็นบุคคลหรือทีม ใส่ R, A, C, I แต่ละกิจกรรมมี A ได้คนเดียวลิสต์กิจกรรมหรือการตัดสินใจหลักจาก WBSลิสต์บทบาทหรือทีมที่เกี่ยวข้องใส่ R, A, C, I ในแต่ละช่องตรวจว่าทุกกิจกรรมมี A หนึ่งเดียว และไม่มี C มากเกินไปทบทวนกับทุกฝ่ายและเผยแพร่
+ ใช้ในธุรกิจอย่างไรใช้ลดการเกี่ยงงานและการตัดสินใจซ้ำซ้อนในโครงการและการกำกับดูแล
+ Use Case การใช้งานโครงการไอทีใครอนุมัติ Change Request ใครทดสอบ ใครแจ้งลูกค้าการกำกับดูแล AIผู้บริหาร คณะกรรมการ AI ทีม Data Science ทีม Security ฝ่ายกฎหมาย และ DPOการจัดการเหตุการณ์ (Incident)ใครแก้ ใครตัดสินใจ ใครสื่อสาร
+ ตัวอย่างจากสถานการณ์จริงแนวทางความมั่นคงปลอดภัย AI ของไทยใช้ RACI กำหนดบทบาทระหว่างผู้บริหารระดับสูง AI Governance Board, AI Risk Committee เจ้าของระบบฝั่งธุรกิจ ทีม Data Science ทีม Security ฝ่ายกฎหมาย และ DPO ในแต่ละกิจกรรมของวงจรชีวิต AI
+ ข้อดีลดการเกี่ยงงานตัดสินใจเร็วขึ้นสื่อสารเฉพาะคนที่ต้องรู้ข้อควรระวังใส่ C และ I ทุกคนจนประชุมไม่จบมี A หลายคนในกิจกรรมเดียวทำแล้วไม่อัปเดตเมื่อคนเปลี่ยน
+ ข้อแนะนำถ้ากิจกรรมไหนไม่มี A หรือมี A หลายคน คือจุดที่จะมีปัญหา
+ บทความที่เกี่ยวข้องWikipedia — Responsibility assignment matrixen.wikipedia.org
+ คำที่เกี่ยวข้องProject CharterWBS (Work Breakdown Structure)ISO/IEC 42001
+
+Glossary blog · Projects & delivery · 3 min readRACI MatrixA matrix assigning roles: who's Responsible, Accountable, Consulted and Informed.
+ What it isRACI is the most popular form of the responsibility assignment matrix described in PMI's PMBOK Guide, and it is used widely in ISACA's COBIT and in ITIL.R (Responsible) does the work — there can be several. A (Accountable) owns the outcome and approves — exactly one per activity. C (Consulted) is asked before acting — two-way. I (Informed) is told afterwards — one-way.
+ How it worksRows are activities, columns are people or teams; mark R, A, C, I — only one A per activity.List key activities or decisions from the WBSList roles or teams involvedFill R, A, C, ICheck one A per row and not too many C'sReview with everyone and publish
+ How business uses itReduces finger-pointing and duplicate decisions in projects and governance.
+ Use casesใครอนุมัติ Change Request ใครทดสอบ ใครแจ้งลูกค้าIT project — who approves changes, who tests, who informs the clientผู้บริหาร คณะกรรมการ AI ทีม Data Science ทีม Security ฝ่ายกฎหมาย และ DPOAI governance — executives, AI board, data science, security, legal and the DPOใครแก้ ใครตัดสินใจ ใครสื่อสารIncident management — who fixes, decides and communicates
+ Real-world exampleThai AI security guidelines use RACI to assign roles across top management, the AI governance board, AI risk committee, business system owners, data science, security, legal and the DPO for each AI lifecycle activity.
+ BenefitsLess finger-pointingFaster decisionsCommunicate to the right peopleWatch-outsEveryone consulted, meetings never endMultiple A's on one activityNot updated as people change
+ TipNo A, or several A's, means trouble ahead.
+ Further readingWikipedia — Responsibility assignment matrixen.wikipedia.org
+ Related termsProject CharterWBS (Work Breakdown Structure)ISO/IEC 42001
+
+## Risk Register — https://aobklab.com/glossary/risk-register/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีRisk Registerทะเบียนความเสี่ยงของโครงการ: ความเสี่ยงอะไร โอกาส ผลกระทบ เจ้าของ และแผนรับมือ
+ คืออะไรRisk Register คือเอกสารหรือตารางที่รวบรวมความเสี่ยงทั้งหมดของโครงการ พร้อมรายละเอียดว่าแต่ละข้อมีโอกาสเกิดและผลกระทบเท่าไร ใครเป็นเจ้าของ และจะรับมืออย่างไร เป็นเครื่องมือมาตรฐานในการบริหารโครงการตามแนวทาง PMIกลยุทธ์รับมือหลักมี 4 แบบ คือ หลีกเลี่ยง (Avoid) ถ่ายโอน (Transfer) เช่น ทำประกันหรือจ้างภายนอก ลดผลกระทบ (Mitigate) และยอมรับ (Accept) พร้อมแผนสำรอง
+ ทำงานอย่างไรระบุความเสี่ยง ให้คะแนนโอกาส × ผลกระทบ จัดลำดับ แล้วกำหนดแผนรับมือและเจ้าของระดมความเสี่ยงจากทีม ประสบการณ์โครงการเดิม และผู้มีส่วนได้ส่วนเสียให้คะแนนโอกาสและผลกระทบ เช่น 1–5จัดลำดับด้วยคะแนนรวมหรือ Heat Mapกำหนดกลยุทธ์รับมือ เจ้าของ และสัญญาณเตือนทบทวนทุกสัปดาห์หรือทุกสปรินต์
+ ใช้ในธุรกิจอย่างไรใช้ติดตามความเสี่ยงต่อเนื่องในการประชุมโครงการ
+ Use Case การใช้งานโครงการไอทีคนลาออก ความต้องการเปลี่ยน ระบบเดิมเชื่อมต่อยากโครงการ AIข้อมูลไม่พอ โมเดลแม่นยำไม่ถึงเกณฑ์ ข้อกำหนด PDPAงานก่อสร้าง/อีเวนต์สภาพอากาศ ซัพพลายเออร์ส่งช้า
+ ตัวอย่างจากสถานการณ์จริงโครงการ AI หลายโครงการล่าช้าเพราะความเสี่ยงด้านข้อมูลถูกมองข้าม ถ้าใส่ 'คุณภาพข้อมูลไม่พอ' ไว้ใน Risk Register ตั้งแต่ต้น พร้อมแผนทำ Proof of Concept ก่อน จะเห็นปัญหาเร็วกว่ามาก
+ ข้อดีเห็นปัญหาก่อนเกิดผู้บริหารตัดสินใจได้ดีขึ้นมีหลักฐานการบริหารความเสี่ยงข้อควรระวังทำครั้งเดียวตอนเริ่มโครงการความเสี่ยงไม่มีเจ้าของให้คะแนนตามความรู้สึก
+ ข้อแนะนำความเสี่ยงทุกข้อต้องมีเจ้าของเป็นชื่อคน ไม่ใช่ชื่อแผนก
+ บทความที่เกี่ยวข้องWikipedia — Risk registeren.wikipedia.org
+ คำที่เกี่ยวข้องProject CharterRACI MatrixAI Project Management
+
+Glossary blog · Projects & delivery · 3 min readRisk RegisterA log of project risks — probability, impact, owner and response.
+ What it isA risk register lists every project risk with its probability, impact, owner and response. It is a standard PMI project-management tool.The four main responses are avoid, transfer (insurance or outsourcing), mitigate and accept with a contingency plan.
+ How it worksIdentify risks, score probability × impact, prioritise, then set responses and owners.Brainstorm risks with the team, past projects and stakeholdersScore probability and impact, e.g. 1–5Prioritise with a score or heat mapSet response, owner and triggerReview weekly or every sprint
+ How business uses itReviewed regularly in project meetings.
+ Use casesคนลาออก ความต้องการเปลี่ยน ระบบเดิมเชื่อมต่อยากIT project — attrition, changing requirements, hard legacy integrationข้อมูลไม่พอ โมเดลแม่นยำไม่ถึงเกณฑ์ ข้อกำหนด PDPAAI project — too little data, accuracy below target, PDPA constraintsสภาพอากาศ ซัพพลายเออร์ส่งช้าConstruction / events — weather, late suppliers
+ Real-world exampleMany AI projects slip because data risk is overlooked. Listing 'insufficient data quality' in the register from day one, with a proof-of-concept response, surfaces it far earlier.
+ BenefitsSee problems before they happenBetter executive decisionsEvidence of risk managementWatch-outsDone once at kickoff onlyNo ownersGut-feel scoring
+ TipEvery risk needs a named owner, not a department.
+ Further readingWikipedia — Risk registeren.wikipedia.org
+ Related termsProject CharterRACI MatrixAI Project Management
+
+## Scrum — https://aobklab.com/glossary/scrum/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีScrumกรอบการทำงาน Agile ที่ส่งมอบงานเป็นรอบสั้น (Sprint) พร้อมบทบาทและพิธีที่ชัดเจน
+ คืออะไรScrum คือกรอบการทำงานแบบ Agile ที่นิยมที่สุด พัฒนาโดย Ken Schwaber และ Jeff Sutherland และสรุปไว้ใน Scrum Guide ทีมทำงานเป็นรอบสั้นเรียกว่า Sprint (ไม่เกิน 1 เดือน มักเป็น 1–3 สัปดาห์) และต้องได้งานที่ใช้ได้ทุกรอบองค์ประกอบหลักคือ 3 บทบาท: Product Owner (จัดลำดับความสำคัญ), Scrum Master (ช่วยให้ทีมทำงานได้ดี), Developers (ลงมือสร้าง) 5 กิจกรรม: Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective และ 3 สิ่งประดิษฐ์: Product Backlog, Sprint Backlog, Increment
+ ทำงานอย่างไร3 บทบาท (Product Owner, Scrum Master, Developers) 5 กิจกรรม และ 3 สิ่งประดิษฐ์Product Owner จัดลำดับ Product BacklogSprint Planning เลือกงานและตั้งเป้าหมายของรอบDaily Scrum 15 นาทีทุกวันเพื่อปรับแผนSprint Review โชว์งานให้ผู้มีส่วนได้ส่วนเสียRetrospective ทบทวนวิธีทำงานแล้วปรับปรุงรอบถัดไป
+ ใช้ในธุรกิจอย่างไรใช้พัฒนาซอฟต์แวร์และงานที่ความต้องการเปลี่ยนบ่อย
+ Use Case การใช้งานบริษัทซอฟต์แวร์ส่งมอบระบบให้ลูกค้าเป็นรอบ 2 สัปดาห์ธนาคารทีมพัฒนาแอปมือถือทีมการตลาดวางแคมเปญเป็นรอบสั้น
+ ตัวอย่างจากสถานการณ์จริงแผนงาน Agile แบบหลาย Release มักวาง Sprint ละประมาณ 21 วัน มี Stakeholder Review และ Strategy Meeting เป็นจุดตรวจระหว่างทาง ทำให้ลูกค้าเห็นงานจริงก่อนถึงวัน Release
+ ข้อดีลูกค้าเห็นงานเร็ว ให้ความเห็นได้ต่อเนื่องปรับตามความต้องการที่เปลี่ยนได้ทีมโปร่งใสและพัฒนาตัวเองทุกรอบข้อควรระวังทำพิธีครบแต่ไม่ส่งมอบงานจริงProduct Owner ไม่มีอำนาจตัดสินใจใช้กับสัญญาแบบราคาเหมาตายตัวโดยไม่ปรับ
+ ข้อแนะนำSprint Review ต้องโชว์ของที่ใช้ได้จริง ไม่ใช่สไลด์
+ บทความที่เกี่ยวข้องScrum Guides — The Scrum Guidescrumguides.orgWikipedia — Scrumen.wikipedia.org
+ คำที่เกี่ยวข้องAgileSprintUser Story
+
+Glossary blog · Projects & delivery · 3 min readScrumAn Agile framework delivering work in short sprints with clear roles and events.
+ What it isScrum, created by Ken Schwaber and Jeff Sutherland and defined in the Scrum Guide, is the most widely used Agile framework. Teams work in sprints of a month or less (often 1–3 weeks) and produce a usable increment every time.It has three accountabilities — product owner (priorities), Scrum Master (helps the team work well), developers (build) — five events: the sprint, sprint planning, daily scrum, sprint review and retrospective — and three artefacts: product backlog, sprint backlog and increment.
+ How it worksThree accountabilities, five events and three artefacts.The product owner orders the product backlogSprint planning selects work and sets the sprint goalA 15-minute daily scrum to adjust the planSprint review demos the increment to stakeholdersThe retrospective improves how the team works
+ How business uses itUsed for software and work with changing requirements.
+ Use casesส่งมอบระบบให้ลูกค้าเป็นรอบ 2 สัปดาห์Software firm — two-week deliveries to clientsทีมพัฒนาแอปมือถือBank — mobile app teamsวางแคมเปญเป็นรอบสั้นMarketing — campaigns in short cycles
+ Real-world exampleMulti-release Agile plans often use ~21-day sprints with stakeholder reviews and strategy meetings as checkpoints, so clients see real work before release day.
+ BenefitsEarly, continuous feedbackAdapts to changeTransparent, continuously improving teamsWatch-outsCeremonies without real deliveryPowerless product ownerForcing it into rigid fixed-price contracts
+ TipSprint reviews show working product, not slides.
+ Further readingScrum Guides — The Scrum Guidescrumguides.orgWikipedia — Scrumen.wikipedia.org
+ Related termsAgileSprintUser Story
+
+## Kanban — https://aobklab.com/glossary/kanban/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีKanbanระบบจัดการงานแบบมองเห็นได้ ด้วยบอร์ดและการจำกัดงานค้าง (WIP)
+ คืออะไรKanban มีรากจากระบบการผลิตของ Toyota และ David J. Anderson นำมาปรับใช้กับงานความรู้และซอฟต์แวร์ แนวคิดคือ ทำให้งานมองเห็นได้บนบอร์ด จำกัดงานที่ทำพร้อมกัน (WIP Limit) และปรับปรุงการไหลของงานให้ลื่นขึ้นเรื่อย ๆต่างจาก Scrum ตรงที่ไม่มีรอบ Sprint ตายตัว งานไหลเข้าออกต่อเนื่อง จึงเหมาะกับทีมซัพพอร์ต ทีม Service Delivery หรือทีมที่งานด่วนเข้ามาตลอด หลายทีมใช้ผสมกันเรียกว่า Scrumban
+ ทำงานอย่างไรแสดงงานบนบอร์ดเป็นคอลัมน์ตามขั้นตอน จำกัดจำนวนงานในแต่ละขั้น และวัด Lead Timeวาดบอร์ดตามขั้นตอนจริง เช่น To Do, In Progress, Review, Doneใส่งานทุกชิ้นเป็นการ์ดกำหนด WIP Limit ในแต่ละคอลัมน์ดึงงานใหม่เมื่อมีที่ว่าง (Pull) ไม่ใช่ผลักเข้าไปวัด Lead Time และ Throughput แล้วปรับปรุงคอขวด
+ ใช้ในธุรกิจอย่างไรเหมาะกับงานที่เข้ามาต่อเนื่อง เช่น งานบริการ งานซัพพอร์ต
+ Use Case การใช้งานทีมซัพพอร์ตจัดการ Ticket ของลูกค้าทีม Service Deliveryติดตามงานแก้ไขและ Change Requestทีม HRติดตามการสรรหาผู้สมัครแต่ละขั้นทีมคอนเทนต์ไอเดีย เขียน ตรวจ เผยแพร่
+ ตัวอย่างจากสถานการณ์จริงทีมที่เริ่มจำกัด WIP มักพบว่างานเสร็จเร็วขึ้นทั้งที่ทำพร้อมกันน้อยลง เพราะลดการสลับงานไปมาและงานที่ค้างรอตรวจ
+ ข้อดีเห็นสถานะงานทั้งหมดทันทีเจอคอขวดง่ายเริ่มใช้ได้ทันทีกับกระบวนการเดิมข้อควรระวังมีบอร์ดแต่ไม่จำกัด WIPการ์ดเก่าค้างไม่มีใครเก็บไม่มีการวัดผลเพื่อปรับปรุง
+ ข้อแนะนำจำกัด WIP คือหัวใจ ไม่ใช่แค่มีบอร์ด
+ บทความที่เกี่ยวข้องWikipedia — Kanban (development)en.wikipedia.orgAtlassian — What is Kanban?atlassian.com
+ คำที่เกี่ยวข้องAgileLean Software DevelopmentScrum
+
+Glossary blog · Projects & delivery · 3 min readKanbanA visual work-management method using boards and work-in-progress (WIP) limits.
+ What it isKanban comes from Toyota's production system and was adapted for knowledge work by David J. Anderson. Make work visible on a board, limit work in progress and keep improving flow.Unlike Scrum there are no fixed sprints; work flows continuously, which suits support and service-delivery teams with constant urgent requests. Many teams blend the two as Scrumban.
+ How it worksShow work in columns by stage, limit work per stage and measure lead time.Map real stages: to do, in progress, review, donePut every item on a cardSet WIP limits per columnPull new work only when there's capacityMeasure lead time and throughput; fix bottlenecks
+ How business uses itSuits continuous flow work such as service and support.
+ Use casesจัดการ Ticket ของลูกค้าSupport — customer ticketsติดตามงานแก้ไขและ Change RequestService delivery — fixes and change requestsติดตามการสรรหาผู้สมัครแต่ละขั้นHR — candidates through hiring stagesไอเดีย เขียน ตรวจ เผยแพร่Content — idea, draft, review, publish
+ Real-world exampleTeams that start limiting WIP often finish faster while doing less at once — less context switching and fewer items stuck waiting for review.
+ BenefitsInstant visibilityBottlenecks are obviousStart with your current processWatch-outsA board without WIP limitsStale cards nobody clearsNo metrics for improvement
+ TipWIP limits are the heart — not just the board.
+ Further readingWikipedia — Kanban (development)en.wikipedia.orgAtlassian — What is Kanban?atlassian.com
+ Related termsAgileLean Software DevelopmentScrum
+
+## User Story — https://aobklab.com/glossary/user-story/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีUser Storyการเขียนความต้องการจากมุมผู้ใช้ สั้น ๆ ว่าใครต้องการอะไร เพื่ออะไร
+ คืออะไรUser Story คือวิธีเขียนความต้องการแบบสั้น เน้นคุณค่าที่ผู้ใช้ได้ แทนการเขียนสเปกยาว รูปแบบมาตรฐานคือ 'ในฐานะ [ผู้ใช้] ฉันต้องการ [ทำสิ่งนี้] เพื่อ [ได้ประโยชน์นี้]' และมีเกณฑ์การยอมรับ (Acceptance Criteria) ซึ่งนิยมเขียนแบบ Given–When–ThenStory ที่ดีควรผ่านเกณฑ์ INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable ส่วน Story ใหญ่เกินไปเรียกว่า Epic ต้องแตกเป็น Story ย่อยก่อนนำเข้า Sprint
+ ทำงานอย่างไรรูปแบบ 'ในฐานะ [ผู้ใช้] ฉันต้องการ [สิ่งที่ทำ] เพื่อ [ประโยชน์]' พร้อมเกณฑ์การยอมรับระบุผู้ใช้และเป้าหมายของเขาเขียน Story ตามรูปแบบมาตรฐานเขียนเกณฑ์การยอมรับแบบ Given–When–Thenประมาณขนาดกับทีม และแตกถ้าใหญ่เกินไปProduct Owner จัดลำดับใน Backlog
+ ใช้ในธุรกิจอย่างไรใช้เป็นหน่วยงานใน Product Backlog ของทีม Agile
+ Use Case การใช้งานแอปประกัน'ในฐานะผู้เอาประกัน ฉันต้องการส่งเอกสารเคลมใน LINE เพื่อไม่ต้องไปสาขา'ระบบ HR'ในฐานะหัวหน้า ฉันต้องการอนุมัติลาในมือถือ เพื่อไม่ให้งานค้าง'แอปธนาคาร'ในฐานะลูกค้า ฉันต้องการตั้งเตือนบิล เพื่อไม่จ่ายช้า'
+ ตัวอย่างจากสถานการณ์จริงทีมที่เปลี่ยนจากการเขียนความต้องการว่า 'ระบบต้องมีปุ่มอัปโหลด' เป็น User Story ที่บอกเหตุผล มักได้ทางออกที่ดีกว่า เช่น ให้ AI อ่านเอกสารอัตโนมัติด้วย OCR แทนการให้ลูกค้ากรอกเอง
+ ข้อดีทีมเข้าใจเหตุผลของงานสั้น แก้ไขง่ายทดสอบได้ชัดด้วยเกณฑ์การยอมรับข้อควรระวังเขียนเป็นงานเทคนิคแทนคุณค่าผู้ใช้ไม่มีเกณฑ์การยอมรับStory ใหญ่เกินจบในรอบเดียว
+ ข้อแนะนำทุก Story ต้องมีเกณฑ์การยอมรับที่ทดสอบได้
+ บทความที่เกี่ยวข้องWikipedia — User storyen.wikipedia.orgAtlassian — User storiesatlassian.com
+ คำที่เกี่ยวข้องScrumSprintTOR / BRS
+
+Glossary blog · Projects & delivery · 3 min readUser StoryA short requirement from the user's view: who wants what, and why.
+ What it isA user story is a short requirement focused on user value rather than a long specification: 'As a [user], I want [action] so that [benefit]', with acceptance criteria often written as Given–When–Then.Good stories follow INVEST — independent, negotiable, valuable, estimable, small, testable. Stories too big for a sprint are epics and must be split first.
+ How it worksFormat: 'As a [user], I want [action] so that [benefit]', plus acceptance criteria.Identify the user and their goalWrite the story in the standard formatAdd Given–When–Then acceptance criteriaEstimate with the team; split if too bigThe product owner orders it in the backlog
+ How business uses itThe unit of work in an Agile product backlog.
+ Use cases'ในฐานะผู้เอาประกัน ฉันต้องการส่งเอกสารเคลมใน LINE เพื่อไม่ต้องไปสาขา'Insurance app — 'As a policyholder, I want to submit claim documents in LINE so I don't visit a branch''ในฐานะหัวหน้า ฉันต้องการอนุมัติลาในมือถือ เพื่อไม่ให้งานค้าง'HR system — 'As a manager, I want to approve leave on mobile so nothing gets stuck''ในฐานะลูกค้า ฉันต้องการตั้งเตือนบิล เพื่อไม่จ่ายช้า'Banking app — 'As a customer, I want bill reminders so I'm never late'
+ Real-world exampleTeams that move from 'the system must have an upload button' to stories stating the why often find better solutions — such as OCR reading documents automatically instead of manual entry.
+ BenefitsThe team understands the whyShort and easy to changeClearly testableWatch-outsTechnical tasks disguised as storiesNo acceptance criteriaStories too big for one sprint
+ TipEvery story needs testable acceptance criteria.
+ Further readingWikipedia — User storyen.wikipedia.orgAtlassian — User storiesatlassian.com
+ Related termsScrumSprintTOR / BRS
+
+## Kaizen — https://aobklab.com/glossary/kaizen/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีKaizenการปรับปรุงทีละน้อยอย่างต่อเนื่อง โดยทุกคนในองค์กรมีส่วนร่วม
+ คืออะไรKaizen เป็นคำญี่ปุ่น แปลว่า 'เปลี่ยนให้ดีขึ้น' เป็นหัวใจของระบบการผลิตแบบ Toyota และแนวคิด Lean แนวคิดคือ การปรับปรุงไม่จำเป็นต้องเป็นโครงการใหญ่ แต่เป็นการแก้เล็ก ๆ อย่างต่อเนื่องทุกวัน จากคนที่อยู่หน้างานซึ่งรู้ปัญหาดีที่สุดเครื่องมือคู่กันคือวงจร PDCA และการไปดูของจริงที่หน้างาน (Gemba) ในงานซอฟต์แวร์ Kaizen ปรากฏในรูป Sprint Retrospective ที่ทีมทบทวนและปรับวิธีทำงานทุกรอบ
+ ทำงานอย่างไรใช้วงจร PDCA (Plan–Do–Check–Act) แก้ปัญหาจากหน้างานจริงทีละเรื่องเลือกปัญหาเล็กที่เจอบ่อยในงานจริงPlan — หาสาเหตุและวางวิธีแก้Do — ลองทำในวงเล็กCheck — วัดผลเทียบก่อนหลังAct — ถ้าได้ผล ทำเป็นมาตรฐาน แล้วหาเรื่องถัดไป
+ ใช้ในธุรกิจอย่างไรใช้ลดความสูญเปล่าในโรงงาน สำนักงาน และทีมพัฒนาซอฟต์แวร์
+ Use Case การใช้งานสำนักงานลดขั้นตอนอนุมัติเอกสารที่ไม่จำเป็นทีมพัฒนาลดเวลา Deploy ด้วยการทำอัตโนมัติงานบริการปรับสคริปต์ตอบลูกค้าจากคำถามที่พบบ่อย
+ ตัวอย่างจากสถานการณ์จริงองค์กรที่ให้พนักงานเสนอไอเดีย Kaizen สัปดาห์ละเรื่องเล็ก ๆ มักเห็นผลสะสมมากกว่าโครงการปรับปรุงใหญ่ปีละครั้ง และยังสร้างวัฒนธรรมที่ทุกคนกล้าพูดถึงปัญหา
+ ข้อดีต้นทุนต่ำ เริ่มได้ทันทีพนักงานมีส่วนร่วมผลสะสมระยะยาวข้อควรระวังทำเป็นแคมเปญแล้วหายไปไม่วัดผลก่อนหลังผู้บริหารไม่สนับสนุนข้อเสนอ
+ ข้อแนะนำเริ่มจากปัญหาเล็กที่ทำได้ทันที แล้วทำให้เป็นนิสัย
+ บทความที่เกี่ยวข้องWikipedia — Kaizenen.wikipedia.org
+ คำที่เกี่ยวข้องLean Software DevelopmentValue Stream MappingKanban
+
+Glossary blog · Projects & delivery · 3 min readKaizenContinuous small improvements with everyone involved.
+ What it isKaizen is Japanese for 'change for the better' and sits at the heart of the Toyota Production System and Lean. Improvement needn't be a big project — it's small, continuous change every day from the people closest to the work.Its companions are the PDCA cycle and going to see the real place of work (gemba). In software, Kaizen shows up as the sprint retrospective.
+ How it worksUse PDCA (plan–do–check–act) to fix real problems one at a time.Pick a small, frequent real problemPlan — find the cause and a fixDo — try it smallCheck — measure before and afterAct — standardise if it works, then pick the next
+ How business uses itCuts waste in factories, offices and software teams.
+ Use casesลดขั้นตอนอนุมัติเอกสารที่ไม่จำเป็นOffice — remove unnecessary approval stepsลดเวลา Deploy ด้วยการทำอัตโนมัติDev team — automate deploymentปรับสคริปต์ตอบลูกค้าจากคำถามที่พบบ่อยService — refine scripts from common questions
+ Real-world exampleOrganisations where staff propose one small Kaizen a week often see more cumulative gain than one big annual improvement programme — and build a culture where problems get raised.
+ BenefitsLow cost, start nowEngages staffCompounding gainsWatch-outsA campaign that fadesNo before/after measurementManagement ignores suggestions
+ TipStart with small fixes you can do today; make it a habit.
+ Further readingWikipedia — Kaizenen.wikipedia.org
+ Related termsLean Software DevelopmentValue Stream MappingKanban
+
+## Value Stream Mapping — https://aobklab.com/glossary/value-stream-mapping/
+
+บล็อกคำศัพท์ · บริหารโครงการและการส่งมอบ · อ่าน 3 นาทีValue Stream Mappingแผนภาพการไหลของงานตั้งแต่ต้นจนส่งมอบ เพื่อหาความสูญเปล่าและเวลารอ
+ คืออะไรValue Stream Mapping (VSM) เป็นเครื่องมือ Lean ที่มีรากจาก Toyota ใช้วาดการไหลของงานและข้อมูลตั้งแต่ลูกค้าร้องขอจนได้รับสินค้าหรือบริการ แยกให้เห็นว่าขั้นตอนไหนสร้างคุณค่า และขั้นตอนไหนเป็นความสูญเปล่าตัวเลขสำคัญคือ Lead Time (เวลาทั้งหมดที่ลูกค้ารอ) เทียบกับ Process Time (เวลาที่ทำงานจริง) หลายกระบวนการพบว่าเวลาทำงานจริงเป็นสัดส่วนเล็กมากของเวลาทั้งหมด ที่เหลือคือการรอคิว รออนุมัติ หรือส่งต่อระหว่างทีม
+ ทำงานอย่างไรวาดทุกขั้นตอน ใส่เวลาทำงานจริงและเวลารอ แล้วหาจุดที่ไม่สร้างคุณค่าเลือกกระบวนการและขอบเขต เช่น จากรับ Change Request จนขึ้นระบบจริงเดินดูของจริงและวาดทุกขั้นตอนใส่ Process Time และ Wait Time ของแต่ละขั้นหาความสูญเปล่า: รอ ทำซ้ำ ส่งต่อ ตรวจซ้ำวาดแผนภาพอนาคต (Future State) แล้ววางแผน Kaizen
+ ใช้ในธุรกิจอย่างไรใช้ปรับกระบวนการส่งมอบซอฟต์แวร์ การอนุมัติ และบริการลูกค้า
+ Use Case การใช้งานทีมซอฟต์แวร์ลดเวลาจากเขียนโค้ดเสร็จถึงขึ้นระบบจริงธนาคารลดเวลาอนุมัติสินเชื่อประกันภัยลดเวลาพิจารณาเคลมHRลดเวลาจากเปิดตำแหน่งถึงพนักงานเริ่มงาน
+ ตัวอย่างจากสถานการณ์จริงเมื่อวาด VSM ของกระบวนการ Release ซอฟต์แวร์ ทีมจำนวนมากพบว่าเวลาส่วนใหญ่หมดไปกับการรอทดสอบและรออนุมัติขึ้นระบบ ไม่ใช่การเขียนโค้ด การทำทดสอบอัตโนมัติและปรับขั้นตอนอนุมัติจึงได้ผลมากกว่าการเร่งให้นักพัฒนาเขียนเร็วขึ้น
+ ข้อดีเห็นภาพรวมทั้งกระบวนการชี้จุดที่ควรปรับได้แม่นยำมีตัวเลขเทียบก่อนหลังข้อควรระวังวาดจากความเข้าใจ ไม่ได้ดูของจริงวาดแล้วไม่ลงมือปรับขอบเขตใหญ่เกินจนวาดไม่จบ
+ ข้อแนะนำส่วนใหญ่เวลาหายไปกับการรอ ไม่ใช่การทำงาน
+ บทความที่เกี่ยวข้องWikipedia — Value-stream mappingen.wikipedia.org
+ คำที่เกี่ยวข้องKaizenLean Software DevelopmentKanban
+
+Glossary blog · Projects & delivery · 3 min readValue Stream MappingA map of how work flows from request to delivery, exposing waste and waiting.
+ What it isValue stream mapping is a Lean tool from Toyota that maps work and information flow from customer request to delivery, separating value-adding steps from waste.The key numbers are lead time (everything the customer waits) versus process time (actual work). Many processes find real work is a tiny share of the total — the rest is queues, approvals and hand-offs.
+ How it worksDraw every step with process time and wait time, then find what adds no value.Pick a process, e.g. change request to productionWalk the process and draw every stepAdd process and wait time per stepFind waste: waiting, rework, hand-offs, double checksDraw the future state and plan Kaizen
+ How business uses itImproves software delivery, approvals and customer service.
+ Use casesลดเวลาจากเขียนโค้ดเสร็จถึงขึ้นระบบจริงSoftware — shorten code-complete to productionลดเวลาอนุมัติสินเชื่อBank — faster loan approvalลดเวลาพิจารณาเคลมInsurer — faster claimsลดเวลาจากเปิดตำแหน่งถึงพนักงานเริ่มงานHR — time from opening to start date
+ Real-world exampleWhen teams map their release process, most time usually goes to waiting for testing and deployment approval, not coding — so test automation and leaner approvals help more than pushing developers to code faster.
+ BenefitsEnd-to-end viewPinpoints what to fixBefore/after numbersWatch-outsMapped from assumptions, not realityMapped but not acted onScope too big to finish
+ TipMost time is lost waiting, not working.
+ Further readingWikipedia — Value-stream mappingen.wikipedia.org
+ Related termsKaizenLean Software DevelopmentKanban
+
 ## FinTech — https://aobklab.com/topics/fintech/
 
 หัวข้อความรู้ · การเงินดิจิทัลFinTechการนำเทคโนโลยีมาเปลี่ยนวิธีให้บริการทางการเงิน ตั้งแต่การชำระเงิน การเปิดบัญชี การลงทุน ไปจนถึงสินเชื่อ ให้เร็วขึ้น ถูกลง และเข้าถึงคนได้มากขึ้น
