@@ -11,7 +11,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-PFgHiO9qIenZA0/7mfZJ7yaigEajjsv8HZn4Cmwpudk=' 'sha256-EYln87fhguExJxFSYhXOSM+estOUFCuiB2impxiDPwI='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-PFgHiO9qIenZA0/7mfZJ7yaigEajjsv8HZn4Cmwpudk=' 'sha256-uRdztHfHNPj23o4LTGbCFCqaNLraRK6l9lqndJ2D//o='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -416,7 +416,7 @@ body.reading>header,body.reading>section:not(#post){display:none}
 :root[data-theme=light] .course,:root[data-theme=light] .course.new,:root[data-theme=light] .ctc{background:#fff;border-color:#dbe3f1;color:#0b1630}
 :root[data-theme=light] .course .tag{color:#1d4ed8}:root[data-theme=light] .course .tag em{background:#1d4ed8;color:#fff}
 :root[data-theme=light] .course p{color:#3a4560!important}:root[data-theme=light] .fmt{border-color:#cfd9ea;color:#3a4560}
-:root[data-theme=light] .newhead{border-color:#dbe3f1}
+:root[data-theme=light] .taughth{border-color:#dbe3f1}
 :root[data-theme=light] .filters.dk button{background:#fff;color:#1b2747;border-color:#cfd9ea}:root[data-theme=light] .filters.dk button[aria-pressed=true]{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
 :root[data-theme=light] .mods{background:#f1f5fd}:root[data-theme=light] .mods summary{color:#1d4ed8}:root[data-theme=light] .mods ol{color:#3a4560}
 :root[data-theme=light] .ctc .tag{color:#0f8a67}:root[data-theme=light] .ctc small{color:#566079}:root[data-theme=light] .ctc:hover{border-color:#14a37a}
@@ -598,7 +598,7 @@ body.mnopen{overflow:hidden}
 .course{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:20px 22px;background:rgba(255,255,255,.06)}
 .course .tag{font-size:13px;font-weight:600;color:#9dbbff;margin-bottom:6px}
 .course .org{font-size:14.5px;margin-top:4px}
-.newhead{margin:44px 0 0;padding-top:30px;border-top:1px solid rgba(255,255,255,.16)}
+.newhead{margin:28px 0 0}.taughth{padding-top:30px;border-top:1px solid rgba(255,255,255,.16)}.hotb{margin-left:6px;padding:2px 8px;border-radius:999px;background:#ffd166;color:#3a2a00;font-size:11px;font-weight:800}
 .course.new{background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border-color:rgba(159,216,255,.35)}
 .course .tag em{font-style:normal;margin-left:6px;padding:1px 8px;border-radius:999px;background:#9fd8ff;color:#0a2580;font-size:12px}
 .fmt{display:inline-block;font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.25)}
@@ -809,11 +809,12 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
   <div class="eyebrow" style="color:#7fe3bd"><span data-l="th">เรียนเชิงลึก</span><span data-l="en">Go deeper</span></div>
   <h2 style="color:#fff"><span data-l="th">หลักสูตรและวิชาที่สอน</span><span data-l="en">Courses and classes</span></h2>
   <p class="mute"><span data-l="th">สอนจากโครงการจริงกับธนาคาร บริษัทประกัน และ SME</span><span data-l="en">Taught from real projects with banks, insurers and SMEs.</span></p>
-  <div class="courses" id="courses"></div>
   <div class="newhead"><h3 style="color:#fff;font-size:24px"><span data-l="th">หลักสูตรใหม่สำหรับปี 2027</span><span data-l="en">New programmes for 2027</span></h3>
   <p class="mute" style="margin:6px 0 0"><span data-l="th">ออกแบบจากความเชี่ยวชาญโดยตรง จัดเป็นเส้นทางการเรียนรู้ ตั้งแต่กลยุทธ์ระดับผู้บริหาร AI ในองค์กร การพัฒนาและส่งมอบซอฟต์แวร์ ไปจนถึงการประยุกต์ในธุรกิจ กดดูโครงสร้างหลักสูตรของแต่ละวิชาได้</span><span data-l="en">Designed straight from my expertise and arranged as learning tracks — executive strategy, AI in the organisation, software development and delivery, and business applications. Open any course to see its outline.</span></p></div>
   <div class="filters dk" id="nf"></div>
   <div class="courses" id="newc"></div>
+  <h3 class="taughth" style="color:#fff;font-size:24px;margin:44px 0 14px"><span data-l="th">วิชาที่เคยสอนและบรรยาย</span><span data-l="en">Courses already taught</span></h3>
+  <div class="courses" id="courses"></div>
 </div></section>
 
 <section class="band pg" id="about" style="background:var(--card)"><div class="wrap"><a class="back pback" href="#top">← <span data-l="th">หน้าแรก</span><span data-l="en">Home</span></a>
@@ -1431,7 +1432,7 @@ const C=[[T("มหาวิทยาลัย","University"),"Financial and Ins
  [T("คอร์สออนไลน์","Online course"),T("ปรับกลยุทธ์การตลาดให้มีประสิทธิภาพด้วย CRM","Sharper marketing strategy with CRM"),"FutureSkill"],
  [T("เวิร์กช็อป","Workshop"),"CRM Design · From Pipeline Data to Sales Performance",T("Business 10X Productivity · พ.ย. 2569","Business 10X Productivity · Nov 2026")]];
 const HOT=[["AI for Business","AI สำหรับธุรกิจ","AI for Business"],["AI Project Management","AI สำหรับการบริหารโครงการ","AI for Project Management"],["Strategic Technology","กลยุทธ์เทคโนโลยีและ AI สำหรับผู้บริหาร","Technology & AI Strategy for Executives"],["AI Governance","ธรรมาภิบาล AI (AI Governance)","AI Governance"]];
-document.getElementById('courses').innerHTML=HOT.map(h=>`<a class="course hot" href="#nc-${h[0].toLowerCase().replace(/[^a-z0-9]+/g,'-')}"><div class="tag">${T('หลักสูตรแนะนำ','Featured')} <em>2027</em></div><h3>${T(h[1],h[2])}</h3><div class="org">${T('เปิดรับจัดอบรม Onsite และออนไลน์ · ดูโครงสร้างหลักสูตร →','Open for in-house training, onsite or online · see the outline →')}</div></a>`).join('')+C.map(c=>`<div class="course"><div class="tag">${c[0]}</div><h3>${c[1]}</h3><div class="org">${c[2]}</div></div>`).join('');
+document.getElementById('courses').innerHTML=C.map(c=>`<div class="course"><div class="tag">${c[0]}</div><h3>${c[1]}</h3><div class="org">${c[2]}</div></div>`).join('');
 
 const TR={lead:["ผู้นำและกลยุทธ์","Leadership & strategy"],ai:["AI สำหรับองค์กร","AI in the organisation"],del:["การพัฒนาและส่งมอบ","Development & delivery"],biz:["ธุรกิจและอุตสาหกรรม","Business & industry"]};
 // [track, tag, titleTH, titleEN, audienceTH, audienceEN, outcomeTH, outcomeEN, formatTH, formatEN, [[moduleTH,moduleEN]...]]
@@ -1463,7 +1464,7 @@ const NC=[
 const nf=document.getElementById('nf'),nc=document.getElementById('newc');let tf='all';
 nf.innerHTML=[["all",T("ทุกเส้นทาง","All tracks")],...Object.entries(TR).map(([k,v])=>[k,T(v[0],v[1])])].map(c=>`<button type="button" data-t="${c[0]}" aria-pressed="${c[0]=='all'}">${c[1]}</button>`).join('');
 const showNC=()=>{nf.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==tf));
- nc.innerHTML=NC.filter(c=>tf=='all'||c[0]==tf).map(c=>`<div class="course new" id="nc-${c[1].toLowerCase().replace(/[^a-z0-9]+/g,'-')}"><div class="tag">${c[1]} <em>2027</em></div><h3>${T(c[2],c[3])}</h3>
+ const HK=HOT.map(h=>h[0]);nc.innerHTML=NC.filter(c=>tf=='all'||c[0]==tf).sort((x,y)=>(HK.includes(x[1])?HK.indexOf(x[1]):99)-(HK.includes(y[1])?HK.indexOf(y[1]):99)).map(c=>`<div class="course new${HK.includes(c[1])?' hot':''}" id="nc-${c[1].toLowerCase().replace(/[^a-z0-9]+/g,'-')}"><div class="tag">${c[1]} <em>2027</em>${HK.includes(c[1])?` <b class="hotb">★ ${T('แนะนำ','Featured')}</b>`:''}</div><h3>${T(c[2],c[3])}</h3>
  <div class="org" style="margin:4px 0 8px">${T("เส้นทาง: ","Track: ")}${T(TR[c[0]][0],TR[c[0]][1])} · ${T("เหมาะสำหรับ: ","For: ")}${T(c[4],c[5])}</div>
  <p style="font-size:15px;margin:0 0 10px;color:#dfe7ff">${T(c[6],c[7])}</p>
  <details class="mods"><summary>${T("โครงสร้างหลักสูตร","Course outline")}</summary><ol>${c[10].map(m=>`<li>${T(m[0],m[1])}</li>`).join('')}</ol></details>
