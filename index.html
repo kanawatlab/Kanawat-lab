@@ -11,7 +11,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-NRnEqZRKOFL5H6TjT8HenG3WKNf1yyhdUF2emg1l0bM=' 'sha256-puq/h4p35+uXUK6wDIp1lb+NUli5nlivtu6gkh4RNC8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-NRnEqZRKOFL5H6TjT8HenG3WKNf1yyhdUF2emg1l0bM=' 'sha256-7TMPvkO8+3Lg0cCkmpT8qnkFhZ6wdi68QO1RcIeZtVM='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -1164,7 +1164,7 @@ const showL=id=>{const x=L.find(l=>l.id==id)||L[0];
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showL(b.id.slice(2))});les.addEventListener('click',e=>{const b=e.target.closest('.lmb');if(!b)return;const l=b.closest('.lesson'),on=l.classList.toggle('open');b.setAttribute('aria-expanded',on);b.innerHTML=on?T('ซ่อน ▴','Hide ▴'):T('ดูเหตุผลและตัวอย่าง ▾','Why it matters & example ▾')});
 tabs.addEventListener('keydown',e=>{const bs=[...tabs.querySelectorAll('button')],i=bs.findIndex(b=>b.getAttribute('aria-selected')=='true');let n=i;if(e.key=='ArrowRight')n=(i+1)%bs.length;if(e.key=='ArrowLeft')n=(i-1+bs.length)%bs.length;if(n!=i){bs[n].focus();showL(bs[n].id.slice(2))}});
 showL('strategy');
-const EXP=[["Strategic Technology","Strategic Technology","#learn","strategy"],["AI สำหรับธุรกิจ","AI for Business","#learn","ai"],["AI Project Management","AI Project Management","#blog-ai-project-management"],["FinTech","FinTech","#learn","fintech"],["InsurTech","InsurTech","#learn","insurtech"],["CRM & Sales Pipeline","CRM & Sales Pipeline","#learn","crm"],["ISO/IEC 27001","ISO/IEC 27001","#blog-iso-27001"]];
+const EXP=[["Strategic Technology","Strategic Technology","#learn","strategy"],["AI สำหรับธุรกิจ","AI for Business","#learn","ai"],["AI Project Management","AI Project Management","#blog-ai-project-management"],["FinTech","FinTech","#learn","fintech"],["InsurTech","InsurTech","#learn","insurtech"],["CRM & Sales Pipeline","CRM & Sales Pipeline","#learn","crm"],["ISO/IEC 29110","ISO/IEC 29110","#blog-iso-29110"],["ISO/IEC 27001","ISO/IEC 27001","#blog-iso-27001"]];
 {const ch=x=>`<a href="${x[2]}"${x[3]?` data-id="${x[3]}"`:''}>${T(x[0],x[1])}</a>`,dup=h=>h+h.replace(/<a /g,'<a tabindex="-1" aria-hidden="true" '),r1=EXP.map(ch).join('');
  document.getElementById('chips').innerHTML=`<div class="mq"><div class="mqt">${dup(r1)}</div></div>`}
 document.getElementById('chips').addEventListener('click',e=>{const a=e.target.closest('a');if(a&&a.dataset.id)showL(a.dataset.id)});
