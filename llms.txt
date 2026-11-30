@@ -49,6 +49,7 @@ Also known as / ชื่อที่ใช้: กณวรรธน์ กล�
 - From Business Idea to Prototype with AI (จากไอเดียสู่ต้นแบบธุรกิจด้วย AI): Test a business idea fast with an AI-built prototype — no coding — and pitch it so leaders or investors can see it
 
 ## Glossary / คำศัพท์
+- [ISO/IEC 29110](https://aobklab.com/glossary/iso-iec-29110/): 100 terms on the software process standard for very small entities (VSEs) — profiles, PM and SI processes, work products, roles and certification. — คำศัพท์ ISO/IEC 29110 ครบ 100 คำ
 - [Technology Roadmap](https://aobklab.com/glossary/technology-roadmap/): A plan sequencing technology investments against business goals. — แผนลำดับการลงทุนเทคโนโลยีที่ผูกกับเป้าหมายธุรกิจ
 - [Build vs Buy](https://aobklab.com/glossary/build-vs-buy/): Choosing whether to build a system, buy one, or partner. — การตัดสินใจระหว่างพัฒนาระบบเอง ซื้อสำเร็จรูป หรือร่วมมือกับพันธมิตร
 - [Digital Transformation](https://aobklab.com/glossary/digital-transformation/): Reshaping processes, business models and culture with digital technology. — การปรับกระบวนการ โมเดลธุรกิจ และวัฒนธรรมองค์กรด้วยเทคโนโลยีดิจิทัล
