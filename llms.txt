@@ -54,6 +54,11 @@ Also known as / ชื่อที่ใช้: กณวรรธน์ กล�
 - [Digital ID](https://aobklab.com/glossary/digital-identity/): 50 terms on digital identity — IdP/RP, ThaID, IAM, MFA, passkeys, OpenID Connect, PKI and verifiable credentials. — คำศัพท์ Digital ID 50 คำ
 - [ISO/IEC 27001](https://aobklab.com/glossary/isms/): 100 terms on the information security management standard (ISO/IEC 27001:2022) — ISMS, clauses 4–10, Annex A controls, risk and certification. — คำศัพท์ ISO/IEC 27001 ครบ 100 คำ
 - [ISO/IEC 29110](https://aobklab.com/glossary/iso-iec-29110/): 100 terms on the software process standard for very small entities (VSEs) — profiles, PM and SI processes, work products, roles and certification. — คำศัพท์ ISO/IEC 29110 ครบ 100 คำ
+- [Cloud & DevOps](https://aobklab.com/glossary/iaas/): 61 terms on cloud service models, Kubernetes, IaC, CI/CD, SRE, observability and FinOps. — คำศัพท์ Cloud และ DevOps 61 คำ
+- [Generative AI & LLMs](https://aobklab.com/glossary/transformer/): 58 terms on how LLMs work, prompting, RAG retrieval, evals, AI security and enterprise AI operations. — คำศัพท์ Generative AI 58 คำ
+- [Product Management](https://aobklab.com/glossary/product-manager/): 55 terms on product discovery, prioritisation, growth metrics and SaaS pricing. — คำศัพท์ Product Management 55 คำ
+- [Payments](https://aobklab.com/glossary/issuer/): 46 terms on card payments, settlement, PCI DSS, fraud and cross-border payments. — คำศัพท์ระบบชำระเงิน 46 คำ
+- [Digital & AI Leadership](https://aobklab.com/glossary/caio/): 44 terms on AI strategy, operating models, executive communication and workforce reskilling. — คำศัพท์ผู้นำดิจิทัลและ AI 44 คำ
 - [Technology Roadmap](https://aobklab.com/glossary/technology-roadmap/): A plan sequencing technology investments against business goals. — แผนลำดับการลงทุนเทคโนโลยีที่ผูกกับเป้าหมายธุรกิจ
 - [Build vs Buy](https://aobklab.com/glossary/build-vs-buy/): Choosing whether to build a system, buy one, or partner. — การตัดสินใจระหว่างพัฒนาระบบเอง ซื้อสำเร็จรูป หรือร่วมมือกับพันธมิตร
 - [Digital Transformation](https://aobklab.com/glossary/digital-transformation/): Reshaping processes, business models and culture with digital technology. — การปรับกระบวนการ โมเดลธุรกิจ และวัฒนธรรมองค์กรด้วยเทคโนโลยีดิจิทัล
