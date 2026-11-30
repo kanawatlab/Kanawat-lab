@@ -49,6 +49,9 @@ Also known as / ชื่อที่ใช้: กณวรรธน์ กล�
 - From Business Idea to Prototype with AI (จากไอเดียสู่ต้นแบบธุรกิจด้วย AI): Test a business idea fast with an AI-built prototype — no coding — and pitch it so leaders or investors can see it
 
 ## Glossary / คำศัพท์
+- [PDPA](https://aobklab.com/glossary/personal-data/): 50 terms on Thailand's Personal Data Protection Act — roles, lawful bases, data subject rights, breach notification and cross-border transfer. — คำศัพท์ PDPA 50 คำ
+- [eKYC](https://aobklab.com/glossary/know-your-customer/): 50 terms on electronic know-your-customer — identity proofing, IAL, NDID, biometrics, liveness, deepfake and AML/CDD. — คำศัพท์ eKYC 50 คำ
+- [Digital ID](https://aobklab.com/glossary/digital-identity/): 50 terms on digital identity — IdP/RP, ThaID, IAM, MFA, passkeys, OpenID Connect, PKI and verifiable credentials. — คำศัพท์ Digital ID 50 คำ
 - [ISO/IEC 27001](https://aobklab.com/glossary/isms/): 100 terms on the information security management standard (ISO/IEC 27001:2022) — ISMS, clauses 4–10, Annex A controls, risk and certification. — คำศัพท์ ISO/IEC 27001 ครบ 100 คำ
 - [ISO/IEC 29110](https://aobklab.com/glossary/iso-iec-29110/): 100 terms on the software process standard for very small entities (VSEs) — profiles, PM and SI processes, work products, roles and certification. — คำศัพท์ ISO/IEC 29110 ครบ 100 คำ
 - [Technology Roadmap](https://aobklab.com/glossary/technology-roadmap/): A plan sequencing technology investments against business goals. — แผนลำดับการลงทุนเทคโนโลยีที่ผูกกับเป้าหมายธุรกิจ
