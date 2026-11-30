@@ -11,7 +11,7 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <meta name="theme-color" content="#1d4ed8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-PFgHiO9qIenZA0/7mfZJ7yaigEajjsv8HZn4Cmwpudk=' 'sha256-VHmBL1O71tNk7UKo7cmLMkaRxI7acAg6jLYHcM5rejg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-PFgHiO9qIenZA0/7mfZJ7yaigEajjsv8HZn4Cmwpudk=' 'sha256-NW6QRvXhX2Nn01albXOpQnGDD5a1Nb/3SxjPceOTryo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://aobklab.com/">
 <meta property="og:url" content="https://aobklab.com/">
 <meta property="og:site_name" content="AOBKLAB">
@@ -1172,7 +1172,7 @@ const BX={};
 
 
 
-const GX="/data/gx.8905352a5a.json";let gxs=0;const gx=()=>{if(!GX||gxs)return;gxs=1;fetch(GX).then(r=>r.json()).then(o=>{for(const k in o){if(o[k].b&&byId[k])byId[k].splice(5,6,...o[k].b)}Object.assign(BX,o);gxs=2;const hh=location.hash.replace(/^#blog-/,'');if(location.hash.startsWith('#blog-')&&byId[hh])showPost(hh)}).catch(()=>{gxs=0})};
+const GX="/data/gx.0326213270.json";let gxs=0;const gx=()=>{if(!GX||gxs)return;gxs=1;fetch(GX).then(r=>r.json()).then(o=>{for(const k in o){if(o[k].b&&byId[k])byId[k].splice(5,6,...o[k].b)}Object.assign(BX,o);gxs=2;const hh=location.hash.replace(/^#blog-/,'');if(location.hash.startsWith('#blog-')&&byId[hh])showPost(hh)}).catch(()=>{gxs=0})};
 const showPost=id=>{const b=byId[id];if(!b)return false;if(GX&&gxs<2)gx();const i=B.indexOf(b),pv=B[(i-1+B.length)%B.length],nx=B[(i+1)%B.length],x=BX[id]||{};
  const L=a=>T(a[0],a[1]),P=s=>s.split('\n').map(p=>`<p>${p}</p>`).join('');
  const mins=Math.max(3,Math.round(((x.m?x.m[0].length:0)+(x.u||[]).join('').length/2+600)/450));
