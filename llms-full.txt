@@ -25118,3 +25118,605 @@ Use cases: เจ้าของ SME (SME owner): ปรึกษาออนไ
 Q: ยังไม่รู้ว่าจะถามอะไร จะเริ่มอย่างไรดี / I don't even know what to ask — where do I begin?
 A: เล่าสั้น ๆ ว่าธุรกิจทำอะไร ทีมมีกี่คน และงานไหนที่รู้สึกเสียเวลาที่สุด เท่านี้ก็เพียงพอให้เริ่มหาจุดที่ AI ช่วยได้ ส่งข้อความมาที่หน้าติดต่อ หรือจองปรึกษาออนไลน์ 1 ชั่วโมงได้เลย ไม่จำเป็นต้องรู้ศัพท์เทคนิคก่อนคุย ยิ่งเล่าเป็นภาษาธุรกิจ ยิ่งช่วยหาจุดที่ AI สร้างคุณค่าได้ตรงกว่า / Just tell me what the business does, team size and which work feels like the biggest waste of time — that's enough to find where AI helps. Message via the contact page or book a one-hour online consult. You don't need technical vocabulary — describing it in business terms makes it easier to find where AI adds value.
 Use cases: ร้านค้าปลีก (Retail owner): เล่าว่าเสียเวลาตอบแชตถามราคาและสต็อกทั้งวัน จึงเริ่มจากแชตบอต; โรงเรียน (School director): เล่าว่าครูใช้เวลาทำเอกสารมาก จึงเริ่มจากผู้ช่วย AI งานเอกสารครู
+
+## AI Prompt Library — https://aobklab.com/ai-prompts/
+
+Prompt 1: ร่างอีเมลสุภาพแบบมืออาชีพ / Draft a professional email
+When: ต้องส่งอีเมลถึงลูกค้า หัวหน้า หรือหน่วยงาน แต่ไม่อยากเสียเวลาเรียบเรียง
+Prompt (TH): ช่วยร่างอีเมลถึง [ผู้รับ เช่น ลูกค้า/หัวหน้า] เรื่อง [หัวข้อ] โดยมีประเด็นสำคัญดังนี้: [ประเด็น 1, 2, 3] น้ำเสียงสุภาพ เป็นมืออาชีพ กระชับไม่เกิน 150 คำ พร้อมหัวเรื่องอีเมล 3 ตัวเลือก
+Prompt (EN): Draft an email to [recipient] about [topic] covering: [point 1, 2, 3]. Polite, professional, under 150 words, with three subject-line options.
+Tip: ใส่ประเด็นที่ต้องการให้ครบ แล้วสั่งต่อได้ เช่น 'สั้นลง' หรือ 'ทางการขึ้น'
+
+Prompt 2: ตอบอีเมลที่ยาก / Reply to a difficult email
+When: ได้รับอีเมลตำหนิ ทวงงาน หรือขอสิ่งที่ให้ไม่ได้
+Prompt (TH): นี่คืออีเมลที่ได้รับ: [วางอีเมล] ช่วยร่างคำตอบที่ [ยอมรับปัญหา/ปฏิเสธอย่างนุ่มนวล/เสนอทางออก] รักษาความสัมพันธ์ ไม่แก้ตัว และบอกขั้นตอนต่อไปชัดเจน ขอ 2 แบบ: แบบนุ่มนวล และแบบตรงไปตรงมา
+Prompt (EN): Here is the email I received: [paste]. Draft a reply that [acknowledges/declines gently/offers a fix], protects the relationship, avoids excuses and states next steps. Give a gentle and a direct version.
+Tip: ลบข้อมูลส่วนตัวหรือความลับของคู่สนทนาก่อนวาง
+
+Prompt 3: เขียนข้อความขอบคุณหรือแสดงความยินดี / Thank-you or congratulations note
+When: อยากส่งข้อความถึงเพื่อนร่วมงาน ลูกค้า หรือผู้ใหญ่ในโอกาสพิเศษ
+Prompt (TH): ช่วยเขียนข้อความ [ขอบคุณ/แสดงความยินดี] ถึง [ชื่อและความสัมพันธ์] ในโอกาส [เหตุการณ์] ใส่รายละเอียดเฉพาะนี้: [สิ่งที่เขาทำ/ความสำเร็จ] ความยาว 3–4 ประโยค อบอุ่นแต่ไม่เยิ่นเย้อ
+Prompt (EN): Write a [thank-you/congratulations] note to [name, relationship] for [occasion], mentioning [specific detail]. 3–4 warm, concise sentences.
+Tip: รายละเอียดเฉพาะทำให้ข้อความไม่ดูเหมือนแม่แบบ
+
+Prompt 4: ปรับข้อความให้อ่านง่าย / Make text easier to read
+When: มีข้อความยาวหรือภาษาซับซ้อนที่ต้องส่งต่อให้คนทั่วไปอ่าน
+Prompt (TH): ช่วยเรียบเรียงข้อความนี้ใหม่ให้อ่านง่าย สำหรับ [กลุ่มผู้อ่าน] ใช้ประโยคสั้น ตัดศัพท์เทคนิคหรืออธิบายสั้น ๆ คงความหมายเดิมทั้งหมด: [วางข้อความ]
+Prompt (EN): Rewrite this for [audience]: short sentences, explain or remove jargon, keep every point of meaning: [paste text]
+Tip: บอกกลุ่มผู้อ่านให้ชัด เช่น ผู้สูงอายุ หรือนักเรียน ม.ปลาย
+
+Prompt 5: ตรวจคำผิดและไวยากรณ์ / Proofread spelling and grammar
+When: ต้องการตรวจรายงาน โพสต์ หรือเอกสารก่อนส่ง
+Prompt (TH): ช่วยตรวจคำผิด การเว้นวรรค และไวยากรณ์ของข้อความนี้ แสดงเป็นตาราง 3 คอลัมน์: ข้อความเดิม | ที่แก้ | เหตุผล แล้วตามด้วยฉบับแก้ทั้งหมด ห้ามเปลี่ยนเนื้อหาหรือสำนวนโดยไม่จำเป็น: [วางข้อความ]
+Prompt (EN): Proofread this for spelling, spacing and grammar. Show a table: original | fix | reason, then the full corrected text. Don't change meaning or style unnecessarily: [paste]
+Tip: ขอเป็นตาราง จะเห็นว่าแก้อะไรและตัดสินใจเองได้
+
+Prompt 6: สรุปเอกสารยาว / Summarise a long document
+When: ได้รับรายงาน บทความ หรือสัญญายาวแต่มีเวลาน้อย
+Prompt (TH): ช่วยสรุปเอกสารนี้สำหรับ [ผู้อ่าน เช่น ผู้บริหาร] เป็น: 1) สรุปใจความ 3 บรรทัด 2) ประเด็นสำคัญ 5 ข้อ 3) ตัวเลขหรือวันที่สำคัญ 4) สิ่งที่ต้องตัดสินใจหรือลงมือ: [วางเอกสารหรือแนบไฟล์]
+Prompt (EN): Summarise this for [reader]: 1) a 3-line gist 2) five key points 3) key numbers and dates 4) decisions or actions needed: [paste or attach]
+Tip: เอกสารสำคัญให้ขอเลขหน้าอ้างอิง แล้วเปิดตรวจจุดสำคัญเอง
+
+Prompt 7: เขียนรายงานจากโน้ตย่อ / Turn rough notes into a report
+When: มีแต่โน้ตกระจัดกระจาย ต้องส่งรายงานเป็นทางการ
+Prompt (TH): นี่คือโน้ตของฉัน: [วางโน้ต] ช่วยเรียบเรียงเป็นรายงาน [ประเภท เช่น รายงานประจำเดือน] มีหัวข้อ: บทสรุป ผลการดำเนินงาน ปัญหาที่พบ และแผนต่อไป ใช้ภาษาทางการ ห้ามเติมข้อมูลที่ไม่มีในโน้ต
+Prompt (EN): Here are my notes: [paste]. Turn them into a [report type] with: summary, results, issues, next steps. Formal tone; add nothing not in the notes.
+Tip: ประโยค 'ห้ามเติมข้อมูล' ช่วยกัน AI แต่งตัวเลขขึ้นเอง
+
+Prompt 8: เขียนประกาศหรือแจ้งเวียน / Write an announcement
+When: ต้องแจ้งข่าวในองค์กร ชุมชน หรือกลุ่ม LINE
+Prompt (TH): ช่วยเขียนประกาศเรื่อง [หัวข้อ] สำหรับ [กลุ่มเป้าหมาย] ระบุ: อะไร เมื่อไร ที่ไหน ใครเกี่ยวข้อง ต้องทำอะไร และติดต่อใคร ขอ 2 แบบ: ทางการสำหรับอีเมล และสั้นกระชับพร้อมอีโมจิสำหรับ LINE
+Prompt (EN): Write an announcement about [topic] for [audience]: what, when, where, who, required action and contact. Give a formal email version and a short LINE version with emoji.
+Tip: ตรวจวันเวลาและสถานที่ให้ถูกก่อนส่งทุกครั้ง
+
+Prompt 9: แปลพร้อมปรับให้เป็นธรรมชาติ / Translate naturally
+When: ต้องแปลเอกสารหรือข้อความไทย-อังกฤษให้อ่านลื่น
+Prompt (TH): ช่วยแปลข้อความนี้เป็น [ภาษา] ให้เป็นธรรมชาติแบบเจ้าของภาษา สำหรับ [บริบท เช่น อีเมลธุรกิจ] ถ้ามีคำที่แปลได้หลายแบบ ให้บอกทางเลือกพร้อมความต่าง: [วางข้อความ]
+Prompt (EN): Translate into [language] naturally for [context]. Where a phrase has several options, list them and explain the difference: [paste]
+Tip: บอกบริบทช่วยให้เลือกระดับภาษาได้ถูก
+
+Prompt 10: เขียนคำบรรยายสั้นแนะนำตัวเอง / Write a short bio
+When: ต้องใช้ประวัติย่อในงานสัมมนา โปรไฟล์ หรือ LinkedIn
+Prompt (TH): ช่วยเขียนประวัติย่อของฉันจากข้อมูลนี้: [ตำแหน่ง ประสบการณ์ ผลงาน ความเชี่ยวชาญ] ขอ 3 ความยาว: 1 บรรทัด, 50 คำ, 120 คำ ทั้งภาษาไทยและอังกฤษ น้ำเสียงมั่นใจแต่ไม่โอ้อวด
+Prompt (EN): Write my bio from: [role, experience, achievements, expertise]. Give 1-line, 50-word and 120-word versions in Thai and English; confident, not boastful.
+Tip: ใช้ตัวเลขจริง เช่น จำนวนปีหรือโครงการ จะน่าเชื่อถือขึ้น
+
+Prompt 11: สรุปการประชุมจากบันทึก / Summarise meeting notes
+When: มีบันทึกหรือคำถอดเสียงประชุม ต้องส่งสรุปให้ทีม
+Prompt (TH): จากบันทึกการประชุมนี้: [วางข้อความ] ช่วยสรุปเป็น 1) มติที่ตกลง 2) งานที่ต้องทำ (ใคร ทำอะไร ภายในวันไหน) เป็นตาราง 3) ประเด็นที่ยังค้าง 4) วันประชุมครั้งต่อไป ถ้าข้อมูลไม่ครบให้ระบุว่า 'ไม่ระบุ'
+Prompt (EN): From these notes: [paste], list 1) decisions 2) action items as a table (who, what, by when) 3) open issues 4) next meeting. Mark missing info as 'not stated'.
+Tip: ให้ระบุ 'ไม่ระบุ' แทนการเดา จะเห็นช่องว่างที่ต้องถามต่อ
+
+Prompt 12: เตรียมวาระการประชุม / Prepare a meeting agenda
+When: ต้องนัดประชุมและอยากให้ประชุมกระชับได้ผล
+Prompt (TH): ช่วยทำวาระประชุม [ระยะเวลา] นาที เรื่อง [หัวข้อ] ผู้เข้าร่วม: [บทบาท] เป้าหมายคือ [ผลที่ต้องการ] แบ่งเวลาแต่ละวาระ ระบุผู้นำแต่ละช่วง และสิ่งที่ผู้เข้าร่วมควรเตรียมมา
+Prompt (EN): Create a [minutes]-minute agenda on [topic] for [roles], aiming to [outcome]. Time-box each item, name a lead and list pre-reads.
+Tip: เขียนเป้าหมายเป็น 'การตัดสินใจ' ที่ต้องได้ จะประชุมสั้นลง
+
+Prompt 13: คิดคำถามก่อนประชุมสำคัญ / Prepare questions for a key meeting
+When: จะพบลูกค้า ผู้บริหาร หรือผู้เชี่ยวชาญ และอยากถามให้ตรงจุด
+Prompt (TH): ฉันจะประชุมกับ [ใคร] เรื่อง [หัวข้อ] เป้าหมายของฉันคือ [ต้องการอะไร] ช่วยคิดคำถาม 10 ข้อ เรียงจากเปิดประเด็นไปถึงปิดการตัดสินใจ พร้อมคำถามที่ควรเลี่ยง
+Prompt (EN): I'm meeting [who] about [topic] to [goal]. Suggest 10 questions from opening to closing, plus questions to avoid.
+Tip: ให้ AI เล่นบทอีกฝ่ายตอบกลับ เพื่อซ้อมก่อนจริง
+
+Prompt 14: ซ้อมนำเสนอ / Rehearse a presentation
+When: จะนำเสนองานและอยากรู้ว่าผู้ฟังจะถามอะไร
+Prompt (TH): นี่คือเนื้อหาที่จะนำเสนอ: [วางสไลด์หรือสคริปต์] ผู้ฟังคือ [ใคร] ช่วย 1) ชี้จุดที่ยังไม่ชัด 2) คาดคำถามยาก 10 ข้อพร้อมแนวตอบ 3) เสนอประโยคเปิดและปิดที่น่าจดจำ
+Prompt (EN): Here's my presentation: [paste]. Audience: [who]. 1) Flag unclear parts 2) predict 10 tough questions with answers 3) suggest a memorable opening and close.
+Tip: ระบุผู้ฟังให้ชัด เช่น CFO จะถามเรื่องตัวเลข
+
+Prompt 15: ร่างข้อความติดตามหลังประชุม / Post-meeting follow-up
+When: ประชุมเสร็จแล้วต้องส่งข้อความติดตามงาน
+Prompt (TH): ช่วยร่างอีเมลติดตามหลังประชุมกับ [ใคร] เรื่อง [หัวข้อ] ขอบคุณ สรุปข้อตกลง [ข้อตกลง] ระบุงานของแต่ละฝ่ายพร้อมกำหนดส่ง และเสนอวันติดตามครั้งถัดไป ไม่เกิน 120 คำ
+Prompt (EN): Draft a follow-up to [who] about [topic]: thanks, agreed points [list], owners and deadlines, and a proposed check-in. Under 120 words.
+Tip: ส่งภายใน 24 ชั่วโมงหลังประชุมได้ผลดีที่สุด
+
+Prompt 16: วิเคราะห์ทางเลือกเพื่อตัดสินใจ / Compare options to decide
+When: มีหลายทางเลือกและต้องเสนอผู้บริหารหรือตัดสินใจเอง
+Prompt (TH): ฉันต้องเลือกระหว่าง [ทางเลือก A, B, C] สำหรับ [เป้าหมาย] เกณฑ์ที่สำคัญคือ [ต้นทุน เวลา ความเสี่ยง ฯลฯ] ช่วยทำตารางเปรียบเทียบ ให้คะแนน 1–5 แต่ละเกณฑ์ บอกข้อดีข้อเสีย และคำถามที่ควรหาคำตอบก่อนตัดสินใจ
+Prompt (EN): I must choose between [A, B, C] for [goal]. Criteria: [cost, time, risk…]. Build a comparison table scoring 1–5, list pros and cons and questions to answer first.
+Tip: AI ช่วยจัดความคิด แต่ข้อมูลจริงและการตัดสินใจเป็นของคุณ
+
+Prompt 17: ทำ SWOT อย่างรวดเร็ว / Quick SWOT analysis
+When: ต้องวิเคราะห์โครงการ ธุรกิจ หรือแผนงานก่อนประชุม
+Prompt (TH): ช่วยทำ SWOT ของ [ธุรกิจ/โครงการ] ซึ่ง [บริบทสั้น ๆ] จุดละ 4–5 ข้อ แล้วเสนอกลยุทธ์ 3 ข้อที่ใช้จุดแข็งรับโอกาสและลดจุดอ่อน
+Prompt (EN): Do a SWOT for [business/project], context: [brief]. 4–5 points each, then three strategies using strengths for opportunities and reducing weaknesses.
+Tip: ใส่ข้อมูลจริงขององค์กร ผลจะเฉพาะเจาะจงขึ้นมาก
+
+Prompt 18: แตกงานใหญ่เป็นขั้นตอน / Break a big task into steps
+When: มีโปรเจกต์ใหญ่ ไม่รู้จะเริ่มตรงไหน
+Prompt (TH): ช่วยแตกงาน [ชื่องาน] ที่ต้องเสร็จภายใน [กำหนด] เป็นขั้นตอนย่อยที่ทำได้ภายใน 1–2 ชั่วโมงต่อขั้น เรียงลำดับ ระบุสิ่งที่ต้องรอผู้อื่น และงานที่ควรทำวันนี้ 3 อย่าง
+Prompt (EN): Break [project], due [date], into steps of 1–2 hours each, in order, flag dependencies on others and pick three to do today.
+Tip: เริ่มทำขั้นแรกทันทีหลังได้รายการ จะไม่ผัดวันประกันพรุ่ง
+
+Prompt 19: เขียน OKR หรือเป้าหมาย / Write OKRs or goals
+When: ต้องตั้งเป้าหมายรายไตรมาสให้ตัวเองหรือทีม
+Prompt (TH): ช่วยเขียน OKR ไตรมาสนี้สำหรับ [ทีม/ตัวเอง] เป้าหมายหลักคือ [สิ่งที่อยากให้เกิด] ขอ Objective 2 ข้อ แต่ละข้อมี Key Result 3 ข้อที่วัดเป็นตัวเลขได้ และบอกว่าข้อไหนท้าทายเกินจริง
+Prompt (EN): Write this quarter's OKRs for [team/me], aiming at [outcome]. Two objectives, three measurable key results each, and flag any that are unrealistic.
+Tip: Key Result ต้องเป็นผลลัพธ์ ไม่ใช่รายการงาน
+
+Prompt 20: จัดลำดับความสำคัญงาน / Prioritise a to-do list
+When: งานล้นมือ ไม่รู้จะทำอะไรก่อน
+Prompt (TH): นี่คืองานทั้งหมดของฉัน: [รายการงานพร้อมกำหนดส่ง] ช่วยจัดลงตาราง Eisenhower (ด่วน/สำคัญ) แนะนำว่าอะไรทำวันนี้ อะไรมอบหมาย อะไรตัดทิ้ง พร้อมเหตุผลสั้น ๆ
+Prompt (EN): Here are my tasks with deadlines: [list]. Sort them into an Eisenhower matrix and say what to do today, delegate or drop, with brief reasons.
+Tip: ทำทุกเช้าวันจันทร์ ใช้เวลาไม่ถึง 5 นาที
+
+Prompt 21: อธิบายเรื่องยากให้เข้าใจง่าย / Explain something complex simply
+When: อยากเข้าใจแนวคิดใหม่ เช่น บล็อกเชน ภาษี หรือ AI
+Prompt (TH): อธิบายเรื่อง [หัวข้อ] ให้คนที่ไม่มีพื้นฐานเข้าใจ ใช้ตัวอย่างจากชีวิตประจำวัน 1 ตัวอย่าง ยาวไม่เกิน 200 คำ แล้วตั้งคำถาม 3 ข้อให้ฉันทดสอบความเข้าใจ
+Prompt (EN): Explain [topic] to a beginner with one everyday example, under 200 words, then ask me three questions to check understanding.
+Tip: ถ้ายังไม่เข้าใจ สั่งต่อว่า 'อธิบายแบบเด็ก 10 ขวบ'
+
+Prompt 22: วางแผนเรียนรู้ทักษะใหม่ / Plan learning a new skill
+When: อยากเรียน Excel ภาษาอังกฤษ หรือการเขียนโค้ดด้วยตัวเอง
+Prompt (TH): ฉันอยากเรียน [ทักษะ] ตอนนี้ระดับ [เริ่มต้น/พื้นฐาน] มีเวลาวันละ [นาที] เป้าหมายคือ [ทำอะไรได้] ภายใน [ระยะเวลา] ช่วยวางแผนรายสัปดาห์ พร้อมแบบฝึกหัดและวิธีวัดความก้าวหน้า
+Prompt (EN): I want to learn [skill], currently [level], with [minutes] a day, to [goal] in [time]. Make a weekly plan with exercises and progress checks.
+Tip: ให้ AI ตรวจการบ้านแต่ละสัปดาห์ จะได้คำแนะนำเฉพาะตัว
+
+Prompt 23: สร้างแบบทดสอบทบทวน / Make a revision quiz
+When: อ่านหนังสือหรือเรียนจบบทแล้วอยากทบทวน
+Prompt (TH): จากเนื้อหานี้: [วางเนื้อหา] ช่วยสร้างข้อสอบปรนัย 10 ข้อ ตัวเลือก 4 ข้อ ยังไม่ต้องเฉลย ให้ฉันตอบก่อน แล้วค่อยตรวจและอธิบายข้อที่ผิด
+Prompt (EN): From this material: [paste], create 10 multiple-choice questions with four options. Don't reveal answers until I respond, then explain my mistakes.
+Tip: การตอบเองก่อนดูเฉลยช่วยให้จำได้นานกว่าอ่านซ้ำ
+
+Prompt 24: ฝึกสนทนาภาษาอังกฤษ / Practise English conversation
+When: อยากฝึกพูดหรือเขียนภาษาอังกฤษในสถานการณ์จริง
+Prompt (TH): ช่วยเป็นคู่สนทนาภาษาอังกฤษในสถานการณ์ [เช่น สัมภาษณ์งาน/สั่งอาหาร/ประชุมกับลูกค้า] ระดับ [ง่าย/กลาง] ถามทีละคำถาม รอฉันตอบ แล้วแก้ประโยคของฉันให้เป็นธรรมชาติพร้อมอธิบายสั้น ๆ เป็นภาษาไทย
+Prompt (EN): Be my English conversation partner for [scenario] at [level]. Ask one question at a time, wait for me, then correct my sentence naturally with a short explanation.
+Tip: ใช้โหมดเสียงของแอปจะได้ฝึกพูดและฟังด้วย
+
+Prompt 25: สรุปหนังสือหรือคลิปที่อยากรู้ / Learn from a book or video
+When: อยากได้แก่นของหนังสือหรือคลิปยาวก่อนตัดสินใจอ่านหรือดูทั้งหมด
+Prompt (TH): ช่วยสรุปแนวคิดหลักของ [ชื่อหนังสือ/บทความ/คำถอดคลิปที่วาง] เป็น 5 ข้อ พร้อมตัวอย่างนำไปใช้ในชีวิตของ [อาชีพ/บริบทของฉัน] และบอกว่าใครไม่ควรอ่าน
+Prompt (EN): Summarise the key ideas of [book/article/transcript] in five points with how [my role] could apply them, and who shouldn't bother reading it.
+Tip: ถ้าเป็นหนังสือ ให้ตรวจข้อมูลกับเล่มจริง เพราะ AI อาจจำผิด
+
+Prompt 26: ช่วยการบ้านแบบสอนวิธีคิด / Homework help that teaches
+When: ลูกหรือตัวเองติดโจทย์และอยากเข้าใจวิธีทำ
+Prompt (TH): โจทย์คือ: [วางโจทย์] อย่าเพิ่งเฉลย ช่วยถามนำทีละขั้นให้ฉันคิดเอง ถ้าตอบผิดให้บอกใบ้เพิ่ม และสรุปหลักการที่ใช้ตอนท้าย
+Prompt (EN): Problem: [paste]. Don't solve it. Guide me step by step with questions, give hints if I'm wrong, and summarise the principle at the end.
+Tip: เหมาะกับผู้ปกครองที่อยากช่วยลูกโดยไม่ทำแทน
+
+Prompt 27: ทำแผนผังความคิด / Build a mind map
+When: ต้องจัดความคิดก่อนเขียนรายงานหรือวางแผน
+Prompt (TH): ช่วยทำแผนผังความคิดเรื่อง [หัวข้อ] เป็นโครงสร้างหัวข้อหลัก 4–6 หัวข้อ แต่ละหัวข้อมีหัวข้อย่อย 3 ข้อ แสดงเป็นรายการย่อหน้าซ้อน และเสนอความเชื่อมโยงที่น่าสนใจระหว่างหัวข้อ
+Prompt (EN): Make a mind map of [topic]: 4–6 branches with three sub-points each as an indented list, plus interesting links between branches.
+Tip: สั่งต่อให้ทำเป็น Mermaid แล้ววางในเครื่องมือวาดแผนภาพได้
+
+Prompt 28: เปรียบเทียบมุมมองหลายด้าน / See multiple perspectives
+When: อ่านข่าวหรือประเด็นถกเถียงแล้วอยากเข้าใจทุกฝ่าย
+Prompt (TH): ช่วยอธิบายประเด็น [หัวข้อ] จากมุมมองของ [ฝ่าย A, B, C] แต่ละฝ่ายมีเหตุผลหลักอะไร หลักฐานที่ใช้คืออะไร และจุดที่ยังถกเถียงกันอยู่ โดยเป็นกลาง
+Prompt (EN): Explain [issue] from the perspectives of [A, B, C]: main arguments, evidence used and points still contested, neutrally.
+Tip: ขอแหล่งอ้างอิงและเปิดตรวจเอง โดยเฉพาะเรื่องการเมืองและสุขภาพ
+
+Prompt 29: ทำโน้ตสรุปก่อนสอบ / Make exam cheat-sheet notes
+When: ใกล้สอบและต้องการสรุปเนื้อหาให้กระชับ
+Prompt (TH): จากเนื้อหาวิชานี้: [วางเนื้อหา] ช่วยทำสรุปหนึ่งหน้า: นิยามสำคัญ สูตร หรือหลักการ ตัวอย่างสั้น และจุดที่มักสับสน จัดเป็นหัวข้อพร้อมตัวหนา
+Prompt (EN): From this material: [paste], make a one-page summary: key definitions, formulas or principles, short examples and common confusions, with headings.
+Tip: เขียนด้วยมือตามอีกรอบจะช่วยให้จำได้
+
+Prompt 30: ตั้งคำถามวิจัยหรือโครงงาน / Frame a research or project question
+When: ต้องหาหัวข้อโครงงาน วิทยานิพนธ์ หรือรายงาน
+Prompt (TH): ฉันสนใจเรื่อง [ความสนใจ] ในบริบท [สาขา/องค์กร] ช่วยเสนอหัวข้อ 5 หัวข้อ แต่ละหัวข้อมีคำถามวิจัย วิธีเก็บข้อมูล และความเป็นไปได้ภายใน [ระยะเวลา]
+Prompt (EN): I'm interested in [topic] within [field]. Suggest five project ideas, each with a research question, data method and feasibility within [time].
+Tip: เลือกหัวข้อที่เข้าถึงข้อมูลได้จริงก่อนหัวข้อที่น่าสนใจที่สุด
+
+Prompt 31: วางงบประมาณรายเดือน / Build a monthly budget
+When: อยากรู้ว่าเงินเดือนหมดไปกับอะไรและจะเก็บได้เท่าไร
+Prompt (TH): รายได้ต่อเดือนของฉันคือ [จำนวน] ค่าใช้จ่ายประจำคือ [รายการ] ช่วยจัดงบตามหลัก 50/30/20 ปรับให้เหมาะกับค่าครองชีพในไทย แสดงเป็นตาราง และเสนอจุดที่ลดได้ 3 จุด
+Prompt (EN): My monthly income is [amount] and fixed costs are [list]. Build a 50/30/20 budget adjusted for Thai living costs as a table, and suggest three cuts.
+Tip: ไม่จำเป็นต้องใส่ตัวเลขจริงทั้งหมด ใช้ตัวเลขประมาณก็ได้
+
+Prompt 32: วางแผนเก็บเงินตามเป้าหมาย / Plan savings for a goal
+When: อยากเก็บเงินซื้อรถ ดาวน์บ้าน หรือเที่ยวต่างประเทศ
+Prompt (TH): ฉันต้องการเงิน [จำนวน] เพื่อ [เป้าหมาย] ภายใน [ระยะเวลา] ตอนนี้มี [เงินเก็บ] ช่วยคำนวณว่าต้องเก็บเดือนละเท่าไร เสนอ 3 แผน (เก็บล้วน / เก็บ+ลงทุนความเสี่ยงต่ำ / ยืดเวลา) พร้อมข้อดีข้อเสีย
+Prompt (EN): I need [amount] for [goal] in [time] and have [savings]. Calculate the monthly saving and give three plans (save only / save + low-risk investing / extend timeline) with pros and cons.
+Tip: ให้ AI แสดงวิธีคำนวณด้วย จะตรวจตัวเลขได้
+
+Prompt 33: เข้าใจสลิปเงินเดือนและภาษี / Understand your payslip and tax
+When: อยากรู้ว่าหักภาษี ประกันสังคม และกองทุนอะไรบ้าง
+Prompt (TH): ช่วยอธิบายรายการในสลิปเงินเดือนของฉัน: [รายการและจำนวน] แต่ละรายการคืออะไร และมีค่าลดหย่อนภาษีประเภทใดที่คนเงินเดือนประมาณนี้ควรรู้ (ระบุให้ตรวจกับกรมสรรพากรปีล่าสุด)
+Prompt (EN): Explain each item on my payslip: [items and amounts], and which Thai tax deductions someone at this income should know (note to verify with the Revenue Department).
+Tip: กฎภาษีเปลี่ยนทุกปี ตรวจกับเว็บกรมสรรพากรก่อนยื่นจริง
+
+Prompt 34: เปรียบเทียบบัตรเครดิตหรือสินเชื่อ / Compare credit cards or loans
+When: กำลังเลือกบัตรเครดิต สินเชื่อบ้าน หรือสินเชื่อรถ
+Prompt (TH): ช่วยเปรียบเทียบ [ผลิตภัณฑ์ A, B, C] จากข้อมูลนี้: [ดอกเบี้ย ค่าธรรมเนียม เงื่อนไข] คำนวณต้นทุนรวมตลอดสัญญา สำหรับการใช้งานแบบของฉัน [รูปแบบการใช้] และบอกเงื่อนไขแฝงที่ควรถามธนาคาร
+Prompt (EN): Compare [A, B, C] using [rates, fees, terms]. Calculate total cost for my usage [pattern] and list hidden terms to ask the bank about.
+Tip: ใส่ข้อมูลจากเว็บธนาคารล่าสุด AI ไม่รู้โปรโมชันปัจจุบัน
+
+Prompt 35: วางแผนปลดหนี้ / Plan to pay off debt
+When: มีหนี้หลายก้อนและอยากจัดการให้หมดเร็วที่สุด
+Prompt (TH): ฉันมีหนี้ดังนี้: [ชื่อหนี้ ยอดคงเหลือ ดอกเบี้ย ยอดผ่อนขั้นต่ำ] จ่ายได้เดือนละ [จำนวน] ช่วยเปรียบเทียบวิธี Snowball และ Avalanche ว่าแต่ละวิธีหมดหนี้เมื่อไรและเสียดอกเบี้ยรวมเท่าไร
+Prompt (EN): My debts: [name, balance, rate, minimum]. I can pay [amount] monthly. Compare snowball and avalanche: payoff date and total interest for each.
+Tip: ถ้าหนี้หนักมาก ปรึกษาคลินิกแก้หนี้ของธนาคารแห่งประเทศไทยด้วย
+
+Prompt 36: ตรวจสอบข้อเสนอลงทุนว่าน่าสงสัยไหม / Check if an investment offer is a scam
+When: มีคนชวนลงทุนผลตอบแทนสูงผ่าน LINE หรือโซเชียล
+Prompt (TH): มีคนชวนลงทุนแบบนี้: [รายละเอียดข้อเสนอ] ช่วยวิเคราะห์สัญญาณเตือนของการหลอกลวง บอกสิ่งที่ควรตรวจสอบ (เช่น ใบอนุญาต ก.ล.ต.) และคำถามที่ควรถามผู้ชวน
+Prompt (EN): Someone offered this investment: [details]. Analyse scam red flags, what to verify (e.g. SEC licence) and questions to ask.
+Tip: ผลตอบแทนการันตีสูงเป็นสัญญาณอันตรายเสมอ
+
+Prompt 37: วางแผนเกษียณเบื้องต้น / Basic retirement plan
+When: อยากรู้ว่าต้องมีเงินเท่าไรตอนเกษียณ
+Prompt (TH): ฉันอายุ [อายุ] อยากเกษียณตอน [อายุ] ค่าใช้จ่ายปัจจุบันเดือนละ [จำนวน] มีเงินเก็บ [จำนวน] ช่วยประมาณเงินที่ต้องมี (สมมติเงินเฟ้อ 3% ผลตอบแทน [x]%) และเงินที่ต้องเก็บต่อเดือน แสดงสมมติฐานทั้งหมด
+Prompt (EN): I'm [age], retiring at [age], spending [amount]/month, with [savings]. Estimate the target (assume 3% inflation, [x]% return) and monthly saving, showing assumptions.
+Tip: เป็นการประมาณเบื้องต้น ควรคุยกับที่ปรึกษาการเงินที่ได้รับอนุญาต
+
+Prompt 38: แยกค่าใช้จ่ายจากรายการเดินบัญชี / Categorise bank transactions
+When: อยากรู้ว่าเดือนนี้ใช้เงินกับอะไรไปบ้าง
+Prompt (TH): นี่คือรายการใช้จ่ายของฉันเดือนนี้: [วางรายการ วันที่ รายการ จำนวน] ช่วยจัดหมวด (อาหาร เดินทาง ช้อปปิ้ง บิล ฯลฯ) สรุปยอดแต่ละหมวดเป็นตาราง และชี้รายการที่น่าจะเป็นค่าสมาชิกซ้ำซ้อน
+Prompt (EN): Here are this month's transactions: [paste]. Categorise them, total each category in a table and flag likely duplicate subscriptions.
+Tip: ลบเลขบัญชีและข้อมูลส่วนตัวก่อนวาง
+
+Prompt 39: คำนวณความคุ้มค่าก่อนซื้อ / Is this purchase worth it?
+When: ลังเลจะซื้อของราคาสูง เช่น มือถือ เครื่องใช้ไฟฟ้า
+Prompt (TH): ฉันกำลังจะซื้อ [สินค้า] ราคา [จำนวน] ใช้สำหรับ [วัตถุประสงค์] ช่วยคิดต้นทุนต่อการใช้งาน เปรียบเทียบกับทางเลือกอื่น (รุ่นถูกกว่า เช่า มือสอง) และตั้งคำถาม 5 ข้อให้ฉันตอบก่อนตัดสินใจ
+Prompt (EN): I'm about to buy [item] for [price] for [use]. Work out cost per use, compare alternatives (cheaper model, rent, second-hand) and ask me five questions first.
+Tip: ตรวจราคาและสเปกล่าสุดจากร้านจริง
+
+Prompt 40: เตรียมเอกสารยื่นภาษีประจำปี / Prepare for annual tax filing
+When: ใกล้ยื่นภาษีเงินได้บุคคลธรรมดาและอยากเตรียมเอกสารให้ครบ
+Prompt (TH): ฉันเป็น [มนุษย์เงินเดือน/ฟรีแลนซ์] มีรายได้จาก [แหล่ง] และมีรายการ [ประกัน กองทุน บริจาค ดอกเบี้ยบ้าน] ช่วยทำเช็กลิสต์เอกสารที่ต้องเตรียมและขั้นตอนยื่นออนไลน์ (ให้ตรวจกับกรมสรรพากรปีล่าสุด)
+Prompt (EN): I'm a [salaried/freelance] earner with income from [sources] and [insurance, funds, donations, mortgage interest]. Make a document checklist and online filing steps (verify with the Revenue Department).
+Tip: เก็บเอกสารลดหย่อนไว้ในโฟลเดอร์เดียวตลอดปี
+
+Prompt 41: วางแผนอาหารสัปดาห์ / Weekly meal plan
+When: อยากกินอาหารครบหมู่ ประหยัด และไม่ต้องคิดเมนูทุกวัน
+Prompt (TH): ช่วยวางเมนูอาหาร 7 วัน สำหรับ [จำนวนคน] งบวันละ [จำนวน] บาท ชอบ [อาหารที่ชอบ] ไม่กิน [ข้อจำกัด] เน้นอาหารไทยทำง่าย พร้อมรายการซื้อของรวมทั้งสัปดาห์จัดตามแผนก
+Prompt (EN): Plan seven days of meals for [people] on [budget] baht/day, liking [foods], avoiding [restrictions]. Easy Thai dishes plus a grouped weekly shopping list.
+Tip: ถ้ามีโรคประจำตัว ปรึกษาแพทย์หรือนักโภชนาการก่อนปรับอาหาร
+
+Prompt 42: ทำอาหารจากของที่มีในตู้เย็น / Cook from what's in the fridge
+When: มีวัตถุดิบเหลือไม่กี่อย่าง ไม่รู้จะทำอะไร
+Prompt (TH): ในตู้เย็นมี [วัตถุดิบ] มีเวลา [นาที] อุปกรณ์มี [กระทะ/หม้อหุงข้าว/ไมโครเวฟ] ช่วยเสนอ 3 เมนู พร้อมวิธีทำทีละขั้นของเมนูที่ง่ายที่สุด
+Prompt (EN): I have [ingredients], [minutes] and [equipment]. Suggest three dishes and step-by-step instructions for the easiest.
+Tip: ถ่ายรูปตู้เย็นส่งให้ AI ดูแทนการพิมพ์ก็ได้
+
+Prompt 43: ตารางออกกำลังกายเริ่มต้น / Beginner exercise routine
+When: อยากเริ่มออกกำลังกายที่บ้าน ไม่มีอุปกรณ์
+Prompt (TH): ช่วยจัดตารางออกกำลังกายที่บ้าน 4 สัปดาห์ สำหรับมือใหม่ วันละ [นาที] ไม่ใช้อุปกรณ์ เป้าหมาย [แข็งแรงขึ้น/ยืดหยุ่น] อธิบายท่าแต่ละท่าและข้อควรระวัง
+Prompt (EN): Make a four-week home routine for a beginner, [minutes]/day, no equipment, aiming at [goal]. Explain each move and precautions.
+Tip: ถ้ามีอาการบาดเจ็บหรือโรคประจำตัว ปรึกษาแพทย์ก่อน
+
+Prompt 44: เตรียมคำถามก่อนพบแพทย์ / Prepare questions for the doctor
+When: มีนัดพบแพทย์และกลัวลืมถามเรื่องสำคัญ
+Prompt (TH): ฉันจะไปพบแพทย์เรื่อง [อาการ/เหตุผล] ช่วยจัดลำดับข้อมูลที่ควรเล่าให้แพทย์ฟัง (อาการ เริ่มเมื่อไร ยาที่ใช้) และคำถาม 8 ข้อที่ควรถาม เช่น ทางเลือกการรักษาและผลข้างเคียง
+Prompt (EN): I'm seeing a doctor about [reason]. Organise what to tell them (symptoms, onset, medicines) and eight questions to ask, like treatment options and side effects.
+Tip: AI ใช้เตรียมตัวได้ แต่ไม่ใช่การวินิจฉัย
+
+Prompt 45: เข้าใจผลตรวจสุขภาพ / Understand health-check results
+When: ได้ผลตรวจสุขภาพประจำปีแล้วอ่านค่าไม่เข้าใจ
+Prompt (TH): ช่วยอธิบายความหมายของค่าในผลตรวจสุขภาพนี้เป็นภาษาง่าย: [ชื่อค่าและผล] บอกว่าค่าแต่ละตัววัดอะไร และควรถามแพทย์เรื่องใดต่อ ไม่ต้องวินิจฉัยโรค
+Prompt (EN): Explain these check-up values in plain language: [values]. Say what each measures and what to ask my doctor — don't diagnose.
+Tip: การตีความผลและการรักษาต้องให้แพทย์เป็นผู้ตัดสิน
+
+Prompt 46: สร้างนิสัยใหม่ / Build a new habit
+When: อยากนอนเร็ว อ่านหนังสือ หรือดื่มน้ำให้พอ
+Prompt (TH): ฉันอยากสร้างนิสัย [นิสัย] แต่มักล้มเลิกเพราะ [เหตุผล] ช่วยออกแบบแผน 30 วันแบบเริ่มจากเล็กมาก มีตัวกระตุ้น รางวัล และวิธีกลับมาเมื่อพลาด
+Prompt (EN): I want to build [habit] but quit because [reason]. Design a 30-day tiny-start plan with cues, rewards and how to recover from slips.
+Tip: ตั้งเตือนในมือถือตามเวลาที่ AI แนะนำ
+
+Prompt 47: จัดตารางนอนและพักผ่อน / Improve sleep routine
+When: นอนไม่พอหรือนอนดึกเป็นประจำ
+Prompt (TH): ฉันต้องตื่น [เวลา] ตอนนี้นอนประมาณ [เวลา] และมักทำ [กิจกรรมก่อนนอน] ช่วยวางกิจวัตรก่อนนอนที่ทำได้จริง และแผนค่อย ๆ ขยับเวลานอนภายใน 2 สัปดาห์
+Prompt (EN): I wake at [time], sleep around [time] and usually [pre-bed activity]. Suggest a realistic wind-down routine and a two-week plan to shift bedtime.
+Tip: ถ้านอนไม่หลับเรื้อรัง ควรพบแพทย์
+
+Prompt 48: คำนวณสารอาหารของเมนู / Estimate a dish's nutrition
+When: อยากรู้คร่าว ๆ ว่ามื้อนี้ให้พลังงานและโปรตีนเท่าไร
+Prompt (TH): ช่วยประมาณพลังงาน โปรตีน คาร์โบไฮเดรต และไขมันของ [เมนูและปริมาณ] แสดงเป็นตาราง และบอกวิธีปรับให้ได้โปรตีนมากขึ้นโดยรสชาติยังดี
+Prompt (EN): Estimate calories, protein, carbs and fat for [dish and portion] as a table, and suggest how to add protein while keeping it tasty.
+Tip: เป็นค่าประมาณ อาจต่างจากของจริงตามสูตรและปริมาณ
+
+Prompt 49: ดูแลผู้สูงอายุที่บ้าน / Caring for an elderly parent
+When: ต้องดูแลพ่อแม่สูงอายุและอยากจัดบ้านและกิจวัตรให้ปลอดภัย
+Prompt (TH): ฉันดูแล [พ่อ/แม่] อายุ [อายุ] ซึ่ง [ข้อจำกัดการเคลื่อนไหว/ความจำ] ช่วยทำเช็กลิสต์ความปลอดภัยในบ้าน กิจวัตรประจำวัน และสัญญาณเตือนที่ควรพาไปพบแพทย์
+Prompt (EN): I care for my [parent], [age], who has [mobility/memory limits]. Make a home-safety checklist, a daily routine and warning signs to see a doctor.
+Tip: ปรึกษาแพทย์หรือพยาบาลชุมชนเรื่องการดูแลเฉพาะโรค
+
+Prompt 50: จัดการความเครียดจากงาน / Manage work stress
+When: รู้สึกเครียดจากงานล้นและอยากมีวิธีรับมือ
+Prompt (TH): ช่วงนี้ฉันเครียดเพราะ [สาเหตุ] ช่วยแนะนำวิธีจัดการที่ทำได้ทันที 5 วิธี วิธีคุยกับหัวหน้าเรื่องภาระงาน และกิจกรรมผ่อนคลายสั้น ๆ ระหว่างวัน
+Prompt (EN): I'm stressed because [cause]. Suggest five immediate coping steps, how to talk to my manager about workload and short breaks during the day.
+Tip: ถ้าเครียดมากจนกระทบการนอนหรือการใช้ชีวิต ปรึกษาผู้เชี่ยวชาญ หรือโทรสายด่วนสุขภาพจิต 1323
+
+Prompt 51: วางแผนทริปท่องเที่ยว / Plan a trip itinerary
+When: จะไปเที่ยวและอยากได้แผนเดินทางรายวัน
+Prompt (TH): ช่วยวางแผนเที่ยว [เมือง/ประเทศ] [จำนวน] วัน [จำนวนคน] งบรวม [จำนวน] สไตล์ [ธรรมชาติ/คาเฟ่/วัฒนธรรม] เดินทางด้วย [รถส่วนตัว/ขนส่งสาธารณะ] จัดเป็นรายวัน เช้า-บ่าย-เย็น พร้อมเวลาเดินทางโดยประมาณ
+Prompt (EN): Plan [days] days in [place] for [people], budget [amount], style [nature/cafés/culture], travelling by [car/public transport]. Day by day, morning–afternoon–evening, with travel times.
+Tip: ตรวจเวลาเปิด-ปิดและราคาตั๋วล่าสุดก่อนเดินทาง
+
+Prompt 52: เช็กลิสต์จัดกระเป๋า / Packing checklist
+When: กลัวลืมของสำคัญก่อนเดินทาง
+Prompt (TH): ช่วยทำเช็กลิสต์จัดกระเป๋าไป [ที่ไหน] [จำนวน] วัน ช่วง [เดือน] กิจกรรมคือ [กิจกรรม] เดินทางด้วย [เครื่องบิน/รถ] แยกหมวด เอกสาร เสื้อผ้า ของใช้ ยา อุปกรณ์อิเล็กทรอนิกส์
+Prompt (EN): Make a packing list for [days] days in [place] in [month] for [activities], travelling by [mode]. Group by documents, clothes, toiletries, medicine, electronics.
+Tip: ตรวจข้อกำหนดสัมภาระของสายการบินด้วย
+
+Prompt 53: เตรียมประโยคภาษาต่างประเทศ / Travel phrases
+When: จะไปประเทศที่ไม่ได้พูดภาษาไทยหรืออังกฤษ
+Prompt (TH): ช่วยทำรายการประโยคจำเป็น 20 ประโยคในภาษา [ภาษา] สำหรับนักท่องเที่ยว (ทักทาย ถามทาง สั่งอาหาร แพ้อาหาร ฉุกเฉิน) พร้อมคำอ่านแบบไทยและความหมาย
+Prompt (EN): List 20 essential travel phrases in [language] (greetings, directions, ordering, allergies, emergencies) with pronunciation and meaning.
+Tip: ใช้แอปแปลภาษาด้วยกล้องอ่านเมนูได้ด้วย
+
+Prompt 54: เขียนจดหมายขอวีซ่าหรือเอกสารเดินทาง / Visa cover letter
+When: ต้องยื่นวีซ่าและต้องมีจดหมายประกอบ
+Prompt (TH): ช่วยร่างจดหมายประกอบการขอวีซ่า [ประเภท] ไป [ประเทศ] ระบุ: วัตถุประสงค์ [ท่องเที่ยว/ธุรกิจ] วันเดินทาง ที่พัก ผู้รับผิดชอบค่าใช้จ่าย และหลักฐานว่าจะกลับประเทศ เป็นภาษาอังกฤษทางการ
+Prompt (EN): Draft a cover letter for a [type] visa to [country]: purpose, dates, accommodation, who pays and ties to home. Formal English.
+Tip: ตรวจเอกสารที่ต้องใช้จากเว็บสถานทูตโดยตรง
+
+Prompt 55: เปรียบเทียบที่พัก / Compare places to stay
+When: มีที่พักหลายแห่งให้เลือก
+Prompt (TH): ช่วยเปรียบเทียบที่พักเหล่านี้: [ชื่อ ราคา ทำเล จุดเด่นจากรีวิว] สำหรับ [ครอบครัว/คู่รัก/ทำงาน] ทำตารางให้คะแนนเรื่อง ทำเล ความคุ้ม ความสะดวก แล้วแนะนำ 1 แห่งพร้อมเหตุผล
+Prompt (EN): Compare these stays: [name, price, location, review highlights] for [family/couple/work]. Score location, value and convenience in a table, then recommend one.
+Tip: วางข้อความรีวิวจริงเข้าไป จะได้ผลแม่นกว่าให้ AI เดา
+
+Prompt 56: วางแผนเที่ยวกับเด็กเล็ก / Travel with young kids
+When: จะพาลูกเล็กเที่ยวและอยากให้ทริปไม่วุ่นวาย
+Prompt (TH): ช่วยวางแผนเที่ยว [ที่ไหน] กับลูกอายุ [อายุ] [จำนวน] วัน เผื่อเวลานอนกลางวัน เลือกกิจกรรมที่เด็กสนุก ใกล้ห้องน้ำและร้านอาหาร พร้อมเช็กลิสต์ของใช้เด็ก
+Prompt (EN): Plan [days] days in [place] with a [age]-year-old: nap time, kid-friendly activities near toilets and food, plus a kids' packing list.
+Tip: วางกิจกรรมหลักวันละ 1–2 อย่างก็พอ
+
+Prompt 57: หาร้านอาหารตามความชอบ / Find food you'll love
+When: อยากกินอาหารท้องถิ่นที่ตรงสไตล์
+Prompt (TH): ฉันจะอยู่ [พื้นที่] ช่วง [เวลา] ชอบ [รสชาติ/ประเภทอาหาร] งบมื้อละ [จำนวน] ช่วยแนะนำประเภทอาหารท้องถิ่นที่ควรลอง วิธีสั่ง และคำค้นที่ควรใช้ใน Google Maps
+Prompt (EN): I'll be in [area] at [time], like [flavours], budget [amount]. Suggest local dishes to try, how to order and what to search on Google Maps.
+Tip: ใช้ AI ที่ค้นเว็บได้จะได้ร้านที่ยังเปิดอยู่จริง
+
+Prompt 58: คำนวณงบเที่ยวรวม / Estimate total trip cost
+When: อยากรู้ว่าทริปนี้ต้องใช้เงินเท่าไร
+Prompt (TH): ช่วยประมาณงบทริป [ที่ไหน] [จำนวน] วัน [จำนวนคน] แยกค่าเดินทาง ที่พัก อาหาร กิจกรรม และเงินสำรอง 10% แสดงเป็นตาราง 3 ระดับ ประหยัด กลาง สบาย
+Prompt (EN): Estimate a [days]-day trip to [place] for [people]: transport, lodging, food, activities and a 10% buffer, in a table at budget, mid and comfort levels.
+Tip: ตรวจราคาตั๋วและที่พักจริงก่อนจอง
+
+Prompt 59: ร้องเรียนเมื่อเที่ยวบินหรือที่พักมีปัญหา / Complain about a flight or hotel issue
+When: เที่ยวบินล่าช้า กระเป๋าหาย หรือที่พักไม่ตรงปก
+Prompt (TH): ช่วยร่างข้อความร้องเรียนถึง [สายการบิน/โรงแรม] เรื่อง [ปัญหา] เกิดเมื่อ [วันที่] หลักฐานที่มี [รายการ] ขอ [การชดเชยที่ต้องการ] สุภาพแต่หนักแน่น
+Prompt (EN): Draft a complaint to [airline/hotel] about [issue] on [date], with evidence [list], requesting [compensation]. Polite but firm.
+Tip: แนบหลักฐานและเลขที่การจองทุกครั้ง
+
+Prompt 60: ไกด์ประวัติศาสตร์สถานที่ / Personal history guide
+When: ไปเที่ยววัด พิพิธภัณฑ์ หรือเมืองเก่าแล้วอยากรู้เรื่องราว
+Prompt (TH): ฉันกำลังเที่ยว [สถานที่] ช่วยเล่าประวัติและเรื่องน่าสนใจที่คนมักไม่รู้ 5 เรื่อง แบบไกด์ที่เล่าสนุก ใช้เวลาฟังประมาณ 3 นาที และจุดที่ไม่ควรพลาดถ่ายรูป
+Prompt (EN): I'm visiting [place]. Tell me its history and five little-known stories like a fun guide, about three minutes long, plus must-photograph spots.
+Tip: ใช้โหมดเสียงให้ AI เล่าระหว่างเดิน
+
+Prompt 61: แบ่งงานบ้านในครอบครัว / Share household chores
+When: งานบ้านตกอยู่กับคนเดียวและอยากแบ่งให้ยุติธรรม
+Prompt (TH): บ้านเรามี [สมาชิกและอายุ] งานบ้านมี [รายการ] ช่วยจัดตารางแบ่งงานรายสัปดาห์ให้ยุติธรรมตามเวลาว่างและวัย มีการหมุนเวียน และเสนอวิธีจูงใจเด็ก
+Prompt (EN): Our household: [members, ages]. Chores: [list]. Make a fair weekly rota by availability and age, with rotation and ideas to motivate kids.
+Tip: แปะตารางไว้ที่ตู้เย็นให้ทุกคนเห็น
+
+Prompt 62: วางแผนจัดงานวันเกิดหรือปาร์ตี้ / Plan a party
+When: จะจัดงานวันเกิดหรือสังสรรค์ที่บ้าน
+Prompt (TH): ช่วยวางแผนงาน [วันเกิด/ปาร์ตี้] ธีม [ธีม] แขก [จำนวน] งบ [จำนวน] จัดที่ [สถานที่] ทำไทม์ไลน์เตรียมงานล่วงหน้า 2 สัปดาห์ เมนูอาหาร เกมหรือกิจกรรม และรายการซื้อของ
+Prompt (EN): Plan a [party] with theme [theme], [guests] guests, budget [amount], at [venue]: a two-week prep timeline, menu, games and shopping list.
+Tip: ขอข้อความเชิญชวนสำหรับส่งใน LINE ด้วยได้
+
+Prompt 63: แก้ปัญหาเครื่องใช้ไฟฟ้าเบื้องต้น / Troubleshoot an appliance
+When: เครื่องซักผ้า แอร์ หรือ Wi-Fi มีปัญหา
+Prompt (TH): [อุปกรณ์ ยี่ห้อ รุ่น] มีอาการ [อาการ/รหัสข้อผิดพลาด] ช่วยไล่ตรวจสาเหตุที่ทำเองได้อย่างปลอดภัยทีละขั้น และบอกว่าเมื่อไรควรหยุดแล้วเรียกช่าง
+Prompt (EN): My [appliance, brand, model] shows [symptom/error code]. Walk me through safe checks step by step and tell me when to call a technician.
+Tip: งานไฟฟ้าและแก๊สที่เสี่ยงอันตราย ให้ช่างผู้เชี่ยวชาญทำ
+
+Prompt 64: จัดระเบียบบ้านและของใช้ / Declutter and organise
+When: บ้านรก อยากจัดให้เป็นระเบียบ
+Prompt (TH): ช่วยวางแผนจัดบ้าน [ห้อง/ทั้งบ้าน] ภายใน [ระยะเวลา] วันละ 20 นาที ใช้หลักคัดแยก เก็บ บริจาค ทิ้ง พร้อมไอเดียจัดเก็บราคาประหยัด
+Prompt (EN): Plan decluttering [room/home] in [time], 20 minutes a day, using keep/donate/discard plus cheap storage ideas.
+Tip: ถ่ายรูปห้องให้ AI ช่วยดูมุมจัดเก็บได้
+
+Prompt 65: เขียนนิทานก่อนนอนให้ลูก / Write a bedtime story
+When: อยากเล่านิทานใหม่ที่มีลูกเป็นตัวเอก
+Prompt (TH): ช่วยแต่งนิทานก่อนนอนยาว 5 นาที ให้เด็กอายุ [อายุ] ชื่อ [ชื่อ] เป็นตัวเอก ชอบ [สิ่งที่ชอบ] สอดแทรกข้อคิดเรื่อง [ความกล้า/การแบ่งปัน] จบแบบอบอุ่นชวนนอนหลับ
+Prompt (EN): Write a five-minute bedtime story starring [name], age [age], who loves [interest], with a lesson about [value] and a cosy, sleepy ending.
+Tip: ให้ลูกช่วยเลือกตัวละคร จะสนุกขึ้น
+
+Prompt 66: วางแผนเรียนของลูก / Plan your child's learning
+When: อยากช่วยลูกเรียนเพิ่มเติมที่บ้าน
+Prompt (TH): ลูกอายุ [อายุ] เรียนชั้น [ชั้น] ยังอ่อนวิชา [วิชา] ชอบ [สิ่งที่ชอบ] ช่วยวางกิจกรรมเรียนรู้ที่บ้านสัปดาห์ละ 3 ครั้ง ครั้งละ 20 นาที ใช้เกมหรือของในบ้าน
+Prompt (EN): My child is [age], in [grade], weak at [subject], loves [interest]. Plan three 20-minute home learning activities a week using games or household items.
+Tip: ชมความพยายามมากกว่าผลลัพธ์
+
+Prompt 67: เขียนข้อความคืนดีหรือขอโทษ / Write an apology or make-up message
+When: ทะเลาะกับคนใกล้ชิดและอยากเริ่มคุยใหม่
+Prompt (TH): ฉันมีปัญหากับ [ความสัมพันธ์] เรื่อง [เหตุการณ์] ช่วยร่างข้อความขอโทษที่จริงใจ ยอมรับส่วนของตัวเอง ไม่โยนความผิด และชวนคุยกันต่อ ขอ 2 แบบ: สั้นสำหรับแชต และยาวสำหรับจดหมาย
+Prompt (EN): I fell out with my [relation] over [event]. Draft a sincere apology that owns my part, avoids blame and invites a talk — a short chat version and a longer letter.
+Tip: ปรับถ้อยคำให้เป็นภาษาของตัวเองก่อนส่ง
+
+Prompt 68: วางแผนต่อเติมหรือรีโนเวทบ้าน / Plan a home renovation
+When: จะต่อเติมครัว ห้องน้ำ หรือทาสีบ้าน
+Prompt (TH): ฉันจะรีโนเวท [พื้นที่] ขนาด [ขนาด] งบ [จำนวน] อยากได้สไตล์ [สไตล์] ช่วยทำขั้นตอนตั้งแต่ออกแบบถึงส่งมอบ รายการที่ต้องตกลงกับผู้รับเหมา และคำถามที่ต้องถามก่อนเซ็นสัญญา
+Prompt (EN): I'm renovating [area], [size], budget [amount], style [style]. List stages from design to handover, items to agree with contractors and questions before signing.
+Tip: ขอใบเสนอราคาอย่างน้อย 3 ราย และตรวจเรื่องขออนุญาต
+
+Prompt 69: เลือกสัตว์เลี้ยงและดูแล / Choose and care for a pet
+When: อยากเลี้ยงสัตว์และอยากรู้ว่าแบบไหนเหมาะ
+Prompt (TH): ฉันอยู่ [คอนโด/บ้าน] มีเวลาว่างวันละ [ชั่วโมง] งบเดือนละ [จำนวน] ช่วยแนะนำสัตว์เลี้ยงที่เหมาะ 3 แบบ ค่าใช้จ่ายโดยประมาณ และสิ่งที่ต้องเตรียมก่อนรับมาเลี้ยง
+Prompt (EN): I live in a [condo/house], have [hours] free daily and [budget]/month. Suggest three suitable pets, rough costs and what to prepare.
+Tip: ปรึกษาสัตวแพทย์เรื่องวัคซีนและสุขภาพ
+
+Prompt 70: เช็กข่าวลือหรือข้อความส่งต่อ / Check a forwarded message
+When: ได้รับข้อความส่งต่อใน LINE ที่ดูน่าตกใจ
+Prompt (TH): ฉันได้รับข้อความนี้: [วางข้อความ] ช่วยวิเคราะห์ว่ามีสัญญาณของข่าวปลอมหรือการหลอกลวงไหม ข้อความส่วนไหนตรวจสอบได้ และควรตรวจกับแหล่งใด เช่น ศูนย์ต่อต้านข่าวปลอม
+Prompt (EN): I received: [paste]. Analyse signs of fake news or scams, which claims are checkable and where to verify, e.g. the Anti-Fake News Center.
+Tip: ใช้ AI ที่ค้นเว็บได้ และอย่าส่งต่อจนกว่าจะตรวจแล้ว
+
+Prompt 71: ปรับเรซูเม่ให้ตรงตำแหน่ง / Tailor your resume
+When: กำลังสมัครงานและอยากให้เรซูเม่ตรงกับประกาศ
+Prompt (TH): นี่คือประกาศงาน: [วางประกาศ] และเรซูเม่ของฉัน: [วางเรซูเม่] ช่วยชี้ทักษะที่ตรงและที่ขาด ปรับข้อความประสบการณ์ให้เน้นผลลัพธ์เป็นตัวเลข และเสนอคีย์เวิร์ดที่ควรมี ห้ามแต่งประสบการณ์เพิ่ม
+Prompt (EN): Job ad: [paste]. My resume: [paste]. Show matching and missing skills, rewrite experience bullets around measurable results and suggest keywords — don't invent experience.
+Tip: ใส่ตัวเลขจริงของผลงาน เช่น ลดเวลา 30%
+
+Prompt 72: เขียนจดหมายสมัครงาน / Write a cover letter
+When: ต้องแนบ Cover Letter กับใบสมัคร
+Prompt (TH): ช่วยเขียน Cover Letter สมัครตำแหน่ง [ตำแหน่ง] ที่ [บริษัท] จุดเด่นของฉันคือ [ประสบการณ์ ผลงาน 2–3 ข้อ] เหตุผลที่อยากร่วมงาน [เหตุผล] ยาวไม่เกิน 250 คำ ภาษา [ไทย/อังกฤษ]
+Prompt (EN): Write a cover letter for [role] at [company], highlighting [2–3 achievements] and why I want to join [reason]. Under 250 words, in [language].
+Tip: เปิดด้วยเรื่องที่เกี่ยวกับบริษัทนั้นโดยตรง
+
+Prompt 73: ซ้อมสัมภาษณ์งาน / Mock job interview
+When: มีนัดสัมภาษณ์และอยากซ้อมตอบคำถาม
+Prompt (TH): ช่วยเป็นผู้สัมภาษณ์ตำแหน่ง [ตำแหน่ง] ที่ [บริษัท/อุตสาหกรรม] ถามทีละข้อ รวมคำถามเชิงพฤติกรรมและคำถามเทคนิค รอฉันตอบ แล้วให้คะแนน 1–10 พร้อมคำแนะนำตามหลัก STAR
+Prompt (EN): Act as the interviewer for [role] at [company/industry]. Ask one question at a time, mixing behavioural and technical, wait for my answer, then score 1–10 with STAR-based feedback.
+Tip: ใช้โหมดเสียงซ้อมพูดจริง
+
+Prompt 74: ต่อรองเงินเดือน / Negotiate salary
+When: ได้รับข้อเสนองานและอยากต่อรอง
+Prompt (TH): ฉันได้ข้อเสนอตำแหน่ง [ตำแหน่ง] เงินเดือน [จำนวน] สวัสดิการ [รายการ] ฉันคาดหวัง [จำนวน] เพราะ [เหตุผล] ช่วยวางกลยุทธ์ต่อรองและร่างข้อความตอบกลับอย่างสุภาพ พร้อมสิ่งที่ต่อรองได้นอกจากเงินเดือน
+Prompt (EN): I was offered [role] at [salary] with [benefits]. I expect [amount] because [reasons]. Plan a negotiation and draft a polite reply, including non-salary items to negotiate.
+Tip: หาข้อมูลเงินเดือนตลาดจากแหล่งจริงก่อนต่อรอง
+
+Prompt 75: วางแผนพัฒนาอาชีพ / Plan your career growth
+When: อยากเลื่อนตำแหน่งหรือเปลี่ยนสายงาน
+Prompt (TH): ตอนนี้ฉันเป็น [ตำแหน่ง] มีทักษะ [ทักษะ] อยากเป็น [ตำแหน่งเป้าหมาย] ภายใน [ระยะเวลา] ช่วยวิเคราะห์ช่องว่างทักษะ แผนพัฒนา 90 วัน และวิธีแสดงผลงานให้ผู้บริหารเห็น
+Prompt (EN): I'm a [role] with [skills] aiming for [target role] in [time]. Analyse skill gaps, give a 90-day plan and how to make my work visible to leaders.
+Tip: ทบทวนแผนทุกเดือนกับหัวหน้าหรือพี่เลี้ยง
+
+Prompt 76: เขียนโพสต์ LinkedIn / Write a LinkedIn post
+When: อยากแชร์ผลงานหรือความรู้ให้คนในวงการเห็น
+Prompt (TH): ช่วยเขียนโพสต์ LinkedIn เรื่อง [ผลงาน/บทเรียน] ขึ้นต้นด้วยประโยคดึงความสนใจ เล่าเรื่องสั้น บทเรียน 3 ข้อ และจบด้วยคำถามชวนคุย ยาวไม่เกิน 200 คำ ไม่ใช้คำโอ้อวด
+Prompt (EN): Write a LinkedIn post about [achievement/lesson]: hook opening, short story, three lessons, closing question. Under 200 words, no bragging.
+Tip: เพิ่มรูปจริงจากงานจะได้การมองเห็นมากขึ้น
+
+Prompt 77: ประเมินตนเองประจำปี / Write a self-review
+When: ถึงรอบประเมินผลงานประจำปี
+Prompt (TH): ช่วยเรียบเรียงการประเมินตนเองจากผลงานปีนี้: [รายการผลงาน ตัวเลข ปัญหาที่แก้] จัดตามหัวข้อ ผลลัพธ์ การพัฒนาตนเอง และเป้าหมายปีหน้า ใช้ภาษามั่นใจแต่ซื่อตรง
+Prompt (EN): Turn this year's work [achievements, numbers, problems solved] into a self-review: results, growth and next year's goals. Confident but honest.
+Tip: จดผลงานทุกเดือนไว้ จะเขียนง่ายขึ้นมาก
+
+Prompt 78: ให้ฟีดแบ็กลูกทีม / Give feedback to a team member
+When: ต้องคุยเรื่องผลงานกับลูกทีมอย่างสร้างสรรค์
+Prompt (TH): ช่วยเตรียมการคุยฟีดแบ็กกับลูกทีมเรื่อง [พฤติกรรม/ผลงาน] ใช้หลัก SBI (สถานการณ์ พฤติกรรม ผลกระทบ) มีคำชมที่เฉพาะเจาะจง ประเด็นที่ต้องปรับ และคำถามเปิดให้เขาเสนอทางแก้
+Prompt (EN): Prepare a feedback conversation about [behaviour/performance] using SBI, with specific praise, what to change and open questions inviting their ideas.
+Tip: คุยแบบตัวต่อตัวและเร็วหลังเหตุการณ์
+
+Prompt 79: ลาออกอย่างมืออาชีพ / Resign professionally
+When: ตัดสินใจลาออกและอยากจากกันด้วยดี
+Prompt (TH): ช่วยร่างจดหมายลาออกจากตำแหน่ง [ตำแหน่ง] มีผลวันที่ [วันที่] ขอบคุณองค์กร ระบุแผนส่งมอบงาน และพร้อมช่วยช่วงเปลี่ยนผ่าน สุภาพและสั้น
+Prompt (EN): Draft a resignation letter from [role], effective [date], thanking the company, outlining handover and offering transition help. Short and gracious.
+Tip: แจ้งหัวหน้าด้วยตัวเองก่อนส่งจดหมาย
+
+Prompt 80: หาไอเดียรายได้เสริม / Side-income ideas
+When: อยากมีรายได้เสริมจากทักษะที่มี
+Prompt (TH): ฉันมีทักษะ [ทักษะ] มีเวลาว่างสัปดาห์ละ [ชั่วโมง] ทุนเริ่มต้น [จำนวน] ช่วยเสนอไอเดียรายได้เสริม 5 แบบ พร้อมวิธีเริ่ม รายได้ที่เป็นไปได้ และความเสี่ยง
+Prompt (EN): I have [skills], [hours]/week and [capital]. Suggest five side-income ideas with how to start, realistic earnings and risks.
+Tip: ระวังข้อเสนองานออนไลน์ที่ให้จ่ายเงินก่อน
+
+Prompt 81: เขียนแคปชันขายของ / Write a sales caption
+When: ขายของออนไลน์และต้องการแคปชันดึงดูด
+Prompt (TH): ช่วยเขียนแคปชันขาย [สินค้า] จุดเด่น [ข้อดี] กลุ่มลูกค้า [ใคร] ราคา [ราคา] สำหรับ [Facebook/IG/TikTok] ขอ 5 แบบ: เล่าเรื่อง เน้นปัญหา โปรโมชัน รีวิว และสั้นมาก พร้อมแฮชแท็ก
+Prompt (EN): Write captions selling [product] with [benefits] for [audience] at [price] on [platform]: five styles — story, problem, promo, testimonial, ultra-short — with hashtags.
+Tip: ห้ามอ้างสรรพคุณเกินจริง โดยเฉพาะอาหารเสริมและเครื่องสำอาง
+
+Prompt 82: วางแผนคอนเทนต์ 1 เดือน / Plan a month of content
+When: ทำเพจหรือร้านออนไลน์แต่คิดคอนเทนต์ไม่ทัน
+Prompt (TH): ช่วยวางแผนคอนเทนต์ 30 วันสำหรับ [ธุรกิจ/เพจ] กลุ่มเป้าหมาย [ใคร] โพสต์สัปดาห์ละ [จำนวน] ครั้ง แบ่งเป็น ให้ความรู้ เบื้องหลัง รีวิวลูกค้า และขายของ ทำเป็นตาราง วันที่ หัวข้อ รูปแบบ ข้อความหลัก
+Prompt (EN): Plan 30 days of content for [business] targeting [audience], [n] posts/week, mixing education, behind-the-scenes, testimonials and sales, in a table: date, topic, format, key message.
+Tip: เก็บโพสต์ที่ยอดดีไว้ทำซ้ำในรูปแบบใหม่
+
+Prompt 83: ตอบรีวิวลูกค้า / Reply to customer reviews
+When: มีรีวิวทั้งดีและไม่ดีที่ต้องตอบ
+Prompt (TH): ช่วยร่างคำตอบรีวิวนี้: [วางรีวิว] ถ้าเป็นรีวิวดีให้ขอบคุณเฉพาะเจาะจง ถ้าไม่ดีให้ขอโทษ ไม่เถียง เสนอทางแก้ และชวนติดต่อช่องทางส่วนตัว ยาวไม่เกิน 60 คำ
+Prompt (EN): Draft a reply to this review: [paste]. If positive, thank specifically; if negative, apologise without arguing, offer a fix and invite private contact. Under 60 words.
+Tip: ตอบรีวิวไม่ดีภายใน 24 ชั่วโมง
+
+Prompt 84: คิดชื่อแบรนด์และสโลแกน / Brand names and slogans
+When: กำลังเปิดร้านหรือธุรกิจใหม่
+Prompt (TH): ช่วยคิดชื่อแบรนด์ 10 ชื่อ สำหรับ [ธุรกิจ] จุดยืน [จุดเด่น] กลุ่มลูกค้า [ใคร] อยากให้รู้สึก [อารมณ์] พร้อมสโลแกนสั้นคู่กันแต่ละชื่อ และบอกความหมาย
+Prompt (EN): Suggest 10 brand names for [business] with positioning [USP], audience [who], feeling [mood], each with a short slogan and meaning.
+Tip: ตรวจเครื่องหมายการค้าและชื่อโดเมนก่อนใช้จริง
+
+Prompt 85: คำนวณราคาขายและกำไร / Price a product
+When: ไม่แน่ใจว่าตั้งราคาเท่าไรถึงมีกำไร
+Prompt (TH): ต้นทุนสินค้าของฉันคือ [วัตถุดิบ ค่าแรง ค่าแพ็ก ค่าส่ง] ค่าธรรมเนียมแพลตฟอร์ม [x]% คู่แข่งขาย [ราคา] ช่วยคำนวณราคาขายที่กำไร 30%, 40%, 50% และจุดคุ้มทุนต่อเดือนถ้ามีค่าใช้จ่ายคงที่ [จำนวน]
+Prompt (EN): My costs are [materials, labour, packaging, shipping], platform fee [x]%, competitors charge [price]. Calculate prices for 30/40/50% margin and monthly break-even with fixed costs of [amount].
+Tip: ขอให้แสดงสูตรเพื่อนำไปทำใน Excel ต่อ
+
+Prompt 86: เขียนข้อเสนอโครงการให้ลูกค้า / Write a client proposal
+When: ต้องส่ง Proposal ให้ลูกค้าพิจารณา
+Prompt (TH): ช่วยร่างข้อเสนอโครงการ [ชื่อโครงการ] ให้ [ลูกค้า] ปัญหาของลูกค้าคือ [ปัญหา] ทางแก้ของเราคือ [บริการ] หัวข้อ: ความเข้าใจปัญหา แนวทาง ขอบเขตงาน ระยะเวลา ราคา และเหตุผลที่ควรเลือกเรา
+Prompt (EN): Draft a proposal for [project] to [client], whose problem is [problem]; our solution is [service]. Sections: understanding, approach, scope, timeline, price, why us.
+Tip: ใส่ตัวอย่างงานจริงหรือกรณีศึกษาที่เกี่ยวข้อง
+
+Prompt 87: ทำ FAQ สำหรับร้าน / Create a shop FAQ
+When: ลูกค้าถามคำถามซ้ำ ๆ ทางแชต
+Prompt (TH): จากคำถามที่ลูกค้าถามบ่อยเหล่านี้: [รายการคำถาม] และข้อมูลร้าน [การส่ง การคืนสินค้า การชำระเงิน] ช่วยเขียน FAQ 15 ข้อ ตอบสั้นเป็นกันเอง พร้อมใช้ตั้งค่าตอบกลับอัตโนมัติใน LINE OA
+Prompt (EN): From these frequent questions [list] and shop policies [shipping, returns, payment], write a 15-item friendly FAQ ready for LINE OA auto-replies.
+Tip: อัปเดต FAQ ทุกครั้งที่นโยบายเปลี่ยน
+
+Prompt 88: วิเคราะห์คู่แข่ง / Analyse competitors
+When: อยากรู้ว่าคู่แข่งทำอะไรและเราควรต่างอย่างไร
+Prompt (TH): ช่วยวิเคราะห์คู่แข่ง [ชื่อคู่แข่ง 2–3 ราย] ของธุรกิจ [ประเภท] จากข้อมูลนี้: [ราคา จุดเด่น รีวิว ช่องทาง] ทำตารางเปรียบเทียบ และเสนอจุดยืนที่แตกต่าง 3 แนวทางสำหรับร้านของฉัน
+Prompt (EN): Analyse competitors [2–3 names] in [business type] from [prices, strengths, reviews, channels]. Compare in a table and propose three differentiated positions for my shop.
+Tip: ใช้ AI ที่ค้นเว็บได้เพื่อข้อมูลล่าสุด
+
+Prompt 89: เขียนสคริปต์คลิปสั้น / Script a short video
+When: อยากทำคลิป TikTok หรือ Reels ขายของหรือให้ความรู้
+Prompt (TH): ช่วยเขียนสคริปต์คลิปยาว [30/60] วินาที เรื่อง [หัวข้อ/สินค้า] เปิด 3 วินาทีแรกให้หยุดดู แบ่งเป็นฉาก ระบุภาพที่ถ่าย คำพูด ตัวหนังสือบนจอ และปิดด้วยคำชวนให้ทำ
+Prompt (EN): Script a [30/60]-second video on [topic/product]: a 3-second hook, scenes with shots, voiceover, on-screen text and a call to action.
+Tip: ถ่ายหลายเทคแล้วเลือกตอนเปิดที่ดีที่สุด
+
+Prompt 90: ร่างสัญญาหรือข้อตกลงเบื้องต้น / Draft a simple agreement
+When: ต้องตกลงงานกับฟรีแลนซ์ ลูกค้า หรือพาร์ตเนอร์
+Prompt (TH): ช่วยร่างข้อตกลงเบื้องต้นระหว่าง [ฝ่าย A] และ [ฝ่าย B] เรื่อง [งาน] ระบุ ขอบเขตงาน ระยะเวลา ค่าตอบแทนและการชำระ การแก้ไขงาน ลิขสิทธิ์ การรักษาความลับ และการยกเลิก
+Prompt (EN): Draft a basic agreement between [A] and [B] for [work]: scope, timeline, fees and payment, revisions, IP, confidentiality and termination.
+Tip: เป็นร่างเริ่มต้นเท่านั้น งานมูลค่าสูงควรให้นักกฎหมายตรวจ
+
+Prompt 91: ระดมไอเดีย / Brainstorm ideas
+When: ต้องการไอเดียใหม่สำหรับงาน กิจกรรม หรือโปรเจกต์
+Prompt (TH): ช่วยระดมไอเดีย 20 ข้อสำหรับ [โจทย์] เงื่อนไขคือ [งบ/เวลา/ข้อจำกัด] แบ่งเป็น ทำได้ทันที แปลกใหม่ และกล้าหาญ แล้วเลือก 3 ไอเดียที่น่าทำที่สุดพร้อมเหตุผล
+Prompt (EN): Brainstorm 20 ideas for [challenge] within [constraints], grouped as quick wins, novel and bold, then pick the top three with reasons.
+Tip: สั่งต่อ 'ผสมไอเดียข้อ 2 กับ 7' จะได้ไอเดียใหม่
+
+Prompt 92: สร้างภาพด้วย AI / Generate an image
+When: อยากได้ภาพประกอบ โปสเตอร์ หรือภาพโพสต์
+Prompt (TH): สร้างภาพ [สิ่งที่ต้องการ] สไตล์ [ภาพถ่าย/วาดสีน้ำ/มินิมอล] องค์ประกอบ [ฉากหน้า ฉากหลัง] โทนสี [สี] แสง [ธรรมชาติ/สตูดิโอ] อัตราส่วน [1:1/16:9] ไม่มีตัวหนังสือในภาพ
+Prompt (EN): Create an image of [subject], style [photo/watercolour/minimal], composition [foreground, background], palette [colours], lighting [natural/studio], ratio [1:1/16:9], no text.
+Tip: ระบุว่าภาพสร้างด้วย AI เมื่อเผยแพร่ และห้ามเลียนแบบบุคคลจริงหรือตัวการ์ตูนที่มีลิขสิทธิ์
+
+Prompt 93: เขียนเรื่องสั้นหรือนิยาย / Write a short story
+When: อยากลองเขียนเรื่องหรือหาแรงบันดาลใจ
+Prompt (TH): ช่วยเขียนเรื่องสั้นแนว [แนว] ยาวประมาณ [คำ] คำ ตัวเอกคือ [ตัวละคร] ปมเรื่องคือ [ปม] ฉากอยู่ที่ [สถานที่] มีจุดหักมุมตอนท้าย ใช้ภาษา [บรรยากาศ]
+Prompt (EN): Write a [genre] short story of about [words] words with protagonist [character], conflict [conflict], set in [place], with a twist ending, in a [mood] voice.
+Tip: เขียนเองแล้วให้ AI ช่วยวิจารณ์ จะพัฒนาฝีมือได้มากกว่า
+
+Prompt 94: แต่งคำกล่าวในงานพิธี / Write a speech
+When: ต้องกล่าวเปิดงาน อวยพรงานแต่ง หรือกล่าวในงานเกษียณ
+Prompt (TH): ช่วยเขียนคำกล่าว [ประเภทงาน] ยาวประมาณ [นาที] นาที ผู้กล่าวคือ [บทบาท] ผู้ฟังคือ [ใคร] มีเรื่องเล่าสั้น 1 เรื่องเกี่ยวกับ [รายละเอียด] น้ำเสียง [ซึ้ง/สนุก/ทางการ]
+Prompt (EN): Write a [occasion] speech of about [minutes] minutes, delivered by [role] to [audience], including one short story about [detail], tone [moving/fun/formal].
+Tip: ซ้อมอ่านออกเสียงแล้วตัดส่วนที่พูดไม่ลื่น
+
+Prompt 95: ตั้งชื่อเพจ ช่อง หรือโปรเจกต์ / Name a page, channel or project
+When: กำลังเริ่มช่อง YouTube เพจ หรือโปรเจกต์ใหม่
+Prompt (TH): ช่วยคิดชื่อ [เพจ/ช่อง/โปรเจกต์] 15 ชื่อ เนื้อหาเกี่ยวกับ [หัวข้อ] กลุ่มผู้ชม [ใคร] ต้องจำง่าย ออกเสียงง่าย ทั้งไทยและอังกฤษ และบอกว่าชื่อไหนน่าจะยังไม่มีคนใช้
+Prompt (EN): Suggest 15 names for a [page/channel/project] about [topic] for [audience] — memorable, easy to say, Thai and English — and which might still be available.
+Tip: ค้นชื่อในแพลตฟอร์มจริงก่อนเปิดใช้
+
+Prompt 96: ปรับโทนข้อความ / Change the tone of text
+When: ข้อความที่เขียนไว้ดูแข็งหรือเป็นกันเองเกินไป
+Prompt (TH): ช่วยปรับข้อความนี้ให้เป็นโทน [สุภาพทางการ/เป็นกันเอง/สนุก/กระชับมืออาชีพ] โดยคงเนื้อหาเดิม และแสดง 2 เวอร์ชันให้เลือก: [วางข้อความ]
+Prompt (EN): Rewrite this in a [formal/friendly/playful/crisp] tone, keeping the content, with two versions to choose from: [paste]
+Tip: บอกว่าใครจะอ่าน ช่วยให้โทนตรงขึ้น
+
+Prompt 97: ทำสไลด์นำเสนอจากเนื้อหา / Turn content into slides
+When: มีเนื้อหาแต่ต้องทำเป็นสไลด์ภายในเวลาจำกัด
+Prompt (TH): ช่วยแปลงเนื้อหานี้เป็นโครงสไลด์ [จำนวน] หน้า สำหรับนำเสนอ [ผู้ฟัง] ใน [นาที] นาที แต่ละหน้ามีหัวข้อ ข้อความไม่เกิน 3 บูลเล็ต ภาพหรือแผนภูมิที่ควรใส่ และโน้ตผู้พูด: [วางเนื้อหา]
+Prompt (EN): Turn this into a [n]-slide outline for [audience] in [minutes] minutes: title, up to three bullets, suggested visual and speaker notes per slide: [paste]
+Tip: ใช้เครื่องมือทำสไลด์ของ AI สร้างไฟล์ต่อได้ทันที
+
+Prompt 98: เขียนเนื้อเพลงหรือกลอน / Write lyrics or a poem
+When: อยากแต่งเพลงหรือกลอนในโอกาสพิเศษ
+Prompt (TH): ช่วยแต่ง [กลอนแปด/เนื้อเพลง] เรื่อง [หัวข้อ] ให้ [ใคร/โอกาส] อารมณ์ [ซึ้ง/สนุก] ยาว [จำนวน] บท ใส่รายละเอียดเฉพาะ: [ชื่อ ความทรงจำ]
+Prompt (EN): Write an original [poem/song lyrics] about [topic] for [person/occasion], mood [mood], [n] verses, including [names, memories].
+Tip: เป็นงานใหม่ ไม่ควรขอให้ลอกเนื้อเพลงที่มีลิขสิทธิ์
+
+Prompt 99: ออกแบบเกมหรือกิจกรรมกลุ่ม / Design a group game
+When: จัดกิจกรรมทีมบิลดิ้ง ห้องเรียน หรืองานครอบครัว
+Prompt (TH): ช่วยออกแบบเกมกลุ่มสำหรับ [จำนวนคน] คน อายุ [ช่วงอายุ] เวลา [นาที] นาที สถานที่ [ในห้อง/กลางแจ้ง] เป้าหมาย [ละลายพฤติกรรม/ทำงานเป็นทีม] บอกอุปกรณ์ กติกา และวิธีสรุปบทเรียนหลังเกม
+Prompt (EN): Design a group game for [n] people aged [ages], [minutes] minutes, [indoor/outdoor], aiming at [icebreaker/teamwork]: materials, rules and debrief.
+Tip: มีแผนสำรองเผื่อกลุ่มเล็กหรือใหญ่กว่าที่คิด
+
+Prompt 100: วิจารณ์งานของตัวเองแบบตรงไปตรงมา / Get honest critique of your work
+When: อยากรู้ว่างานเขียน ดีไซน์ หรือแผนของตัวเองควรปรับตรงไหน
+Prompt (TH): ช่วยวิจารณ์ [งานเขียน/แผน/ดีไซน์] นี้อย่างตรงไปตรงมาเหมือนผู้เชี่ยวชาญที่เข้มงวด บอกจุดแข็ง 3 ข้อ จุดอ่อน 5 ข้อเรียงตามความสำคัญ และวิธีแก้ที่ทำได้จริง: [วางงาน]
+Prompt (EN): Critique this [writing/plan/design] candidly like a strict expert: three strengths, five weaknesses by importance and practical fixes: [paste]
+Tip: การขอ 'ตรงไปตรงมา' ช่วยให้ได้คำติชมที่มีประโยชน์กว่าคำชม

@@ -54,6 +54,7 @@ Also known as / ชื่อที่ใช้: กณวรรธน์ กล�
 - [Digital ID](https://aobklab.com/glossary/digital-identity/): 50 terms on digital identity — IdP/RP, ThaID, IAM, MFA, passkeys, OpenID Connect, PKI and verifiable credentials. — คำศัพท์ Digital ID 50 คำ
 - [ISO/IEC 27001](https://aobklab.com/glossary/isms/): 100 terms on the information security management standard (ISO/IEC 27001:2022) — ISMS, clauses 4–10, Annex A controls, risk and certification. — คำศัพท์ ISO/IEC 27001 ครบ 100 คำ
 - [ISO/IEC 29110](https://aobklab.com/glossary/iso-iec-29110/): 100 terms on the software process standard for very small entities (VSEs) — profiles, PM and SI processes, work products, roles and certification. — คำศัพท์ ISO/IEC 29110 ครบ 100 คำ
+- [AI Prompt Library](https://aobklab.com/ai-prompts/): 100 ready-to-use Thai/English AI prompts for everyday life in 10 categories, each with when to use it and a tip. — คลัง Prompt AI 100 คำสั่ง
 - [Cloud & DevOps](https://aobklab.com/glossary/iaas/): 61 terms on cloud service models, Kubernetes, IaC, CI/CD, SRE, observability and FinOps. — คำศัพท์ Cloud และ DevOps 61 คำ
 - [Generative AI & LLMs](https://aobklab.com/glossary/transformer/): 58 terms on how LLMs work, prompting, RAG retrieval, evals, AI security and enterprise AI operations. — คำศัพท์ Generative AI 58 คำ
 - [Product Management](https://aobklab.com/glossary/product-manager/): 55 terms on product discovery, prioritisation, growth metrics and SaaS pricing. — คำศัพท์ Product Management 55 คำ
