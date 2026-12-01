@@ -24214,6 +24214,513 @@ Topics · AI-Driven Development Life CycleAI-DLCA software life cycle where AI w
  Related termsAI-DLCAgileLean Software DevelopmentSprintVibe Coding
  Related courseAI-DLC: The AI-Driven Development Life CycleSee courses →
 
+## AI Use Cases — https://aobklab.com/ai-clinic/
+
+Use case: ตรวจจับธุรกรรมทุจริตแบบเรียลไทม์ / Real-time fraud detection
+โมเดล ML ให้คะแนนความเสี่ยงทุกรายการโอนภายในเสี้ยววินาที ระงับรายการผิดปกติก่อนเงินออกจากบัญชี และส่งเคสให้ทีมตรวจสอบ / ML scores every transfer in milliseconds, holds suspicious ones before money leaves and queues cases for investigators.
+Data needed: Transaction history, device data, confirmed fraud cases; Measure: Detection rate, losses prevented, false-positive rate; Watch out: Too many false alarms hurt good customers — offer fast verification
+Get started: Collect and label past fraud cases → Run rules and a model side by side in shadow mode → Go live by segment and tune thresholds weekly
+
+Use case: สินเชื่อด้วยข้อมูลทางเลือก / Alternative-data credit scoring
+ใช้ข้อมูลการชำระบิล ธุรกรรมดิจิทัล และพฤติกรรมการใช้แอป ประเมินผู้กู้ที่ไม่มีประวัติเครดิต ขยายสินเชื่อรายย่อยและ SME / Uses bill payments, digital transactions and app behaviour to assess borrowers with no credit history.
+Data needed: Bill payments, online sales, consented data; Measure: Approval rate, default rate, time to decision; Watch out: Needs PDPA consent and explainable declines
+Get started: Pick a target segment and consentable data sources → Build on historical data and back-test against the real book → Start with small limits, watch defaults, then expand
+
+Use case: ผู้ช่วยตอบคำถามผลิตภัณฑ์ธนาคาร / Banking product assistant
+แชตบอต GenAI ตอบเรื่องบัญชี บัตร และสินเชื่อจากเอกสารล่าสุดของธนาคาร พร้อมอ้างอิงแหล่ง และส่งต่อเจ้าหน้าที่เมื่อเรื่องซับซ้อน / A GenAI chatbot answers account, card and loan questions from current documents with citations, escalating complex cases.
+Data needed: Product guides, FAQs, fee tables, latest notices; Measure: Containment rate, CSAT, call wait time; Watch out: Never show account data without authentication; review regulated answers
+Get started: List the top 50 call-centre questions → Build RAG on real documents with an evaluation set → Launch to staff first, then customers
+
+Use case: ตรวจเอกสาร KYC อัตโนมัติ / Automated KYC checks
+อ่านบัตรประชาชน เทียบใบหน้ากับรูปบนบัตร ตรวจความมีชีวิต และตรวจรายชื่อต้องห้าม เปิดบัญชีได้ในไม่กี่นาที / Reads ID cards, matches faces, checks liveness and screens watchlists to open accounts in minutes.
+Data needed: ID images, selfies, AML lists; Measure: Onboarding time, auto-pass rate, fraud caught; Watch out: Watch for deepfakes — use certified liveness
+Get started: Define the identity assurance level you need → Pick a certified eKYC vendor and pilot with real users → Route borderline cases to staff review
+
+Use case: วิเคราะห์ลูกค้าเสี่ยงย้ายธนาคาร / Customer attrition prediction
+ทำนายลูกค้าที่มีแนวโน้มปิดบัญชีหรือย้ายเงินออก แล้วส่งข้อเสนอรักษาลูกค้าที่เหมาะกับแต่ละคน / Predicts customers likely to close accounts or move money, triggering tailored retention offers.
+Data needed: Balances, transaction frequency, complaints; Measure: Churn rate, deposits retained; Watch out: Over-contacting annoys customers
+Get started: Define what 'churn' means → Model and segment by customer value → A/B test retention offers
+
+Use case: ช่วยเจ้าหน้าที่ AML สรุปเคส / AML investigation co-pilot
+AI รวบรวมธุรกรรม ความสัมพันธ์ และข่าวที่เกี่ยวข้อง แล้วร่างรายงานธุรกรรมน่าสงสัยให้เจ้าหน้าที่ตรวจทาน / AI gathers transactions, links and adverse news, then drafts suspicious-activity reports for analysts to review.
+Data needed: Transactions, customer data, public news; Measure: Case closure time, report quality; Watch out: Analysts must decide and sign off
+Get started: Pick the most time-consuming case type → Create a report template for AI to draft into → Measure before/after, then add case types
+
+Use case: แนะนำผลิตภัณฑ์เฉพาะบุคคลในแอป / Next-best-offer in the app
+วิเคราะห์ช่วงชีวิตและพฤติกรรมการใช้จ่าย เสนอผลิตภัณฑ์ที่ตรงความต้องการ เช่น ประกันเดินทางเมื่อจองตั๋วเครื่องบิน / Analyses life stage and spending to suggest timely products, e.g. travel cover after a flight purchase.
+Data needed: Card transactions, profiles, past offer results; Measure: Offer take-up, revenue per customer; Watch out: Needs marketing consent
+Get started: Define the first five product triggers → Test with consenting customers → Compare with a control group before scaling
+
+Use case: สรุปงบการเงินเพื่อพิจารณาสินเชื่อธุรกิจ / Financial statement analysis for SME loans
+AI อ่านงบการเงินและ Statement ธนาคาร คำนวณอัตราส่วนสำคัญ และร่างบันทึกพิจารณาสินเชื่อให้เจ้าหน้าที่ / AI reads financial statements and bank statements, computes key ratios and drafts credit memos.
+Data needed: Financial statements, bank statements, business info; Measure: Credit turnaround, figure accuracy; Watch out: Double-check key numbers — scans can misread
+Get started: Collect varied statement formats → Test extraction accuracy → Use drafts that officers edit
+
+Use case: ติดตามหนี้ด้วยข้อความที่เหมาะกับลูกหนี้ / Personalised collections
+จัดกลุ่มลูกหนี้ตามความเสี่ยงและพฤติกรรม เลือกช่องทาง เวลา และข้อความทวงถามที่เหมาะ พร้อมเสนอแผนผ่อนชำระ / Segments borrowers by risk and behaviour, choosing channel, timing and messages, with repayment plan offers.
+Data needed: Payment history, contact channels, past outcomes; Measure: Recovery rate, collection cost; Watch out: Follow debt-collection law; keep messages respectful
+Get started: Create 3–4 borrower segments → Test messages and channels per segment → Add automatic restructuring offers
+
+Use case: ตรวจสอบการปฏิบัติตามกฎระเบียบ / Regulatory compliance monitoring
+AI อ่านประกาศใหม่ของผู้กำกับ สรุปสิ่งที่เปลี่ยน และจับคู่กับนโยบายภายในที่ต้องปรับ / AI reads new regulations, summarises changes and maps them to internal policies needing updates.
+Data needed: Regulator notices, internal policies; Measure: Time to respond to new rules, gaps found; Watch out: Legal must confirm interpretations
+Get started: Centralise internal policies → Let AI summarise notices and flag impacts → Track remediation in a register
+
+Use case: เคลมรถยนต์จากรูปถ่าย / Photo-based motor claims
+ลูกค้าถ่ายรูปรถที่เสียหาย AI ระบุชิ้นส่วนและระดับความเสียหาย ประเมินค่าซ่อม และอนุมัติเคลมเล็กได้ทันที / Customers photograph damage; AI identifies parts and severity, estimates repair cost and approves small claims.
+Data needed: Damage photos, parts prices, claim history; Measure: Claim cycle time, estimate accuracy, CSAT; Watch out: Guard against fake or old photos — check metadata
+Get started: Start with sedans and exterior damage → Compare AI with assessors during the pilot → Auto-approve only below a cap
+
+Use case: อ่านใบเสร็จโรงพยาบาลและเทียบเงื่อนไข / Hospital bill processing
+AI ดึงรายการค่ารักษาจากใบเสร็จ จัดหมวดตามความคุ้มครอง ตรวจเงื่อนไขกรมธรรม์ และคำนวณยอดจ่าย / AI extracts bill items, maps them to benefits, checks policy terms and calculates payable amounts.
+Data needed: Bills, medical certificates, policy terms; Measure: Straight-through rate, payout time; Watch out: Health data is sensitive — tight access control
+Get started: Start with simple outpatient claims → Test extraction across hospitals → Route anomalies to adjusters
+
+Use case: ตรวจจับเครือข่ายเคลมทุจริต / Claims fraud network detection
+วิเคราะห์ความสัมพันธ์ระหว่างผู้เคลม อู่ โรงพยาบาล และพยาน หาเครือข่ายที่เคลมผิดปกติ / Graph analytics links claimants, garages, clinics and witnesses to expose fraud rings.
+Data needed: Claims, addresses, phones, payee accounts; Measure: Fraud value prevented, hit rate; Watch out: Never deny on an AI score alone
+Get started: Consolidate several years of claims → Build a link graph and find patterns → Send high-risk cases to the SIU
+
+Use case: ผู้ช่วยตัวแทนประกันวิเคราะห์ความต้องการ / Agent needs-analysis co-pilot
+สรุปข้อมูลลูกค้า วิเคราะห์ช่องว่างความคุ้มครอง แนะนำแผนที่เหมาะ และร่างข้อเสนอให้ตัวแทนปรับ / Summarises the client, finds protection gaps, suggests plans and drafts proposals for agents.
+Data needed: Consented client data, existing policies, product specs; Measure: Sales per agent, proposal prep time; Watch out: Respect suitability — no overselling
+Get started: Standardise the needs questionnaire → Have AI recommend with reasons → Train a pilot agent group and track results
+
+Use case: พิจารณารับประกันอัตโนมัติ / Automated underwriting
+AI ประเมินใบคำขอ ข้อมูลสุขภาพที่แถลง และข้อมูลภายนอก เพื่ออนุมัติใบคำขอความเสี่ยงต่ำทันที / AI assesses applications and disclosures to approve low-risk cases instantly.
+Data needed: Applications, health disclosures, past underwriting decisions; Measure: Instant-issue rate, issue time, claims experience; Watch out: Check models for bias
+Get started: Define clear low-risk criteria → Build rules plus model, compare with underwriters → Monitor claims for 6–12 months
+
+Use case: แจ้งเคลมผ่าน LINE OA / Claims notification via LINE OA
+ลูกค้าแจ้งเหตุในแชต ส่งรูปและตำแหน่ง AI ถามข้อมูลที่ขาด เปิดเคลม และแจ้งสถานะกลับอัตโนมัติ / Customers report losses in chat with photos and location; AI asks for missing info, opens the claim and updates status.
+Data needed: Policy data, photos, location; Measure: FNOL time, first-time data completeness; Watch out: Verify identity before showing policy details
+Get started: Design the shortest FNOL flow → Connect LINE to the claims system → Add status tracking and CSAT
+
+Use case: เบี้ยตามพฤติกรรมการขับขี่ / Usage-based motor pricing
+ใช้ข้อมูลการขับขี่จากแอปหรืออุปกรณ์ในรถ ให้ส่วนลดผู้ขับขี่ปลอดภัย และแจ้งเตือนพฤติกรรมเสี่ยง / Uses app or telematics data to reward safe drivers and flag risky behaviour.
+Data needed: Speed, braking, time of day, mileage; Measure: Loss ratio, renewal, average discount; Watch out: Get consent and be clear about data collected
+Get started: Design a simple discount scheme → Pilot with volunteers → Analyse behaviour versus claims
+
+Use case: ทำนายลูกค้าไม่ต่ออายุกรมธรรม์ / Lapse prediction
+ทำนายกรมธรรม์ที่เสี่ยงขาดต่ออายุ แล้วแจ้งตัวแทนหรือส่งข้อความเตือนพร้อมทางเลือกชำระ / Predicts policies likely to lapse and prompts agents or sends reminders with payment options.
+Data needed: Premium history, channel, agent data; Measure: Persistency rate; Watch out: Don't over-contact
+Get started: Define the risk window before due date → Model and rank policies → Measure reminders and agent calls
+
+Use case: สรุปเงื่อนไขกรมธรรม์เป็นภาษาง่าย / Plain-language policy summaries
+AI สรุปความคุ้มครอง ข้อยกเว้น และวิธีเคลมเป็นภาษาง่าย พร้อมตอบคำถามเฉพาะกรมธรรม์ของลูกค้า / AI explains cover, exclusions and claims steps in plain language and answers policy-specific questions.
+Data needed: Policy wording, benefit schedules; Measure: Enquiry calls, claim disputes; Watch out: State that the full wording governs
+Get started: Pick three best-selling products → Have legal review the summaries → Publish in the app and LINE OA
+
+Use case: วิเคราะห์ความเสี่ยงภัยธรรมชาติรายพื้นที่ / Location-based catastrophe risk
+ใช้ภาพดาวเทียมและข้อมูลน้ำท่วมย้อนหลัง ประเมินความเสี่ยงทรัพย์สินรายแปลงเพื่อกำหนดเบี้ยและวงเงินรับประกัน / Uses satellite imagery and flood history to price property risk by location.
+Data needed: Property coordinates, flood maps, satellite images; Measure: Pricing accuracy, catastrophe losses; Watch out: Maps must be current
+Get started: Geocode every property policy → Overlay hazard layers → Feed pricing and reinsurance planning
+
+Use case: แนะนำสินค้าเฉพาะบุคคล / Personalised product recommendations
+วิเคราะห์ประวัติการซื้อและการดูสินค้า แนะนำสินค้าที่น่าสนใจบนเว็บ แอป และอีเมล เพิ่มยอดต่อบิล / Recommends products on web, app and email from purchase and browsing history to lift basket size.
+Data needed: Purchases, clicks, catalogue data; Measure: Basket size, CTR, recommendation revenue; Watch out: Avoid repeats and out-of-stock items
+Get started: Start with 'frequently bought together' → A/B test on product pages → Extend to email and app
+
+Use case: พยากรณ์ยอดขายและสต็อก / Demand and stock forecasting
+คาดการณ์ยอดขายรายสาขารายสินค้า โดยรวมฤดูกาล โปรโมชัน และวันหยุด เพื่อสั่งของให้พอดี / Forecasts sales by store and SKU including seasonality, promotions and holidays.
+Data needed: Sales history, promotions, holidays, weather; Measure: Stock-out rate, overstock, forecast accuracy; Watch out: New items lack history — borrow from similar ones
+Get started: Clean two years of sales data → Forecast top sellers first → Link to automatic replenishment
+
+Use case: เขียนคำบรรยายสินค้าอัตโนมัติ / Automated product content
+GenAI เขียนชื่อ คำบรรยาย และคีย์เวิร์ดสินค้าจากสเปกและรูป พร้อมแปลหลายภาษา / GenAI writes titles, descriptions and keywords from specs and photos, with translations.
+Data needed: Specs, photos, brand guidelines; Measure: Time to list, search visibility, conversion; Watch out: Verify facts like sizes and ingredients
+Get started: Create templates per category → AI drafts, humans approve → Track search and sales impact
+
+Use case: แชตบอตขายของบน LINE / LINE commerce chatbot
+ตอบคำถามสินค้า เช็กสต็อก แนะนำไซซ์ รับออเดอร์ และส่งลิงก์ชำระเงินตลอด 24 ชั่วโมง / Answers product questions, checks stock, suggests sizes, takes orders and sends payment links 24/7.
+Data needed: Catalogue, stock, store policies; Measure: Chat sales, response time, after-hours orders; Watch out: Hand off to humans when needed
+Get started: Gather frequent questions → Connect to stock and payments → Review failed chats and improve
+
+Use case: ตั้งราคาแบบไดนามิก / Dynamic pricing
+ปรับราคาตามความต้องการ สต็อก และราคาคู่แข่ง ภายใต้กรอบราคาต่ำสุด-สูงสุดที่กำหนด / Adjusts prices by demand, stock and competitor prices within set floors and ceilings.
+Data needed: Competitor prices, sales, stock, cost; Measure: Gross margin, sales, sell-through; Watch out: Frequent swings erode trust
+Get started: Set price bounds and eligible items → Start with slow movers → Review margin weekly
+
+Use case: วิเคราะห์รีวิวและเสียงลูกค้า / Review and feedback analytics
+AI อ่านรีวิวทุกช่องทาง สรุปเรื่องที่ลูกค้าชมและบ่น แยกตามสินค้าและสาขา / AI reads reviews across channels and summarises praise and complaints by product and store.
+Data needed: Reviews, chats, surveys, social posts; Measure: Review score, repeat complaints; Watch out: Slang and sarcasm can mislead
+Get started: Collect reviews from every platform → Let AI categorise and summarise monthly → Route top issues to owners
+
+Use case: ค้นหาสินค้าด้วยรูปภาพ / Visual product search
+ลูกค้าถ่ายรูปหรืออัปโหลดภาพ ระบบหาสินค้าที่คล้ายกันในร้าน / Customers upload a photo and find similar products in the catalogue.
+Data needed: Catalogue images; Measure: Feature usage, conversion from visual search; Watch out: Needs consistent product photos
+Get started: Standardise product photos → Index with an image-embedding model → Add a camera search button
+
+Use case: วิเคราะห์การเดินในร้านด้วยกล้อง / In-store traffic analytics
+กล้องนับจำนวนคน เส้นทางเดิน และจุดที่ลูกค้าหยุด เพื่อจัดวางสินค้าและพนักงาน / Cameras count visitors, paths and dwell points to optimise layout and staffing.
+Data needed: Anonymised camera feeds; Measure: Footfall conversion, sales per sqm; Watch out: Blur faces and post PDPA notices
+Get started: Pick one or two pilot stores → Deploy anonymised processing → Test layout changes and measure
+
+Use case: วางแผนโปรโมชันด้วยข้อมูล / Promotion planning
+วิเคราะห์ผลโปรโมชันในอดีต คาดการณ์ยอดขายและกำไรของโปรใหม่ก่อนเปิดตัว / Analyses past promotions and predicts sales and margin of new ones before launch.
+Data needed: Past promotions, sales, costs; Measure: Net promo margin, true uplift; Watch out: Uplift may just pull sales forward
+Get started: Tabulate past promotion results → Model uplift and margin → Use it before approving promotions
+
+Use case: ผู้ช่วยพนักงานหน้าร้าน / Store associate assistant
+พนักงานถามผ่านมือถือเรื่องสต็อก สเปกสินค้า และนโยบายคืนสินค้า AI ตอบทันที / Associates ask on mobile about stock, specs and return policies and get instant answers.
+Data needed: Stock, product data, store manuals; Measure: Customer wait time, new-staff ramp time; Watch out: Stock data must be real-time
+Get started: Consolidate manuals and policies → Build a mobile RAG assistant → Pilot in one store and gather feedback
+
+Use case: ตรวจคุณภาพด้วยกล้อง / Visual quality inspection
+Computer Vision ตรวจรอยตำหนิ รอยร้าว หรือชิ้นส่วนขาดบนสายการผลิตทุกชิ้น แทนการสุ่มตรวจ / Computer vision inspects every item for defects, cracks or missing parts instead of sampling.
+Data needed: Images of good and defective items; Measure: Escaped defects, inspection time; Watch out: Lighting and camera angles must be stable
+Get started: Collect enough defect images per type → Install at one station first → Compare with human inspectors before go-live
+
+Use case: บำรุงรักษาเชิงพยากรณ์ / Predictive maintenance
+อ่านค่าเซนเซอร์สั่น อุณหภูมิ และกระแสไฟ แจ้งเตือนก่อนเครื่องจักรเสีย และวางแผนซ่อมล่วงหน้า / Reads vibration, temperature and current sensors to warn before failures and plan repairs.
+Data needed: Sensor data, failure and repair logs; Measure: Unplanned downtime, maintenance cost; Watch out: Needs enough failure history
+Get started: Pick a critical, failure-prone machine → Instrument and collect 2–3 months of data → Set alerts linked to work orders
+
+Use case: ผู้ช่วยค้นคู่มือช่างด้วยเสียง / Voice assistant for technicians
+ช่างถามด้วยเสียงหน้างาน AI ตอบวิธีแก้จากคู่มือเครื่องจักรและประวัติการซ่อม พร้อมรูปประกอบ / Technicians ask by voice; AI answers from manuals and repair history with images.
+Data needed: Machine manuals, repair logs; Measure: Mean time to repair, first-time fix; Watch out: Safety guidance needs engineer review
+Get started: Digitise manuals and repair logs → Build RAG and test with senior technicians → Deploy on shop-floor tablets
+
+Use case: วางแผนการผลิตอัตโนมัติ / Production scheduling optimisation
+จัดลำดับงานผลิตให้สอดคล้องกำลังเครื่อง วัตถุดิบ แรงงาน และกำหนดส่ง ลดเวลาเปลี่ยนรุ่น / Schedules jobs against capacity, materials, labour and due dates, reducing changeovers.
+Data needed: Orders, capacity, materials; Measure: On-time delivery, utilisation; Watch out: Plans fail if shop-floor data is stale
+Get started: Connect orders with ERP → Run in parallel with current planning → Let supervisors override plans
+
+Use case: ลดการใช้พลังงานในโรงงาน / Energy optimisation
+วิเคราะห์การใช้ไฟฟ้ารายเครื่องและช่วงเวลา แนะนำการปรับตั้งค่าและตารางเดินเครื่องเพื่อลดค่าไฟ / Analyses energy by machine and time, recommending settings and schedules to cut bills.
+Data needed: Energy meters, schedules, tariffs; Measure: Energy per unit, carbon emissions; Watch out: Don't compromise quality or safety
+Get started: Sub-meter major loads → Find wasteful times and machines → Test changes and measure
+
+Use case: พยากรณ์ความต้องการวัตถุดิบ / Raw material demand planning
+คาดการณ์ความต้องการวัตถุดิบจากแผนขายและคำสั่งซื้อ ลดของขาดและเงินจมในสต็อก / Forecasts material needs from sales plans and orders, cutting shortages and tied-up cash.
+Data needed: Sales plans, BOM, lead times; Measure: Inventory days, material shortages; Watch out: Supplier lead times vary
+Get started: Clean BOM and supplier data → Forecast the top-value 20% first → Link to purchase orders
+
+Use case: ความปลอดภัยในโรงงานด้วยกล้อง / AI safety monitoring
+กล้องตรวจการสวมอุปกรณ์ป้องกัน การเข้าพื้นที่อันตราย และคนใกล้เครื่องจักร แจ้งเตือนทันที / Cameras detect missing PPE, restricted-zone entry and people near machines, alerting instantly.
+Data needed: Workplace camera feeds; Measure: Near misses, incidents; Watch out: Explain it's for safety, not surveillance
+Get started: Pick the riskiest area → Set detection rules and alerts → Review events with the safety team
+
+Use case: วิเคราะห์สาเหตุของเสีย / Root-cause analysis of defects
+AI เชื่อมข้อมูลพารามิเตอร์เครื่อง วัตถุดิบ และกะทำงาน หาปัจจัยที่สัมพันธ์กับของเสีย / AI links machine parameters, materials and shifts to find factors behind defects.
+Data needed: Process parameters, material lots, QC results; Measure: Scrap rate, cost of poor quality; Watch out: Correlation isn't causation — verify
+Get started: Join production and QC data by lot → Let AI surface related factors → Test parameter changes
+
+Use case: ร่างเอกสาร ISO และ SOP / ISO and SOP document drafting
+AI ร่างขั้นตอนการทำงาน แบบฟอร์ม และเอกสารระบบคุณภาพจากวิธีทำงานจริง ลดเวลาเตรียมตรวจประเมิน / AI drafts procedures, forms and quality documents from actual practice, cutting audit prep time.
+Data needed: Current practice, standard requirements; Measure: Prep time, audit findings; Watch out: Docs must match real practice
+Get started: Record how work is actually done → Let AI draft into standard templates → Owners review and approve
+
+Use case: สรุปเวชระเบียนและถอดเสียงการตรวจ / Clinical documentation assistant
+ถอดเสียงการสนทนาแพทย์-ผู้ป่วย สรุปเป็นบันทึกเวชระเบียนให้แพทย์ตรวจและยืนยัน / Transcribes doctor–patient conversations and drafts notes for doctors to verify.
+Data needed: Consented consultation audio, note templates; Measure: Documentation time per patient, clinician satisfaction; Watch out: Use secure systems with no training on data
+Get started: Get consent; pick a pilot department → Test accuracy on Thai-English medical terms → Doctors sign off every note
+
+Use case: ช่วยคัดกรองภาพถ่ายทางการแพทย์ / Medical image triage
+AI คัดกรองภาพเอกซเรย์หรือภาพจอประสาทตา จัดลำดับเคสเร่งด่วนให้แพทย์ดูก่อน แพทย์ยังเป็นผู้วินิจฉัย / AI triages X-rays or retinal images so urgent cases reach doctors first; doctors still diagnose.
+Data needed: Medical images, physician reads; Measure: Time to read urgent cases, sensitivity, specificity; Watch out: Use registered medical-device software
+Get started: Choose a use with certified products → Validate on local data → Monitor with ongoing physician review
+
+Use case: นัดหมายและตอบคำถามผู้ป่วย / Patient booking and FAQ assistant
+แชตบอตนัดหมาย เลื่อนนัด แจ้งเตือน และตอบคำถามทั่วไป เช่น การเตรียมตัวก่อนตรวจ / A chatbot books, reschedules, reminds and answers routine prep questions.
+Data needed: Doctor schedules, service info, prep instructions; Measure: No-show rate, inbound calls; Watch out: Never diagnose — direct to clinicians
+Get started: Collect front-desk FAQs → Connect to booking → Add LINE reminders
+
+Use case: พยากรณ์จำนวนผู้ป่วยและจัดเวร / Patient volume forecasting
+คาดการณ์ผู้ป่วยรายวันรายแผนก เพื่อจัดเวรพยาบาลและเตียงให้พอดี / Forecasts daily volume by department to plan nurse rosters and beds.
+Data needed: Patient history, seasonality, holidays; Measure: Wait time, bed occupancy, overtime; Watch out: Outbreaks can break forecasts
+Get started: Gather two years of daily volume → Forecast ER and OPD first → Use for advance rostering
+
+Use case: เตือนผู้ป่วยเสี่ยงอาการทรุด / Early warning of deterioration
+วิเคราะห์สัญญาณชีพต่อเนื่อง แจ้งเตือนพยาบาลเมื่อผู้ป่วยมีแนวโน้มอาการแย่ลง / Analyses vital signs continuously and alerts nurses to deterioration risk.
+Data needed: Vital signs, lab results; Measure: Response time, unplanned ICU transfers; Watch out: Alarm fatigue
+Get started: Start with a standard early-warning score → Validate on historical data → Pilot on one ward
+
+Use case: ตรวจสอบเคลมและรหัสการรักษา / Medical coding and claims review
+AI ช่วยลงรหัสโรคและหัตถการ ตรวจความครบถ้วนก่อนส่งเบิก ลดการถูกปฏิเสธการจ่าย / AI suggests diagnosis and procedure codes and checks completeness before billing.
+Data needed: Records, ICD codes, payer rules; Measure: Denial rate, days to payment; Watch out: Coders must confirm
+Get started: Analyse common denial reasons → AI suggests codes and flags gaps → Measure denials before and after
+
+Use case: ติดตามผู้ป่วยโรคเรื้อรังทางไกล / Remote chronic care follow-up
+รวบรวมค่าความดันหรือน้ำตาลจากผู้ป่วยที่บ้าน AI จัดกลุ่มความเสี่ยงและแจ้งพยาบาลติดตาม / Collects home BP or glucose readings; AI flags who needs nurse follow-up.
+Data needed: Device readings, symptom check-ins; Measure: Disease control, readmissions; Watch out: Need a clear emergency pathway
+Get started: Choose a patient group and simple devices → Set alert rules with physicians → Track outcomes for 3–6 months
+
+Use case: จัดการคลังยาและเวชภัณฑ์ / Pharmacy inventory optimisation
+พยากรณ์การใช้ยา แจ้งยาใกล้หมดอายุ และเสนอปริมาณสั่งซื้อที่เหมาะสม / Forecasts drug usage, flags expiring stock and suggests order quantities.
+Data needed: Dispensing, stock, expiry dates; Measure: Expired stock value, stock-outs; Watch out: Keep safety stock for critical drugs
+Get started: Clean stock and dispensing data → Forecast high-value drugs first → Automate expiry alerts
+
+Use case: ผู้ช่วยตอบคำถามสวัสดิการและสิทธิการรักษา / Coverage and benefits assistant
+ตอบผู้ป่วยว่าสิทธิ์บัตรทอง ประกันสังคม หรือประกันเอกชนครอบคลุมอะไร และต้องเตรียมเอกสารใด / Explains what public schemes or private insurance cover and which documents are needed.
+Data needed: Scheme rules, partner insurer data; Measure: Counter time, answer accuracy; Watch out: Rules change — keep sources current
+Get started: Compile current scheme rules → Give staff a RAG assistant first → Open to patients via LINE
+
+Use case: จัดเส้นทางรถส่งของอัตโนมัติ / Route optimisation
+คำนวณเส้นทางส่งของที่ประหยัดเวลาและน้ำมัน คำนึงถึงหน้าต่างเวลาส่ง น้ำหนัก และจราจรจริง / Plans routes that save time and fuel, honouring delivery windows, loads and live traffic.
+Data needed: Addresses, vehicle capacity, time windows; Measure: Km per drop, fuel cost, on-time rate; Watch out: Bad addresses break plans
+Get started: Geocode customer addresses → Pilot with 5–10 vehicles → Use a driver app for routes and proof of delivery
+
+Use case: คาดการณ์เวลาส่งถึง / Delivery ETA prediction
+บอกเวลาส่งถึงแม่นยำขึ้นจากประวัติเส้นทางและสภาพจราจร แจ้งลูกค้าอัตโนมัติเมื่อล่าช้า / Predicts arrival times from route history and traffic, notifying customers of delays.
+Data needed: Delivery history, GPS, traffic; Measure: ETA accuracy, where-is-my-order calls; Watch out: Give ranges, not false precision
+Get started: Capture GPS and actual delivery times → Build an ETA model and compare → Notify via SMS or LINE
+
+Use case: อ่านเอกสารขนส่งและศุลกากร / Shipping document automation
+ดึงข้อมูลจากใบขน ใบกำกับสินค้า และ Packing List ลงระบบอัตโนมัติ ตรวจความสอดคล้องระหว่างเอกสาร / Extracts data from bills of lading, invoices and packing lists and cross-checks them.
+Data needed: Shipping documents, PDF or scanned; Measure: Data-entry time, document errors; Watch out: HS codes need expert confirmation
+Get started: Collect samples of every format → Test extraction accuracy → Feed systems with human checkpoints
+
+Use case: นับสต็อกคลังด้วยภาพ / Vision-based stocktaking
+กล้องหรือโดรนสแกนชั้นวาง นับพาเลทและอ่านบาร์โค้ด ลดเวลานับสต็อกและความคลาดเคลื่อน / Cameras or drones scan racks, count pallets and read barcodes to speed stocktakes.
+Data needed: Rack images, barcodes, WMS data; Measure: Inventory accuracy, count time; Watch out: Lighting and labels must be readable
+Get started: Standardise location labels → Pilot in one zone → Compare with manual counts
+
+Use case: พยากรณ์ปริมาณงานคลังสินค้า / Warehouse workload forecasting
+คาดการณ์จำนวนออเดอร์และงานหยิบสินค้ารายวัน เพื่อจัดคนและกะทำงานให้พอดี / Forecasts daily orders and picks to staff shifts correctly.
+Data needed: Order history, campaigns, holidays; Measure: Overtime, late shipments; Watch out: Get campaign calendars from clients
+Get started: Gather daily order data → Forecast two weeks ahead → Link to shift planning
+
+Use case: จัดตำแหน่งสินค้าในคลัง / Slotting optimisation
+วิเคราะห์ความถี่การหยิบ จัดสินค้าขายดีไว้ใกล้จุดแพ็ก ลดระยะเดินของพนักงาน / Analyses pick frequency to place fast movers near packing, cutting walking distance.
+Data needed: Pick history, item dimensions, layout; Measure: Travel per order, picks per hour; Watch out: Too many moves add work
+Get started: Run ABC analysis by picks → Re-slot A items first → Review quarterly
+
+Use case: ผู้ช่วยฝ่ายบริการลูกค้าขนส่ง / Logistics customer service assistant
+ตอบคำถามสถานะพัสดุ เปลี่ยนที่อยู่ นัดส่งใหม่ และรับเรื่องเสียหายในแชตอัตโนมัติ / Answers tracking questions, changes addresses, reschedules and logs damage claims in chat.
+Data needed: Tracking data, service policies; Measure: Containment rate, response time; Watch out: Verify identity before address changes
+Get started: Connect chat to tracking → Build the top five tasks → Add damage claims with photos
+
+Use case: บริหารรถและน้ำมัน / Fleet and fuel analytics
+วิเคราะห์ข้อมูล GPS และการเติมน้ำมัน หาพฤติกรรมขับขี่สิ้นเปลือง รถจอดติดเครื่อง และความผิดปกติ / Analyses GPS and fuel data to spot wasteful driving, idling and anomalies.
+Data needed: GPS, fuel cards, vehicle data; Measure: Fuel efficiency, idle time; Watch out: Coach drivers, don't just punish
+Get started: Join GPS and fuel data → Weekly driver reports → Reward efficient drivers
+
+Use case: พยากรณ์ความล่าช้าในซัพพลายเชน / Supply chain disruption alerts
+AI ติดตามข่าว สภาพอากาศ และสถานะท่าเรือ แจ้งเตือนความเสี่ยงล่าช้าของสินค้านำเข้า / AI watches news, weather and port status to warn of inbound delays.
+Data needed: Bookings, news, weather, port status; Measure: Warning lead time, expediting cost; Watch out: Verify news with partners
+Get started: Map critical lanes and suppliers → Set multi-source alerts → Prepare playbooks per risk
+
+Use case: ติวเตอร์ AI รายบุคคล / Personal AI tutor
+อธิบายบทเรียนตามระดับผู้เรียน ตั้งคำถามทวน ชี้จุดที่ยังไม่เข้าใจ และให้คำแนะนำทันทีตลอด 24 ชั่วโมง / Explains at each learner's level, quizzes, pinpoints gaps and gives instant feedback 24/7.
+Data needed: Course content, exercises, results; Measure: Test scores, study time, satisfaction; Watch out: Design it to coach, not do homework
+Get started: Pick a content-ready, high-enrolment subject → Prompt the AI to guide rather than answer → Compare with a non-user group
+
+Use case: ช่วยครูออกข้อสอบและตรวจงาน / Exam creation and grading assistant
+ร่างข้อสอบตามวัตถุประสงค์การเรียนรู้ ทำเฉลยพร้อมคำอธิบาย และให้ความเห็นงานเขียนเบื้องต้น / Drafts exams mapped to learning outcomes, answer keys and first-pass feedback on writing.
+Data needed: Learning outcomes, content, rubrics; Measure: Exam prep time, grading time; Watch out: Teachers verify accuracy and fairness
+Get started: Write clear rubrics → Let AI draft items and feedback → Teachers review before use
+
+Use case: ทำนายนักศึกษาเสี่ยงหลุดกลางคัน / Dropout risk prediction
+ใช้ข้อมูลการเข้าเรียน คะแนน และการใช้ระบบเรียนออนไลน์ หาผู้ที่ต้องการความช่วยเหลือแต่เนิ่น ๆ / Uses attendance, grades and LMS activity to find students who need early support.
+Data needed: Attendance, grades, LMS logs; Measure: Retention, graduation rate; Watch out: Use to help, never to label
+Get started: Combine registry and LMS data → Weekly risk lists → Advisers reach out and track outcomes
+
+Use case: ถอดเทปและทำสรุปบทเรียน / Lecture transcripts and study notes
+ถอดเสียงการสอนเป็นข้อความ สรุปประเด็น ทำแฟลชการ์ด และคำถามทบทวนอัตโนมัติ / Transcribes lectures into notes, flashcards and review questions.
+Data needed: Lecture audio or video, slides; Measure: Student usage, exam scores; Watch out: Check subject terms for errors
+Get started: Record every class → AI transcribes and summarises with slides → Publish in the LMS with quizzes
+
+Use case: ผู้ช่วยตอบคำถามงานทะเบียน / Student services assistant
+ตอบคำถามการลงทะเบียน ค่าเทอม ทุน และกำหนดการต่าง ๆ จากประกาศล่าสุดตลอด 24 ชั่วโมง / Answers registration, fees, scholarship and calendar questions from current notices 24/7.
+Data needed: Notices, regulations, academic calendar; Measure: Staff enquiries, response time; Watch out: Authenticate before personal data
+Get started: Collect peak-season FAQs → RAG over notices and rules → Launch on LINE or the faculty site
+
+Use case: แนะนำเส้นทางการเรียนและอาชีพ / Learning and career pathing
+วิเคราะห์ความสนใจ ผลการเรียน และตลาดงาน แนะนำวิชาเลือก คอร์ส และทักษะที่ควรพัฒนา / Analyses interests, grades and job-market data to suggest electives, courses and skills.
+Data needed: Grades, interest surveys, job data; Measure: Employment rate, satisfaction; Watch out: Advice only — learners decide
+Get started: Map curriculum to skills → Connect to job-posting data → Advisers use it in counselling
+
+Use case: สร้างสื่อการสอนหลายรูปแบบ / Multi-format course content
+AI ช่วยแปลงเนื้อหาเป็นสไลด์ อินโฟกราฟิก คลิปสั้น และแบบฝึกหัด รองรับผู้เรียนหลายแบบ / AI turns content into slides, infographics, short clips and exercises for different learners.
+Data needed: Course materials; Measure: Prep time, learner engagement; Watch out: Check accuracy and image rights
+Get started: Pick a hard-to-grasp lesson → Generate several formats → Ask learners which works
+
+Use case: ตรวจการลอกงานและการใช้ AI อย่างเหมาะสม / Academic integrity support
+ออกแบบงานที่ต้องแสดงกระบวนการคิด ใช้เครื่องมือช่วยตรวจความคล้าย และกำหนดนโยบายการใช้ AI ที่ชัด / Design process-based assessments, use similarity tools and set a clear AI-use policy.
+Data needed: Student work, institutional policy; Measure: Integrity disputes; Watch out: AI detectors err — never decide on them alone
+Get started: Write an AI-use policy → Add presentations or orals → Teach students to disclose AI use
+
+Use case: วิเคราะห์ผลประเมินการสอน / Teaching evaluation insights
+AI สรุปความคิดเห็นจากแบบประเมินรายวิชา แยกจุดแข็งและสิ่งที่ควรปรับ / AI summarises course-evaluation comments into strengths and improvement areas.
+Data needed: Evaluation scores, open comments; Measure: Next-term ratings; Watch out: Keep respondents anonymous
+Get started: Gather several terms of comments → Cluster themes with AI → Plan course improvements
+
+Use case: ผู้ช่วยตอบคำถามประชาชน / Citizen service assistant
+ตอบเรื่องขั้นตอน เอกสาร ค่าธรรมเนียม และสถานที่ติดต่อราชการจากระเบียบล่าสุด 24 ชั่วโมง / Answers procedures, documents, fees and office locations from current rules 24/7.
+Data needed: Citizen guides, regulations, notices; Measure: Call volume, wait time, satisfaction; Watch out: Cite the regulation every time
+Get started: Pick the top ten services → RAG over citizen guides → Test with staff before launch
+
+Use case: คัดแยกเรื่องร้องเรียน / Complaint triage
+AI อ่านเรื่องร้องเรียน จัดหมวด ประเมินความเร่งด่วน และส่งไปหน่วยงานที่รับผิดชอบอัตโนมัติ / AI reads complaints, categorises, rates urgency and routes them to the right agency.
+Data needed: Past complaints with assigned agencies; Measure: Routing time, resolution time; Watch out: Sensitive cases need human review
+Get started: Collect past cases with routing → Train a classifier → Dashboard resolution times
+
+Use case: แปลงเอกสารกระดาษเป็นดิจิทัล / Paper-to-digital records
+OCR ภาษาไทยและ AI อ่านเอกสารเก่า ดึงข้อมูลสำคัญ และจัดเก็บให้ค้นหาได้ / Thai OCR and AI read archives, extract key fields and make them searchable.
+Data needed: Scanned documents, forms; Measure: Search time, data accuracy; Watch out: Respect document classification
+Get started: Prioritise frequently used records → Test OCR on old forms → Sample-check before loading
+
+Use case: ร่างหนังสือราชการ / Official letter drafting
+ร่างหนังสือภายนอก บันทึกข้อความ และรายงานการประชุมตามรูปแบบงานสารบรรณ / Drafts letters, memos and minutes in official correspondence format.
+Data needed: Templates, past examples; Measure: Drafting time, revision rounds; Watch out: Never put classified data in public AI tools
+Get started: Collect common templates → Use an approved AI service → Staff review before signing
+
+Use case: วิเคราะห์ข้อมูลเพื่อกำหนดนโยบาย / Data-driven policy analysis
+AI สรุปข้อมูลสถิติ งานวิจัย และความเห็นประชาชน ประกอบการวิเคราะห์นโยบาย / AI summarises statistics, research and public input to support policy analysis.
+Data needed: Statistics, research, consultation results; Measure: Prep time, evidence coverage; Watch out: Verify every citation
+Get started: Frame the policy question → AI gathers and summarises with sources → Analysts verify and recommend
+
+Use case: ตรวจจับการทุจริตในการจัดซื้อ / Procurement anomaly detection
+วิเคราะห์ข้อมูลจัดซื้อจัดจ้าง หาราคาผิดปกติ ผู้เสนอราคาซ้ำกลุ่มเดิม หรือการแบ่งซื้อ / Analyses procurement data for abnormal prices, bidder rings or contract splitting.
+Data needed: Procurement records, reference prices, bidders; Measure: Cases flagged, savings; Watch out: Flags prompt review, not conclusions
+Get started: Consolidate multi-year data → Rules plus anomaly models → Route to internal audit
+
+Use case: แปลภาษาสำหรับบริการต่างชาติ / Translation for foreign residents
+แปลเอกสารและบทสนทนาหลายภาษา ช่วยเจ้าหน้าที่ให้บริการนักท่องเที่ยวและแรงงานต่างชาติ / Translates documents and conversations to help staff serve tourists and migrant workers.
+Data needed: Service guides, glossaries; Measure: Service time, misunderstandings; Watch out: Legal documents need certified translators
+Get started: Build an agency glossary → Pilot at one counter → Add languages by demand
+
+Use case: วางแผนเมืองจากข้อมูลจราจรและภาพถ่าย / Urban planning analytics
+วิเคราะห์ข้อมูลจราจร ภาพดาวเทียม และแจ้งเหตุ เพื่อวางแผนถนน ระบายน้ำ และบริการสาธารณะ / Analyses traffic, satellite images and incident reports to plan roads, drainage and services.
+Data needed: Traffic data, satellite imagery, incident reports; Measure: Travel time, repeat flood spots; Watch out: Anonymise personal location data
+Get started: Put city data on one map → Find recurring hotspots → Use in budget prioritisation
+
+Use case: ผู้ช่วยค้นระเบียบสำหรับเจ้าหน้าที่ / Regulation search for officials
+เจ้าหน้าที่ถามเป็นภาษาธรรมชาติ AI ค้นระเบียบ หนังสือเวียน และแนววินิจฉัยที่เกี่ยวข้อง / Officials ask in plain language; AI finds relevant rules, circulars and rulings.
+Data needed: Regulations, circulars, rulings; Measure: Search time, interpretation accuracy; Watch out: Check currency and effect
+Get started: Centralise regulations → RAG with document references → Legal officers validate
+
+Use case: ผู้ช่วยตอบแขกหลายภาษา / Multilingual guest assistant
+ตอบคำถามแขกเรื่องห้องพัก อาหาร บริการ และสถานที่ท่องเที่ยวหลายภาษาผ่าน LINE WhatsApp หรือเว็บ / Answers guest questions on rooms, dining, services and attractions in many languages via chat.
+Data needed: Hotel info, menus, services; Measure: Response time, front-desk load, review scores; Watch out: Escalate special requests
+Get started: Collect frequent guest questions → Build a multilingual chat assistant → Review and improve
+
+Use case: ตั้งราคาห้องพักแบบไดนามิก / Dynamic room pricing
+ปรับราคาห้องตามอัตราการจอง ช่วงเทศกาล อีเวนต์ในเมือง และราคาคู่แข่ง / Adjusts room rates by occupancy, seasons, local events and competitor prices.
+Data needed: Bookings, competitor rates, event calendar; Measure: RevPAR, occupancy; Watch out: Set floors and ceilings
+Get started: Unify bookings across channels → Start with recommended rates for approval → Automate once stable
+
+Use case: วิเคราะห์รีวิวโรงแรมและร้านอาหาร / Review intelligence
+AI สรุปรีวิวจากทุกแพลตฟอร์ม แยกเรื่องความสะอาด บริการ อาหาร และร่างคำตอบรีวิว / AI summarises reviews across platforms by cleanliness, service and food, drafting replies.
+Data needed: OTA, Google and social reviews; Measure: Review score, reply time; Watch out: Have staff personalise replies
+Get started: Aggregate all reviews → Weekly AI theme summary → Fix the most-cited issue first
+
+Use case: พยากรณ์วัตถุดิบร้านอาหาร / Restaurant ingredient forecasting
+คาดการณ์จำนวนลูกค้าและเมนูขายดีรายวัน เพื่อสั่งวัตถุดิบพอดีและลดของเสีย / Forecasts daily covers and dish demand to order ingredients and cut waste.
+Data needed: Dish sales, reservations, weather; Measure: Food waste, food cost; Watch out: New dishes and promos skew forecasts
+Get started: Capture dish sales from POS → Forecast top 20 dishes → Link to purchase orders
+
+Use case: แนะนำทริปและบริการเสริม / Personalised trip and upsell suggestions
+แนะนำทัวร์ สปา และร้านอาหารตามความสนใจและช่วงเวลาที่แขกพัก ส่งก่อนวันเข้าพัก / Suggests tours, spa and dining by guest interests and dates before arrival.
+Data needed: Booking data, stated preferences; Measure: Ancillary revenue per guest; Watch out: Irrelevant offers annoy
+Get started: Ask preferences pre-arrival → Bundle offers by segment → Measure take-up by offer
+
+Use case: เช็กอินด้วยการยืนยันตัวตนดิจิทัล / Digital check-in
+แขกส่งเอกสารและยืนยันใบหน้าก่อนมาถึง รับกุญแจดิจิทัลบนมือถือ ลดคิวหน้าเคาน์เตอร์ / Guests verify ID and face before arrival and receive a mobile key, skipping the queue.
+Data needed: Bookings, ID documents; Measure: Check-in time, satisfaction; Watch out: Comply with guest registration law and PDPA
+Get started: Pick eKYC that handles passports → Integrate with the PMS → Keep a manual fallback
+
+Use case: จัดตารางพนักงานตามปริมาณแขก / Staff scheduling by demand
+พยากรณ์จำนวนแขกและงานแม่บ้าน จัดตารางพนักงานแต่ละแผนกให้พอดีกับงาน / Forecasts guests and housekeeping load to schedule staff by department.
+Data needed: Occupancy, arrivals, departures, task history; Measure: Labour cost per room, staff satisfaction; Watch out: Involve staff for fairness
+Get started: Gather occupancy and time data → Pilot in housekeeping → Extend to other departments
+
+Use case: สร้างคอนเทนต์ท่องเที่ยว / Travel content creation
+AI ช่วยเขียนบทความ โพสต์ และคำบรรยายแพ็กเกจหลายภาษา ตามแบรนด์ของโรงแรมหรือทัวร์ / AI drafts articles, posts and package descriptions in many languages in the brand voice.
+Data needed: Package details, photos, brand guide; Measure: Traffic, direct bookings; Watch out: Verify prices, times and terms
+Get started: Write a brand voice guide → AI drafts, staff edit with real photos → Track bookings from content
+
+Use case: ตรวจรับวัตถุดิบและความปลอดภัยอาหาร / Food safety monitoring
+เซนเซอร์และ AI ติดตามอุณหภูมิตู้เย็น แจ้งเตือนเมื่อผิดปกติ และบันทึกตามมาตรฐานความปลอดภัยอาหาร / Sensors and AI monitor fridge temperatures, alert on anomalies and log food-safety records.
+Data needed: Temperatures, door openings, receiving logs; Measure: Spoilage, hygiene audit results; Watch out: Assign someone to every alert
+Get started: Sensor the main cold storage → Set LINE alerts → Use logs for audits
+
+Use case: ประเมินราคาอสังหาริมทรัพย์ / Automated property valuation
+โมเดลประเมินราคาจากทำเล ขนาด อายุอาคาร และราคาซื้อขายใกล้เคียง ช่วยผู้ประเมินและสินเชื่อบ้าน / Models value property from location, size, age and nearby sales to support valuers and lenders.
+Data needed: Transaction prices, property data, maps; Measure: Error versus sale price, valuation time; Watch out: Unusual properties still need valuers
+Get started: Gather historical sales → Model and compare with valuers → Use for initial screening
+
+Use case: ผู้ช่วยตอบลูกค้าโครงการ / Project sales assistant
+ตอบคำถามแบบบ้าน ราคา โปรโมชัน และนัดชมโครงการตลอด 24 ชั่วโมง ส่งรายชื่อลูกค้าให้ฝ่ายขาย / Answers questions on units, prices and promotions, books visits and passes leads to sales 24/7.
+Data needed: Project info, floor plans, prices; Measure: Site visits booked, close rate; Watch out: Keep prices and promos current
+Get started: Consolidate project info → Connect chat to CRM → Track lead outcomes
+
+Use case: ตรวจความคืบหน้างานก่อสร้างด้วยภาพ / Construction progress tracking
+ภาพจากโดรนหรือกล้อง 360° เทียบกับแผนงาน แสดงความคืบหน้าและจุดที่ล่าช้า / Drone or 360° images compared with plans show progress and delays.
+Data needed: Site images, schedules, BIM models; Measure: Schedule slippage, reporting time; Watch out: Capture from consistent positions
+Get started: Set weekly capture rounds → AI compares with the plan → Report to project leaders
+
+Use case: ความปลอดภัยไซต์ก่อสร้าง / Construction site safety
+กล้อง AI ตรวจการสวมหมวกและสายรัดนิรภัย และคนเข้าเขตอันตราย แจ้งเตือนหัวหน้างาน / AI cameras check helmets, harnesses and danger-zone entry, alerting supervisors.
+Data needed: Site camera feeds; Measure: Accidents, near misses; Watch out: Explain the purpose to workers
+Get started: Cover high-risk spots → Mobile alert rules → Review in safety meetings
+
+Use case: ถอดปริมาณงานจากแบบ / Quantity take-off from drawings
+AI อ่านแบบก่อสร้าง ถอดปริมาณวัสดุ และช่วยทำใบประมาณราคา / AI reads drawings, extracts quantities and helps build cost estimates.
+Data needed: Drawings, material prices; Measure: Estimating time, variance; Watch out: Engineers verify key quantities
+Get started: Start with clear structural drawings → Compare with manual take-off → Link to a price database
+
+Use case: บริหารอาคารและพลังงาน / Smart building energy management
+AI ปรับแอร์และไฟตามจำนวนคนและสภาพอากาศ ลดค่าไฟและแจ้งเตือนอุปกรณ์ผิดปกติ / AI tunes HVAC and lighting by occupancy and weather, cutting bills and flagging faults.
+Data needed: BMS sensors, meters, weather; Measure: Energy per sqm, comfort complaints; Watch out: Occupant comfort comes first
+Get started: Connect BMS data → Pilot one floor → Scale building-wide
+
+Use case: ตอบเรื่องแจ้งซ่อมนิติบุคคล / Property management helpdesk
+ลูกบ้านแจ้งซ่อมในแชต AI จัดหมวด ประเมินความเร่งด่วน มอบหมายช่าง และแจ้งสถานะ / Residents report issues in chat; AI categorises, prioritises, assigns technicians and updates status.
+Data needed: Requests, unit data, technician rosters; Measure: Resolution time, resident satisfaction; Watch out: Emergencies need a direct line
+Get started: Standardise repair categories → Connect LINE to work orders → Report monthly resolution times
+
+Use case: วิเคราะห์ทำเลก่อนลงทุน / Location intelligence for investment
+รวมข้อมูลประชากร การเดินทาง ราคาที่ดิน และโครงการคู่แข่ง ประเมินศักยภาพทำเล / Combines demographics, transport, land prices and competing projects to score sites.
+Data needed: Demographics, maps, land prices; Measure: Sell-out rate, time to close; Watch out: Verify on the ground
+Get started: Define site criteria → Map and score sites → Use in land acquisition decisions
+
+Use case: ผู้ช่วยเขียนโค้ด / AI coding assistant
+นักพัฒนาใช้ AI เขียนโค้ด อธิบายโค้ดเก่า เขียนเทสต์ และหาบั๊ก เพิ่มความเร็วการพัฒนา / Developers use AI to write code, explain legacy code, write tests and find bugs.
+Data needed: Codebase, coding standards; Measure: Lead time, defect rate, developer satisfaction; Watch out: Review every change; mind licensing and security
+Get started: Choose tools with no-training terms → Pilot one team and track DORA → Write guidelines and roll out
+
+Use case: วิเคราะห์ความต้องการและเขียน User Story / Requirements and user-story drafting
+AI สรุปการประชุมกับลูกค้า แปลงเป็น User Story พร้อม Acceptance Criteria และหาความต้องการที่ขัดกัน / AI turns client meetings into user stories with acceptance criteria and flags conflicts.
+Data needed: Meeting notes, TOR, client documents; Measure: Change requests, requirements time; Watch out: Always confirm with the client
+Get started: Record meetings with consent → AI drafts stories to a template → BA reviews and confirms
+
+Use case: สร้างเทสต์เคสและทดสอบอัตโนมัติ / Test-case generation
+AI สร้างเทสต์เคสจาก Requirement และ User Story รวมถึงกรณีขอบ แล้วแปลงเป็นสคริปต์ทดสอบอัตโนมัติ / AI generates test cases, including edge cases, from requirements and converts them to automated scripts.
+Data needed: Requirements, stories, test framework; Measure: Test coverage, escaped defects; Watch out: Check tests assert the right things
+Get started: Start with bug-prone modules → AI generates, QA reviews → Run in CI on every change
+
+Use case: ผู้ช่วย PM รายงานสถานะโครงการ / PM status-report assistant
+AI รวบรวมข้อมูลจาก Jira Git และแชต สรุปสถานะ ความเสี่ยง และร่างรายงานผู้บริหารรายสัปดาห์ / AI pulls Jira, Git and chat data to summarise status and risks and draft weekly executive reports.
+Data needed: Jira, Git, meeting notes; Measure: Reporting time, risks caught early; Watch out: Garbage in, garbage out
+Get started: Standardise the report → Connect sources and let AI draft → PM reviews and sends
+
+Use case: แปลงระบบเก่าและเขียนเอกสาร / Legacy modernisation support
+AI อ่านโค้ดเก่า อธิบายตรรกะธุรกิจ สร้างเอกสาร และช่วยแปลงภาษาหรือเฟรมเวิร์ก / AI reads legacy code, explains business logic, documents it and assists language or framework migration.
+Data needed: Legacy code, existing docs; Measure: Time to understand, migration risk; Watch out: Lock behaviour with tests first
+Get started: Pick a poorly understood module → AI writes docs and tests → Migrate incrementally
+
+Use case: วิเคราะห์ Log และแก้ปัญหาระบบ / AI-assisted incident analysis
+AI อ่าน Log Metric และประวัติเหตุ เสนอสาเหตุที่เป็นไปได้และขั้นตอนแก้ไข ลดเวลาฟื้นระบบ / AI reads logs, metrics and incident history to suggest likely causes and fixes.
+Data needed: Logs, metrics, runbooks, incidents; Measure: MTTR, repeat incidents; Watch out: No production commands without approval
+Get started: Centralise logs → AI summarises and hypothesises → Postmortem and update runbooks
+
+Use case: ผู้ช่วยตอบ Ticket ลูกค้า / Support ticket assistant
+AI จัดหมวด Ticket ร่างคำตอบจากฐานความรู้และ Ticket เดิม และส่งต่อทีมเทคนิคเมื่อเป็นบั๊ก / AI triages tickets, drafts replies from the knowledge base and past tickets, escalating bugs.
+Data needed: Past tickets, manuals, knowledge base; Measure: First response time, resolution time; Watch out: Review technical replies early on
+Get started: Collect tickets with good answers → AI drafts, agents send → Auto-reply only easy categories
+
+Use case: เพิ่ม AI Agent ในผลิตภัณฑ์ SaaS / Embedding AI agents in a SaaS product
+ใส่ผู้ช่วย AI ในผลิตภัณฑ์ให้ผู้ใช้สั่งงานด้วยภาษาธรรมชาติ เช่น สร้างรายงาน สรุปโครงการ หรือตั้งค่าระบบ / Adds an in-product AI assistant so users can create reports, summarise projects or configure via natural language.
+Data needed: Permissioned user data, product APIs; Measure: AI feature usage, renewals, upsell; Watch out: Agents must respect user permissions
+Get started: Pick three frequent, tedious tasks → Expose APIs as agent tools → Beta with evals and a small cohort
+
+Use case: ประเมินและตรวจความปลอดภัยโค้ด / AI-assisted secure code review
+AI ช่วยตรวจช่องโหว่ เช่น SQL Injection การจัดการรหัสลับ และไลบรารีที่มีช่องโหว่ ใน Pull Request / AI reviews pull requests for flaws like SQL injection, secret handling and vulnerable libraries.
+Data needed: Source code, scanner output; Measure: Vulns caught pre-release, time to fix; Watch out: Triage false positives
+Get started: Turn on pipeline scanning → AI explains and suggests fixes → Track to closure
+
 ## AI Clinic — https://aobklab.com/ai-clinic/
 
 Q: AI ในธุรกิจคืออะไร ต่างจากโปรแกรมทั่วไปอย่างไร / What is AI in business, and how is it different from normal software?
