@@ -9,6 +9,8 @@ Slogan / สโลแกน: เทคโนโลยีทีละนิด �
 
 ผู้บริหารและอาจารย์ ประสบการณ์ 18 ปีในงานเทคโนโลยี รองประธานบริหาร บริษัท โค้ดฟิน จำกัด และอาจารย์พิเศษด้านเทคโนโลยีการเงินและประกันภัย สจล. สอนแบบเป็นกันเอง เน้นลงมือทำจากงานจริง
 
+YouTube: https://www.youtube.com/@aobklab
+Facebook: https://www.facebook.com/aobklab
 Profile page / หน้าโปรไฟล์: https://aobklab.com/kanawat-klabklaydee/
 Also known as / ชื่อที่ใช้: กณวรรธน์ กลับกลายดี, อาจารย์กณวรรธน์, อ.อ๊อบ, Kanawat Klabklaydee, Kanawat K.
 
@@ -27518,6 +27520,808 @@ Use cases: เจ้าของ SME (SME owner): ปรึกษาออนไ
 Q: ยังไม่รู้ว่าจะถามอะไร จะเริ่มอย่างไรดี / I don't even know what to ask — where do I begin?
 A: เล่าสั้น ๆ ว่าธุรกิจทำอะไร ทีมมีกี่คน และงานไหนที่รู้สึกเสียเวลาที่สุด เท่านี้ก็เพียงพอให้เริ่มหาจุดที่ AI ช่วยได้ ส่งข้อความมาที่หน้าติดต่อ หรือจองปรึกษาออนไลน์ 1 ชั่วโมงได้เลย ไม่จำเป็นต้องรู้ศัพท์เทคนิคก่อนคุย ยิ่งเล่าเป็นภาษาธุรกิจ ยิ่งช่วยหาจุดที่ AI สร้างคุณค่าได้ตรงกว่า / Just tell me what the business does, team size and which work feels like the biggest waste of time — that's enough to find where AI helps. Message via the contact page or book a one-hour online consult. You don't need technical vocabulary — describing it in business terms makes it easier to find where AI adds value.
 Use cases: ร้านค้าปลีก (Retail owner): เล่าว่าเสียเวลาตอบแชตถามราคาและสต็อกทั้งวัน จึงเริ่มจากแชตบอต; โรงเรียน (School director): เล่าว่าครูใช้เวลาทำเอกสารมาก จึงเริ่มจากผู้ช่วย AI งานเอกสารครู
+
+## LINE Solutions for Business — https://aobklab.com/line-solutions/
+
+1. [oa] LINE Official Account คืออะไร / What is a LINE Official Account?
+บัญชี LINE สำหรับธุรกิจ ใช้สื่อสาร ขาย และดูแลลูกค้าในแอปที่คนไทยใช้ทุกวัน ต่างจากบัญชีส่วนตัวตรงที่มีเครื่องมือบรอดแคสต์ สถิติ Rich Menu คูปอง และเชื่อมระบบได้ / A business account on LINE for communicating, selling and serving customers in an everyday app. Unlike personal accounts it has broadcasting, insights, rich menus, coupons and integrations.
+Tip: เริ่มจากกำหนดว่า OA นี้มีไว้ทำ 'งานหลัก' อะไรให้ลูกค้า
+
+2. [oa] ประเภทบัญชี: ทั่วไป รับรอง และพรีเมียม / Account types: unverified, verified, premium
+บัญชีทั่วไปมีโล่สีเทา บัญชีรับรองมีโล่สีน้ำเงินและค้นหาเจอในแอป บัญชีพรีเมียมมีโล่สีเขียวสำหรับแบรนด์ใหญ่ที่ LINE คัดเลือก / Unverified accounts show a grey badge; verified accounts a blue badge and appear in search; premium green-badge accounts are selected by LINE for major brands.
+Tip: ยื่นขอรับรองบัญชีเพื่อเพิ่มความน่าเชื่อถือและกันบัญชีปลอม
+
+3. [oa] การสมัครและตั้งค่าเริ่มต้น / Signing up and initial setup
+สมัครผ่าน LINE OA Manager บนเว็บหรือแอป ตั้งชื่อบัญชี รูปโปรไฟล์ หน้าปก คำอธิบาย เวลาทำการ และช่องทางติดต่อให้ครบ / Sign up in LINE OA Manager on web or app, then complete name, profile photo, cover, description, hours and contacts.
+Tip: ใช้โลโก้และชื่อเดียวกับหน้าร้านจริงให้ลูกค้าจำได้
+
+4. [oa] Basic ID และ Premium ID / Basic ID vs Premium ID
+Basic ID เป็นรหัสสุ่มที่ได้ฟรี ส่วน Premium ID ตั้งชื่อเองได้ เช่น @ชื่อร้าน มีค่าบริการรายปี / A basic ID is a free random code; a premium ID lets you choose the name, e.g. @yourshop, for a yearly fee.
+Tip: จองชื่อที่ตรงแบรนด์ก่อนพิมพ์สื่อการตลาด
+
+5. [oa] แพ็กเกจรายเดือนและโควตาข้อความ / Monthly plans and message quota
+แต่ละแพ็กเกจมีจำนวนข้อความส่งออกที่รวมในค่าบริการ ข้อความบรอดแคสต์และข้อความที่ส่งผ่าน API แบบ Push นับโควตา ส่วนแชตตอบกลับแบบ 1:1 และข้อความตอบกลับ (Reply) ไม่นับ / Each plan includes a number of outbound messages. Broadcasts and API push messages count against quota; one-to-one chat replies and reply messages don't.
+Tip: คำนวณจำนวนเพื่อน × จำนวนบรอดแคสต์ต่อเดือน ก่อนเลือกแพ็กเกจ (ตรวจราคาล่าสุดที่ LINE for Business)
+
+6. [oa] วิธีหาเพื่อนเพิ่ม / Growing friends
+ใช้ QR Code หน้าร้าน ลิงก์บนโซเชียลและเว็บไซต์ ปุ่มเพิ่มเพื่อนบนใบเสร็จ โฆษณา LINE Ads และคูปองต้อนรับ / Use in-store QR codes, links on social and web, receipt prompts, LINE Ads and welcome coupons.
+Tip: บอกเหตุผลที่ควรเพิ่มเพื่อนให้ชัด เช่น รับส่วนลดทันที
+
+7. [oa] ข้อความทักทาย (Greeting Message) / Greeting message
+ข้อความที่ส่งอัตโนมัติเมื่อมีคนเพิ่มเพื่อน ใช้แนะนำร้าน บอกวิธีใช้ และมอบคูปองต้อนรับ ไม่นับโควตาข้อความ / Sent automatically when someone adds you; introduce the shop, explain usage and give a welcome coupon. Doesn't count against quota.
+Tip: ใส่ปุ่มให้ลูกค้าทำสิ่งแรกได้ทันที
+
+8. [oa] ข้อความตอบกลับอัตโนมัติ / Auto-response messages
+ตั้งให้ตอบอัตโนมัติตามคำสำคัญ หรือตอบนอกเวลาทำการ ลดภาระแอดมินในคำถามซ้ำ ๆ / Reply automatically by keyword or outside business hours to reduce repetitive admin work.
+Tip: รวบรวม 10 คำถามที่ลูกค้าถามบ่อยแล้วตั้งคำตอบให้ครบ
+
+9. [oa] แชต 1:1 และโหมดแชต / One-to-one chat and chat mode
+แอดมินคุยกับลูกค้าได้เหมือนแชตทั่วไป สลับระหว่างโหมดแชตให้คนตอบ กับโหมดบอตให้ระบบตอบ / Admins chat with customers directly; switch between human chat mode and bot mode.
+Tip: ตั้งเวลาตอบแชตที่ชัดเจนและแจ้งลูกค้า
+
+10. [oa] แท็กและโน้ตในแชต / Chat tags and notes
+ติดป้ายลูกค้า เช่น ลูกค้าใหม่ ลูกค้าประจำ สนใจสินค้า A และจดโน้ตรายละเอียด เพื่อติดตามและส่งข้อความตามกลุ่ม / Tag customers (new, regular, interested in A) and add notes for follow-up and targeted messages.
+Tip: กำหนดชุดแท็กมาตรฐานให้ทุกแอดมินใช้เหมือนกัน
+
+11. [oa] การเพิ่มแอดมินและกำหนดสิทธิ์ / Adding admins and permissions
+เพิ่มทีมงานเป็นแอดมินได้หลายระดับ เช่น ผู้ดูแล ผู้ปฏิบัติการ หรือผู้ดูสถิติ / Add team members at different levels such as admin, operator or insights viewer.
+Tip: ให้สิทธิ์เท่าที่จำเป็น และถอนสิทธิ์ทันทีเมื่อพนักงานลาออก
+
+12. [oa] บรอดแคสต์ (Broadcast) / Broadcasting
+ส่งข้อความถึงเพื่อนทั้งหมดหรือกลุ่มเป้าหมายพร้อมกัน ตั้งเวลาส่งล่วงหน้าได้ / Send to all friends or a target group at once, with scheduling.
+Tip: ส่งช่วงเวลาที่ลูกค้าว่าง เช่น เที่ยงหรือหัวค่ำ
+
+13. [oa] กำหนดกลุ่มเป้าหมายก่อนบรอดแคสต์ / Targeting before broadcasting
+เลือกส่งตามเพศ อายุ พื้นที่ (โดยประมาณ) แท็ก หรือกลุ่มที่เคยคลิกข้อความ เพื่อให้ตรงคนและประหยัดโควตา / Target by estimated gender, age, region, tags or past clickers to improve fit and save quota.
+Tip: กลุ่มที่เคยคลิกโปรครั้งก่อนมักตอบสนองดีที่สุด
+
+14. [oa] ประเภทข้อความที่ส่งได้ / Message types
+ส่งได้ทั้งข้อความ รูป วิดีโอ เสียง สติกเกอร์ คูปอง การ์ดข้อความ Rich Message และ Rich Video / Text, images, video, audio, stickers, coupons, card messages, rich messages and rich video.
+Tip: ข้อความเดียวที่มีภาพชัดและปุ่มเดียวได้ผลดีกว่าหลายข้อความ
+
+15. [oa] Card-based Message / Card-based messages
+ข้อความแบบการ์ดหลายใบเลื่อนดูได้ เหมาะกับแสดงสินค้า เมนู หรือสาขา โดยไม่ต้องเขียนโค้ด / Swipeable cards for products, menus or branches, with no code.
+Tip: ใส่ราคาและปุ่มสั่งซื้อบนการ์ดแต่ละใบ
+
+16. [oa] Rich Message / Rich message
+ข้อความภาพขนาดใหญ่ที่แบ่งพื้นที่ให้กดไปยังลิงก์ต่างกันได้ / A large image message split into tappable areas linking to different places.
+Tip: ตัวหนังสือในภาพต้องอ่านออกบนมือถือ
+
+17. [oa] Rich Menu / Rich menu
+เมนูภาพด้านล่างห้องแชต เป็นทางลัดไปยังบริการหลัก เช่น สั่งซื้อ จองคิว โปรโมชัน ติดต่อแอดมิน / The image menu at the chat bottom with shortcuts like order, book, promotions or contact.
+Tip: เรียงปุ่มตามงานที่ลูกค้าใช้บ่อยที่สุด
+
+18. [oa] คูปอง / Coupons
+สร้างคูปองส่วนลด ของแถม หรือสิทธิพิเศษ กำหนดระยะเวลาและจำนวนสิทธิ์ แจกผ่านข้อความหรือหน้าโปรไฟล์ / Create discount, gift or perk coupons with periods and limits, shared by message or profile.
+Tip: ทำคูปองเฉพาะเพื่อนใหม่ เพื่อเร่งการเพิ่มเพื่อน
+
+19. [oa] บัตรสะสมแต้ม / Reward cards
+บัตรสะสมแต้มดิจิทัล ลูกค้าสแกน QR ที่ร้านรับแต้ม ครบแล้วแลกรางวัล / Digital point cards: customers scan in-store QR and redeem rewards.
+Tip: ตั้งรางวัลที่ได้เร็วในครั้งแรก เพื่อให้ลูกค้าอยากสะสมต่อ
+
+20. [oa] หน้าโปรไฟล์ (Profile) / Profile page
+หน้าร้านดิจิทัลของ OA แสดงข้อมูลร้าน คูปอง สินค้า โพสต์ และปุ่มติดต่อ / The OA's digital storefront with info, coupons, products, posts and contact buttons.
+Tip: อัปเดตหน้าโปรไฟล์ทุกครั้งที่มีโปรใหม่
+
+21. [oa] โพสต์บน VOOM / Posting on LINE VOOM
+โพสต์เนื้อหาบนฟีด VOOM ให้เพื่อนและผู้ติดตามเห็น โดยไม่นับโควตาข้อความ / Post content to the VOOM feed without using message quota.
+Tip: ใช้เล่าเรื่องเบื้องหลังร้าน สลับกับโปรโมชัน
+
+22. [oa] สถิติ (Insights) / Insights
+ดูจำนวนเพื่อน การบล็อก อัตราการเปิดอ่าน การคลิก และข้อมูลประชากรโดยประมาณของเพื่อน / See friends, blocks, open and click rates and estimated demographics.
+Tip: ดูแนวโน้มรายสัปดาห์และเปรียบเทียบแต่ละแคมเปญ
+
+23. [oa] อัตราการบล็อก / Block rate
+สัดส่วนเพื่อนที่บล็อก OA เป็นสัญญาณว่าข้อความถี่เกินหรือไม่ตรงความสนใจ / The share of friends blocking you — a sign messages are too frequent or irrelevant.
+Tip: ถ้าบล็อกพุ่งหลังบรอดแคสต์ ให้ลดความถี่และแบ่งกลุ่ม
+
+24. [oa] แบบสอบถาม (Survey) / Surveys
+สร้างแบบสอบถามใน OA เพื่อเก็บความเห็นหรือข้อมูลลูกค้า / Build surveys in the OA to collect feedback or customer data.
+Tip: ถามไม่เกิน 5 ข้อ และให้รางวัลเล็ก ๆ ตอบแทน
+
+25. [oa] ระบบนัดหมายและจองคิว / Appointments and booking
+ใช้ฟีเจอร์ที่ LINE มีหรือเชื่อมระบบภายนอกให้ลูกค้าจองบริการผ่าน OA / Use LINE features or partners so customers book via the OA.
+Tip: ส่งข้อความเตือนก่อนวันนัด ลดการไม่มาตามนัด
+
+26. [oa] OA Plus และบริการเสริม / OA Plus and add-ons
+ศูนย์รวมบริการเสริมของ LINE OA เช่น MyCustomer | CRM สมัครผ่าน oaplus.line.biz / LINE's add-on marketplace (e.g. MyCustomer | CRM), subscribed via oaplus.line.biz.
+Tip: สมัครผ่านคอมพิวเตอร์จะสะดวกกว่า
+
+27. [oa] การยืนยันตัวตนบัญชีเพื่อกันบัญชีปลอม / Protecting against fake accounts
+มิจฉาชีพมักปลอมชื่อและรูปร้านเพื่อหลอกโอนเงิน ร้านควรขอรับรองบัญชี ใช้ Premium ID และประกาศบัญชีจริงในทุกช่องทาง / Scammers copy shop names and photos; get verified, use a premium ID and publish the real account everywhere.
+Tip: แจ้งลูกค้าว่าร้านจะไม่ขอให้โอนเงินผ่านบัญชีส่วนตัว
+
+28. [oa] PDPA กับการใช้ LINE OA / PDPA and LINE OA
+ข้อมูลลูกค้าที่เก็บผ่าน OA เช่น เบอร์โทรหรือที่อยู่ เป็นข้อมูลส่วนบุคคล ต้องแจ้งวัตถุประสงค์และขอความยินยอมเมื่อจำเป็น / Customer data collected via the OA is personal data; state purposes and obtain consent where required.
+Tip: ใส่ลิงก์ประกาศความเป็นส่วนตัวในข้อความทักทาย
+
+29. [oa] ตัวชี้วัดความสำเร็จของ OA / OA success metrics
+วัดเพื่อนที่ยังอยู่ อัตราบล็อก อัตราคลิก ยอดขายจากแชต และต้นทุนต่อออเดอร์ ไม่ใช่แค่จำนวนเพื่อน / Track retained friends, block rate, CTR, chat sales and cost per order — not just friend count.
+Tip: ตั้งเป้าหมายรายเดือน 2–3 ตัวที่ผูกกับยอดขาย
+
+30. [oa] ปฏิทินคอนเทนต์ LINE OA / LINE OA content calendar
+วางแผนข้อความล่วงหน้าทั้งเดือน สลับระหว่างให้ความรู้ โปรโมชัน และกิจกรรม / Plan a month of messages, mixing education, promotions and activities.
+Tip: บรอดแคสต์ 1–2 ครั้งต่อสัปดาห์มักพอดีสำหรับร้านทั่วไป
+
+31. [oa] ผสาน LINE OA กับหน้าร้าน / Linking OA with the physical store
+ติด QR เพิ่มเพื่อนที่เคาน์เตอร์ โต๊ะ และถุงสินค้า ให้พนักงานชวนเพิ่มเพื่อนพร้อมสิทธิพิเศษ / Place add-friend QR codes at counters, tables and bags; staff invite customers with a perk.
+Tip: ให้รางวัลพนักงานตามจำนวนเพื่อนที่ชวนได้
+
+32. [oa] LINE OA สำหรับองค์กรและหน่วยงาน / OA for enterprises and agencies
+องค์กรใหญ่ใช้ OA เป็นศูนย์บริการลูกค้า แจ้งเตือน และช่องทางยืนยันตัวตน มักเชื่อมผ่าน Messaging API กับระบบหลัก / Large organisations use OAs for service, alerts and identity, usually integrated via the Messaging API.
+Tip: วางแผน Provider และ User ID ตั้งแต่ต้นเมื่อมีหลายแบรนด์
+
+33. [oa] แชตบอตบน LINE OA / Chatbots on LINE OA
+ตั้งแชตบอตจากคำสำคัญ หรือเชื่อม AI ผ่าน API ให้ตอบคำถามจากข้อมูลร้าน 24 ชั่วโมง / Use keyword bots or connect AI via API to answer from shop data 24/7.
+Tip: กำหนดให้ส่งต่อแอดมินเมื่อบอตไม่แน่ใจ
+
+34. [oa] ใช้ OA กับงานบริการหลังการขาย / After-sales service with OA
+ใช้แจ้งสถานะจัดส่ง รับเรื่องเคลมหรือคืนสินค้า และสอบถามความพึงพอใจ / Share delivery status, handle claims or returns and collect satisfaction feedback.
+Tip: ขอรีวิวหลังลูกค้าได้รับสินค้า 2–3 วัน
+
+35. [oa] LINE OA กับ Omnichannel / OA in omnichannel
+ใช้ OA ร่วมกับเว็บไซต์ Facebook หน้าร้าน และคอลเซ็นเตอร์ โดยกำหนดบทบาทแต่ละช่องทางให้ชัด / Combine the OA with web, Facebook, stores and call centres, each with a clear role.
+Tip: ให้ข้อมูลลูกค้าเชื่อมกันข้ามช่องทาง ลูกค้าไม่ต้องเล่าซ้ำ
+
+36. [oa] เทคนิคเขียนข้อความให้คนอ่าน / Writing messages people read
+ขึ้นต้นด้วยประโยชน์ที่ลูกค้าได้ สั้น อ่านจบในจอเดียว มีภาพชัด และปุ่มเดียวที่บอกว่าต้องทำอะไร / Lead with the benefit, keep it to one screen, use a clear image and one action button.
+Tip: ทดสอบ 2 หัวข้อกับกลุ่มเล็กก่อนส่งทั้งหมด
+
+37. [oa] ข้อผิดพลาดที่พบบ่อยของร้านค้า / Common mistakes
+บรอดแคสต์ถี่เกิน ข้อความยาวเกิน ไม่แบ่งกลุ่ม ไม่ตอบแชต และไม่ดูสถิติ ทำให้เพื่อนบล็อกและยอดขายไม่เพิ่ม / Over-broadcasting, long messages, no segmentation, slow replies and ignoring insights drive blocks.
+Tip: ทบทวนสถิติทุกสิ้นเดือนและปรับแผนเดือนถัดไป
+
+38. [oa] การวัดผลแคมเปญด้วย UTM และลิงก์ติดตาม / Tracking campaigns with UTM links
+ใส่พารามิเตอร์ UTM ในลิงก์ที่ส่งผ่าน LINE เพื่อดูยอดเข้าชมและยอดขายใน Google Analytics / Add UTM parameters to LINE links to track traffic and sales in analytics.
+Tip: ตั้งชื่อแคมเปญเป็นมาตรฐาน เช่น line_broadcast_เดือน
+
+39. [oa] การย้ายหรือรวมบัญชี OA / Moving or merging OAs
+เพื่อนและประวัติแชตย้ายข้ามบัญชีไม่ได้โดยตรง ควรวางแผนจำนวนบัญชีตั้งแต่ต้น / Friends and chat history don't transfer between accounts directly — plan account structure early.
+Tip: ใช้บัญชีเดียวต่อแบรนด์ แล้วแบ่งสาขาด้วยแท็กหรือ Rich Menu
+
+40. [oa] แผนเริ่มต้น LINE OA 30 วันสำหรับ SME / A 30-day LINE OA starter plan for SMEs
+สัปดาห์ 1 ตั้งค่าโปรไฟล์และ Rich Menu สัปดาห์ 2 ติด QR และคูปองต้อนรับ สัปดาห์ 3 ตั้งตอบกลับอัตโนมัติและบัตรสะสมแต้ม สัปดาห์ 4 บรอดแคสต์แบบแบ่งกลุ่มและดูสถิติ / Week 1 profile and rich menu; week 2 QR and welcome coupon; week 3 auto-replies and reward card; week 4 segmented broadcast and insights.
+Tip: จดตัวเลขก่อนเริ่ม เพื่อเห็นผลชัดหลัง 30 วัน
+
+41. [crm] MyCustomer | CRM คืออะไร / What is MyCustomer | CRM?
+บริการเสริมของ LINE OA สำหรับทำระบบสมาชิกออนไลน์ สะสมพอยท์ จัดระดับสมาชิก และจัดการข้อมูลลูกค้า ออกแบบมาให้ SME ใช้ได้ทันทีโดยไม่ต้องทำแอปเอง / A LINE OA add-on for online membership, points, tiers and customer data, built for SMEs to use without their own app.
+Tip: เหมาะกับธุรกิจที่ลูกค้ากลับมาซื้อซ้ำบ่อย
+
+42. [crm] MyCustomer กับ MyCustomer | CRM ต่างกันอย่างไร / MyCustomer vs MyCustomer | CRM
+MyCustomer เป็นโซลูชันข้อมูลสำหรับธุรกิจขนาดกลางถึงใหญ่ เน้นเก็บ วิเคราะห์ และแบ่งกลุ่มข้อมูลบน OA ส่วน MyCustomer | CRM เน้นระบบสมาชิกและพอยท์สำหรับ SME / MyCustomer is a data solution for mid-to-large brands (collect, analyse, segment OA data); MyCustomer | CRM focuses on membership and points for SMEs.
+Tip: เลือกตามขนาดธุรกิจและความซับซ้อนของข้อมูล
+
+43. [crm] การสมัครใช้งาน / Subscribing
+สมัครผ่าน oaplus.line.biz เลือกบัญชี OA เลือกบริการ แล้วชำระค่าบริการรายเดือนต่อ 1 บัญชี ใช้ได้กับบัญชีทั่วไป รับรอง และพรีเมียม / Subscribe at oaplus.line.biz: pick the OA and service, then pay monthly per account. Works for unverified, verified and premium accounts.
+Tip: ตรวจค่าบริการล่าสุดก่อนสมัคร
+
+44. [crm] ระบบสมาชิกบน LINE / Membership on LINE
+ลูกค้าสมัครสมาชิกผ่าน LINE ได้ทันทีโดยไม่ต้องดาวน์โหลดแอปใหม่ และใช้บัตรสมาชิกดิจิทัลในแชต / Customers join instantly through LINE with no new app and carry a digital member card in chat.
+Tip: ขอข้อมูลตอนสมัครเท่าที่จำเป็นจริง
+
+45. [crm] การให้พอยท์ด้วย QR / Giving points by QR
+ร้านค้าให้พอยท์จากมือถือด้วยการสแกน QR ลูกค้าเห็นพอยท์อัปเดตทันที / Staff award points from a phone by scanning QR codes; customers see balances update instantly.
+Tip: กำหนดอัตราพอยท์ที่คำนวณง่าย เช่น 25 บาท = 1 พอยท์
+
+46. [crm] สมาชิกที่ไม่ได้เป็นเพื่อนก็สะสมพอยท์ได้ / Points without being a friend
+ลูกค้าที่ยังไม่ได้เพิ่มเพื่อน OA ก็สมัครสมาชิกและรับพอยท์ได้ ช่วยลดอุปสรรคการเข้าร่วม / Customers can join and earn points even if they haven't added the OA, lowering barriers.
+Tip: ชวนให้เพิ่มเพื่อนภายหลังเพื่อรับข่าวสารและสิทธิพิเศษ
+
+47. [crm] ระดับสมาชิก (Tier) / Member tiers
+แบ่งสมาชิกเป็นระดับตามยอดซื้อหรือพอยท์ เช่น Silver, Gold, Platinum พร้อมสิทธิประโยชน์ต่างกัน / Group members into tiers by spend or points, each with different perks.
+Tip: สิทธิ์ระดับสูงควรเป็นประสบการณ์พิเศษ ไม่ใช่แค่ส่วนลดมากขึ้น
+
+48. [crm] ของรางวัลและการแลกพอยท์ / Rewards and redemption
+สร้างรายการของรางวัลให้แลกด้วยพอยท์ ทั้งโค้ดใช้ที่ร้านและของรางวัลจัดส่งถึงบ้าน / Create reward catalogues redeemable as in-store codes or delivered items.
+Tip: มีรางวัลราคาไม่สูงให้แลกได้เร็ว และรางวัลใหญ่เป็นเป้าหมาย
+
+49. [crm] นำเข้าข้อมูลสมาชิกเดิม / Importing existing members
+ร้านที่มีระบบสมาชิกเดิมนำเข้าหรือโอนย้ายข้อมูลสมาชิกและพอยท์เข้ามาได้ / Shops with existing programmes can import members and points.
+Tip: ทำความสะอาดข้อมูลซ้ำก่อนนำเข้า
+
+50. [crm] ส่งออกฐานข้อมูลลูกค้า / Exporting customer data
+ส่งออกข้อมูลสมาชิกไปใช้ต่อในระบบอื่นได้ ไม่ถูกล็อกไว้ในแพลตฟอร์มเดียว / Export member data to other systems, avoiding lock-in.
+Tip: เก็บไฟล์ส่งออกอย่างปลอดภัยตาม PDPA
+
+51. [crm] ข้อความอัตโนมัติตามพฤติกรรม / Behaviour-triggered messages
+ตั้งข้อความอวยพรวันเกิด แจ้งพอยท์ใกล้หมดอายุ หรือชวนกลับมาเมื่อไม่ได้มาใช้บริการนาน / Automate birthday wishes, expiring-points alerts and win-back messages.
+Tip: ข้อความวันเกิดพร้อมของขวัญมักได้อัตราตอบรับสูง
+
+52. [crm] แบ่งกลุ่มลูกค้า (Segmentation) / Customer segmentation
+แบ่งลูกค้าตามยอดซื้อ ความถี่ ความสนใจ หรือระดับสมาชิก เพื่อส่งข้อความที่ตรงใจ / Segment by spend, frequency, interests or tier for relevant messages.
+Tip: เริ่มจาก 3 กลุ่ม: ลูกค้าใหม่ ลูกค้าประจำ ลูกค้าที่ห่างหาย
+
+53. [crm] วิเคราะห์ RFM / RFM analysis
+จัดลูกค้าตาม Recency (ซื้อล่าสุดเมื่อไร) Frequency (บ่อยแค่ไหน) และ Monetary (ใช้จ่ายเท่าไร) / Score customers by recency, frequency and monetary value.
+Tip: ลูกค้าที่ซื้อบ่อยแต่หายไป คือกลุ่มที่ควรรีบดึงกลับ
+
+54. [crm] Customer Lifetime Value บน LINE / Customer lifetime value on LINE
+ใช้ข้อมูลการซื้อของสมาชิกประเมินมูลค่าลูกค้าตลอดอายุ เพื่อกำหนดงบดูแลแต่ละกลุ่ม / Use member purchase data to estimate lifetime value and set care budgets.
+Tip: อย่าใช้งบดึงลูกค้าใหม่มากกว่ามูลค่าที่เขาจะสร้าง
+
+55. [crm] การเชื่อมข้อมูลจาก Facebook / Facebook integration
+MyCustomer มีฟีเจอร์เชื่อมข้อมูลจาก Facebook ช่วยรวมข้อมูลลูกค้าข้ามช่องทาง / MyCustomer offers Facebook integration to combine customer data across channels.
+Tip: ตรวจความยินยอมของลูกค้าก่อนรวมข้อมูล
+
+56. [crm] แดชบอร์ดสมาชิก / Member dashboards
+ดูจำนวนสมาชิกใหม่ การสะสมพอยท์ การแลกรางวัล และยอดซื้อซ้ำในที่เดียว / See new members, points earned, redemptions and repeat purchases in one place.
+Tip: ดูอัตราการซื้อซ้ำเป็นตัวเลขหลัก
+
+57. [crm] ออกแบบโปรแกรมสมาชิกให้คุ้มทุน / Designing a profitable programme
+คำนวณต้นทุนรางวัลเทียบกับกำไรที่เพิ่มจากการซื้อซ้ำ ตั้งอัตราพอยท์และรางวัลให้ยั่งยืน / Compare reward cost with profit from repeat purchases; set sustainable rates.
+Tip: ตั้งวันหมดอายุพอยท์เพื่อคุมภาระต้นทุน
+
+58. [crm] Gamification ในระบบสมาชิก / Gamification
+เพิ่มภารกิจ ตราสัญลักษณ์ หรือกิจกรรมพิเศษ ให้สมาชิกมีส่วนร่วมมากขึ้น / Add missions, badges or special events to boost engagement.
+Tip: ภารกิจง่ายในสัปดาห์แรกช่วยให้สมาชิกใหม่ติด
+
+59. [crm] CRM สำหรับคลินิกความงามและสปา / CRM for clinics and spas
+ใช้ระบบสมาชิกเก็บประวัติบริการ แจ้งเตือนรอบการทำทรีตเมนต์ และให้สิทธิ์ตามระดับ / Track service history, remind treatment cycles and give tier perks.
+Tip: ส่งเตือนตามรอบบริการจริงของลูกค้าแต่ละคน
+
+60. [crm] CRM สำหรับร้านอาหารและคาเฟ่ / CRM for restaurants and cafés
+สะสมแต้มทุกการซื้อ แลกเมนูฟรี และส่งโปรช่วงเวลาที่ร้านไม่ค่อยมีลูกค้า / Earn on each purchase, redeem free items and send off-peak promos.
+Tip: ใช้ข้อมูลเมนูขายดีออกแบบรางวัล
+
+61. [crm] CRM สำหรับร้านค้าปลีก / CRM for retail
+แนะนำสินค้าตามประวัติการซื้อ แจ้งสินค้าใหม่ให้กลุ่มที่สนใจ และให้พอยท์ทวีคูณช่วงแคมเปญ / Recommend by purchase history, alert interested groups to new arrivals and run double points.
+Tip: แจ้งสินค้าเข้าใหม่เฉพาะกลุ่มที่เคยซื้อหมวดนั้น
+
+62. [crm] ลูกค้าคนเดียวหลายช่องทาง (Single Customer View) / Single customer view
+รวมข้อมูลลูกค้าจากหน้าร้าน ออนไลน์ และแชตให้เป็นโปรไฟล์เดียว / Merge in-store, online and chat data into one profile.
+Tip: ใช้เบอร์โทรหรือ LINE User ID เป็นตัวเชื่อมหลัก
+
+63. [crm] เชื่อม CRM กับ POS / Linking CRM and POS
+เมื่อเชื่อมกับระบบขายหน้าร้าน พอยท์จะเพิ่มอัตโนมัติทุกการซื้อ ลดงานพนักงาน / With POS integration, points accrue automatically on each sale.
+Tip: ตรวจว่าผู้ให้บริการ POS ของร้านเชื่อมได้หรือไม่
+
+64. [crm] PDPA สำหรับระบบสมาชิก / PDPA for membership
+แจ้งวัตถุประสงค์การเก็บข้อมูล ขอความยินยอมการตลาดแยกต่างหาก และให้สมาชิกขอลบหรือแก้ไขข้อมูลได้ / State purposes, get separate marketing consent and let members correct or delete data.
+Tip: จำกัดสิทธิ์พนักงานในการดูข้อมูลสมาชิก
+
+65. [crm] ตัวชี้วัดของโปรแกรมสมาชิก / Membership programme KPIs
+อัตราสมัครสมาชิก อัตราซื้อซ้ำ ยอดซื้อเฉลี่ยของสมาชิกเทียบไม่ใช่สมาชิก และอัตราแลกรางวัล / Sign-up rate, repeat rate, member vs non-member spend and redemption rate.
+Tip: อัตราแลกรางวัลต่ำมาก แปลว่ารางวัลไม่น่าสนใจหรือได้ยากเกินไป
+
+66. [crm] แคมเปญดึงลูกค้ากลับ / Win-back campaigns
+ส่งข้อเสนอพิเศษให้สมาชิกที่ไม่กลับมาซื้อเกินระยะที่กำหนด / Send special offers to members inactive beyond a threshold.
+Tip: เทียบกับกลุ่มที่ไม่ได้รับข้อเสนอเพื่อดูผลจริง
+
+67. [crm] ใช้ข้อมูล CRM วางแผนสต็อกและโปรโมชัน / Using CRM data for stock and promos
+ดูว่าสมาชิกกลุ่มไหนซื้ออะไร ช่วงไหน เพื่อสั่งของและวางโปรได้แม่นขึ้น / See who buys what and when to plan stock and promotions.
+Tip: ส่งรายงานสั้นทุกเดือนให้ทีมขายและจัดซื้อ
+
+68. [crm] เริ่มต้นระบบสมาชิกใน 14 วัน / Launching membership in 14 days
+วันที่ 1–3 ตั้งอัตราพอยท์และรางวัล วันที่ 4–7 ตั้งค่าระบบและอบรมพนักงาน วันที่ 8–14 ชวนลูกค้าสมัครที่หน้าร้านและผ่าน OA / Days 1–3 set rates and rewards; 4–7 configure and train staff; 8–14 recruit in-store and via the OA.
+Tip: ให้พอยท์โบนัสสำหรับการสมัครในช่วงเปิดตัว
+
+69. [shop] MyShop คืออะไร / What is MyShop?
+ร้านค้าออนไลน์สำเร็จรูปที่เชื่อมกับ LINE OA ให้ร้านลงสินค้า รับออเดอร์ รับชำระเงิน และจัดการการจัดส่งได้ในที่เดียว / A ready-made online store linked to the LINE OA for listing products, taking orders, payments and shipping.
+Tip: เหมาะกับร้านที่ขายผ่านแชตอยู่แล้วและอยากเป็นระบบมากขึ้น
+
+70. [shop] การเปิดร้าน MyShop / Opening a MyShop store
+เชื่อมกับบัญชี LINE OA ตั้งชื่อร้าน ข้อมูลติดต่อ วิธีชำระเงิน และวิธีจัดส่ง / Link to the OA, then set shop name, contacts, payment and shipping methods.
+Tip: ตรวจเงื่อนไขและค่าธรรมเนียมล่าสุดที่ LINE for Business
+
+71. [shop] การลงสินค้า / Listing products
+ใส่ชื่อ รูป ราคา ตัวเลือก (ไซซ์ สี) และสต็อกของแต่ละสินค้า / Add names, photos, prices, variants and stock for each item.
+Tip: รูปพื้นหลังสะอาดและหลายมุมช่วยให้ขายง่ายขึ้น
+
+72. [shop] เขียนรายละเอียดสินค้าให้ขายได้ / Writing product descriptions
+บอกประโยชน์ ขนาด วัสดุ วิธีใช้ และเงื่อนไขการคืนสินค้าให้ครบ ลดคำถามซ้ำในแชต / Cover benefits, size, materials, usage and returns to cut repeat questions.
+Tip: ใช้ AI ช่วยร่าง แล้วตรวจข้อเท็จจริงทุกครั้ง
+
+73. [shop] หมวดหมู่และคอลเลกชันสินค้า / Categories and collections
+จัดสินค้าเป็นหมวดและคอลเลกชัน เช่น สินค้าขายดี สินค้าใหม่ หรือชุดของขวัญ / Group products into categories and collections like best-sellers, new arrivals or gift sets.
+Tip: ไม่ควรมีหมวดเกิน 6–8 หมวด
+
+74. [shop] แชร์สินค้าในแชต / Sharing products in chat
+ส่งการ์ดสินค้าในแชตหรือบรอดแคสต์ ให้ลูกค้ากดสั่งซื้อได้ทันที / Send product cards in chat or broadcasts for one-tap buying.
+Tip: ส่งการ์ดสินค้าตอบคำถามลูกค้าแทนการพิมพ์ราคา
+
+75. [shop] การรับชำระเงิน / Accepting payments
+รองรับการชำระหลายช่องทาง เช่น พร้อมเพย์ บัตร หรือโอนผ่านธนาคาร ตามที่ระบบรองรับ / Accept multiple methods such as PromptPay, cards or bank transfer, as supported.
+Tip: ใช้การยืนยันชำระอัตโนมัติ ลดงานตรวจสลิป
+
+76. [shop] การจัดการออเดอร์ / Order management
+ดูออเดอร์ใหม่ สถานะการชำระ การแพ็ก และการจัดส่งจากหน้าจัดการร้าน / Track new orders, payment, packing and shipping from the shop dashboard.
+Tip: ตั้งรอบแพ็กของวันละ 1–2 รอบเพื่อให้ทำงานเป็นระบบ
+
+77. [shop] การจัดส่งและเลขพัสดุ / Shipping and tracking
+เลือกขนส่งที่รองรับ พิมพ์ใบปะหน้า และส่งเลขพัสดุให้ลูกค้าอัตโนมัติ / Choose supported carriers, print labels and send tracking numbers automatically.
+Tip: แจ้งระยะเวลาจัดส่งให้ชัดในหน้าสินค้า
+
+78. [shop] การจัดการสต็อก / Inventory management
+ตั้งจำนวนสต็อกให้ระบบตัดอัตโนมัติเมื่อขาย ป้องกันขายเกินของที่มี / Set stock so sales deduct automatically, preventing overselling.
+Tip: ถ้าขายหลายช่องทาง ต้องอัปเดตสต็อกให้ตรงกัน
+
+79. [shop] โค้ดส่วนลดและโปรโมชันในร้าน / Discount codes and promotions
+สร้างโค้ดส่วนลด ส่วนลดตามยอดซื้อ หรือโปรส่งฟรี เพื่อเพิ่มยอดต่อบิล / Create codes, spend-based discounts or free shipping to raise basket size.
+Tip: ตั้งยอดขั้นต่ำส่งฟรีสูงกว่ายอดเฉลี่ยเล็กน้อย
+
+80. [shop] ใช้ MyShop คู่กับบรอดแคสต์ / MyShop with broadcasts
+บรอดแคสต์สินค้าใหม่หรือโปรพร้อมลิงก์ร้าน วัดยอดขายจากแต่ละข้อความ / Broadcast new items or promos with shop links and measure sales per message.
+Tip: ส่งเฉพาะกลุ่มที่เคยซื้อหมวดสินค้านั้น
+
+81. [shop] ใช้ MyShop คู่กับระบบสมาชิก / MyShop with membership
+ให้พอยท์จากการซื้อออนไลน์และใช้สิทธิ์สมาชิกเป็นส่วนลด เพื่อให้ลูกค้ากลับมาซื้อซ้ำ / Award points on online orders and apply member perks to drive repeat purchases.
+Tip: สิทธิ์เฉพาะสมาชิกออนไลน์ช่วยให้คนสมัครเพิ่ม
+
+82. [shop] รายงานยอดขาย / Sales reports
+ดูยอดขาย สินค้าขายดี และจำนวนออเดอร์ตามช่วงเวลา / See sales, best-sellers and order counts over time.
+Tip: ดูสินค้าที่คนดูมากแต่ซื้อน้อย แล้วปรับรูปหรือราคา
+
+83. [shop] ลดตะกร้าที่ถูกทิ้ง / Reducing abandoned carts
+ลดขั้นตอนชำระเงิน แสดงค่าส่งตั้งแต่ต้น และส่งข้อความเตือนเมื่อเหมาะสม / Simplify checkout, show shipping early and send timely reminders.
+Tip: ค่าส่งที่โผล่ตอนท้ายคือสาเหตุหลักของการทิ้งตะกร้า
+
+84. [shop] การคืนสินค้าและเปลี่ยนสินค้า / Returns and exchanges
+กำหนดนโยบายคืนหรือเปลี่ยนสินค้าให้ชัด และรับเรื่องผ่านแชต / Set a clear returns policy and handle requests via chat.
+Tip: นโยบายชัดเจนช่วยเพิ่มความมั่นใจในการซื้อครั้งแรก
+
+85. [shop] การขายแบบ Live ผ่าน LINE / Live selling with LINE
+ไลฟ์ขายของบนแพลตฟอร์มที่ร้านใช้ แล้วส่งลิงก์สินค้า MyShop ในแชตให้ปิดการขายเร็ว / Go live on your chosen platform, then send MyShop links in chat to close fast.
+Tip: เตรียมสต็อกและข้อความตอบกลับก่อนไลฟ์
+
+86. [shop] MyShop สำหรับสินค้าแฮนด์เมดและของฝาก / MyShop for crafts and souvenirs
+ร้านเล็กที่ไม่มีเว็บไซต์เปิดร้านออนไลน์ได้เร็ว รับออเดอร์ล่วงหน้าและสินค้าทำตามสั่ง / Small shops without websites can sell quickly, including pre-orders and made-to-order items.
+Tip: ระบุระยะเวลาผลิตให้ชัดสำหรับสินค้าทำตามสั่ง
+
+87. [shop] MyRestaurant สำหรับร้านอาหาร / MyRestaurant for restaurants
+LINE มีโซลูชันสำหรับร้านอาหาร เช่น MyRestaurant ที่ช่วยจัดการร้านผ่าน LINE OA / LINE also offers restaurant tools like MyRestaurant, managed through the OA.
+Tip: เปรียบเทียบกับ LINE MINI Eats ให้เหมาะกับรูปแบบร้าน
+
+88. [shop] ความปลอดภัยของการซื้อขาย / Transaction safety
+ใช้ระบบชำระเงินในตัว ไม่ให้ลูกค้าโอนเข้าบัญชีส่วนตัว และเก็บหลักฐานการจัดส่ง / Use built-in payments, avoid personal-account transfers and keep shipping proof.
+Tip: แจ้งลูกค้าว่าร้านจะไม่ขอข้อมูลบัตรผ่านแชต
+
+89. [shop] ภาษีและใบกำกับสำหรับร้านออนไลน์ / Tax and invoices for online shops
+ร้านออนไลน์ต้องบันทึกรายได้และออกเอกสารตามที่กฎหมายกำหนด ร้านที่จด VAT ต้องออกใบกำกับภาษี / Online shops must record income and issue documents as required; VAT-registered shops issue tax invoices.
+Tip: ปรึกษาผู้ทำบัญชีเรื่องการยื่นภาษีของร้าน
+
+90. [shop] ตัวชี้วัดของร้านออนไลน์บน LINE / Online shop KPIs on LINE
+อัตรา Conversion ยอดต่อบิล อัตราซื้อซ้ำ และต้นทุนการส่งต่อออเดอร์ / Conversion, basket size, repeat rate and shipping cost per order.
+Tip: ติดตามรายสัปดาห์และปรับโปรตามผล
+
+91. [shop] แผนเปิดร้าน MyShop 7 วัน / A 7-day MyShop launch plan
+วันที่ 1–2 ตั้งร้านและลงสินค้า 10 ชิ้นแรก วันที่ 3 ทดลองสั่งซื้อเอง วันที่ 4–5 ทำ Rich Menu ปุ่มร้านค้า วันที่ 6–7 บรอดแคสต์เปิดร้านพร้อมโค้ดส่วนลด / Days 1–2 set up and list ten items; day 3 test-buy; days 4–5 add a shop button to the rich menu; days 6–7 broadcast a launch code.
+Tip: ทดลองสั่งเองก่อนเปิด เพื่อเจอปัญหาก่อนลูกค้า
+
+92. [shop] เมื่อไรควรย้ายไปมีเว็บไซต์ของตัวเอง / When to move to your own website
+เมื่อมีสินค้าจำนวนมาก ต้องการ SEO หรือระบบที่ซับซ้อน อาจทำเว็บไซต์ควบคู่ โดยยังใช้ LINE เป็นช่องทางสื่อสาร / With large catalogues, SEO needs or complex systems, add a website while keeping LINE for communication.
+Tip: ใช้ LINE ต่อเป็นช่องทางดูแลลูกค้าแม้มีเว็บแล้ว
+
+93. [shop] ข้อผิดพลาดของร้านใหม่บน MyShop / New-shop mistakes on MyShop
+รูปไม่ชัด ไม่บอกค่าส่ง สต็อกไม่ตรง และตอบแชตช้า ทำให้ลูกค้ายกเลิก / Poor photos, hidden shipping, wrong stock and slow replies cause cancellations.
+Tip: ตั้งตอบกลับอัตโนมัตินอกเวลาให้ลูกค้ารู้ว่าจะได้คำตอบเมื่อไร
+
+94. [shop] เปรียบเทียบ MyShop กับมาร์เก็ตเพลส / MyShop vs marketplaces
+มาร์เก็ตเพลสมีคนเข้าเยอะแต่แข่งราคาสูง ส่วน MyShop ให้ร้านเป็นเจ้าของความสัมพันธ์กับลูกค้าผ่าน OA / Marketplaces bring traffic but heavy price competition; MyShop lets you own customer relationships via the OA.
+Tip: ใช้ทั้งสองแบบ: มาร์เก็ตเพลสหาลูกค้าใหม่ LINE ดูแลลูกค้าเดิม
+
+95. [shop] ใช้รีวิวลูกค้าเพิ่มยอดขาย / Using reviews to sell
+ขอรีวิวหลังลูกค้าได้รับสินค้า แล้วนำรีวิวจริงมาแสดงในโพสต์หรือหน้าโปรไฟล์ (เมื่อได้รับอนุญาต) / Ask for reviews after delivery and showcase real ones (with permission).
+Tip: ห้ามแต่งรีวิวปลอม ผิดกฎหมายและทำลายความเชื่อมั่น
+
+96. [ads] LINE Ads คืออะไร / What is LINE Ads?
+แพลตฟอร์มโฆษณาบน LINE (LINE Ads Platform) แสดงโฆษณาในพื้นที่ต่าง ๆ เช่น หน้ารายการแชต LINE VOOM และ LINE TODAY เข้าถึงผู้ใช้ LINE จำนวนมากในไทย / LINE's ad platform, showing ads in places like the chat list, LINE VOOM and LINE TODAY to reach many Thai users.
+Tip: เริ่มด้วยงบเล็กเพื่อทดสอบกลุ่มเป้าหมายก่อน
+
+97. [ads] วัตถุประสงค์ของแคมเปญ / Campaign objectives
+เลือกเป้าหมาย เช่น เพิ่มเพื่อน OA เพิ่มการเข้าชมเว็บไซต์ เพิ่ม Conversion หรือเพิ่มการรับชมวิดีโอ / Choose goals like OA friends, website visits, conversions or video views.
+Tip: เลือกวัตถุประสงค์ที่ตรงกับผลลัพธ์ธุรกิจที่ต้องการจริง
+
+98. [ads] แคมเปญเพิ่มเพื่อน / Friend-growth campaigns
+โฆษณาที่มีปุ่มเพิ่มเพื่อน ช่วยขยายฐานผู้ติดตาม OA อย่างรวดเร็ว / Ads with an add-friend button to grow OA followers quickly.
+Tip: วัดเพื่อนที่ยังไม่บล็อกหลัง 30 วัน ไม่ใช่แค่ยอดเพิ่ม
+
+99. [ads] ตำแหน่งการแสดงโฆษณา / Ad placements
+โฆษณาแสดงได้หลายพื้นที่ในแอป LINE และเครือข่ายพันธมิตร แต่ละตำแหน่งเหมาะกับรูปแบบโฆษณาต่างกัน / Ads appear across LINE surfaces and partner networks; each suits different formats.
+Tip: ดูผลแยกตามตำแหน่งแล้วปรับงบไปยังตำแหน่งที่ได้ผล
+
+100. [ads] การกำหนดกลุ่มเป้าหมายพื้นฐาน / Basic targeting
+เลือกกลุ่มตามอายุ เพศ พื้นที่ และความสนใจโดยประมาณ / Target by estimated age, gender, region and interests.
+Tip: อย่ากำหนดกลุ่มแคบเกินไปตอนเริ่ม ให้ระบบเรียนรู้ก่อน
+
+101. [ads] Custom Audience / Custom audiences
+สร้างกลุ่มจากข้อมูลของธุรกิจเอง เช่น เพื่อน OA ผู้เข้าชมเว็บไซต์ หรือรายชื่อลูกค้าที่อัปโหลด (เมื่อได้รับความยินยอม) / Build audiences from your own data — OA friends, site visitors or consented customer lists.
+Tip: ใช้กลุ่มลูกค้าเดิมกระตุ้นการซื้อซ้ำ
+
+102. [ads] Lookalike Audience / Lookalike audiences
+ให้ระบบหากลุ่มผู้ใช้ใหม่ที่มีลักษณะคล้ายลูกค้าเดิมของธุรกิจ / Find new users similar to your existing customers.
+Tip: ใช้กลุ่มต้นแบบที่เป็นลูกค้าซื้อจริง ไม่ใช่แค่ผู้เข้าชม
+
+103. [ads] LINE Tag / LINE Tag
+โค้ดติดตามที่ติดบนเว็บไซต์ เพื่อวัด Conversion และสร้างกลุ่มรีมาร์เก็ตติ้ง / A website tracking code for measuring conversions and building retargeting audiences.
+Tip: แจ้งการใช้คุกกี้ในนโยบายความเป็นส่วนตัวของเว็บ
+
+104. [ads] รีมาร์เก็ตติ้ง / Retargeting
+แสดงโฆษณาให้คนที่เคยเข้าชมเว็บไซต์หรือหยิบสินค้าใส่ตะกร้าแต่ยังไม่ซื้อ / Show ads to people who visited or carted but didn't buy.
+Tip: จำกัดความถี่ไม่ให้เห็นโฆษณาซ้ำมากเกินไป
+
+105. [ads] รูปแบบโฆษณา / Ad formats
+มีทั้งภาพนิ่ง ภาพหลายขนาด วิดีโอ และรูปแบบอื่นตามที่แพลตฟอร์มรองรับ / Includes images, multiple sizes, video and other supported formats.
+Tip: เตรียมภาพตามขนาดที่แนะนำเพื่อไม่ให้ถูกตัด
+
+106. [ads] ครีเอทีฟที่ได้ผลบน LINE / Creatives that work on LINE
+ภาพชัด ข้อความสั้น บอกประโยชน์ทันที และมีปุ่ม Call-to-Action ที่ชัดเจน / Clear visuals, short copy, immediate benefit and a clear call to action.
+Tip: ทดสอบอย่างน้อย 2–3 ครีเอทีฟต่อแคมเปญ
+
+107. [ads] วิดีโอโฆษณา / Video ads
+วิดีโอสั้นที่เล่าเรื่องได้ใน 3 วินาทีแรก ใส่ซับไตเติล เพราะหลายคนดูแบบปิดเสียง / Short videos that hook in three seconds, with subtitles for silent viewing.
+Tip: ใส่โลโก้และข้อความหลักในช่วงต้นคลิป
+
+108. [ads] งบประมาณและการประมูล / Budget and bidding
+กำหนดงบรายวันหรือตลอดแคมเปญ และเลือกรูปแบบการประมูลตามเป้าหมาย / Set daily or lifetime budgets and pick bidding by goal.
+Tip: อย่าปรับงบบ่อยเกินไปในช่วงที่ระบบกำลังเรียนรู้
+
+109. [ads] ตัวชี้วัดโฆษณา / Ad metrics
+Impression, Reach, CTR, CPC, CPM, Conversion และ ROAS ใช้ประเมินผลแต่ละแคมเปญ / Impressions, reach, CTR, CPC, CPM, conversions and ROAS evaluate campaigns.
+Tip: ตัดสินด้วย ROAS หรือต้นทุนต่อลูกค้า ไม่ใช่ CTR อย่างเดียว
+
+110. [ads] ROAS / ROAS
+รายได้จากโฆษณาหารด้วยค่าโฆษณา บอกว่าเงินโฆษณา 1 บาทสร้างรายได้เท่าไร / Ad revenue divided by ad spend — revenue per baht spent.
+Tip: คิดกำไรขั้นต้นด้วย ROAS สูงแต่ขาดทุนก็เป็นไปได้
+
+111. [ads] การทดสอบ A/B / A/B testing ads
+ทดสอบครีเอทีฟ ข้อความ หรือกลุ่มเป้าหมายทีละอย่าง เพื่อรู้ว่าอะไรได้ผล / Test one variable at a time — creative, copy or audience.
+Tip: รอให้มีข้อมูลพอก่อนตัดสิน
+
+112. [ads] ต่อยอดจากโฆษณาสู่ OA / From ads to the OA
+คนที่เพิ่มเพื่อนจากโฆษณาควรได้รับข้อความทักทายและคูปองที่ต่อเนื่องกับโฆษณา / New friends from ads should get greetings and coupons matching the ad.
+Tip: ใช้ข้อความต้อนรับเฉพาะแคมเปญเมื่อทำได้
+
+113. [ads] โฆษณาสำหรับร้านในพื้นที่ / Local-shop advertising
+กำหนดพื้นที่แสดงโฆษณารอบร้าน และใช้ข้อเสนอที่ชวนให้มาที่ร้าน / Target areas around the shop with offers that drive visits.
+Tip: ใช้คูปองที่ใช้ได้เฉพาะหน้าร้านเพื่อวัดผล
+
+114. [ads] นโยบายโฆษณาและเนื้อหาต้องห้าม / Ad policies
+โฆษณาต้องผ่านการตรวจตามนโยบาย เช่น ห้ามอ้างสรรพคุณเกินจริง และหมวดสินค้าบางประเภทมีข้อจำกัด / Ads are reviewed against policy — no exaggerated claims, and some categories are restricted.
+Tip: อาหารเสริมและเครื่องสำอางต้องระวังคำโฆษณาตามกฎหมาย อย.
+
+115. [ads] การตั้งบัญชีโฆษณาและการชำระเงิน / Ad account and billing
+สร้างบัญชีโฆษณา ผูกกับ OA ตั้งวิธีชำระเงิน และกำหนดสิทธิ์ผู้ใช้งาน / Create an ad account, link it to the OA, set billing and user permissions.
+Tip: แยกสิทธิ์ผู้ดูแลกับผู้ดูรายงาน
+
+116. [ads] การทำงานกับเอเจนซี / Working with agencies
+เอเจนซีช่วยวางแผนและดูแลแคมเปญ ธุรกิจควรเป็นเจ้าของบัญชีโฆษณาและข้อมูลเอง / Agencies plan and run campaigns, but the business should own accounts and data.
+Tip: ขอรายงานรายเดือนที่ผูกกับยอดขาย
+
+117. [ads] Funnel การตลาดบน LINE / The LINE marketing funnel
+โฆษณาสร้างการรับรู้ OA สร้างความสัมพันธ์ MyShop หรือ MINI App ปิดการขาย และ CRM ทำให้ซื้อซ้ำ / Ads build awareness, the OA builds relationships, MyShop or MINI Apps close sales and CRM drives repeat buying.
+Tip: วัดผลทุกขั้นเพื่อหาจุดที่ลูกค้าหลุด
+
+118. [ads] การวัดผลข้ามช่องทาง / Cross-channel measurement
+ลูกค้าอาจเห็นโฆษณาใน LINE แต่ซื้อหน้าร้านหรือช่องทางอื่น ใช้คูปอง โค้ด หรือแบบสอบถามช่วยวัด / Customers may see LINE ads but buy elsewhere; use coupons, codes or surveys to measure.
+Tip: ถามลูกค้าใหม่ว่ารู้จักร้านจากที่ไหน
+
+119. [ads] ฤดูกาลและช่วงเวลาลงโฆษณา / Seasonality and timing
+เทศกาล วันเงินเดือนออก และแคมเปญใหญ่ของแพลตฟอร์ม มีผลต่อการแข่งขันและต้นทุนโฆษณา / Holidays, paydays and major sale events affect competition and costs.
+Tip: เตรียมครีเอทีฟล่วงหน้าอย่างน้อย 2 สัปดาห์
+
+120. [ads] ใช้ AI ช่วยทำโฆษณา / Using AI for ads
+AI ช่วยร่างข้อความ สร้างไอเดียภาพ และวิเคราะห์ผลแคมเปญได้เร็วขึ้น / AI speeds up copywriting, visual ideas and campaign analysis.
+Tip: ตรวจคำโฆษณาให้ไม่เกินจริงก่อนเผยแพร่
+
+121. [ads] แผนแคมเปญแรกบน LINE Ads / Planning your first LINE Ads campaign
+กำหนดเป้าหมาย 1 อย่าง งบทดลอง 2 สัปดาห์ ครีเอทีฟ 3 แบบ กลุ่มเป้าหมาย 2 กลุ่ม แล้วสรุปผลเพื่อขยาย / Set one goal, a two-week test budget, three creatives and two audiences, then review and scale.
+Tip: บันทึกสิ่งที่เรียนรู้ไว้ใช้กับแคมเปญถัดไป
+
+122. [ads] ความถี่ของโฆษณา (Frequency) / Ad frequency
+จำนวนครั้งเฉลี่ยที่คนหนึ่งเห็นโฆษณา ถ้าสูงเกินอาจทำให้รำคาญและผลลดลง / Average times a person sees an ad; too high causes fatigue.
+Tip: เปลี่ยนครีเอทีฟเมื่อ CTR เริ่มลดลง
+
+123. [ads] เมื่อไรควรหยุดแคมเปญ / When to stop a campaign
+ถ้าต้นทุนต่อผลลัพธ์สูงกว่าที่รับได้ต่อเนื่องหลังปรับแล้ว ควรหยุดและทบทวนข้อเสนอหรือกลุ่มเป้าหมาย / If cost per result stays above target after tuning, stop and rethink the offer or audience.
+Tip: ปัญหามักอยู่ที่ข้อเสนอ ไม่ใช่โฆษณา
+
+124. [eats] LINE MINI Eats คืออะไร / What is LINE MINI Eats?
+บริการสั่งอาหารและเครื่องดื่มล่วงหน้าผ่าน LINE MINI App ของร้าน ลูกค้าสั่งและชำระเงินในแอป LINE แล้วมารับที่ร้าน ช่วยลดคิวหน้าร้าน / A LINE MINI App service for ordering food and drinks ahead; customers order and pay in LINE and collect in store, shortening queues.
+Tip: เหมาะกับร้านที่มีคิวยาวช่วงพีค
+
+125. [eats] ลูกค้าไม่ต้องโหลดแอปเพิ่ม / No extra app needed
+ลูกค้าใช้งานผ่าน LINE ที่มีอยู่แล้ว ไม่ต้องดาวน์โหลดแอปหรือสมัครสมาชิกยุ่งยาก / Customers use LINE they already have — no downloads or complex sign-ups.
+Tip: วาง QR สั่งอาหารที่หน้าร้านและบนโต๊ะ
+
+126. [eats] สั่งล่วงหน้าและรับออเดอร์แบบเรียลไทม์ / Order-ahead and real-time orders
+ร้านได้รับออเดอร์ทันที จัดลำดับและเตรียมอาหารก่อนลูกค้ามาถึง / The shop receives orders instantly and prepares before customers arrive.
+Tip: ตั้งเวลารับสินค้าโดยประมาณให้ลูกค้าเห็น
+
+127. [eats] ระบบหลังบ้านอัตโนมัติ / Automated back-end
+ออเดอร์ส่งตรงเข้าระบบของร้าน ลดความผิดพลาดจากการจดมือและภาระพนักงานหน้าเคาน์เตอร์ / Orders flow directly to the shop system, cutting manual errors and counter workload.
+Tip: ฝึกพนักงานรับออเดอร์ดิจิทัลก่อนเปิดใช้
+
+128. [eats] ค่าบริการแบบรายเดือน ไม่หัก GP / Monthly fee, no GP commission
+LINE MINI Eats ใช้รูปแบบค่าบริการรายเดือน แทนการหักเปอร์เซ็นต์จากยอดขาย (GP) / LINE MINI Eats charges a monthly subscription rather than a percentage of sales (GP).
+Tip: คำนวณจุดคุ้มทุนเทียบกับแอปเดลิเวอรีที่หัก GP (ตรวจราคาล่าสุด)
+
+129. [eats] ข้อมูลลูกค้าเป็นของร้าน / Customer data for the shop
+ร้านเห็นข้อมูลพฤติกรรมการซื้อ เช่น เมนูยอดนิยมและความถี่การกลับมาซื้อ นำไปใช้ทำ Segmentation และระบบสมาชิก / Shops see purchase behaviour — popular items, repeat frequency — for segmentation and membership.
+Tip: ใช้ข้อมูลเมนูขายดีออกแบบโปรและรางวัล
+
+130. [eats] เชื่อมระบบสมาชิกและพอยท์ / Linking membership and points
+ข้อมูลการสั่งซื้อนำไปใช้กับระบบสมาชิกและการสะสมพอยท์ในแพลตฟอร์มเดียวกันได้ / Order data can feed membership and points on the same platform.
+Tip: ให้พอยท์พิเศษสำหรับการสั่งล่วงหน้าช่วงร้านว่าง
+
+131. [eats] ปรับหน้าร้านดิจิทัลตามแบรนด์ / Branded digital storefront
+ร้านปรับหน้าตาหน้าร้านดิจิทัลให้ตรงกับอัตลักษณ์แบรนด์ได้ / Shops can customise the digital storefront to match their brand.
+Tip: ใช้รูปเมนูจริงที่ถ่ายชัดและสม่ำเสมอ
+
+132. [eats] ออกแบบเมนูดิจิทัลให้ขายดี / Designing a digital menu
+จัดหมวดเมนู แสดงเมนูแนะนำ ใส่ตัวเลือกเพิ่มเงิน (Add-on) และรูปที่น่ากิน / Organise categories, feature recommendations, add paid add-ons and appetising photos.
+Tip: ตัวเลือก Add-on เช่น เพิ่มไข่มุก ช่วยเพิ่มยอดต่อบิล
+
+133. [eats] จัดการช่วงพีค / Managing peak hours
+จำกัดจำนวนออเดอร์ต่อช่วงเวลาหรือขยายเวลารับ เพื่อไม่ให้ครัวรับไม่ไหว / Cap orders per slot or extend pickup times so the kitchen keeps up.
+Tip: ดูข้อมูลชั่วโมงที่ออเดอร์มากที่สุดแล้วจัดคนให้พอ
+
+134. [eats] แจ้งเตือนเมื่ออาหารพร้อม / Ready-for-pickup notifications
+ส่งข้อความแจ้งลูกค้าเมื่ออาหารพร้อมรับ ลูกค้าไม่ต้องรอหน้าร้าน / Notify customers when orders are ready so they don't wait around.
+Tip: ระบุจุดรับสินค้าในร้านให้ชัด
+
+135. [eats] เหมาะกับร้านแบบไหน / Which shops it suits
+ร้านเครื่องดื่ม คาเฟ่ เบเกอรี ร้านอาหารจานด่วน และร้านในอาคารสำนักงานที่ลูกค้าเร่งรีบ / Drink shops, cafés, bakeries, quick-service restaurants and office-building outlets with rushed customers.
+Tip: เริ่มทดลองที่สาขาที่มีคิวยาวที่สุด
+
+136. [eats] ลูกค้า Effortless Consumer / The effortless consumer
+ผู้บริโภคยุคใหม่ต้องการความสะดวก ไม่อยากรอ และอยากให้ทุกขั้นตอนตั้งแต่สั่งถึงรับสินค้าง่ายที่สุด / Today's consumers want convenience, no waiting and minimal steps from order to pickup.
+Tip: นับจำนวนการแตะตั้งแต่เปิดเมนูถึงชำระเงิน แล้วลดให้น้อยที่สุด
+
+137. [eats] เปรียบเทียบกับแอปเดลิเวอรี / Compared with delivery apps
+แอปเดลิเวอรีเด่นเรื่องการหาลูกค้าใหม่และส่งถึงบ้าน ส่วน MINI Eats เด่นเรื่องลูกค้าประจำ การรับที่ร้าน และข้อมูลที่ร้านใช้ต่อได้ / Delivery apps excel at new customers and delivery; MINI Eats excels at regulars, pickup and owned data.
+Tip: ใช้ทั้งสองช่องทางตามบทบาทที่ต่างกัน
+
+138. [eats] โปรโมตบริการสั่งล่วงหน้า / Promoting order-ahead
+ประกาศผ่าน LINE OA ติด QR หน้าร้าน และให้ส่วนลดครั้งแรกเพื่อให้ลูกค้าลองใช้ / Announce via the OA, display in-store QR and offer a first-order discount.
+Tip: ให้พนักงานแนะนำลูกค้าที่ยืนต่อคิว
+
+139. [eats] วัดผล LINE MINI Eats / Measuring LINE MINI Eats
+สัดส่วนออเดอร์ล่วงหน้า เวลารอเฉลี่ย ยอดต่อบิล และอัตราการกลับมาสั่งซ้ำ / Share of pre-orders, average wait, ticket size and repeat order rate.
+Tip: เทียบยอดขายช่วงพีคก่อนและหลังเปิดใช้
+
+140. [eats] ข้อควรระวังในการเปิดใช้ / Launch pitfalls
+เมนูหรือราคาไม่ตรงกับหน้าร้าน สต็อกหมดแต่ยังเปิดขาย และครัวไม่รู้ลำดับออเดอร์ ทำให้ลูกค้าไม่พอใจ / Mismatched menus or prices, selling sold-out items and unclear kitchen order flow upset customers.
+Tip: ปิดเมนูที่หมดทันทีจากระบบหลังบ้าน
+
+141. [eats] การชำระเงินใน MINI Eats / Payments in MINI Eats
+ลูกค้าชำระเงินในขั้นตอนสั่งซื้อผ่านช่องทางที่ระบบรองรับ ร้านไม่ต้องรับเงินสดหน้าเคาน์เตอร์ / Customers pay during ordering via supported methods, removing cash at the counter.
+Tip: ตรวจรอบการโอนเงินเข้าบัญชีร้านเพื่อบริหารกระแสเงินสด
+
+142. [eats] ทดลองใช้และสมัครบริการ / Trial and sign-up
+ศึกษาข้อมูลและสมัครผ่าน LINE for Business ซึ่งมีช่วงทดลองใช้และโปรโมชันเป็นระยะ / Learn more and sign up via LINE for Business, which periodically offers trials and promotions.
+Tip: ตรวจเงื่อนไขและราคา ณ วันที่สมัคร
+
+143. [eats] ต่อยอดเป็นแบรนด์หลายสาขา / Scaling to multiple branches
+ร้านหลายสาขาใช้ข้อมูลรวมเพื่อเปรียบเทียบผลแต่ละสาขาและวางเมนูให้เหมาะกับพื้นที่ / Multi-branch brands compare branches and tailor menus by location.
+Tip: กำหนดมาตรฐานรูปเมนูและราคาให้ทุกสาขาเหมือนกัน
+
+144. [club] LINE Family Club คืออะไร / What is LINE Family Club?
+โปรแกรมลูกค้าสัมพันธ์ของ LINE สำหรับผู้ประกอบการที่ใช้ LINE OA รวบรวมสิทธิประโยชน์ กิจกรรม และความรู้ ภายใต้แนวคิด เพิ่มความรู้ เพิ่มกำไร เพิ่มความสุข / LINE's loyalty programme for OA businesses, bundling perks, events and knowledge under 'more knowledge, more profit, more happiness'.
+Tip: สมัครแล้วกดรับสิทธิ์ทุกเดือนเพื่อลดต้นทุนการตลาด
+
+145. [club] ใครสมัครได้ / Who can join
+แอดมินบัญชี LINE OA ทั่วไปสมัครได้ (ยกเว้นบัญชีพรีเมียมโล่เขียว) ผ่านเว็บไซต์หรือบัญชี @linefamilyclubth / Admins of LINE OAs can join (except premium green-badge accounts) via the website or @linefamilyclubth.
+Tip: ตรวจเงื่อนไขการเป็นสมาชิกล่าสุดก่อนสมัคร
+
+146. [club] ระดับสมาชิก Welcome, Green, Gold / Tiers: Welcome, Green, Gold
+สมาชิกแบ่งเป็น 3 ระดับ สิทธิประโยชน์ต่างกันตามระดับ / Members fall into three tiers with different benefits.
+Tip: ดูเกณฑ์การเลื่อนระดับเพื่อวางแผนการใช้บริการ
+
+147. [club] สิทธิประโยชน์รายเดือน / Monthly benefits
+สมาชิกกดรับสิทธิ์ได้ทุกเดือน เช่น พอยท์ และส่วนลดโฆษณาบน LINE Ads / Members claim monthly perks such as points and LINE Ads discounts.
+Tip: ตั้งเตือนในปฏิทินให้กดรับสิทธิ์ต้นเดือน
+
+148. [club] ส่วนลดโฆษณาจาก Family Club / Ad discounts via Family Club
+ใช้สิทธิ์ส่วนลด LINE Ads จากโปรแกรมช่วยให้ทดลองโฆษณาด้วยต้นทุนต่ำลง / Use LINE Ads discounts from the programme to test ads more cheaply.
+Tip: ใช้ส่วนลดทดสอบกลุ่มเป้าหมายใหม่
+
+149. [club] สิทธิพิเศษจากพันธมิตร / Partner perks
+มีสิทธิพิเศษจากพันธมิตรธุรกิจเป็นระยะ เช่น ส่วนลดขนส่งหรือบริการสุขภาพ / Periodic partner perks such as shipping or health-service discounts.
+Tip: เลือกใช้สิทธิ์ที่ลดต้นทุนธุรกิจจริง
+
+150. [club] กิจกรรมและสัมมนา / Events and seminars
+สมาชิกเข้าร่วมกิจกรรม เวิร์กช็อป และสัมมนาความรู้การทำธุรกิจบน LINE / Members join events, workshops and seminars on LINE business.
+Tip: ส่งทีมแอดมินไปเรียนเพื่อนำความรู้มาใช้
+
+151. [club] ใช้ Family Club เพิ่มความรู้ทีม / Upskilling the team
+ใช้คอนเทนต์และกิจกรรมของโปรแกรมพัฒนาทักษะทีมดูแล OA / Use programme content and events to upskill OA staff.
+Tip: สรุปสิ่งที่ได้เรียนรู้และทดลองใช้ภายใน 1 สัปดาห์
+
+152. [club] ติดตามข่าวผ่าน OA ของโปรแกรม / Following programme news
+เพิ่มเพื่อนบัญชี LINE Family Club เพื่อรับข่าวสิทธิประโยชน์และกิจกรรมล่าสุด / Add the LINE Family Club account for latest perks and events.
+Tip: เปิดการแจ้งเตือนบัญชีนี้ไว้
+
+153. [club] Family Club กับการลดต้นทุนการตลาด / Lowering marketing costs
+สิทธิ์ส่วนลดและพอยท์ช่วยลดค่าใช้จ่ายด้านโฆษณาและเครื่องมือ / Discounts and points reduce ad and tool costs.
+Tip: จดมูลค่าสิทธิ์ที่ใช้ได้ต่อเดือนเพื่อเห็นความคุ้มค่า
+
+154. [club] เครือข่ายผู้ประกอบการ / Entrepreneur network
+กิจกรรมของโปรแกรมช่วยให้พบผู้ประกอบการคนอื่น แลกเปลี่ยนประสบการณ์และหาพันธมิตร / Programme events connect owners to share experience and find partners.
+Tip: เตรียมแนะนำธุรกิจสั้น ๆ 30 วินาที
+
+155. [club] สิทธิ์ด้านสุขภาพและไลฟ์สไตล์ / Health and lifestyle perks
+โปรแกรมมีสิทธิประโยชน์ด้านสุขภาพและการพักผ่อนสำหรับผู้ประกอบการเป็นระยะ / Periodic health and leisure perks for owners.
+Tip: ดูแลสุขภาพตัวเองก็เป็นส่วนหนึ่งของการทำธุรกิจระยะยาว
+
+156. [club] ใช้ Family Club คู่กับ OA Plus / Family Club with OA Plus
+ใช้พอยท์หรือสิทธิ์ที่ได้รับกับบริการเสริมของ OA ตามที่โปรแกรมกำหนด / Apply points or perks to OA add-ons where the programme allows.
+Tip: ตรวจว่าสิทธิ์ใช้กับบริการใดได้บ้าง
+
+157. [club] แนะนำลูกค้า SME ให้สมัคร / Recommending it to SME clients
+ที่ปรึกษาหรือโค้ชควรแนะนำ SME ที่ใช้ OA ให้สมัคร เพื่อเข้าถึงความรู้และส่วนลด / Consultants and coaches should advise OA-using SMEs to join for knowledge and discounts.
+Tip: ใส่เป็นขั้นตอนหนึ่งในแผนเริ่มต้น LINE OA ของลูกค้า
+
+158. [club] การรักษาระดับสมาชิก / Maintaining your tier
+ระดับสมาชิกอาจขึ้นกับการใช้บริการหรือเงื่อนไขของโปรแกรม ควรติดตามสถานะเป็นระยะ / Tiers may depend on usage or programme terms; check status periodically.
+Tip: ตรวจสถานะระดับทุกไตรมาส
+
+159. [club] ความเปลี่ยนแปลงของสิทธิประโยชน์ / Changing benefits
+สิทธิประโยชน์และพันธมิตรเปลี่ยนตามช่วงเวลา ควรตรวจรายละเอียดล่าสุดก่อนวางแผน / Perks and partners change over time — check current details before planning.
+Tip: อย่าวางแผนงบที่พึ่งสิทธิ์ใดสิทธิ์หนึ่งระยะยาว
+
+160. [club] Family Club กับ LINE Certified Coach / Family Club and LINE Certified Coach
+โค้ชที่ได้รับการรับรองช่วยแนะนำ SME ให้ใช้ทั้งเครื่องมือ LINE และสิทธิ์จาก Family Club อย่างคุ้มค่า / Certified coaches help SMEs use LINE tools and Family Club perks effectively.
+Tip: รวบรวมสิทธิ์ที่เกี่ยวข้องไว้ในเอกสารให้ลูกค้า
+
+161. [club] วัดความคุ้มค่าของการเป็นสมาชิก / Measuring membership value
+รวมมูลค่าส่วนลด พอยท์ และความรู้ที่นำไปใช้ เทียบกับเวลาที่ใช้ / Sum discounts, points and applied knowledge versus time spent.
+Tip: บันทึกทุกสิทธิ์ที่ใช้ในตารางเดียว
+
+162. [club] เริ่มต้นกับ Family Club ใน 3 ขั้น / Getting started in three steps
+1) สมัครผ่านเว็บไซต์หรือบัญชี @linefamilyclubth 2) ตรวจระดับและสิทธิ์ของเดือนนี้ 3) เลือกสิทธิ์ที่ช่วยเป้าหมายธุรกิจเดือนนี้มากที่สุด / 1) Join via website or @linefamilyclubth 2) check this month's tier and perks 3) pick perks serving this month's goal.
+Tip: ผูกการใช้สิทธิ์กับแผนการตลาดรายเดือน
+
+163. [club] คำถามที่ SME ถามบ่อย / Frequently asked SME questions
+SME มักถามว่าเสียค่าใช้จ่ายไหม ต้องใช้บัญชีแบบไหน และสิทธิ์ใช้อย่างไร คำตอบล่าสุดอยู่ในหน้าคำถามที่พบบ่อยของโปรแกรม / SMEs often ask about cost, account types and claiming perks; the programme FAQ has current answers.
+Tip: ส่งลิงก์ FAQ ของโปรแกรมให้ลูกค้าอ่านเอง
+
+164. [api] LINE API มีอะไรบ้าง / What LINE APIs exist?
+กลุ่มหลักคือ Messaging API (รับส่งข้อความผ่าน OA), LIFF (เว็บแอปใน LINE), LINE Login (ล็อกอินด้วย LINE) และ LINE MINI App (แอปขนาดเล็กบน LINE) / Main groups: Messaging API (OA messaging), LIFF (web apps in LINE), LINE Login (sign in with LINE) and LINE MINI App.
+Tip: เลือก API ตามงานที่ต้องการ ไม่จำเป็นต้องใช้ทั้งหมด
+
+165. [api] LINE Developers Console / LINE Developers Console
+เว็บสำหรับนักพัฒนาสร้าง Provider และ Channel ตั้งค่า Webhook และออก Token / The developer site for creating providers and channels, setting webhooks and issuing tokens.
+Tip: ใช้บัญชีองค์กร ไม่ใช่บัญชีส่วนตัวของพนักงาน
+
+166. [api] Provider และ Channel / Providers and channels
+Provider คือเจ้าของบริการ เช่น บริษัท ส่วน Channel คือ OA หรือแอป LINE Login ที่อยู่ภายใต้ Provider / A provider is the service owner; channels are OAs or Login apps under it.
+Tip: รวม Channel ของแบรนด์เดียวไว้ใน Provider เดียว
+
+167. [api] User ID ต่อ Provider / User IDs per provider
+LINE User ID ของผู้ใช้คนเดียวกันจะเหมือนกันภายใน Provider เดียว แต่ต่างกันเมื่อข้าม Provider / A user's ID is consistent within a provider but differs across providers.
+Tip: วางโครงสร้าง Provider ให้ถูกตั้งแต่แรก ย้ายภายหลังยาก
+
+168. [api] Messaging API คืออะไร / What is the Messaging API?
+API ให้ระบบของธุรกิจรับเหตุการณ์จาก LINE ผ่าน Webhook และส่งข้อความกลับผ่าน API ทำแชตบอต แจ้งเตือน และเชื่อมระบบหลังบ้าน / Receive LINE events via webhook and send messages via API to build bots, alerts and integrations.
+Tip: เริ่มจาก Echo Bot เพื่อทดสอบการเชื่อมต่อ
+
+169. [api] Webhook / Webhooks
+URL ของระบบที่ LINE ส่งเหตุการณ์มาให้ เช่น ข้อความใหม่ การเพิ่มเพื่อน หรือการกดปุ่ม / Your endpoint where LINE posts events like messages, follows or button taps.
+Tip: ตอบ HTTP 200 ให้เร็ว แล้วประมวลผลต่อเบื้องหลัง
+
+170. [api] ตรวจลายเซ็น Webhook / Verifying webhook signatures
+ตรวจ Header x-line-signature ด้วย HMAC-SHA256 จาก Channel Secret เพื่อยืนยันว่าคำขอมาจาก LINE จริง / Verify the x-line-signature header with HMAC-SHA256 and the channel secret.
+Tip: ห้ามข้ามขั้นนี้แม้ในระบบทดสอบ
+
+171. [api] Channel Access Token / Channel access tokens
+กุญแจที่ระบบใช้เรียก Messaging API มีทั้งแบบอายุยาวและแบบหมดอายุที่ปลอดภัยกว่า / The key for calling the Messaging API; long-lived and safer short-lived types exist.
+Tip: เก็บใน Secret Manager และหมุนเวียนเป็นระยะ
+
+172. [api] Reply Message กับ Push Message / Reply vs push messages
+Reply ตอบกลับด้วย Reply Token หลังผู้ใช้ทำบางอย่าง ไม่นับโควตา ส่วน Push ส่งหาผู้ใช้เองเมื่อไรก็ได้ แต่นับโควตา / Replies use a reply token after a user action and don't count against quota; pushes can be sent anytime but do count.
+Tip: ออกแบบให้ผู้ใช้กดก่อนเพื่อใช้ Reply ประหยัดค่าใช้จ่าย
+
+173. [api] Multicast, Narrowcast และ Broadcast API / Multicast, narrowcast and broadcast APIs
+Multicast ส่งถึงรายชื่อ User ID ที่ระบุ Narrowcast ส่งตามกลุ่มเป้าหมาย Broadcast ส่งถึงเพื่อนทั้งหมด / Multicast sends to listed user IDs, narrowcast to an audience, broadcast to all friends.
+Tip: ใช้ Narrowcast แทน Broadcast เพื่อลดการบล็อก
+
+174. [api] Flex Message / Flex Message
+ข้อความที่จัดเลย์เอาต์ได้อิสระด้วย JSON เหมาะกับใบเสร็จ สถานะออเดอร์ และการ์ดสินค้า / Freely laid-out JSON messages for receipts, order status and product cards.
+Tip: ออกแบบด้วย Flex Message Simulator ก่อนเขียนโค้ด
+
+175. [api] Quick Reply / Quick reply
+ปุ่มตัวเลือกด่วนเหนือช่องพิมพ์ ช่วยนำทางบทสนทนาของบอต / Suggested buttons above the input that guide bot conversations.
+Tip: ใช้ไม่เกิน 4–5 ตัวเลือก
+
+176. [api] Postback Action / Postback actions
+การกดปุ่มที่ส่งข้อมูลกลับไปยังระบบโดยไม่แสดงเป็นข้อความในแชต / Button taps that send data to your system without posting text.
+Tip: ใส่รหัสอ้างอิงเพื่อกันการประมวลผลซ้ำ
+
+177. [api] Rich Menu API / Rich menu API
+สร้าง กำหนด และสลับ Rich Menu ผ่านโค้ด รวมถึงกำหนดเมนูต่างกันตามผู้ใช้ / Create, assign and switch rich menus in code, including per-user menus.
+Tip: เปลี่ยนเมนูทันทีหลังลูกค้าลงทะเบียนสำเร็จ
+
+178. [api] Rich Menu Alias และเมนูหลายแท็บ / Rich menu aliases and tabs
+ใช้ Alias สลับระหว่างเมนูหลายหน้า ทำเป็นแท็บให้ลูกค้าเลือกหมวดได้ / Use aliases to switch between menus as tabs.
+Tip: จำกัดไม่เกิน 3 แท็บเพื่อไม่ให้สับสน
+
+179. [api] Get Profile API / Get Profile API
+ดึงชื่อที่แสดง รูปโปรไฟล์ และสถานะของผู้ใช้ที่เป็นเพื่อนกับ OA / Fetch display name, picture and status of OA friends.
+Tip: ใช้ทักทายด้วยชื่อ แต่ไม่ใช้ระบุตัวตนแทนการยืนยันจริง
+
+180. [api] Audience API / Audience API
+สร้างกลุ่มเป้าหมายจากรายชื่อ User ID หรือจากผู้ที่คลิกข้อความ เพื่อใช้ส่ง Narrowcast / Build audiences from user IDs or message clickers for narrowcasts.
+Tip: อัปเดตกลุ่มเป็นระยะให้ตรงกับข้อมูลล่าสุด
+
+181. [api] Insight API / Insight API
+ดึงสถิติของ OA เช่น จำนวนเพื่อน การส่งข้อความ และการมีส่วนร่วม ไปทำแดชบอร์ดเอง / Pull OA statistics like friends, deliveries and engagement into your own dashboards.
+Tip: รวมกับข้อมูลยอดขายเพื่อเห็นผลทางธุรกิจ
+
+182. [api] Account Link / Account linking
+ผูกบัญชี LINE กับบัญชีลูกค้าในระบบของธุรกิจอย่างปลอดภัย เพื่อส่งข้อมูลเฉพาะบุคคล / Securely link LINE accounts with customer accounts to send personal information.
+Tip: ให้ยกเลิกการผูกบัญชีได้ง่าย
+
+183. [api] LIFF คืออะไร / What is LIFF?
+LINE Front-end Framework ใช้เปิดเว็บแอปภายใน LINE และรับข้อมูลผู้ใช้ เช่น User ID ได้ เหมาะกับฟอร์ม การจอง และบัตรสมาชิก / LINE Front-end Framework opens web apps inside LINE with user info like IDs — ideal for forms, booking and member cards.
+Tip: ออกแบบ Mobile First และโหลดเร็ว
+
+184. [api] ขนาดหน้าจอ LIFF / LIFF view sizes
+เลือกขนาดการแสดงผลได้ เช่น Full, Tall หรือ Compact ตามลักษณะงาน / Choose Full, Tall or Compact views by task.
+Tip: งานสั้นใช้ Compact งานกรอกฟอร์มยาวใช้ Full
+
+185. [api] LIFF SDK / LIFF SDK
+ไลบรารี JavaScript สำหรับเริ่ม LIFF ดึงโปรไฟล์ ส่งข้อความในแชต และปิดหน้าต่าง / A JavaScript library to init LIFF, get profiles, send messages and close windows.
+Tip: ตรวจสภาพแวดล้อมว่าเปิดใน LINE หรือเบราว์เซอร์ภายนอก
+
+186. [api] LINE Login / LINE Login
+ให้ผู้ใช้ล็อกอินเว็บหรือแอปด้วยบัญชี LINE ตามมาตรฐาน OAuth 2.0 และ OpenID Connect / Sign users into web or apps with LINE via OAuth 2.0 and OpenID Connect.
+Tip: ขอสิทธิ์ข้อมูลเท่าที่จำเป็น
+
+187. [api] ID Token และการยืนยันตัวตน / ID tokens and verification
+หลังล็อกอินจะได้ ID Token ระบบหลังบ้านต้องตรวจสอบกับ LINE ก่อนเชื่อข้อมูลผู้ใช้ / After login you get an ID token; the back end must verify it with LINE before trusting it.
+Tip: อย่าเชื่อ User ID ที่ส่งมาจากหน้าเว็บโดยไม่ตรวจ
+
+188. [api] Add Friend Option ตอนล็อกอิน / Add-friend option at login
+ตั้งให้ผู้ใช้เลือกเพิ่มเพื่อน OA ระหว่างขั้นตอน LINE Login ได้ / Let users add the OA during LINE Login.
+Tip: ช่วยเพิ่มเพื่อนจากผู้ใช้เว็บไซต์หรือแอป
+
+189. [api] LINE MINI App / LINE MINI App
+เว็บแอปที่ทำงานบน LINE ให้บริการครบวงจร เช่น สั่งอาหาร จองบริการ หรือบัตรสมาชิก โดยไม่ต้องดาวน์โหลดแอป / Web apps on LINE delivering full services like ordering, booking or membership without downloads.
+Tip: มักคุ้มกว่าการทำแอปมือถือเองสำหรับ SME
+
+190. [api] Service Message ของ MINI App / MINI App service messages
+MINI App ส่งข้อความแจ้งบริการ เช่น ยืนยันการสั่งซื้อหรือสินค้าพร้อมรับ ได้ตามเงื่อนไขของ LINE / MINI Apps can send service notices like order confirmations or pickup-ready alerts under LINE's rules.
+Tip: ใช้เฉพาะข้อความบริการ ไม่ใช่โฆษณา
+
+191. [api] การตรวจและเผยแพร่ MINI App / MINI App review and release
+MINI App ต้องผ่านการตรวจของ LINE ก่อนเผยแพร่แบบเต็ม เพื่อรักษามาตรฐานประสบการณ์ผู้ใช้ / MINI Apps undergo LINE review before full release.
+Tip: เผื่อเวลาตรวจในแผนโครงการ
+
+192. [api] LINE Notify ยุติบริการ / LINE Notify discontinued
+บริการ LINE Notify ยุติแล้ว ระบบแจ้งเตือนเดิมต้องย้ายไปใช้ Messaging API ผ่าน LINE OA / LINE Notify has been discontinued; legacy alerts must move to the Messaging API via an OA.
+Tip: ตรวจระบบเก่าที่ยังเรียกใช้ LINE Notify
+
+193. [api] สถาปัตยกรรมแชตบอตบน LINE / LINE chatbot architecture
+LINE → Webhook (เช่น Serverless Function) → ตรรกะธุรกิจหรือ LLM → ฐานข้อมูล → ตอบกลับผ่าน Messaging API / LINE → webhook (e.g. serverless) → logic or LLM → database → reply via Messaging API.
+Tip: ใช้คิวรองรับช่วงข้อความพุ่ง
+
+194. [api] เชื่อม AI กับ LINE OA / Connecting AI to a LINE OA
+รับข้อความผ่าน Webhook ส่งให้ LLM พร้อมข้อมูลร้านจาก RAG แล้วตอบกลับด้วย Reply Message / Receive messages, call an LLM with RAG over shop data and reply with a reply message.
+Tip: จำกัดให้ตอบจากข้อมูลร้าน และส่งต่อคนเมื่อไม่แน่ใจ
+
+195. [api] ความปลอดภัยและ PDPA ของระบบที่ใช้ LINE API / Security and PDPA for LINE API systems
+เข้ารหัสข้อมูล จำกัดสิทธิ์ เก็บ Log การเข้าถึง และขอความยินยอมก่อนใช้ข้อมูลเพื่อการตลาด / Encrypt data, restrict access, log access and get consent before marketing use.
+Tip: อย่าส่งข้อมูลอ่อนไหว เช่น เลขบัตรประชาชน ในข้อความแชต
+
+196. [shop] ตั้ง Rich Menu ปุ่มร้านค้า / A shop button on the rich menu
+เพิ่มปุ่มเปิดร้าน MyShop บน Rich Menu ให้ลูกค้าเข้าร้านได้ทุกครั้งที่เปิดแชต / Add a MyShop button to the rich menu so every chat is one tap from the store.
+Tip: วางปุ่มร้านค้าในตำแหน่งที่เห็นชัดที่สุด
+
+197. [eats] ตั้งค่าเวลาทำการและช่วงรับออเดอร์ / Setting hours and order windows
+กำหนดเวลาเปิดรับออเดอร์ให้ตรงกับเวลาครัวพร้อม และปิดรับก่อนร้านปิดเล็กน้อย / Match order windows to kitchen readiness and close orders shortly before closing.
+Tip: ปิดรับชั่วคราวได้ทันทีเมื่อครัวรับไม่ไหว
+
+198. [eats] จัดการวัตถุดิบหมด / Handling sold-out items
+ปิดเมนูที่วัตถุดิบหมดจากหลังบ้านทันที เพื่อไม่ให้ลูกค้าสั่งแล้วต้องยกเลิก / Turn off sold-out items immediately to avoid cancellations.
+Tip: มอบหมายคนเดียวรับผิดชอบอัปเดตเมนูระหว่างวัน
+
+199. [eats] โปรโมชันชวนสั่งซ้ำ / Repeat-order promotions
+ให้ส่วนลดครั้งถัดไปหรือพอยท์พิเศษเมื่อสั่งครบจำนวนครั้ง เพื่อสร้างนิสัยสั่งล่วงหน้า / Offer next-order discounts or bonus points after several orders to build the habit.
+Tip: ส่งข้อความชวนสั่งในช่วงเวลาที่ลูกค้าเคยสั่งประจำ
+
+200. [eats] ใช้ข้อมูลออเดอร์วางแผนวัตถุดิบ / Using order data for stock planning
+ข้อมูลออเดอร์ล่วงหน้าช่วยคาดการณ์ปริมาณขาย เตรียมวัตถุดิบให้พอดี และลดของเสีย / Pre-order data helps forecast sales, prep the right amounts and cut waste.
+Tip: ดูยอดขายรายวันในสัปดาห์เดียวกันของเดือนก่อน
 
 ## AI Prompt Library — https://aobklab.com/ai-prompts/
 

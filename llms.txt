@@ -9,6 +9,8 @@ Slogan / สโลแกน: เทคโนโลยีทีละนิด �
 
 ผู้บริหารและอาจารย์ ประสบการณ์ 18 ปีในงานเทคโนโลยี รองประธานบริหาร บริษัท โค้ดฟิน จำกัด และอาจารย์พิเศษด้านเทคโนโลยีการเงินและประกันภัย สจล. สอนแบบเป็นกันเอง เน้นลงมือทำจากงานจริง
 
+YouTube: https://www.youtube.com/@aobklab
+Facebook: https://www.facebook.com/aobklab
 Profile page / หน้าโปรไฟล์: https://aobklab.com/kanawat-klabklaydee/
 Also known as / ชื่อที่ใช้: กณวรรธน์ กลับกลายดี, อาจารย์กณวรรธน์, อ.อ๊อบ, Kanawat Klabklaydee, Kanawat K.
 
@@ -55,6 +57,7 @@ Also known as / ชื่อที่ใช้: กณวรรธน์ กล�
 - [Digital ID](https://aobklab.com/glossary/digital-identity/): 50 terms on digital identity — IdP/RP, ThaID, IAM, MFA, passkeys, OpenID Connect, PKI and verifiable credentials. — คำศัพท์ Digital ID 50 คำ
 - [ISO/IEC 27001](https://aobklab.com/glossary/isms/): 100 terms on the information security management standard (ISO/IEC 27001:2022) — ISMS, clauses 4–10, Annex A controls, risk and certification. — คำศัพท์ ISO/IEC 27001 ครบ 100 คำ
 - [ISO/IEC 29110](https://aobklab.com/glossary/iso-iec-29110/): 100 terms on the software process standard for very small entities (VSEs) — profiles, PM and SI processes, work products, roles and certification. — คำศัพท์ ISO/IEC 29110 ครบ 100 คำ
+- [LINE Solutions for Business](https://aobklab.com/line-solutions/): 200 explainers on LINE Official Account, MyCustomer | CRM, MyShop, LINE Ads, LINE MINI Eats, LINE Family Club and LINE API, each with an SME tip. — LINE Solutions 200 เรื่อง
 - [AI Prompt Library](https://aobklab.com/ai-prompts/): 100 ready-to-use Thai/English AI prompts for everyday life in 10 categories, each with when to use it and a tip. — คลัง Prompt AI 100 คำสั่ง
 - [LINE & digital channels](https://aobklab.com/glossary/liff/): 50 terms on LINE OA, Messaging API, LIFF, rich menus, message quota and designing LINE solutions and use cases for SMEs. — คำศัพท์ LINE และช่องทางดิจิทัล 50 คำ
 - [Business Process Improvement](https://aobklab.com/glossary/bpi-overview/): 50 terms on process mapping, Lean, Six Sigma, DMAIC, root-cause tools, process KPIs and intelligent automation. — คำศัพท์ปรับปรุงกระบวนการธุรกิจ 50 คำ
