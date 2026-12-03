@@ -28924,3 +28924,165 @@ When: อยากรู้ว่างานเขียน ดีไซน์ 
 Prompt (TH): ช่วยวิจารณ์ [งานเขียน/แผน/ดีไซน์] นี้อย่างตรงไปตรงมาเหมือนผู้เชี่ยวชาญที่เข้มงวด บอกจุดแข็ง 3 ข้อ จุดอ่อน 5 ข้อเรียงตามความสำคัญ และวิธีแก้ที่ทำได้จริง: [วางงาน]
 Prompt (EN): Critique this [writing/plan/design] candidly like a strict expert: three strengths, five weaknesses by importance and practical fixes: [paste]
 Tip: การขอ 'ตรงไปตรงมา' ช่วยให้ได้คำติชมที่มีประโยชน์กว่าคำชม
+
+## Course: กลยุทธ์เทคโนโลยีสำหรับผู้บริหาร / Strategic Technology for Executives — https://aobklab.com/courses/strategic-technology/
+
+หลักสูตรสำหรับผู้บริหารที่ต้องตัดสินใจลงทุนเทคโนโลยีและ AI ให้ผูกกับเป้าหมายธุรกิจ เรียนจากกรณีจริงของธนาคาร ประกัน และบริษัทซอฟต์แวร์ แล้วลงมือร่าง Technology Roadmap ขององค์กรตัวเองภายใน 2 วัน
+Audience: ผู้บริหารระดับสูง, CIO/CTO, หัวหน้าหน่วยงาน, ทีมวางแผนกลยุทธ์
+Format: เวิร์กช็อป 2 วัน (Onsite In-house)
+Objectives: เข้าใจแนวโน้มเทคโนโลยีและ AI ปี 2027 ที่กระทบอุตสาหกรรมของตน; แปลงเป้าหมายธุรกิจเป็น Technology Roadmap 3 ปีที่วัดผลได้; ประเมินทางเลือก Build / Buy / Partner และเขียน Business Case ที่ผู้บริหารอนุมัติได้; จัดพอร์ตโครงการแบบ Run–Grow–Transform และกำหนดตัวชี้วัด
+Modules: แนวโน้มเทคโนโลยี 2027 และผลต่อธุรกิจ | Technology Roadmap จากเป้าหมายธุรกิจ | Build / Buy / Partner และ Business Case | บริหารพอร์ตโครงการ Run–Grow–Transform
+Outcomes: อธิบายทิศทางเทคโนโลยีด้วยภาษาธุรกิจ; ใช้กรอบตัดสินใจลงทุนได้เอง; เขียน Business Case หนึ่งหน้าได้; ได้ร่าง Technology Roadmap 3 ปี; รายการโครงการที่จัดลำดับแล้ว; ผู้บริหารใช้ภาษาเดียวกันเรื่องเทคโนโลยี
+
+## Course: การบริหารนวัตกรรมในองค์กร / Innovation Management in Practice — https://aobklab.com/courses/innovation-management/
+
+สร้างระบบที่ทำให้องค์กรผลิตนวัตกรรมได้ต่อเนื่อง ตั้งแต่เก็บไอเดีย คัดกรอง ทดลองด้วย MVP จนถึงขยายผล โดยใช้ Design Thinking และ Lean Startup ร่วมกับ AI ช่วยเร่งทุกขั้น
+Audience: ผู้บริหาร, ทีมกลยุทธ์, ทีมนวัตกรรม, หัวหน้าฝ่าย
+Format: เวิร์กช็อป 2 วัน
+Objectives: ออกแบบ Innovation Funnel ที่เหมาะกับองค์กร; ใช้ Design Thinking ค้นหาโจทย์ที่ลูกค้าต้องการจริง; ออกแบบการทดลองด้วย MVP และตัวชี้วัดที่ชัด; วางแนวทางขยายผลและสร้างวัฒนธรรมนวัตกรรม
+Modules: Innovation Funnel: เก็บและคัดกรองไอเดีย | Design Thinking หาโจทย์ที่ใช่ | ทดลองเร็วด้วย MVP และตัวชี้วัด | ขยายผลและสร้างวัฒนธรรมนวัตกรรม
+Outcomes: นำ Design Thinking ไปใช้กับโจทย์ในงาน; ออกแบบการทดลองและวัดผลได้; ใช้ AI เร่งการสร้างต้นแบบ; โครงร่าง Innovation Funnel ขององค์กร; ไอเดียพร้อมต้นแบบ 3–5 เรื่อง; เกณฑ์ Stage-Gate ที่ใช้ได้ทันที
+
+## Course: AI สำหรับธุรกิจ: จากโจทย์ธุรกิจสู่ผลลัพธ์จริง / AI for Business: From Business Problems to Real Results — https://aobklab.com/courses/ai-for-business/
+
+หลักสูตรยอดนิยมที่พาองค์กรจากความสงสัยว่า AI ช่วยอะไรได้ ไปสู่แผนนำร่อง 90 วันที่วัดผลได้ เรียนด้วยภาษาธุรกิจ ลงมือใช้เครื่องมือ AI กับงานจริงของแต่ละฝ่าย และคำนวณความคุ้มค่าก่อนลงทุน
+Audience: ผู้บริหาร, เจ้าของธุรกิจ, หัวหน้าทีมทุกฝ่าย
+Format: Onsite 1 วัน หรือออนไลน์ 2 ครั้ง
+Objectives: เข้าใจความสามารถและข้อจำกัดของ AI ในภาษาธุรกิจ; ค้นหาและจัดลำดับ Use Case ที่คุ้มค่าในแต่ละฝ่าย; ประเมินต้นทุน ผลตอบแทน และความเสี่ยงของ AI; ใช้เครื่องมือ AI กับงานจริงได้ทันที; วางแผนนำร่อง 90 วันพร้อมตัวชี้วัด
+Modules: AI ทำอะไรได้และไม่ได้ ในภาษาธุรกิจ | หา Use Case ที่คุ้มค่าในแต่ละฝ่าย | คำนวณต้นทุน ผลตอบแทน และความเสี่ยง | ลงมือใช้เครื่องมือ AI กับงานจริง | แผนนำร่อง 90 วันและตัวชี้วัด
+Outcomes: ใช้ AI ประหยัดเวลางานประจำได้ทันที; ประเมินความคุ้มค่าของโครงการ AI ได้; สื่อสารเรื่อง AI กับทีมได้ชัดเจน; รายการ Use Case จัดลำดับตามคุณค่า; แผนนำร่อง 90 วันพร้อมตัวชี้วัด; แนวทางการใช้ AI อย่างปลอดภัย
+
+## Course: AI Agent สำหรับงานธุรกิจ / AI Agents for Business Work — https://aobklab.com/courses/agentic-ai/
+
+เข้าใจและออกแบบ AI Agent ที่ทำงานแทนคนได้หลายขั้นตอน เช่น ตอบอีเมล อัปเดต CRM สรุปเอกสาร โดยมีการควบคุมสิทธิ์และการตรวจทานที่เหมาะกับองค์กร
+Audience: ผู้จัดการ, ทีม Operation, Sales, ทีม Digital
+Format: เวิร์กช็อป 1 วัน
+Objectives: แยกความต่างของ LLM, RAG และ AI Agent; เลือกกระบวนการที่เหมาะกับ Agent; ออกแบบ Agent เชื่อม CRM อีเมล และเอกสาร; วางกติกาสิทธิ์ การตรวจทาน และการวัดผล
+Modules: LLM, RAG และ AI Agent ต่างกันอย่างไร | เลือกกระบวนการที่เหมาะกับ Agent | เชื่อม Agent กับ CRM อีเมล และเอกสาร | สิทธิ์ การตรวจทาน และการวัดผล
+Outcomes: ออกแบบ Agent ได้เอง; รู้ว่างานไหนควรและไม่ควรให้ Agent ทำ; กำหนดการควบคุมความเสี่ยงได้; Agent ต้นแบบ 1–2 ตัว; รายการกระบวนการที่เหมาะกับ Agent; แนวทางการควบคุม Agent
+
+## Course: การบริหารโครงการ AI / AI Project Management — https://aobklab.com/courses/ai-project-management/
+
+โครงการ AI ล้มเหลวบ่อยเพราะบริหารแบบโครงการซอฟต์แวร์ทั่วไป หลักสูตรนี้สอนวิธีวางแผน ทดลอง วัดผลโมเดล และดูแลหลังขึ้นระบบ พร้อมใช้ AI ช่วยงาน PM ตั้งแต่วางแผนจนรายงานผู้บริหาร
+Audience: Project Manager, Product Owner, หัวหน้าทีมไอที, PMO
+Format: หลักสูตร 2 วัน
+Objectives: เข้าใจความต่างของโครงการ AI กับซอฟต์แวร์ทั่วไป; ประเมินความพร้อมข้อมูลและ Use Case; วางแผนการทดลองและวัดผลโมเดล; ใช้ AI ช่วยวางแผน รายงาน และบริหารความเสี่ยง
+Modules: ความต่างของโครงการ AI กับซอฟต์แวร์ทั่วไป | ประเมินความพร้อมข้อมูลและ Use Case | วางแผนทดลอง วัดผลโมเดล และดูแลหลังขึ้นระบบ | ใช้ AI ช่วยวางแผน รายงาน และบริหารความเสี่ยง
+Outcomes: บริหารโครงการ AI ตั้งแต่ต้นจนจบได้; สื่อสารผลโมเดลกับผู้บริหารได้; ใช้ AI เพิ่มประสิทธิภาพงาน PM; เทมเพลต Charter, Risk Register, Status Report; เกณฑ์ Go / No-go สำหรับ PoC; ลดความเสี่ยงโครงการ AI ล้มเหลว
+
+## Course: ธรรมาภิบาล AI, PDPA และความปลอดภัยข้อมูล / AI Governance, PDPA & Data Security — https://aobklab.com/courses/ai-governance/
+
+วางกรอบการใช้ AI ที่ปลอดภัยและถูกกฎหมาย ครอบคลุมความเสี่ยงของ AI, PDPA, นโยบายการใช้ AI ในองค์กร และความปลอดภัยตามแนว ISO/IEC 27001 พร้อมเทมเพลตนโยบายนำไปปรับใช้ได้ทันที
+Audience: ผู้บริหาร, Compliance, Risk, Legal, IT Security
+Format: ครึ่งวัน – 1 วัน
+Objectives: ระบุความเสี่ยงของ AI ในองค์กร; ใช้ PDPA กับข้อมูลที่ใช้ใน AI ได้ถูกต้อง; ร่างนโยบายการใช้ AI และ Human-in-the-loop; วางมาตรการความปลอดภัยตามแนว ISO/IEC 27001
+Modules: ความเสี่ยงของ AI ในองค์กร | PDPA กับข้อมูลที่ใช้ใน AI | นโยบายการใช้ AI และ Human-in-the-loop | ความปลอดภัยตามแนว ISO/IEC 27001
+Outcomes: ระบุและจัดการความเสี่ยง AI ได้; ตอบคำถาม PDPA ที่เกี่ยวกับ AI ได้; ประเมินผู้ให้บริการ AI ได้; ร่างนโยบายการใช้ AI ขององค์กร; AI Risk Register; แบบฟอร์ม DPIA สำหรับโครงการ AI
+
+## Course: AI-DLC: พัฒนาซอฟต์แวร์ด้วย AI ทั้งวงจร / AI-DLC: AI-Driven Development Lifecycle — https://aobklab.com/courses/ai-dlc/
+
+เปลี่ยนวิธีพัฒนาซอฟต์แวร์จาก SDLC สู่ AI-DLC ที่ AI ร่วมทำงานทุกขั้น ตั้งแต่วิเคราะห์ความต้องการ ออกแบบ เขียนโค้ด ทดสอบ รีวิว จนถึง Operations พร้อมกำหนดบทบาทใหม่ของทีมและมาตรฐานคุณภาพ
+Audience: ทีมพัฒนา, Tech Lead, Engineering Manager, QA
+Format: หลักสูตร 2 วัน (Hands-on)
+Objectives: เข้าใจแนวคิด AI-DLC และความต่างจาก SDLC; ใช้ AI วิเคราะห์ความต้องการและออกแบบระบบ; เขียนโค้ด ทดสอบ และรีวิวร่วมกับ AI อย่างมีคุณภาพ; วางบทบาททีมและตัวชี้วัดแบบใหม่
+Modules: จาก SDLC สู่ AI-DLC | Inception: AI ช่วยวิเคราะห์ความต้องการ | Construction: เขียนโค้ด ทดสอบ และรีวิวร่วมกับ AI | Operations และบทบาทใหม่ของทีม
+Outcomes: ใช้ AI Coding Assistant อย่างมีวินัย; เขียน Spec ที่ AI นำไปใช้ได้; รีวิวโค้ดที่ AI สร้างได้; กระบวนการ AI-DLC ต้นแบบของทีม; มาตรฐานการใช้ AI ในการพัฒนา; เพิ่มความเร็วส่งมอบโดยรักษาคุณภาพ
+
+## Course: Agile และ Lean Software Development / Agile & Lean Software Development — https://aobklab.com/courses/agile-lean/
+
+เรียนหลักคิด Agile, Scrum, Lean และ Kanban จากประสบการณ์บริหารทีมพัฒนาจริง พร้อมวิธีวัดผลด้วย Lead Time และ Velocity และการใช้ AI ช่วยงาน Agile
+Audience: ทีมพัฒนา, PM, Product Owner, Scrum Master
+Format: หลักสูตร 2 วัน
+Objectives: เข้าใจหลักคิด Agile และ Scrum; ใช้ 7 หลักการ Lean และ Value Stream Mapping; บริหารงานด้วย Kanban และ WIP Limit; วัดผลทีมด้วยตัวชี้วัดที่เหมาะสม
+Modules: หลักคิด Agile และ Scrum | 7 หลักการ Lean และ Value Stream Mapping | Kanban และการจำกัดงานค้าง | วัดผล: Lead Time, Velocity และคุณภาพ
+Outcomes: ทำงานในทีม Agile ได้อย่างเข้าใจ; หาและลดความสูญเปล่าในกระบวนการ; อ่านและใช้ตัวชี้วัด Flow ได้; Value Stream Map และแผนปรับปรุง; Kanban Board พร้อมใช้; ส่งมอบงานเร็วและคาดการณ์ได้มากขึ้น
+
+## Course: Service Delivery สำหรับบริษัทซอฟต์แวร์ / Service Delivery for Software Companies — https://aobklab.com/courses/service-delivery/
+
+ยกระดับการส่งมอบและดูแลระบบให้ลูกค้าองค์กร ตั้งแต่ออกแบบ SLA บริหาร Incident, Change, Request ตามแนว ITIL บริหารทีมพัฒนาหลายโครงการ จนถึงรายงานผลที่ลูกค้าเชื่อมั่น
+Audience: Delivery Manager, PM, ทีมดูแลลูกค้า, ทีม Support
+Format: หลักสูตร 1 วัน
+Objectives: ออกแบบ SLA และขอบเขตบริการที่ชัดเจน; บริหาร Incident, Change, Request ตามแนว ITIL; จัดสรรทีมพัฒนาข้ามหลายโครงการ; รายงานผลและปรับปรุงบริการต่อเนื่อง
+Modules: ออกแบบ SLA และขอบเขตบริการ | Incident, Change และ Request ตามแนว ITIL | บริหารทีมพัฒนาหลายโครงการ | รายงานผลและปรับปรุงต่อเนื่อง
+Outcomes: เขียน SLA ที่วัดผลได้; จัดการ Incident อย่างเป็นระบบ; สื่อสารกับลูกค้าอย่างมืออาชีพ; เทมเพลต SLA และ Priority Matrix; รูปแบบรายงานรายเดือน; ลูกค้าพึงพอใจและต่อสัญญามากขึ้น
+
+## Course: AI-powered CRM และ Revenue Operations / AI-powered CRM & Revenue Operations — https://aobklab.com/courses/ai-powered-crm/
+
+ใช้ข้อมูลใน CRM ร่วมกับ AI เพิ่มยอดขายและรักษาลูกค้า ตั้งแต่ออกแบบ Customer 360 อ่าน Pipeline ทำนายยอดขายและลูกค้าที่จะเลิกใช้ ไปจนถึงเชื่อม CRM กับ Marketing Agent
+Audience: ทีมขาย การตลาด บริการลูกค้า, Sales Ops
+Format: เวิร์กช็อป 1 วัน / ออนไลน์
+Objectives: ออกแบบ Customer 360 และโครงสร้างข้อมูล CRM; วิเคราะห์ Pipeline, Win Rate และ Sales Velocity; ใช้ AI ทำนายยอดขายและลูกค้าที่จะเลิกใช้; เชื่อม CRM กับ Marketing Agent อัตโนมัติ
+Modules: Customer 360 และการออกแบบ CRM | Pipeline, Win Rate และ Sales Velocity | AI ทำนายยอดขายและลูกค้าที่จะเลิกใช้ | เชื่อม CRM กับ Marketing Agent
+Outcomes: อ่าน Pipeline และตัดสินใจจากข้อมูล; ใช้ AI ช่วยงานขายประจำวัน; ออกแบบ Campaign ตาม Segment; โครงสร้าง CRM และ Dashboard ต้นแบบ; แผนรักษาลูกค้ากลุ่มเสี่ยง; เพิ่ม Win Rate และยอดขายซ้ำ
+
+## Course: AI ในธุรกิจการเงินและประกันภัย / AI in FinTech & InsurTech — https://aobklab.com/courses/ai-in-finance/
+
+ออกแบบบริการการเงินดิจิทัลที่ใช้ AI ได้จริงภายใต้กฎการกำกับ จากประสบการณ์ทำโครงการกับธนาคารและบริษัทประกัน และสอน FinTech & InsurTech ที่ สจล. ครอบคลุม eKYC, Fraud, Claims, Open Banking และ Regulatory Sandbox
+Audience: ธนาคาร, บริษัทประกัน, บริษัทหลักทรัพย์, FinTech
+Format: หลักสูตรองค์กร 1–2 วัน / มหาวิทยาลัย
+Objectives: เข้าใจภูมิทัศน์ FinTech และ InsurTech ไทย; ออกแบบ Digital Onboarding และ eKYC; ประยุกต์ AI ตรวจจับทุจริตและประเมินความเสี่ยง; วางแนวทาง Open Banking และ Embedded Finance
+Modules: eKYC และ Digital Onboarding | ตรวจจับทุจริตและประเมินความเสี่ยง | เคลมอัตโนมัติและ Chatbot ประกันภัย | Open Banking และ Embedded Finance
+Outcomes: อธิบายเทคโนโลยีการเงินดิจิทัลได้ครบ; ออกแบบบริการที่ผ่านเกณฑ์การกำกับ; ประเมิน Use Case AI ในการเงิน; แนวคิดบริการดิจิทัลใหม่พร้อมต้นแบบ; รายการ Use Case AI จัดลำดับแล้ว; ทีมเข้าใจกฎการกำกับที่เกี่ยวข้อง
+
+## Course: จากไอเดียสู่ต้นแบบธุรกิจด้วย AI / From Business Idea to Prototype with AI — https://aobklab.com/courses/ai-prototyping/
+
+ทดสอบไอเดียธุรกิจได้เร็วด้วยต้นแบบที่สร้างจาก AI โดยไม่ต้องเขียนโค้ด ตั้งแต่หาปัญหาลูกค้า Business Model Canvas ตรวจตลาด สร้างต้นแบบ ไปจนถึง Pitch แบบสตาร์ทอัพภายในวันเดียว
+Audience: ผู้ประกอบการ, ผู้บริหาร SME, ทีมนวัตกรรม, นักศึกษา
+Format: เวิร์กช็อป 1 วัน
+Objectives: ค้นหาปัญหาลูกค้าและคุณค่าที่จะเสนอ; สร้าง Business Model Canvas และตรวจตลาด; ใช้ AI สร้างต้นแบบที่จับต้องได้โดยไม่เขียนโค้ด; Pitch ไอเดียให้ผู้บริหารหรือนักลงทุน
+Modules: หาปัญหาของลูกค้าและคุณค่าที่จะเสนอ | Business Model Canvas และการตรวจตลาด | ใช้ AI สร้างต้นแบบให้เห็นภาพ โดยไม่ต้องเขียนโค้ด | ทดสอบกับลูกค้าและ Pitch แบบสตาร์ทอัพ
+Outcomes: เปลี่ยนไอเดียเป็นต้นแบบได้ภายในวันเดียว; ใช้เครื่องมือ AI สร้างแอปและเว็บได้; Pitch ได้กระชับและน่าเชื่อถือ; ต้นแบบที่ใช้ทดสอบตลาดได้; Business Model Canvas ของแต่ละไอเดีย; วัฒนธรรมทดลองเร็ว
+
+## Course: เทคโนโลยีการเงินและประกันภัย (FinTech & InsurTech) / Financial and Insurance Technology (FinTech & InsurTech) — https://aobklab.com/courses/fintech-insurtech/
+
+พัฒนาจากรายวิชาที่สอนจริงที่คณะวิทยาศาสตร์ สจล. ปรับเป็นหลักสูตรองค์กรที่ครอบคลุมภาพรวม FinTech และ InsurTech การชำระเงินดิจิทัล Digital ID สินทรัพย์ดิจิทัล และการกำกับดูแล ปิดท้ายด้วยการ Pitch สตาร์ทอัพพร้อมแอปต้นแบบ
+Audience: พนักงานธนาคาร ประกัน หลักทรัพย์, ทีมดิจิทัล, นักศึกษา
+Format: หลักสูตรองค์กร 2 วัน หรือรายวิชามหาวิทยาลัย
+Objectives: เข้าใจโครงสร้างอุตสาหกรรมการเงินดิจิทัลไทย; วิเคราะห์โมเดลธุรกิจ FinTech และ InsurTech; เข้าใจกฎหมายและ Regulatory Sandbox; ออกแบบและนำเสนอบริการการเงินดิจิทัลใหม่
+Modules: ภาพรวม FinTech และ InsurTech | การชำระเงินและ Digital ID | InsurTech และ AI | สินทรัพย์ดิจิทัลและการกำกับ | Startup Pitch พร้อมแอปต้นแบบ
+Outcomes: อธิบายเทคโนโลยีการเงินดิจิทัลได้; วิเคราะห์โมเดลธุรกิจการเงินได้; นำเสนอแบบผู้บริหารได้; แนวคิดบริการใหม่พร้อมต้นแบบ; ทีมเข้าใจการกำกับดูแลร่วมกัน; ฐานความรู้สำหรับโครงการดิจิทัล
+
+## Course: การบริหารโครงการและการเก็บความต้องการ / Project Management & Requirement Gathering — https://aobklab.com/courses/project-management-requirement/
+
+พัฒนาจากวิชาที่สอนภาควิศวกรรมคอมพิวเตอร์ ม.นเรศวร ผสานประสบการณ์ PMI และ ISO/IEC 29110 สอนตั้งแต่เปิดโครงการ เก็บและจัดการความต้องการ วางแผน ติดตาม จนถึงปิดโครงการ พร้อมเทมเพลตที่ใช้ได้จริง
+Audience: ทีมไอที, BA, PM มือใหม่, นักศึกษาวิศวกรรม
+Format: หลักสูตร 2 วัน
+Objectives: เปิดโครงการด้วย Project Charter และ Scope ที่ชัด; เก็บ วิเคราะห์ และจัดการความต้องการอย่างเป็นระบบ; วางแผนเวลา ทรัพยากร และความเสี่ยง; ติดตามและควบคุมการเปลี่ยนแปลง
+Modules: เริ่มต้นโครงการ | Requirement Gathering | วางแผนโครงการ | ติดตามและควบคุม | ส่งมอบและปิดโครงการ
+Outcomes: เก็บความต้องการได้ครบและชัด; วางแผนโครงการด้วยเครื่องมือมาตรฐาน; ควบคุมขอบเขตงานได้; ชุดเทมเพลตโครงการ 9 แบบ; ลดงานแก้จากความต้องการคลาดเคลื่อน; กระบวนการสอดคล้อง ISO/IEC 29110
+
+## Course: การรักษาความสัมพันธ์กับลูกค้าด้วย CRM / Customer Relationships with CRM — https://aobklab.com/courses/crm-customer-relationship/
+
+พัฒนาจากคอร์สออนไลน์บน FutureSkill เรียนหลักการ CRM ที่ทำให้ลูกค้ากลับมาซื้อซ้ำ ตั้งแต่เก็บข้อมูลลูกค้า แบ่งกลุ่ม ออกแบบประสบการณ์ จนถึงโปรแกรมสมาชิกและการใช้ LINE OA
+Audience: ทีมขาย บริการลูกค้า, เจ้าของธุรกิจ SME
+Format: เวิร์กช็อป 1 วัน หรือคอร์สออนไลน์
+Objectives: เข้าใจหลัก CRM และ Customer Lifetime Value; เก็บและจัดระเบียบข้อมูลลูกค้า; แบ่งกลุ่มลูกค้าและออกแบบการสื่อสาร; สร้างโปรแกรมรักษาลูกค้า
+Modules: หลักการ CRM | ข้อมูลลูกค้าและ Segmentation | ประสบการณ์และการสื่อสาร | โปรแกรมรักษาลูกค้า
+Outcomes: แบ่งกลุ่มลูกค้าได้; ออกแบบการสื่อสารตามกลุ่ม; วัดผลการรักษาลูกค้า; Segment ลูกค้าและแผนสื่อสาร; โปรแกรมรักษาลูกค้าต้นแบบ; ยอดซื้อซ้ำเพิ่มขึ้น
+
+## Course: เพิ่มประสิทธิภาพการจัดการ Sales Pipeline ด้วย CRM / Managing the Sales Pipeline with CRM — https://aobklab.com/courses/crm-sales-pipeline/
+
+พัฒนาจากคอร์สออนไลน์บน FutureSkill สอนการออกแบบและบริหาร Sales Pipeline ใน CRM ให้คาดการณ์ยอดขายได้แม่นยำ ปิดการขายเร็วขึ้น และรู้ว่าดีลไหนควรโฟกัส
+Audience: พนักงานขาย, ผู้จัดการฝ่ายขาย, Sales Ops
+Format: เวิร์กช็อป 1 วัน หรือคอร์สออนไลน์
+Objectives: ออกแบบ Stage ของ Pipeline ให้ตรงกระบวนการขาย; บริหารดีลและกิจกรรมขายใน CRM; อ่านตัวชี้วัด Win Rate, Velocity, Forecast; ใช้ AI ช่วยจัดลำดับดีลและติดตามลูกค้า
+Modules: ออกแบบ Sales Pipeline | บริหารดีลใน CRM | ตัวชี้วัดและ Forecast | AI กับงานขาย
+Outcomes: บริหารดีลอย่างเป็นระบบ; คาดการณ์ยอดขายได้แม่นขึ้น; ใช้ AI ประหยัดเวลางานขาย; Pipeline มาตรฐานของทีม; Dashboard ผู้จัดการฝ่ายขาย; ปิดการขายเร็วขึ้น
+
+## Course: ปรับกลยุทธ์การตลาดให้มีประสิทธิภาพด้วย CRM / Sharper Marketing Strategy with CRM — https://aobklab.com/courses/crm-marketing-strategy/
+
+พัฒนาจากคอร์สออนไลน์บน FutureSkill ใช้ข้อมูลใน CRM วางกลยุทธ์การตลาดแบบเจาะกลุ่ม ทำ Personalisation และ Marketing Automation พร้อมวัดผลแคมเปญด้วยข้อมูลจริง
+Audience: ทีมการตลาด, Digital Marketing, เจ้าของแบรนด์
+Format: เวิร์กช็อป 1 วัน หรือคอร์สออนไลน์
+Objectives: ใช้ข้อมูล CRM วางกลยุทธ์การตลาด; ออกแบบแคมเปญเจาะกลุ่มและ Personalisation; ตั้ง Marketing Automation; วัดผลแคมเปญและ ROI
+Modules: จากข้อมูลสู่กลยุทธ์ | แคมเปญเจาะกลุ่ม | Marketing Automation | วัดผลและปรับปรุง
+Outcomes: วางแคมเปญจากข้อมูลได้; ใช้ AI สร้างเนื้อหาตามกลุ่ม; วัดผลการตลาดได้จริง; แผนแคมเปญพร้อม Workflow; Dashboard วัดผลการตลาด; งบการตลาดคุ้มค่าขึ้น
+
+## Course: CRM Design: จากข้อมูล Pipeline สู่ผลงานขาย / CRM Design: From Pipeline Data to Sales Performance — https://aobklab.com/courses/crm-design-workshop/
+
+เวิร์กช็อปที่จัดในงาน Business 10X Productivity ออกแบบระบบ CRM ให้เหมาะกับธุรกิจ ตั้งแต่โครงสร้างข้อมูล Pipeline ตัวชี้วัด จนถึงการเลือกและนำ CRM ไปใช้จริงพร้อม AI
+Audience: ผู้บริหาร SME, ผู้จัดการฝ่ายขาย, ทีมที่กำลังเลือก CRM
+Format: เวิร์กช็อปครึ่งวัน – 1 วัน
+Objectives: ออกแบบโครงสร้างข้อมูล CRM ที่เหมาะกับธุรกิจ; เชื่อมข้อมูล Pipeline กับผลงานขาย; เลือก CRM ด้วยเกณฑ์ที่ชัด; วางแผนนำ CRM ไปใช้และวัดผล
+Modules: ออกแบบโครงสร้าง CRM | Pipeline สู่ผลงานขาย | เลือกและนำ CRM ไปใช้
+Outcomes: ออกแบบ CRM ได้เอง; อ่านผลงานขายจากข้อมูล; เลือก CRM ได้อย่างมีหลักการ; Data Model และ Dashboard ต้นแบบ; แผน Rollout CRM; ลดความเสี่ยงลงทุน CRM ผิด

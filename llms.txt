@@ -37,19 +37,26 @@ Also known as / ชื่อที่ใช้: กณวรรธน์ กล�
 - [AI-Driven Business](https://aobklab.com/topics/ai-driven-business/)
 - [AI-DLC](https://aobklab.com/topics/ai-dlc/)
 
-## Courses 2027 / หลักสูตรปี 2027
-- AI for Business: From Business Problems to Real Results (AI สำหรับธุรกิจ): Pick the work AI can really help with, size the return and start a measurable pilot within 90 days
-- Strategic Technology for Executives (กลยุทธ์เทคโนโลยีสำหรับผู้บริหาร): Build a technology roadmap tied to business goals and make principled investment decisions
-- Innovation Management in Practice (การบริหารนวัตกรรมในองค์กร): Set up a system that turns ideas into scaled innovation, repeatedly
-- AI Agents for Business Operations (AI Agent สำหรับงานธุรกิจ): Design multi-step AI agents that work, with human checkpoints
-- AI Project Management (การบริหารโครงการ AI): Deliver uncertain AI projects — and use AI to run projects
-- AI Governance, PDPA & Data Security (ธรรมาภิบาล AI, PDPA และความปลอดภัยข้อมูล): Set responsible-AI rules aligned with PDPA and ISO/IEC 27001
-- AI-DLC: The AI-Driven Development Life Cycle (AI-DLC: พัฒนาซอฟต์แวร์ด้วย AI ทั้งวงจร): Rework the development life cycle so AI and the team ship faster without losing quality
-- Agile & Lean Software Development (Agile และ Lean Software Development): Deliver in short cycles, cut waste and measure lead time
-- Service Delivery for Software Firms (Service Delivery สำหรับบริษัทซอฟต์แวร์): Deliver and run client systems to SLA and keep clients satisfied
-- AI-powered CRM & Revenue Operations (AI-powered CRM และ Revenue Operations): Use CRM data and AI to grow sales and keep customers
-- AI in FinTech & InsurTech (AI ในธุรกิจการเงินและประกันภัย): Design AI-powered digital financial services that work under regulation
-- From Business Idea to Prototype with AI (จากไอเดียสู่ต้นแบบธุรกิจด้วย AI): Test a business idea fast with an AI-built prototype — no coding — and pitch it so leaders or investors can see it
+## Corporate training courses / หลักสูตรอบรมสำหรับองค์กร
+Each course page lists objectives, outcomes, outline, a sample schedule and an enquiry form. Index: https://aobklab.com/courses/
+- [Strategic Technology for Executives (กลยุทธ์เทคโนโลยีสำหรับผู้บริหาร)](https://aobklab.com/courses/strategic-technology/): 2-day in-house workshop
+- [Innovation Management in Practice (การบริหารนวัตกรรมในองค์กร)](https://aobklab.com/courses/innovation-management/): 2-day workshop
+- [AI for Business: From Business Problems to Real Results (AI สำหรับธุรกิจ: จากโจทย์ธุรกิจสู่ผลลัพธ์จริง)](https://aobklab.com/courses/ai-for-business/): 1 day onsite or 2 online sessions
+- [AI Agents for Business Work (AI Agent สำหรับงานธุรกิจ)](https://aobklab.com/courses/agentic-ai/): 1-day workshop
+- [AI Project Management (การบริหารโครงการ AI)](https://aobklab.com/courses/ai-project-management/): 2-day course
+- [AI Governance, PDPA & Data Security (ธรรมาภิบาล AI, PDPA และความปลอดภัยข้อมูล)](https://aobklab.com/courses/ai-governance/): Half day to 1 day
+- [AI-DLC: AI-Driven Development Lifecycle (AI-DLC: พัฒนาซอฟต์แวร์ด้วย AI ทั้งวงจร)](https://aobklab.com/courses/ai-dlc/): 2-day hands-on course
+- [Agile & Lean Software Development (Agile และ Lean Software Development)](https://aobklab.com/courses/agile-lean/): 2-day course
+- [Service Delivery for Software Companies (Service Delivery สำหรับบริษัทซอฟต์แวร์)](https://aobklab.com/courses/service-delivery/): 1-day course
+- [AI-powered CRM & Revenue Operations (AI-powered CRM และ Revenue Operations)](https://aobklab.com/courses/ai-powered-crm/): 1-day workshop / online
+- [AI in FinTech & InsurTech (AI ในธุรกิจการเงินและประกันภัย)](https://aobklab.com/courses/ai-in-finance/): 1–2 day corporate / university course
+- [From Business Idea to Prototype with AI (จากไอเดียสู่ต้นแบบธุรกิจด้วย AI)](https://aobklab.com/courses/ai-prototyping/): 1-day workshop
+- [Financial and Insurance Technology (FinTech & InsurTech) (เทคโนโลยีการเงินและประกันภัย (FinTech & InsurTech))](https://aobklab.com/courses/fintech-insurtech/): 2-day corporate course or university subject
+- [Project Management & Requirement Gathering (การบริหารโครงการและการเก็บความต้องการ)](https://aobklab.com/courses/project-management-requirement/): 2-day course
+- [Customer Relationships with CRM (การรักษาความสัมพันธ์กับลูกค้าด้วย CRM)](https://aobklab.com/courses/crm-customer-relationship/): 1-day workshop or online course
+- [Managing the Sales Pipeline with CRM (เพิ่มประสิทธิภาพการจัดการ Sales Pipeline ด้วย CRM)](https://aobklab.com/courses/crm-sales-pipeline/): 1-day workshop or online course
+- [Sharper Marketing Strategy with CRM (ปรับกลยุทธ์การตลาดให้มีประสิทธิภาพด้วย CRM)](https://aobklab.com/courses/crm-marketing-strategy/): 1-day workshop or online course
+- [CRM Design: From Pipeline Data to Sales Performance (CRM Design: จากข้อมูล Pipeline สู่ผลงานขาย)](https://aobklab.com/courses/crm-design-workshop/): Half-day to 1-day workshop
 
 ## Glossary / คำศัพท์
 - [PDPA](https://aobklab.com/glossary/personal-data/): 50 terms on Thailand's Personal Data Protection Act — roles, lawful bases, data subject rights, breach notification and cross-border transfer. — คำศัพท์ PDPA 50 คำ
@@ -110,6 +117,7 @@ Also known as / ชื่อที่ใช้: กณวรรธน์ กล�
 - Corporate training and speaking / อบรมองค์กรและบรรยาย: https://aobklab.com/#contact
 
 ## Key pages / หน้าหลัก
+- [Corporate training courses — หลักสูตรอบรมสำหรับองค์กร](https://aobklab.com/courses/)
 - [Glossary index — คำศัพท์เทคโนโลยีธุรกิจ](https://aobklab.com/glossary/)
 - [Blog — บล็อก](https://aobklab.com/blog/)
 - [Full text for LLMs](https://aobklab.com/llms-full.txt)
