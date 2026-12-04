@@ -124,6 +124,7 @@ Each course page lists objectives, outcomes, outline, a sample schedule and an e
 - Corporate training and speaking / อบรมองค์กรและบรรยาย: https://aobklab.com/#contact
 
 ## Key pages / หน้าหลัก
+- [Vibe coding with Claude Code — 2-day private course (12,000 THB)](https://aobklab.com/vibe-coding-claude-code/): one-to-one weekend course (Sat–Sun 09:00–16:00, onsite or online) taking a business idea to a live MVP web app with Claude Code — no coding background needed. — คอร์ส Vibe Coding ด้วย Claude Code 2 วัน เรียนส่วนตัว
 - [Corporate training courses — หลักสูตรอบรมสำหรับองค์กร](https://aobklab.com/courses/)
 - [Glossary index — คำศัพท์เทคโนโลยีธุรกิจ](https://aobklab.com/glossary/)
 - [Blog — บล็อก](https://aobklab.com/blog/)
