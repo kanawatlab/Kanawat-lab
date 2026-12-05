@@ -42,8 +42,10 @@ Each course page lists objectives, outcomes, outline, a sample schedule and an e
 - [In-house corporate training for HR (หลักสูตรอบรมสำหรับองค์กร)](https://aobklab.com/corporate-training/): how training is tailored, 60–70% hands-on, four-level (Kirkpatrick) evaluation, documents HR receives, FAQ on data safety and cost, proposal within 1–2 business days
 - [Strategic Technology for Executives (กลยุทธ์เทคโนโลยีสำหรับผู้บริหาร)](https://aobklab.com/courses/strategic-technology/): 2-day in-house workshop
 - [Innovation Management in Practice (การบริหารนวัตกรรมในองค์กร)](https://aobklab.com/courses/innovation-management/): 2-day workshop
+- [Leadership in the Age of AI (การพัฒนาภาวะผู้นำในยุค AI)](https://aobklab.com/courses/ai-leadership/): 1-day workshop or two online sessions
 - [AI for Business: From Business Problems to Real Results (AI สำหรับธุรกิจ: จากโจทย์ธุรกิจสู่ผลลัพธ์จริง)](https://aobklab.com/courses/ai-for-business/): 1 day onsite or 2 online sessions
 - [AI Agents for Business Work (AI Agent สำหรับงานธุรกิจ)](https://aobklab.com/courses/agentic-ai/): 1-day workshop
+- [High-Performing Teams with an AI Coordination Assistant (ทีมประสิทธิภาพสูงด้วย AI ผู้ช่วยประสานงาน)](https://aobklab.com/courses/ai-team-coordinator/): 1-day workshop or two online sessions
 - [AI Project Management (การบริหารโครงการ AI)](https://aobklab.com/courses/ai-project-management/): 2-day course
 - [AI Governance, PDPA & Data Security (ธรรมาภิบาล AI, PDPA และความปลอดภัยข้อมูล)](https://aobklab.com/courses/ai-governance/): Half day to 1 day
 - [AI-DLC: AI-Driven Development Lifecycle (AI-DLC: พัฒนาซอฟต์แวร์ด้วย AI ทั้งวงจร)](https://aobklab.com/courses/ai-dlc/): 2-day hands-on course
