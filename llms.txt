@@ -39,6 +39,7 @@ Also known as / ชื่อที่ใช้: กณวรรธน์ กล�
 
 ## Corporate training courses / หลักสูตรอบรมสำหรับองค์กร
 Each course page lists objectives, outcomes, outline, a sample schedule and an enquiry form. Index: https://aobklab.com/courses/
+- [In-house corporate training for HR (หลักสูตรอบรมสำหรับองค์กร)](https://aobklab.com/corporate-training/): how training is tailored, 60–70% hands-on, four-level (Kirkpatrick) evaluation, documents HR receives, FAQ on data safety and cost, proposal within 1–2 business days
 - [Strategic Technology for Executives (กลยุทธ์เทคโนโลยีสำหรับผู้บริหาร)](https://aobklab.com/courses/strategic-technology/): 2-day in-house workshop
 - [Innovation Management in Practice (การบริหารนวัตกรรมในองค์กร)](https://aobklab.com/courses/innovation-management/): 2-day workshop
 - [AI for Business: From Business Problems to Real Results (AI สำหรับธุรกิจ: จากโจทย์ธุรกิจสู่ผลลัพธ์จริง)](https://aobklab.com/courses/ai-for-business/): 1 day onsite or 2 online sessions
