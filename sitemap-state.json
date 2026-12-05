@@ -1,0 +1,6382 @@
+{
+"https://aobklab.com/": {
+"d": "2026-12-05",
+"h": "cd24fb6ba44f9179"
+},
+"https://aobklab.com/ai-business-starter-day/": {
+"d": "2026-12-05",
+"h": "31780728e710056d"
+},
+"https://aobklab.com/ai-clinic/": {
+"d": "2026-12-05",
+"h": "9b73010f8eabf477"
+},
+"https://aobklab.com/ai-prompts/": {
+"d": "2026-12-05",
+"h": "dfd745c23296c299"
+},
+"https://aobklab.com/blog/": {
+"d": "2026-12-05",
+"h": "d6ae67116de354e0"
+},
+"https://aobklab.com/blog/2025-11-gcio/": {
+"d": "2026-12-05",
+"h": "16cbb044c5405891"
+},
+"https://aobklab.com/blog/2026-01-pdpa/": {
+"d": "2026-12-05",
+"h": "e765a7ba684ef6a0"
+},
+"https://aobklab.com/blog/2026-01-website-security/": {
+"d": "2026-12-05",
+"h": "da1b5f2f3458c9dd"
+},
+"https://aobklab.com/blog/2026-03-ai-data-entry/": {
+"d": "2026-12-05",
+"h": "67cf75515e5de386"
+},
+"https://aobklab.com/blog/2026-03-startup-globalization/": {
+"d": "2026-12-05",
+"h": "7639c3836d82a135"
+},
+"https://aobklab.com/blog/2026-04-green-innovation/": {
+"d": "2026-12-05",
+"h": "fb41e37b79369263"
+},
+"https://aobklab.com/blog/2026-08-ai-ethics/": {
+"d": "2026-12-05",
+"h": "afab531129488088"
+},
+"https://aobklab.com/courses/": {
+"d": "2026-12-05",
+"h": "a6f8703e98d6963f"
+},
+"https://aobklab.com/courses/agentic-ai/": {
+"d": "2026-12-05",
+"h": "7524390a5a70706f"
+},
+"https://aobklab.com/courses/agile-lean/": {
+"d": "2026-12-05",
+"h": "c55f4dcfc88d35d3"
+},
+"https://aobklab.com/courses/ai-dlc/": {
+"d": "2026-12-05",
+"h": "b002b82868ece87d"
+},
+"https://aobklab.com/courses/ai-for-business/": {
+"d": "2026-12-05",
+"h": "85a642f5e8568337"
+},
+"https://aobklab.com/courses/ai-governance/": {
+"d": "2026-12-05",
+"h": "3da203fe658aeb7b"
+},
+"https://aobklab.com/courses/ai-in-finance/": {
+"d": "2026-12-05",
+"h": "a1ffb0266e0e6620"
+},
+"https://aobklab.com/courses/ai-powered-crm/": {
+"d": "2026-12-05",
+"h": "e6cc6429c5110430"
+},
+"https://aobklab.com/courses/ai-project-management/": {
+"d": "2026-12-05",
+"h": "9b9e9e8d800ca967"
+},
+"https://aobklab.com/courses/ai-prototyping/": {
+"d": "2026-12-05",
+"h": "1ce82179862ce16c"
+},
+"https://aobklab.com/courses/crm-customer-relationship/": {
+"d": "2026-12-05",
+"h": "123db5688ac7c19a"
+},
+"https://aobklab.com/courses/crm-design-workshop/": {
+"d": "2026-12-05",
+"h": "f8da810cba667815"
+},
+"https://aobklab.com/courses/crm-marketing-strategy/": {
+"d": "2026-12-05",
+"h": "2ce02c7697098cc5"
+},
+"https://aobklab.com/courses/crm-sales-pipeline/": {
+"d": "2026-12-05",
+"h": "ca290b3c6a47e1cd"
+},
+"https://aobklab.com/courses/fintech-insurtech/": {
+"d": "2026-12-05",
+"h": "886bd2fbc17bdd00"
+},
+"https://aobklab.com/courses/innovation-management/": {
+"d": "2026-12-05",
+"h": "bda0e57f3659be6b"
+},
+"https://aobklab.com/courses/project-management-requirement/": {
+"d": "2026-12-05",
+"h": "acaba3a4130ab0e2"
+},
+"https://aobklab.com/courses/service-delivery/": {
+"d": "2026-12-05",
+"h": "ca5c9b6b5f8a6579"
+},
+"https://aobklab.com/courses/strategic-technology/": {
+"d": "2026-12-05",
+"h": "ad194f8c3f3174e0"
+},
+"https://aobklab.com/glossary/": {
+"d": "2026-12-05",
+"h": "3e25bfbdce81d47a"
+},
+"https://aobklab.com/glossary/5g/": {
+"d": "2026-12-05",
+"h": "dae73dd57b0ac942"
+},
+"https://aobklab.com/glossary/5s/": {
+"d": "2026-12-05",
+"h": "5df1ccab543af612"
+},
+"https://aobklab.com/glossary/aal/": {
+"d": "2026-12-05",
+"h": "432d278437563eb4"
+},
+"https://aobklab.com/glossary/aarrr/": {
+"d": "2026-12-05",
+"h": "8426f78f94262143"
+},
+"https://aobklab.com/glossary/ab-testing-policy/": {
+"d": "2026-12-05",
+"h": "50ae371c1dc4541e"
+},
+"https://aobklab.com/glossary/ab-testing/": {
+"d": "2026-12-05",
+"h": "3ff9102ed90d1397"
+},
+"https://aobklab.com/glossary/accelerator-incubator/": {
+"d": "2026-12-05",
+"h": "79e77ecb282c9270"
+},
+"https://aobklab.com/glossary/acceptable-use/": {
+"d": "2026-12-05",
+"h": "2825cdd3e4ca96b0"
+},
+"https://aobklab.com/glossary/acceptance-criteria/": {
+"d": "2026-12-05",
+"h": "e539d59b91f1ce8d"
+},
+"https://aobklab.com/glossary/acceptance-record/": {
+"d": "2026-12-05",
+"h": "63f00e87fb68fdf3"
+},
+"https://aobklab.com/glossary/access-control-27001/": {
+"d": "2026-12-05",
+"h": "67d30f9ef30eedd2"
+},
+"https://aobklab.com/glossary/access-review-automation/": {
+"d": "2026-12-05",
+"h": "24f64267684ff177"
+},
+"https://aobklab.com/glossary/access-review/": {
+"d": "2026-12-05",
+"h": "1b7d00e1fd37f856"
+},
+"https://aobklab.com/glossary/access-rights-review/": {
+"d": "2026-12-05",
+"h": "e0b64217953e3466"
+},
+"https://aobklab.com/glossary/access-token/": {
+"d": "2026-12-05",
+"h": "b188f31154ca1352"
+},
+"https://aobklab.com/glossary/accessibility/": {
+"d": "2026-12-05",
+"h": "d98bd15650f79d92"
+},
+"https://aobklab.com/glossary/account-aggregation/": {
+"d": "2026-12-05",
+"h": "f88b6553ecb470e3"
+},
+"https://aobklab.com/glossary/account-impersonation/": {
+"d": "2026-12-05",
+"h": "7d24034f4245b99a"
+},
+"https://aobklab.com/glossary/account-linking/": {
+"d": "2026-12-05",
+"h": "983ae44f4da03096"
+},
+"https://aobklab.com/glossary/account-takeover/": {
+"d": "2026-12-05",
+"h": "f07d32fdf88b0cf0"
+},
+"https://aobklab.com/glossary/accountability-principle/": {
+"d": "2026-12-05",
+"h": "7d4ea022886aa6dd"
+},
+"https://aobklab.com/glossary/accreditation/": {
+"d": "2026-12-05",
+"h": "3f0cbd698def4968"
+},
+"https://aobklab.com/glossary/acquirer/": {
+"d": "2026-12-05",
+"h": "762cc566f3602b73"
+},
+"https://aobklab.com/glossary/actionable-metric/": {
+"d": "2026-12-05",
+"h": "847015c68783ff7c"
+},
+"https://aobklab.com/glossary/activation/": {
+"d": "2026-12-05",
+"h": "a6ad305b29a2241b"
+},
+"https://aobklab.com/glossary/active-vs-passive-liveness/": {
+"d": "2026-12-05",
+"h": "8df1a0d460dd73cd"
+},
+"https://aobklab.com/glossary/activity-29110/": {
+"d": "2026-12-05",
+"h": "4f6b7ddcd654f279"
+},
+"https://aobklab.com/glossary/actuarial-science/": {
+"d": "2026-12-05",
+"h": "33c001856f7b1c0b"
+},
+"https://aobklab.com/glossary/adaptive-policy/": {
+"d": "2026-12-05",
+"h": "cc6e9fa749a2a5f0"
+},
+"https://aobklab.com/glossary/add-friend-qr/": {
+"d": "2026-12-05",
+"h": "24482372a98fc16e"
+},
+"https://aobklab.com/glossary/additionality/": {
+"d": "2026-12-05",
+"h": "62f25a507c684377"
+},
+"https://aobklab.com/glossary/admissibility/": {
+"d": "2026-12-05",
+"h": "046d56e43fb8ff80"
+},
+"https://aobklab.com/glossary/advanced-profile/": {
+"d": "2026-12-05",
+"h": "286f3aacfade0c49"
+},
+"https://aobklab.com/glossary/adverse-media-screening/": {
+"d": "2026-12-05",
+"h": "5d85ecea472acbab"
+},
+"https://aobklab.com/glossary/advisor-copilot/": {
+"d": "2026-12-05",
+"h": "c3e5f9c4ae3af5c2"
+},
+"https://aobklab.com/glossary/agent-memory/": {
+"d": "2026-12-05",
+"h": "60b2a67e1e809e42"
+},
+"https://aobklab.com/glossary/agentic-workflow/": {
+"d": "2026-12-05",
+"h": "bfc3541f2030bac5"
+},
+"https://aobklab.com/glossary/agile-29110/": {
+"d": "2026-12-05",
+"h": "6149351e1737fc99"
+},
+"https://aobklab.com/glossary/agile-regulation/": {
+"d": "2026-12-05",
+"h": "e7d4363d0253f6bc"
+},
+"https://aobklab.com/glossary/agile/": {
+"d": "2026-12-05",
+"h": "87a16118e1c5a691"
+},
+"https://aobklab.com/glossary/agri-drone/": {
+"d": "2026-12-05",
+"h": "2f7257fec476ad1f"
+},
+"https://aobklab.com/glossary/aha-moment/": {
+"d": "2026-12-05",
+"h": "5a5e0927bee686da"
+},
+"https://aobklab.com/glossary/ai-adoption-metrics/": {
+"d": "2026-12-05",
+"h": "915b66f5c5c7dcf3"
+},
+"https://aobklab.com/glossary/ai-agent/": {
+"d": "2026-12-05",
+"h": "8361102dc5b72caa"
+},
+"https://aobklab.com/glossary/ai-augmentation/": {
+"d": "2026-12-05",
+"h": "2775a1efb900df2a"
+},
+"https://aobklab.com/glossary/ai-coe/": {
+"d": "2026-12-05",
+"h": "93b1514342d49917"
+},
+"https://aobklab.com/glossary/ai-copyright/": {
+"d": "2026-12-05",
+"h": "a65b7c9276453feb"
+},
+"https://aobklab.com/glossary/ai-dlc/": {
+"d": "2026-12-05",
+"h": "5bfb50a5b84ab6b5"
+},
+"https://aobklab.com/glossary/ai-energy-optimization/": {
+"d": "2026-12-05",
+"h": "51bc376f56888653"
+},
+"https://aobklab.com/glossary/ai-gateway/": {
+"d": "2026-12-05",
+"h": "99fb249a72bec343"
+},
+"https://aobklab.com/glossary/ai-governance/": {
+"d": "2026-12-05",
+"h": "4581b340d5fa9ba3"
+},
+"https://aobklab.com/glossary/ai-impact-assessment/": {
+"d": "2026-12-05",
+"h": "20e82d0bfdf04697"
+},
+"https://aobklab.com/glossary/ai-in-government/": {
+"d": "2026-12-05",
+"h": "1fa6c17a4f4ea8dc"
+},
+"https://aobklab.com/glossary/ai-literacy/": {
+"d": "2026-12-05",
+"h": "06289a6970ddaadc"
+},
+"https://aobklab.com/glossary/ai-project-management/": {
+"d": "2026-12-05",
+"h": "3e51216e6273378c"
+},
+"https://aobklab.com/glossary/ai-readiness/": {
+"d": "2026-12-05",
+"h": "3cc2d8b2eac91468"
+},
+"https://aobklab.com/glossary/ai-regulatory-intelligence/": {
+"d": "2026-12-05",
+"h": "34ca89c02326e4a0"
+},
+"https://aobklab.com/glossary/ai-roi/": {
+"d": "2026-12-05",
+"h": "cae999a64c647f09"
+},
+"https://aobklab.com/glossary/ai-strategy/": {
+"d": "2026-12-05",
+"h": "701238f84fa82cc1"
+},
+"https://aobklab.com/glossary/air-quality-monitoring/": {
+"d": "2026-12-05",
+"h": "3847dc7696133ed6"
+},
+"https://aobklab.com/glossary/alert-triage-ai/": {
+"d": "2026-12-05",
+"h": "7731cc0cc2cdc395"
+},
+"https://aobklab.com/glossary/algorithmic-accountability/": {
+"d": "2026-12-05",
+"h": "e859c0d0986e1f9d"
+},
+"https://aobklab.com/glossary/algorithmic-trading/": {
+"d": "2026-12-05",
+"h": "924f48902ec6de34"
+},
+"https://aobklab.com/glossary/alignment/": {
+"d": "2026-12-05",
+"h": "1a8e71fa5f309823"
+},
+"https://aobklab.com/glossary/alternative-credit-scoring/": {
+"d": "2026-12-05",
+"h": "02cc6560146be698"
+},
+"https://aobklab.com/glossary/amcache-shimcache/": {
+"d": "2026-12-05",
+"h": "4337140508b3d44f"
+},
+"https://aobklab.com/glossary/aml-transaction-monitoring/": {
+"d": "2026-12-05",
+"h": "97904847cee25c2a"
+},
+"https://aobklab.com/glossary/amlo/": {
+"d": "2026-12-05",
+"h": "871709e30441aa73"
+},
+"https://aobklab.com/glossary/annex-a/": {
+"d": "2026-12-05",
+"h": "9bec561fabe4f74f"
+},
+"https://aobklab.com/glossary/anomaly-detection/": {
+"d": "2026-12-05",
+"h": "892fb7cf3b05834a"
+},
+"https://aobklab.com/glossary/anonymization-pdpa/": {
+"d": "2026-12-05",
+"h": "1ed029f12f7aba8f"
+},
+"https://aobklab.com/glossary/ansoff-matrix/": {
+"d": "2026-12-05",
+"h": "9efbefc3a933b0ae"
+},
+"https://aobklab.com/glossary/anti-corruption-tech/": {
+"d": "2026-12-05",
+"h": "b03181a19a315c02"
+},
+"https://aobklab.com/glossary/anti-forensics/": {
+"d": "2026-12-05",
+"h": "e04ee350dd9d208c"
+},
+"https://aobklab.com/glossary/anticipatory-regulation/": {
+"d": "2026-12-05",
+"h": "74208b395d878e37"
+},
+"https://aobklab.com/glossary/api-gateway/": {
+"d": "2026-12-05",
+"h": "1e37857389c546ef"
+},
+"https://aobklab.com/glossary/api/": {
+"d": "2026-12-05",
+"h": "c4c35bd3b257a0b6"
+},
+"https://aobklab.com/glossary/architectural-detailed-design/": {
+"d": "2026-12-05",
+"h": "9de8f448002d0438"
+},
+"https://aobklab.com/glossary/architecture-decision-record/": {
+"d": "2026-12-05",
+"h": "924771dca655843f"
+},
+"https://aobklab.com/glossary/arr-mrr/": {
+"d": "2026-12-05",
+"h": "a607976a04d77ed1"
+},
+"https://aobklab.com/glossary/as-is-process/": {
+"d": "2026-12-05",
+"h": "36ad1bea11715dc7"
+},
+"https://aobklab.com/glossary/asset-allocation/": {
+"d": "2026-12-05",
+"h": "1bd1512ffd1e23de"
+},
+"https://aobklab.com/glossary/asset-inventory/": {
+"d": "2026-12-05",
+"h": "68abab21ed247ca5"
+},
+"https://aobklab.com/glossary/asset-owner/": {
+"d": "2026-12-05",
+"h": "551ed423c17541e5"
+},
+"https://aobklab.com/glossary/attack-surface-management/": {
+"d": "2026-12-05",
+"h": "690f41b7cbba66d7"
+},
+"https://aobklab.com/glossary/attention-mechanism/": {
+"d": "2026-12-05",
+"h": "7b8c2d4e3142516a"
+},
+"https://aobklab.com/glossary/attribute-based-access-control/": {
+"d": "2026-12-05",
+"h": "875834c3b5487e61"
+},
+"https://aobklab.com/glossary/audit-analytics/": {
+"d": "2026-12-05",
+"h": "fa4f58c107c244b4"
+},
+"https://aobklab.com/glossary/authentication-factors/": {
+"d": "2026-12-05",
+"h": "af15f470468b39ae"
+},
+"https://aobklab.com/glossary/authentication-information/": {
+"d": "2026-12-05",
+"h": "3f37cf9897e367b5"
+},
+"https://aobklab.com/glossary/authentication-vs-proofing/": {
+"d": "2026-12-05",
+"h": "81d3a081cb13edc0"
+},
+"https://aobklab.com/glossary/authoritative-source/": {
+"d": "2026-12-05",
+"h": "a9853431889c9b37"
+},
+"https://aobklab.com/glossary/authorization/": {
+"d": "2026-12-05",
+"h": "9202fb6dfe80c901"
+},
+"https://aobklab.com/glossary/auto-response/": {
+"d": "2026-12-05",
+"h": "684d022dff3f6d65"
+},
+"https://aobklab.com/glossary/automated-rebalancing/": {
+"d": "2026-12-05",
+"h": "b19f29f6b8effbfd"
+},
+"https://aobklab.com/glossary/automation-candidate/": {
+"d": "2026-12-05",
+"h": "72fc9d41fe81aeb2"
+},
+"https://aobklab.com/glossary/autopsy/": {
+"d": "2026-12-05",
+"h": "3f651f469dbb66b3"
+},
+"https://aobklab.com/glossary/autoscaling/": {
+"d": "2026-12-05",
+"h": "2e7157720aedbee4"
+},
+"https://aobklab.com/glossary/availability/": {
+"d": "2026-12-05",
+"h": "8764585fdb8e8d2b"
+},
+"https://aobklab.com/glossary/awareness-training-27001/": {
+"d": "2026-12-05",
+"h": "f5a91ec0569f4757"
+},
+"https://aobklab.com/glossary/baas/": {
+"d": "2026-12-05",
+"h": "efaab6b4f253235e"
+},
+"https://aobklab.com/glossary/backtesting/": {
+"d": "2026-12-05",
+"h": "a75b663393749546"
+},
+"https://aobklab.com/glossary/backup-27001/": {
+"d": "2026-12-05",
+"h": "24bf914ce637efd2"
+},
+"https://aobklab.com/glossary/backup-strategy/": {
+"d": "2026-12-05",
+"h": "3a0c6cf9ab2b8fd2"
+},
+"https://aobklab.com/glossary/balanced-scorecard/": {
+"d": "2026-12-05",
+"h": "7fdfc567577c3841"
+},
+"https://aobklab.com/glossary/bancassurance/": {
+"d": "2026-12-05",
+"h": "299c68b2c576c229"
+},
+"https://aobklab.com/glossary/baseline-measurement/": {
+"d": "2026-12-05",
+"h": "0f986195c741d2eb"
+},
+"https://aobklab.com/glossary/baseline/": {
+"d": "2026-12-05",
+"h": "227f1f250b9001e3"
+},
+"https://aobklab.com/glossary/basic-profile/": {
+"d": "2026-12-05",
+"h": "12d283de016cc771"
+},
+"https://aobklab.com/glossary/batch-processing/": {
+"d": "2026-12-05",
+"h": "9c7d1fd42cbc5387"
+},
+"https://aobklab.com/glossary/bcg-economy/": {
+"d": "2026-12-05",
+"h": "384f785119a32d0a"
+},
+"https://aobklab.com/glossary/bcg-matrix/": {
+"d": "2026-12-05",
+"h": "d9a2f74a8a9c2b1c"
+},
+"https://aobklab.com/glossary/bcp/": {
+"d": "2026-12-05",
+"h": "c10beeee5a140134"
+},
+"https://aobklab.com/glossary/bec-investigation/": {
+"d": "2026-12-05",
+"h": "ef6fed6d9fa97c55"
+},
+"https://aobklab.com/glossary/bec/": {
+"d": "2026-12-05",
+"h": "d99a7b48db5878bc"
+},
+"https://aobklab.com/glossary/behavioral-biometrics/": {
+"d": "2026-12-05",
+"h": "d6b8a46dead53e94"
+},
+"https://aobklab.com/glossary/behavioral-finance-tech/": {
+"d": "2026-12-05",
+"h": "19ae7dad03ccfc72"
+},
+"https://aobklab.com/glossary/behavioural-insights/": {
+"d": "2026-12-05",
+"h": "08091ca5e0d059cc"
+},
+"https://aobklab.com/glossary/benchmark/": {
+"d": "2026-12-05",
+"h": "a2b9ddd9fa6d59a4"
+},
+"https://aobklab.com/glossary/beneficial-owner/": {
+"d": "2026-12-05",
+"h": "51b512c3d66c1b50"
+},
+"https://aobklab.com/glossary/benefits-realization/": {
+"d": "2026-12-05",
+"h": "7a5944b82e0719ce"
+},
+"https://aobklab.com/glossary/best-execution/": {
+"d": "2026-12-05",
+"h": "0eb857c3521b2fc2"
+},
+"https://aobklab.com/glossary/big-data/": {
+"d": "2026-12-05",
+"h": "5167dcd7a559da78"
+},
+"https://aobklab.com/glossary/bill-payment/": {
+"d": "2026-12-05",
+"h": "5361e43dff997dfc"
+},
+"https://aobklab.com/glossary/bio-based-materials/": {
+"d": "2026-12-05",
+"h": "53630c381234c1ad"
+},
+"https://aobklab.com/glossary/biodiversity-finance/": {
+"d": "2026-12-05",
+"h": "5e75a689da61a413"
+},
+"https://aobklab.com/glossary/biomass-energy/": {
+"d": "2026-12-05",
+"h": "2a1ca237f454f165"
+},
+"https://aobklab.com/glossary/biometric-consent/": {
+"d": "2026-12-05",
+"h": "e23650f1220a14b2"
+},
+"https://aobklab.com/glossary/biometric-data/": {
+"d": "2026-12-05",
+"h": "f7df0794297cedd7"
+},
+"https://aobklab.com/glossary/biometric-template/": {
+"d": "2026-12-05",
+"h": "7f513c6d0ed3257e"
+},
+"https://aobklab.com/glossary/blended-finance/": {
+"d": "2026-12-05",
+"h": "21d787a4b4edc5ad"
+},
+"https://aobklab.com/glossary/block-rate/": {
+"d": "2026-12-05",
+"h": "2bee612132789668"
+},
+"https://aobklab.com/glossary/blockchain-carbon/": {
+"d": "2026-12-05",
+"h": "8a59a9264cb950fb"
+},
+"https://aobklab.com/glossary/blockchain-traceability/": {
+"d": "2026-12-05",
+"h": "8a2ce7dec1e8ce27"
+},
+"https://aobklab.com/glossary/blockchain/": {
+"d": "2026-12-05",
+"h": "0267184d03c2d542"
+},
+"https://aobklab.com/glossary/blue-carbon/": {
+"d": "2026-12-05",
+"h": "51d20b051a7ed849"
+},
+"https://aobklab.com/glossary/blue-green-deployment/": {
+"d": "2026-12-05",
+"h": "aeff63eb9377bde8"
+},
+"https://aobklab.com/glossary/blue-ocean/": {
+"d": "2026-12-05",
+"h": "9b96889fb75aad09"
+},
+"https://aobklab.com/glossary/bnpl/": {
+"d": "2026-12-05",
+"h": "8d9a39c531e28eb2"
+},
+"https://aobklab.com/glossary/board-ai-oversight/": {
+"d": "2026-12-05",
+"h": "5ed19aba7095549e"
+},
+"https://aobklab.com/glossary/booking-on-line/": {
+"d": "2026-12-05",
+"h": "81ae400dfbeb8ce4"
+},
+"https://aobklab.com/glossary/bot-management/": {
+"d": "2026-12-05",
+"h": "8dc4d402271e775c"
+},
+"https://aobklab.com/glossary/bottleneck/": {
+"d": "2026-12-05",
+"h": "f3d1fccd57e4554d"
+},
+"https://aobklab.com/glossary/bpi-overview/": {
+"d": "2026-12-05",
+"h": "24a649008ba2edd7"
+},
+"https://aobklab.com/glossary/bpm/": {
+"d": "2026-12-05",
+"h": "0635f58f928ef01f"
+},
+"https://aobklab.com/glossary/bpmn/": {
+"d": "2026-12-05",
+"h": "24a53561f71a4341"
+},
+"https://aobklab.com/glossary/bpr/": {
+"d": "2026-12-05",
+"h": "9d28a7e9ab8a7412"
+},
+"https://aobklab.com/glossary/broadcast-message/": {
+"d": "2026-12-05",
+"h": "dba92a604ae0c5f1"
+},
+"https://aobklab.com/glossary/browser-forensics/": {
+"d": "2026-12-05",
+"h": "e78d365254b2df79"
+},
+"https://aobklab.com/glossary/bug-bounty/": {
+"d": "2026-12-05",
+"h": "d4c75f9492c1667e"
+},
+"https://aobklab.com/glossary/build-measure-learn/": {
+"d": "2026-12-05",
+"h": "be22b98729033b79"
+},
+"https://aobklab.com/glossary/build-vs-buy/": {
+"d": "2026-12-05",
+"h": "50ed55c54ce52040"
+},
+"https://aobklab.com/glossary/building-management-system/": {
+"d": "2026-12-05",
+"h": "e6eb26aff3e2a40c"
+},
+"https://aobklab.com/glossary/burden-reduction/": {
+"d": "2026-12-05",
+"h": "f2255daef57abfc5"
+},
+"https://aobklab.com/glossary/burn-rate/": {
+"d": "2026-12-05",
+"h": "9f8ff247e95475d3"
+},
+"https://aobklab.com/glossary/business-case/": {
+"d": "2026-12-05",
+"h": "7c235fabf6c7ac5e"
+},
+"https://aobklab.com/glossary/business-intelligence/": {
+"d": "2026-12-05",
+"h": "259d93a82d16b6e0"
+},
+"https://aobklab.com/glossary/business-model-canvas/": {
+"d": "2026-12-05",
+"h": "6bdeeead6506f959"
+},
+"https://aobklab.com/glossary/business-plan/": {
+"d": "2026-12-05",
+"h": "ac0d059e679dd680"
+},
+"https://aobklab.com/glossary/business-process/": {
+"d": "2026-12-05",
+"h": "dad575bed697fd90"
+},
+"https://aobklab.com/glossary/cac/": {
+"d": "2026-12-05",
+"h": "a983563cb00ea514"
+},
+"https://aobklab.com/glossary/caio/": {
+"d": "2026-12-05",
+"h": "11cdd392edf8a149"
+},
+"https://aobklab.com/glossary/canary-release/": {
+"d": "2026-12-05",
+"h": "b4aeb40d155207f3"
+},
+"https://aobklab.com/glossary/capacity-planning/": {
+"d": "2026-12-05",
+"h": "4558d2077e0b4521"
+},
+"https://aobklab.com/glossary/carbon-accounting/": {
+"d": "2026-12-05",
+"h": "1b02ee712453b73e"
+},
+"https://aobklab.com/glossary/carbon-capture/": {
+"d": "2026-12-05",
+"h": "5b0a6dd32a320f78"
+},
+"https://aobklab.com/glossary/carbon-credit-quality/": {
+"d": "2026-12-05",
+"h": "4760cbed947d7da3"
+},
+"https://aobklab.com/glossary/carbon-credit/": {
+"d": "2026-12-05",
+"h": "dd394139624bd84a"
+},
+"https://aobklab.com/glossary/carbon-footprint-organization/": {
+"d": "2026-12-05",
+"h": "c641c4ee7046b0eb"
+},
+"https://aobklab.com/glossary/carbon-footprint-product/": {
+"d": "2026-12-05",
+"h": "bbc303566c2c1568"
+},
+"https://aobklab.com/glossary/carbon-footprint-tracker-app/": {
+"d": "2026-12-05",
+"h": "8227b12adb3c3b69"
+},
+"https://aobklab.com/glossary/carbon-market/": {
+"d": "2026-12-05",
+"h": "43233f8c0fe25267"
+},
+"https://aobklab.com/glossary/carbon-neutral/": {
+"d": "2026-12-05",
+"h": "421d5e72575fb4a3"
+},
+"https://aobklab.com/glossary/carbon-offset/": {
+"d": "2026-12-05",
+"h": "99d0faee736e8d41"
+},
+"https://aobklab.com/glossary/carbon-price/": {
+"d": "2026-12-05",
+"h": "398aeea2166a5183"
+},
+"https://aobklab.com/glossary/carbon-registry/": {
+"d": "2026-12-05",
+"h": "f00b5b2f22234e4c"
+},
+"https://aobklab.com/glossary/carbon-removal/": {
+"d": "2026-12-05",
+"h": "61c24a585e5a4f44"
+},
+"https://aobklab.com/glossary/carbon-tax/": {
+"d": "2026-12-05",
+"h": "13e16d0c8ad7d7fd"
+},
+"https://aobklab.com/glossary/card-issuing-api/": {
+"d": "2026-12-05",
+"h": "0435f805d41af230"
+},
+"https://aobklab.com/glossary/card-network/": {
+"d": "2026-12-05",
+"h": "dade0fbeea4f52e8"
+},
+"https://aobklab.com/glossary/card-on-file/": {
+"d": "2026-12-05",
+"h": "139f2cce82f5e234"
+},
+"https://aobklab.com/glossary/card-testing/": {
+"d": "2026-12-05",
+"h": "7b1d4c3326c3554e"
+},
+"https://aobklab.com/glossary/casb/": {
+"d": "2026-12-05",
+"h": "0e95a21e09c28cef"
+},
+"https://aobklab.com/glossary/catastrophe-risk/": {
+"d": "2026-12-05",
+"h": "43cd7e9978623022"
+},
+"https://aobklab.com/glossary/cbam/": {
+"d": "2026-12-05",
+"h": "94d037263650c372"
+},
+"https://aobklab.com/glossary/cbdc/": {
+"d": "2026-12-05",
+"h": "0d7b2679866e198e"
+},
+"https://aobklab.com/glossary/cctv-forensics/": {
+"d": "2026-12-05",
+"h": "6172df766bd94192"
+},
+"https://aobklab.com/glossary/cdd-edd/": {
+"d": "2026-12-05",
+"h": "0a8ef8185a76c7d2"
+},
+"https://aobklab.com/glossary/cdn/": {
+"d": "2026-12-05",
+"h": "3f59c7ce294f2abf"
+},
+"https://aobklab.com/glossary/cdo/": {
+"d": "2026-12-05",
+"h": "792362639f3c7a99"
+},
+"https://aobklab.com/glossary/cdp/": {
+"d": "2026-12-05",
+"h": "a24d8d748a043cd1"
+},
+"https://aobklab.com/glossary/certificate-authority/": {
+"d": "2026-12-05",
+"h": "02f81aa5635ba5db"
+},
+"https://aobklab.com/glossary/certificate-scope/": {
+"d": "2026-12-05",
+"h": "5e8dd6796aa3faa8"
+},
+"https://aobklab.com/glossary/certification-body/": {
+"d": "2026-12-05",
+"h": "298bf02ce21697ce"
+},
+"https://aobklab.com/glossary/certification-cycle-27001/": {
+"d": "2026-12-05",
+"h": "9a25b8137028375a"
+},
+"https://aobklab.com/glossary/chain-of-custody/": {
+"d": "2026-12-05",
+"h": "aae239263a61eeb4"
+},
+"https://aobklab.com/glossary/chain-of-thought/": {
+"d": "2026-12-05",
+"h": "e92938f5e6e8e58e"
+},
+"https://aobklab.com/glossary/change-management-27001/": {
+"d": "2026-12-05",
+"h": "8910bd42e1dae76f"
+},
+"https://aobklab.com/glossary/change-management/": {
+"d": "2026-12-05",
+"h": "c1d275950d38a568"
+},
+"https://aobklab.com/glossary/change-request-29110/": {
+"d": "2026-12-05",
+"h": "a9192fcec6c21710"
+},
+"https://aobklab.com/glossary/change-request/": {
+"d": "2026-12-05",
+"h": "7861fb6ebc0818cf"
+},
+"https://aobklab.com/glossary/chargeback/": {
+"d": "2026-12-05",
+"h": "aa160de6d8dc9706"
+},
+"https://aobklab.com/glossary/chat-app-forensics/": {
+"d": "2026-12-05",
+"h": "0d6e7d9272121df0"
+},
+"https://aobklab.com/glossary/chat-mode/": {
+"d": "2026-12-05",
+"h": "93d59a8900a42886"
+},
+"https://aobklab.com/glossary/chat-tag/": {
+"d": "2026-12-05",
+"h": "f8ec5f430b35d5c2"
+},
+"https://aobklab.com/glossary/chatbot/": {
+"d": "2026-12-05",
+"h": "9785dca9a6c20f17"
+},
+"https://aobklab.com/glossary/checkout-optimization/": {
+"d": "2026-12-05",
+"h": "9c688ba01d5a3dd5"
+},
+"https://aobklab.com/glossary/choice-architecture/": {
+"d": "2026-12-05",
+"h": "48891311032c1d3d"
+},
+"https://aobklab.com/glossary/chunking/": {
+"d": "2026-12-05",
+"h": "8e59820f48e64c21"
+},
+"https://aobklab.com/glossary/churn/": {
+"d": "2026-12-05",
+"h": "0884256618edcfb5"
+},
+"https://aobklab.com/glossary/ci-cd/": {
+"d": "2026-12-05",
+"h": "d865293891c5e0eb"
+},
+"https://aobklab.com/glossary/cia-triad/": {
+"d": "2026-12-05",
+"h": "6276418a6485c8b3"
+},
+"https://aobklab.com/glossary/cio-cto/": {
+"d": "2026-12-05",
+"h": "f93c4def2b56d44d"
+},
+"https://aobklab.com/glossary/circular-economy/": {
+"d": "2026-12-05",
+"h": "c209ebdfcc702db2"
+},
+"https://aobklab.com/glossary/cis-controls/": {
+"d": "2026-12-05",
+"h": "763d50e1f62c1cdc"
+},
+"https://aobklab.com/glossary/ciso/": {
+"d": "2026-12-05",
+"h": "2e60cff0e51d2cfa"
+},
+"https://aobklab.com/glossary/citation-ai/": {
+"d": "2026-12-05",
+"h": "b8a6cd1029447f63"
+},
+"https://aobklab.com/glossary/citizen-assembly/": {
+"d": "2026-12-05",
+"h": "38d03769e224f553"
+},
+"https://aobklab.com/glossary/citizen-journey/": {
+"d": "2026-12-05",
+"h": "926cf7f25044dbe4"
+},
+"https://aobklab.com/glossary/civic-tech/": {
+"d": "2026-12-05",
+"h": "3532286590483f72"
+},
+"https://aobklab.com/glossary/claims-management/": {
+"d": "2026-12-05",
+"h": "9aa05715950795d5"
+},
+"https://aobklab.com/glossary/clear-desk/": {
+"d": "2026-12-05",
+"h": "f6ba3ca90761e026"
+},
+"https://aobklab.com/glossary/clearing-settlement/": {
+"d": "2026-12-05",
+"h": "7a518db7b0ed2ee6"
+},
+"https://aobklab.com/glossary/climate-fund/": {
+"d": "2026-12-05",
+"h": "47bab02bfde0fee3"
+},
+"https://aobklab.com/glossary/climate-risk/": {
+"d": "2026-12-05",
+"h": "8f86405905557912"
+},
+"https://aobklab.com/glossary/climate-scenario-analysis/": {
+"d": "2026-12-05",
+"h": "1c55e3bc776b3f87"
+},
+"https://aobklab.com/glossary/climate-stress-test/": {
+"d": "2026-12-05",
+"h": "1b1a8e2ec8c76562"
+},
+"https://aobklab.com/glossary/cloud-computing/": {
+"d": "2026-12-05",
+"h": "5d7ca9d7d15bd2da"
+},
+"https://aobklab.com/glossary/cloud-forensics/": {
+"d": "2026-12-05",
+"h": "2bb0bca70a5c991a"
+},
+"https://aobklab.com/glossary/cloud-migration/": {
+"d": "2026-12-05",
+"h": "4aa5ebb734eb641a"
+},
+"https://aobklab.com/glossary/cloud-misconfiguration/": {
+"d": "2026-12-05",
+"h": "2476764069c6a103"
+},
+"https://aobklab.com/glossary/cloud-region/": {
+"d": "2026-12-05",
+"h": "b29521f6e83ada5e"
+},
+"https://aobklab.com/glossary/cloud-services-security/": {
+"d": "2026-12-05",
+"h": "8d8e4976af6d022a"
+},
+"https://aobklab.com/glossary/clv/": {
+"d": "2026-12-05",
+"h": "220321129ae85108"
+},
+"https://aobklab.com/glossary/cmmi-vs-29110/": {
+"d": "2026-12-05",
+"h": "2388cc67c1b1a9e3"
+},
+"https://aobklab.com/glossary/co-creation/": {
+"d": "2026-12-05",
+"h": "351bcce22f2c0474"
+},
+"https://aobklab.com/glossary/co-payment/": {
+"d": "2026-12-05",
+"h": "5e12074bc4455d4c"
+},
+"https://aobklab.com/glossary/coaching/": {
+"d": "2026-12-05",
+"h": "d15f271f16ad45b7"
+},
+"https://aobklab.com/glossary/cohort-analysis/": {
+"d": "2026-12-05",
+"h": "5c9ae0c7209553ed"
+},
+"https://aobklab.com/glossary/communication-surveillance/": {
+"d": "2026-12-05",
+"h": "54d020db4f889a2e"
+},
+"https://aobklab.com/glossary/competence-27001/": {
+"d": "2026-12-05",
+"h": "57fbd10e12173721"
+},
+"https://aobklab.com/glossary/competitive-advantage/": {
+"d": "2026-12-05",
+"h": "eaaa11e4e67408cd"
+},
+"https://aobklab.com/glossary/complaint-analytics/": {
+"d": "2026-12-05",
+"h": "abec9236697a66bc"
+},
+"https://aobklab.com/glossary/complex-product/": {
+"d": "2026-12-05",
+"h": "7e62e3f0bc978c62"
+},
+"https://aobklab.com/glossary/compliance-automation/": {
+"d": "2026-12-05",
+"h": "7c94340f56abaca0"
+},
+"https://aobklab.com/glossary/compliance-by-design/": {
+"d": "2026-12-05",
+"h": "02eae818c00e3b29"
+},
+"https://aobklab.com/glossary/compliance-risk-assessment/": {
+"d": "2026-12-05",
+"h": "4be91aa087610e2e"
+},
+"https://aobklab.com/glossary/compliance-training-tech/": {
+"d": "2026-12-05",
+"h": "1e91505e117190d0"
+},
+"https://aobklab.com/glossary/compliance/": {
+"d": "2026-12-05",
+"h": "0c81c70f192c7449"
+},
+"https://aobklab.com/glossary/compound-interest/": {
+"d": "2026-12-05",
+"h": "a0e952e686b2b044"
+},
+"https://aobklab.com/glossary/computer-crime-act-log/": {
+"d": "2026-12-05",
+"h": "b86c7563aedb5167"
+},
+"https://aobklab.com/glossary/computer-crime-act/": {
+"d": "2026-12-05",
+"h": "edd7f6292291ebfc"
+},
+"https://aobklab.com/glossary/computer-use/": {
+"d": "2026-12-05",
+"h": "67309da5b3c918b0"
+},
+"https://aobklab.com/glossary/computer-vision/": {
+"d": "2026-12-05",
+"h": "1fc352e4753a948f"
+},
+"https://aobklab.com/glossary/conduct-risk-monitoring/": {
+"d": "2026-12-05",
+"h": "aa7a4e8ef4a4819c"
+},
+"https://aobklab.com/glossary/confidentiality-nda/": {
+"d": "2026-12-05",
+"h": "901a5b207663bafc"
+},
+"https://aobklab.com/glossary/confidentiality/": {
+"d": "2026-12-05",
+"h": "bb571284f0ac09d0"
+},
+"https://aobklab.com/glossary/configuration-management/": {
+"d": "2026-12-05",
+"h": "a171243fd0281586"
+},
+"https://aobklab.com/glossary/conformity-assessment/": {
+"d": "2026-12-05",
+"h": "e0f1412815a2c9d8"
+},
+"https://aobklab.com/glossary/consent-audit-trail/": {
+"d": "2026-12-05",
+"h": "8f867270aad08b50"
+},
+"https://aobklab.com/glossary/consent-line/": {
+"d": "2026-12-05",
+"h": "7ae085db26d8d76b"
+},
+"https://aobklab.com/glossary/consent-management/": {
+"d": "2026-12-05",
+"h": "fabf566ba5f54eeb"
+},
+"https://aobklab.com/glossary/consent-pdpa/": {
+"d": "2026-12-05",
+"h": "21acb181d8c8b308"
+},
+"https://aobklab.com/glossary/constitutional-ai/": {
+"d": "2026-12-05",
+"h": "bfa74e2a9351629a"
+},
+"https://aobklab.com/glossary/contactless-payment/": {
+"d": "2026-12-05",
+"h": "9aa47782e976a0e1"
+},
+"https://aobklab.com/glossary/container-registry/": {
+"d": "2026-12-05",
+"h": "441242f945fee8a4"
+},
+"https://aobklab.com/glossary/containers/": {
+"d": "2026-12-05",
+"h": "7af1b8db6f1ed5b5"
+},
+"https://aobklab.com/glossary/content-provenance/": {
+"d": "2026-12-05",
+"h": "b9f000e7cb20764f"
+},
+"https://aobklab.com/glossary/context-of-organization/": {
+"d": "2026-12-05",
+"h": "b767b9678dfa8b73"
+},
+"https://aobklab.com/glossary/context-window/": {
+"d": "2026-12-05",
+"h": "e688f19edbf83b2f"
+},
+"https://aobklab.com/glossary/contextual-retrieval/": {
+"d": "2026-12-05",
+"h": "8f3b5a572fdff3dc"
+},
+"https://aobklab.com/glossary/continual-improvement-27001/": {
+"d": "2026-12-05",
+"h": "57fa68e36ba99c31"
+},
+"https://aobklab.com/glossary/continuous-auditing/": {
+"d": "2026-12-05",
+"h": "a716462b39e49d8a"
+},
+"https://aobklab.com/glossary/continuous-controls-monitoring/": {
+"d": "2026-12-05",
+"h": "a070f5c190c7fe94"
+},
+"https://aobklab.com/glossary/continuous-discovery/": {
+"d": "2026-12-05",
+"h": "25171bd8c1b7bf3c"
+},
+"https://aobklab.com/glossary/continuous-improvement/": {
+"d": "2026-12-05",
+"h": "1366e60cf806c075"
+},
+"https://aobklab.com/glossary/contractual-basis/": {
+"d": "2026-12-05",
+"h": "17f877a8a71b32c3"
+},
+"https://aobklab.com/glossary/control-group/": {
+"d": "2026-12-05",
+"h": "1104fc78842853ae"
+},
+"https://aobklab.com/glossary/control-plan/": {
+"d": "2026-12-05",
+"h": "6ed2d315f5b65e38"
+},
+"https://aobklab.com/glossary/conversion-rate/": {
+"d": "2026-12-05",
+"h": "6088cbedaf2c5e1f"
+},
+"https://aobklab.com/glossary/conways-law/": {
+"d": "2026-12-05",
+"h": "ceadee0ff8f3ce23"
+},
+"https://aobklab.com/glossary/cookie-consent/": {
+"d": "2026-12-05",
+"h": "dbfdfd016a3ef9a2"
+},
+"https://aobklab.com/glossary/copilot/": {
+"d": "2026-12-05",
+"h": "4dff79eac310e29f"
+},
+"https://aobklab.com/glossary/copy-trading/": {
+"d": "2026-12-05",
+"h": "48776288f98941a2"
+},
+"https://aobklab.com/glossary/core-banking/": {
+"d": "2026-12-05",
+"h": "eca4de3499aa7884"
+},
+"https://aobklab.com/glossary/core-competency/": {
+"d": "2026-12-05",
+"h": "298d2f520dbb9fba"
+},
+"https://aobklab.com/glossary/correction-register/": {
+"d": "2026-12-05",
+"h": "2dcb38d52d672c6e"
+},
+"https://aobklab.com/glossary/corrective-action/": {
+"d": "2026-12-05",
+"h": "2d805854ee7f90cf"
+},
+"https://aobklab.com/glossary/correspondent-banking/": {
+"d": "2026-12-05",
+"h": "1e64dcf8d80e969c"
+},
+"https://aobklab.com/glossary/cost-benefit-analysis/": {
+"d": "2026-12-05",
+"h": "4625d29c1ff4a2da"
+},
+"https://aobklab.com/glossary/cost-per-transaction/": {
+"d": "2026-12-05",
+"h": "8af836b9ed8c1242"
+},
+"https://aobklab.com/glossary/counterfactual/": {
+"d": "2026-12-05",
+"h": "ab3edb1dd0be7ff2"
+},
+"https://aobklab.com/glossary/coupon-line/": {
+"d": "2026-12-05",
+"h": "26cc8a22baa94ac7"
+},
+"https://aobklab.com/glossary/cpo/": {
+"d": "2026-12-05",
+"h": "73db254f09600c23"
+},
+"https://aobklab.com/glossary/credential-revocation/": {
+"d": "2026-12-05",
+"h": "0a07fd8aec3853dd"
+},
+"https://aobklab.com/glossary/credential-stuffing/": {
+"d": "2026-12-05",
+"h": "7f5ecb20a13eef80"
+},
+"https://aobklab.com/glossary/credit-bureau/": {
+"d": "2026-12-05",
+"h": "1316adcc5baebfeb"
+},
+"https://aobklab.com/glossary/credit-retirement/": {
+"d": "2026-12-05",
+"h": "769cfe228ec437ea"
+},
+"https://aobklab.com/glossary/critical-path/": {
+"d": "2026-12-05",
+"h": "f44b3e42fc08298e"
+},
+"https://aobklab.com/glossary/crm/": {
+"d": "2026-12-05",
+"h": "c22e64abc61a7418"
+},
+"https://aobklab.com/glossary/cross-border-payment/": {
+"d": "2026-12-05",
+"h": "28c31873f47b1343"
+},
+"https://aobklab.com/glossary/cross-border-transfer-pdpa/": {
+"d": "2026-12-05",
+"h": "7d693ce3643f9b38"
+},
+"https://aobklab.com/glossary/cross-sell-upsell/": {
+"d": "2026-12-05",
+"h": "279c939298e0dd8e"
+},
+"https://aobklab.com/glossary/crowdfunding-equity/": {
+"d": "2026-12-05",
+"h": "d7acfdaa6c02724d"
+},
+"https://aobklab.com/glossary/crypto-tracing/": {
+"d": "2026-12-05",
+"h": "9fccd37baa44041b"
+},
+"https://aobklab.com/glossary/cryptocurrency/": {
+"d": "2026-12-05",
+"h": "86f3222e4d8b6702"
+},
+"https://aobklab.com/glossary/cryptography-27001/": {
+"d": "2026-12-05",
+"h": "3e773e2a2953b59d"
+},
+"https://aobklab.com/glossary/csrd/": {
+"d": "2026-12-05",
+"h": "e794b3e1343593ce"
+},
+"https://aobklab.com/glossary/ctq/": {
+"d": "2026-12-05",
+"h": "a9fe0767deda4895"
+},
+"https://aobklab.com/glossary/customer-360/": {
+"d": "2026-12-05",
+"h": "6e310de1e4f3eb87"
+},
+"https://aobklab.com/glossary/customer-discovery/": {
+"d": "2026-12-05",
+"h": "31174520f6428b6d"
+},
+"https://aobklab.com/glossary/customer-due-diligence/": {
+"d": "2026-12-05",
+"h": "9c6a38a5bb1a6ef9"
+},
+"https://aobklab.com/glossary/customer-experience/": {
+"d": "2026-12-05",
+"h": "0d062665b8ab1fb1"
+},
+"https://aobklab.com/glossary/customer-interview/": {
+"d": "2026-12-05",
+"h": "47af5167d2cbd803"
+},
+"https://aobklab.com/glossary/customer-journey/": {
+"d": "2026-12-05",
+"h": "2c3ba849934539aa"
+},
+"https://aobklab.com/glossary/customer-retention/": {
+"d": "2026-12-05",
+"h": "9552687b528c753c"
+},
+"https://aobklab.com/glossary/customer-risk-rating/": {
+"d": "2026-12-05",
+"h": "4c773f359e940faa"
+},
+"https://aobklab.com/glossary/customer-risk-scoring/": {
+"d": "2026-12-05",
+"h": "56f6d64b262e3f8b"
+},
+"https://aobklab.com/glossary/customer-segmentation/": {
+"d": "2026-12-05",
+"h": "ed65d41cc5562302"
+},
+"https://aobklab.com/glossary/customer-success/": {
+"d": "2026-12-05",
+"h": "080e254e7e3fd4f2"
+},
+"https://aobklab.com/glossary/cve/": {
+"d": "2026-12-05",
+"h": "84d73a2da82b3bcf"
+},
+"https://aobklab.com/glossary/cvss/": {
+"d": "2026-12-05",
+"h": "931adf50496c9c5a"
+},
+"https://aobklab.com/glossary/cyber-insurance/": {
+"d": "2026-12-05",
+"h": "545e32456e7a10d2"
+},
+"https://aobklab.com/glossary/cybersecurity-act/": {
+"d": "2026-12-05",
+"h": "295f278ddd9a3aba"
+},
+"https://aobklab.com/glossary/cybersecurity/": {
+"d": "2026-12-05",
+"h": "88df138948bc494b"
+},
+"https://aobklab.com/glossary/cycle-time/": {
+"d": "2026-12-05",
+"h": "d86df847653c8d8a"
+},
+"https://aobklab.com/glossary/data-breach-notification/": {
+"d": "2026-12-05",
+"h": "2164566280ad842f"
+},
+"https://aobklab.com/glossary/data-breach/": {
+"d": "2026-12-05",
+"h": "536dfa49115b88ed"
+},
+"https://aobklab.com/glossary/data-catalog/": {
+"d": "2026-12-05",
+"h": "62b5ac404835a375"
+},
+"https://aobklab.com/glossary/data-classification/": {
+"d": "2026-12-05",
+"h": "07f339eb08b0b5c9"
+},
+"https://aobklab.com/glossary/data-clean-room/": {
+"d": "2026-12-05",
+"h": "246597609e21a8fa"
+},
+"https://aobklab.com/glossary/data-controller/": {
+"d": "2026-12-05",
+"h": "55dfb236240e148d"
+},
+"https://aobklab.com/glossary/data-driven-government/": {
+"d": "2026-12-05",
+"h": "438ec27f9780d104"
+},
+"https://aobklab.com/glossary/data-driven/": {
+"d": "2026-12-05",
+"h": "701367661ca81609"
+},
+"https://aobklab.com/glossary/data-exfiltration/": {
+"d": "2026-12-05",
+"h": "d02d38cda992ae7d"
+},
+"https://aobklab.com/glossary/data-governance/": {
+"d": "2026-12-05",
+"h": "20a5b029b628aab5"
+},
+"https://aobklab.com/glossary/data-lake/": {
+"d": "2026-12-05",
+"h": "a19e5094c2eeb0d4"
+},
+"https://aobklab.com/glossary/data-leakage-prevention/": {
+"d": "2026-12-05",
+"h": "b44c2e909e47035d"
+},
+"https://aobklab.com/glossary/data-lineage/": {
+"d": "2026-12-05",
+"h": "7474d9c644b2f8a4"
+},
+"https://aobklab.com/glossary/data-literacy/": {
+"d": "2026-12-05",
+"h": "887e3c05523b0755"
+},
+"https://aobklab.com/glossary/data-mapping/": {
+"d": "2026-12-05",
+"h": "09c044d602280c57"
+},
+"https://aobklab.com/glossary/data-masking/": {
+"d": "2026-12-05",
+"h": "4e5b529d3f12c95f"
+},
+"https://aobklab.com/glossary/data-minimization/": {
+"d": "2026-12-05",
+"h": "55190eb081ba620b"
+},
+"https://aobklab.com/glossary/data-monetization/": {
+"d": "2026-12-05",
+"h": "a67c06486212e865"
+},
+"https://aobklab.com/glossary/data-poisoning/": {
+"d": "2026-12-05",
+"h": "cab1708416f5e276"
+},
+"https://aobklab.com/glossary/data-processing-agreement/": {
+"d": "2026-12-05",
+"h": "6dac384dc16677a6"
+},
+"https://aobklab.com/glossary/data-processor/": {
+"d": "2026-12-05",
+"h": "137460134396eb1b"
+},
+"https://aobklab.com/glossary/data-protection-policy/": {
+"d": "2026-12-05",
+"h": "a4f02b5dc5cbc000"
+},
+"https://aobklab.com/glossary/data-quality/": {
+"d": "2026-12-05",
+"h": "574b81bc9b88034c"
+},
+"https://aobklab.com/glossary/data-residency/": {
+"d": "2026-12-05",
+"h": "3cbadbb10c8959f6"
+},
+"https://aobklab.com/glossary/data-retention-compliance/": {
+"d": "2026-12-05",
+"h": "0fe5ff6aba283978"
+},
+"https://aobklab.com/glossary/data-sharing-agreement/": {
+"d": "2026-12-05",
+"h": "4e70d114c4df83b5"
+},
+"https://aobklab.com/glossary/data-sovereignty/": {
+"d": "2026-12-05",
+"h": "9be8ea0cf4ba0549"
+},
+"https://aobklab.com/glossary/data-standard-reporting/": {
+"d": "2026-12-05",
+"h": "cf0f43c81ebc28bf"
+},
+"https://aobklab.com/glossary/data-subject-rights/": {
+"d": "2026-12-05",
+"h": "748f93004cee23eb"
+},
+"https://aobklab.com/glossary/data-subject/": {
+"d": "2026-12-05",
+"h": "2d1dab881e55c605"
+},
+"https://aobklab.com/glossary/data-warehouse/": {
+"d": "2026-12-05",
+"h": "ba507066ef9023d0"
+},
+"https://aobklab.com/glossary/dau-mau/": {
+"d": "2026-12-05",
+"h": "279c2977b09a9f5f"
+},
+"https://aobklab.com/glossary/daubert-standard/": {
+"d": "2026-12-05",
+"h": "b9a5c0106ebdcc2e"
+},
+"https://aobklab.com/glossary/dca/": {
+"d": "2026-12-05",
+"h": "603425c1964a6a05"
+},
+"https://aobklab.com/glossary/ddos/": {
+"d": "2026-12-05",
+"h": "b516936ff1d71ad3"
+},
+"https://aobklab.com/glossary/decarbonization-roadmap/": {
+"d": "2026-12-05",
+"h": "7701b1849a2e0193"
+},
+"https://aobklab.com/glossary/decentralized-identifier/": {
+"d": "2026-12-05",
+"h": "cc61de0f4cb4ecc3"
+},
+"https://aobklab.com/glossary/decision-rights/": {
+"d": "2026-12-05",
+"h": "2b847123d5c6363b"
+},
+"https://aobklab.com/glossary/deductible/": {
+"d": "2026-12-05",
+"h": "a740bd402b819f5f"
+},
+"https://aobklab.com/glossary/deep-learning/": {
+"d": "2026-12-05",
+"h": "4b73411096873f00"
+},
+"https://aobklab.com/glossary/deep-tech-policy/": {
+"d": "2026-12-05",
+"h": "e38ca1828ac1968c"
+},
+"https://aobklab.com/glossary/deepfake-detection/": {
+"d": "2026-12-05",
+"h": "774a260ee58852ca"
+},
+"https://aobklab.com/glossary/deepfake-forensics/": {
+"d": "2026-12-05",
+"h": "b2b6c58a24fce6e8"
+},
+"https://aobklab.com/glossary/deepfake/": {
+"d": "2026-12-05",
+"h": "7acc8a7df20a4529"
+},
+"https://aobklab.com/glossary/default-option/": {
+"d": "2026-12-05",
+"h": "0a426cb7b8f7a109"
+},
+"https://aobklab.com/glossary/defi/": {
+"d": "2026-12-05",
+"h": "1ff9b4d98553b164"
+},
+"https://aobklab.com/glossary/definition-of-done/": {
+"d": "2026-12-05",
+"h": "0f5c0520f5407c59"
+},
+"https://aobklab.com/glossary/dei-analytics/": {
+"d": "2026-12-05",
+"h": "182d7d0051063faa"
+},
+"https://aobklab.com/glossary/deleted-file-recovery/": {
+"d": "2026-12-05",
+"h": "9089e01f6c899825"
+},
+"https://aobklab.com/glossary/deliberative-democracy/": {
+"d": "2026-12-05",
+"h": "21b3866738ce3d8c"
+},
+"https://aobklab.com/glossary/delivery-instructions/": {
+"d": "2026-12-05",
+"h": "6ac3ea07bd6d90b8"
+},
+"https://aobklab.com/glossary/demand-response/": {
+"d": "2026-12-05",
+"h": "1e4e2fe2b166b208"
+},
+"https://aobklab.com/glossary/depa-29110-voucher/": {
+"d": "2026-12-05",
+"h": "921a20dd9761682f"
+},
+"https://aobklab.com/glossary/deployment-package/": {
+"d": "2026-12-05",
+"h": "25cefdb9aa275b4c"
+},
+"https://aobklab.com/glossary/derivatives/": {
+"d": "2026-12-05",
+"h": "b1066b9281fcc6c2"
+},
+"https://aobklab.com/glossary/design-for-policy/": {
+"d": "2026-12-05",
+"h": "e1a17fd87fa617aa"
+},
+"https://aobklab.com/glossary/design-system/": {
+"d": "2026-12-05",
+"h": "fb395e2902151c09"
+},
+"https://aobklab.com/glossary/design-thinking/": {
+"d": "2026-12-05",
+"h": "2064c2a65dda5257"
+},
+"https://aobklab.com/glossary/device-binding/": {
+"d": "2026-12-05",
+"h": "bb82dd09ea18accf"
+},
+"https://aobklab.com/glossary/devops/": {
+"d": "2026-12-05",
+"h": "07271f00deb7d3a8"
+},
+"https://aobklab.com/glossary/devsecops/": {
+"d": "2026-12-05",
+"h": "b3e5424be5c63831"
+},
+"https://aobklab.com/glossary/dfir/": {
+"d": "2026-12-05",
+"h": "e05cceff2c761688"
+},
+"https://aobklab.com/glossary/difference-in-differences/": {
+"d": "2026-12-05",
+"h": "dc622e5e5a8c995e"
+},
+"https://aobklab.com/glossary/diffusion-model/": {
+"d": "2026-12-05",
+"h": "5684e9466f72768f"
+},
+"https://aobklab.com/glossary/digital-asset/": {
+"d": "2026-12-05",
+"h": "75f45a9972f18f1b"
+},
+"https://aobklab.com/glossary/digital-banking/": {
+"d": "2026-12-05",
+"h": "01e8e2c2f73f3436"
+},
+"https://aobklab.com/glossary/digital-brokerage/": {
+"d": "2026-12-05",
+"h": "5029941642204ccc"
+},
+"https://aobklab.com/glossary/digital-by-default/": {
+"d": "2026-12-05",
+"h": "1cc6982e340492c7"
+},
+"https://aobklab.com/glossary/digital-custody/": {
+"d": "2026-12-05",
+"h": "55c48724bd771572"
+},
+"https://aobklab.com/glossary/digital-deliberation/": {
+"d": "2026-12-05",
+"h": "7eb87e81adf52bfc"
+},
+"https://aobklab.com/glossary/digital-distribution/": {
+"d": "2026-12-05",
+"h": "9338cc076d7cf9bd"
+},
+"https://aobklab.com/glossary/digital-evidence-first-responder/": {
+"d": "2026-12-05",
+"h": "1627cd334585210a"
+},
+"https://aobklab.com/glossary/digital-evidence/": {
+"d": "2026-12-05",
+"h": "336b566db7d392b9"
+},
+"https://aobklab.com/glossary/digital-forensics/": {
+"d": "2026-12-05",
+"h": "4d0e782f10ab54c1"
+},
+"https://aobklab.com/glossary/digital-form/": {
+"d": "2026-12-05",
+"h": "645955cb188bc6b1"
+},
+"https://aobklab.com/glossary/digital-government/": {
+"d": "2026-12-05",
+"h": "084e244230b164ab"
+},
+"https://aobklab.com/glossary/digital-id-inclusion/": {
+"d": "2026-12-05",
+"h": "f557303387cf69aa"
+},
+"https://aobklab.com/glossary/digital-id-service-provider/": {
+"d": "2026-12-05",
+"h": "6d9ce769c4e52008"
+},
+"https://aobklab.com/glossary/digital-id/": {
+"d": "2026-12-05",
+"h": "47c38f9d45292807"
+},
+"https://aobklab.com/glossary/digital-identity/": {
+"d": "2026-12-05",
+"h": "730eec034c43b946"
+},
+"https://aobklab.com/glossary/digital-inclusion/": {
+"d": "2026-12-05",
+"h": "9d38f896c7fc4cf9"
+},
+"https://aobklab.com/glossary/digital-leadership/": {
+"d": "2026-12-05",
+"h": "69960e100590e3bf"
+},
+"https://aobklab.com/glossary/digital-lending/": {
+"d": "2026-12-05",
+"h": "f7553f2affc6e9f3"
+},
+"https://aobklab.com/glossary/digital-maturity/": {
+"d": "2026-12-05",
+"h": "6027d075963b5e6d"
+},
+"https://aobklab.com/glossary/digital-mrv/": {
+"d": "2026-12-05",
+"h": "d297588549384ebe"
+},
+"https://aobklab.com/glossary/digital-product-passport/": {
+"d": "2026-12-05",
+"h": "f68f1e8cbbc8bfd2"
+},
+"https://aobklab.com/glossary/digital-risk-profiling/": {
+"d": "2026-12-05",
+"h": "71e93fdab7141b73"
+},
+"https://aobklab.com/glossary/digital-signature-pki/": {
+"d": "2026-12-05",
+"h": "6f350753e303cf11"
+},
+"https://aobklab.com/glossary/digital-transformation/": {
+"d": "2026-12-05",
+"h": "501d6938edcc5380"
+},
+"https://aobklab.com/glossary/digital-twin/": {
+"d": "2026-12-05",
+"h": "4bc961e886776263"
+},
+"https://aobklab.com/glossary/digital-wallet-id/": {
+"d": "2026-12-05",
+"h": "2667e781ad1e3107"
+},
+"https://aobklab.com/glossary/dip-chip/": {
+"d": "2026-12-05",
+"h": "34b2cbc0b924d638"
+},
+"https://aobklab.com/glossary/direct-air-capture/": {
+"d": "2026-12-05",
+"h": "e81cb37dc7433b60"
+},
+"https://aobklab.com/glossary/direct-debit/": {
+"d": "2026-12-05",
+"h": "187920d1a4c4437a"
+},
+"https://aobklab.com/glossary/direct-indexing/": {
+"d": "2026-12-05",
+"h": "89b6079f6e2536b7"
+},
+"https://aobklab.com/glossary/direct-marketing-pdpa/": {
+"d": "2026-12-05",
+"h": "a023558728e0ebd3"
+},
+"https://aobklab.com/glossary/disaster-recovery/": {
+"d": "2026-12-05",
+"h": "a4eea1b9a1f08804"
+},
+"https://aobklab.com/glossary/disciplinary-process/": {
+"d": "2026-12-05",
+"h": "048f43c4c6062da1"
+},
+"https://aobklab.com/glossary/distillation/": {
+"d": "2026-12-05",
+"h": "c150e1be02e0a59a"
+},
+"https://aobklab.com/glossary/distributed-tracing/": {
+"d": "2026-12-05",
+"h": "2850328f3f72b7d2"
+},
+"https://aobklab.com/glossary/diversification/": {
+"d": "2026-12-05",
+"h": "09ebd36905362a79"
+},
+"https://aobklab.com/glossary/dlp/": {
+"d": "2026-12-05",
+"h": "63fb5bd91d76c723"
+},
+"https://aobklab.com/glossary/dmaic/": {
+"d": "2026-12-05",
+"h": "c280d62e8f0ec24e"
+},
+"https://aobklab.com/glossary/dns-forensics/": {
+"d": "2026-12-05",
+"h": "0fed84ea48734a69"
+},
+"https://aobklab.com/glossary/dnsh/": {
+"d": "2026-12-05",
+"h": "edb526e3cf3b668c"
+},
+"https://aobklab.com/glossary/docker/": {
+"d": "2026-12-05",
+"h": "8c1296b93266451b"
+},
+"https://aobklab.com/glossary/document-metadata/": {
+"d": "2026-12-05",
+"h": "574c19567f785ad6"
+},
+"https://aobklab.com/glossary/document-verification/": {
+"d": "2026-12-05",
+"h": "0736c1e67dbe1184"
+},
+"https://aobklab.com/glossary/documented-information/": {
+"d": "2026-12-05",
+"h": "af5b61ad88a9acbd"
+},
+"https://aobklab.com/glossary/dopa-verification/": {
+"d": "2026-12-05",
+"h": "12d97586b2a8aa56"
+},
+"https://aobklab.com/glossary/dora-metrics/": {
+"d": "2026-12-05",
+"h": "4fa6f367c147e44b"
+},
+"https://aobklab.com/glossary/double-materiality/": {
+"d": "2026-12-05",
+"h": "2628884940233c66"
+},
+"https://aobklab.com/glossary/dpia/": {
+"d": "2026-12-05",
+"h": "fd91f477d135ecac"
+},
+"https://aobklab.com/glossary/dpo/": {
+"d": "2026-12-05",
+"h": "2ed7ee3f7e13ade7"
+},
+"https://aobklab.com/glossary/drawdown/": {
+"d": "2026-12-05",
+"h": "7f2c2796d1bc2e3a"
+},
+"https://aobklab.com/glossary/dsar/": {
+"d": "2026-12-05",
+"h": "43d54ed0fefd6937"
+},
+"https://aobklab.com/glossary/dynamic-currency-conversion/": {
+"d": "2026-12-05",
+"h": "7eaf5138644ab03a"
+},
+"https://aobklab.com/glossary/e-signature/": {
+"d": "2026-12-05",
+"h": "be3e789fc773e979"
+},
+"https://aobklab.com/glossary/e-wallet/": {
+"d": "2026-12-05",
+"h": "848605f42e1a6653"
+},
+"https://aobklab.com/glossary/e01-format/": {
+"d": "2026-12-05",
+"h": "eaf2b8a1ffb0cc06"
+},
+"https://aobklab.com/glossary/earned-value/": {
+"d": "2026-12-05",
+"h": "efb902f93e7c679d"
+},
+"https://aobklab.com/glossary/ease-of-doing-business/": {
+"d": "2026-12-05",
+"h": "457e42852d3abe42"
+},
+"https://aobklab.com/glossary/eco-design/": {
+"d": "2026-12-05",
+"h": "78d3ebd989eb8974"
+},
+"https://aobklab.com/glossary/edc-pos/": {
+"d": "2026-12-05",
+"h": "99d3073b96c83c99"
+},
+"https://aobklab.com/glossary/edge-computing/": {
+"d": "2026-12-05",
+"h": "00046ce0cf40bf98"
+},
+"https://aobklab.com/glossary/ediscovery/": {
+"d": "2026-12-05",
+"h": "8eecaf8f00bbc99f"
+},
+"https://aobklab.com/glossary/edr/": {
+"d": "2026-12-05",
+"h": "1da1afe26f3ab032"
+},
+"https://aobklab.com/glossary/eidas/": {
+"d": "2026-12-05",
+"h": "70a22bfe2b4253e5"
+},
+"https://aobklab.com/glossary/ekyc-audit-trail/": {
+"d": "2026-12-05",
+"h": "ceeb8ef491d9bd9b"
+},
+"https://aobklab.com/glossary/ekyc-journey/": {
+"d": "2026-12-05",
+"h": "5134dd750edc9a73"
+},
+"https://aobklab.com/glossary/ekyc-regulation-th/": {
+"d": "2026-12-05",
+"h": "d89c54c3d04fee9c"
+},
+"https://aobklab.com/glossary/ekyc-vendor/": {
+"d": "2026-12-05",
+"h": "fac9ca319d0e3ff3"
+},
+"https://aobklab.com/glossary/ekyc/": {
+"d": "2026-12-05",
+"h": "e9c90171bd690175"
+},
+"https://aobklab.com/glossary/electric-vehicle/": {
+"d": "2026-12-05",
+"h": "ab0d25e9af6afa73"
+},
+"https://aobklab.com/glossary/electrification/": {
+"d": "2026-12-05",
+"h": "ce09230060133eda"
+},
+"https://aobklab.com/glossary/email-forensics/": {
+"d": "2026-12-05",
+"h": "50f661b9790acb34"
+},
+"https://aobklab.com/glossary/email-header-analysis/": {
+"d": "2026-12-05",
+"h": "fc9dd740aba1b062"
+},
+"https://aobklab.com/glossary/email-security/": {
+"d": "2026-12-05",
+"h": "c788e7ca9d1fd292"
+},
+"https://aobklab.com/glossary/embedded-finance/": {
+"d": "2026-12-05",
+"h": "3568f69955dd39b1"
+},
+"https://aobklab.com/glossary/embedded-insurance/": {
+"d": "2026-12-05",
+"h": "1db34a549e5abde1"
+},
+"https://aobklab.com/glossary/embedded-investing/": {
+"d": "2026-12-05",
+"h": "7c3dfde3956cc2dc"
+},
+"https://aobklab.com/glossary/embedding/": {
+"d": "2026-12-05",
+"h": "e5f167f5e9323c41"
+},
+"https://aobklab.com/glossary/emergency-fund/": {
+"d": "2026-12-05",
+"h": "ab175cd6ed3fae5e"
+},
+"https://aobklab.com/glossary/emission-factor/": {
+"d": "2026-12-05",
+"h": "c89fd81cc3171ebd"
+},
+"https://aobklab.com/glossary/emissions-trading-system/": {
+"d": "2026-12-05",
+"h": "63be6fe6697ccc82"
+},
+"https://aobklab.com/glossary/encryption/": {
+"d": "2026-12-05",
+"h": "940ec3dd8aced23c"
+},
+"https://aobklab.com/glossary/end-to-end-process/": {
+"d": "2026-12-05",
+"h": "09dad3d8c9565a84"
+},
+"https://aobklab.com/glossary/endpoint-devices/": {
+"d": "2026-12-05",
+"h": "81c3a2514c676fe2"
+},
+"https://aobklab.com/glossary/energy-efficiency-tech/": {
+"d": "2026-12-05",
+"h": "4d63efd7135d3f4c"
+},
+"https://aobklab.com/glossary/energy-management-system/": {
+"d": "2026-12-05",
+"h": "f15ed74411375713"
+},
+"https://aobklab.com/glossary/energy-storage/": {
+"d": "2026-12-05",
+"h": "c4688417e541238e"
+},
+"https://aobklab.com/glossary/enhanced-due-diligence/": {
+"d": "2026-12-05",
+"h": "fdf50024c3418ffb"
+},
+"https://aobklab.com/glossary/enterprise-ai-assistant/": {
+"d": "2026-12-05",
+"h": "a72688dbc4d64058"
+},
+"https://aobklab.com/glossary/entity-resolution/": {
+"d": "2026-12-05",
+"h": "0bc64f0747c34cf8"
+},
+"https://aobklab.com/glossary/entry-profile/": {
+"d": "2026-12-05",
+"h": "a35a328e653584b4"
+},
+"https://aobklab.com/glossary/epr/": {
+"d": "2026-12-05",
+"h": "f233fa2ad8811bf3"
+},
+"https://aobklab.com/glossary/equipment-siting/": {
+"d": "2026-12-05",
+"h": "00beddc73c5e3192"
+},
+"https://aobklab.com/glossary/erp/": {
+"d": "2026-12-05",
+"h": "e7921ad7a11c72a8"
+},
+"https://aobklab.com/glossary/error-budget/": {
+"d": "2026-12-05",
+"h": "b2c6db363119816e"
+},
+"https://aobklab.com/glossary/esco/": {
+"d": "2026-12-05",
+"h": "b7e4b474242788b6"
+},
+"https://aobklab.com/glossary/esg-assurance/": {
+"d": "2026-12-05",
+"h": "a40ec066248bffd5"
+},
+"https://aobklab.com/glossary/esg-controversy-monitoring/": {
+"d": "2026-12-05",
+"h": "944ef137df813324"
+},
+"https://aobklab.com/glossary/esg-data-platform/": {
+"d": "2026-12-05",
+"h": "ee50de3a32841875"
+},
+"https://aobklab.com/glossary/esg-investing/": {
+"d": "2026-12-05",
+"h": "9eebfb8d27730a58"
+},
+"https://aobklab.com/glossary/esg-kpi-dashboard/": {
+"d": "2026-12-05",
+"h": "9dcc5c616f688955"
+},
+"https://aobklab.com/glossary/esg-portfolio-screening/": {
+"d": "2026-12-05",
+"h": "8e612eac9b56a192"
+},
+"https://aobklab.com/glossary/esg-rating/": {
+"d": "2026-12-05",
+"h": "7a689bb9cf8059e8"
+},
+"https://aobklab.com/glossary/esg-reporting/": {
+"d": "2026-12-05",
+"h": "506eaf6a9ae863f2"
+},
+"https://aobklab.com/glossary/esg-score-ai/": {
+"d": "2026-12-05",
+"h": "97af53d779e31cad"
+},
+"https://aobklab.com/glossary/esg-strategy/": {
+"d": "2026-12-05",
+"h": "b1c9bc9ff668a748"
+},
+"https://aobklab.com/glossary/esg-tech/": {
+"d": "2026-12-05",
+"h": "0ab13c987e472e3a"
+},
+"https://aobklab.com/glossary/esg/": {
+"d": "2026-12-05",
+"h": "e29f4ea397a4c42e"
+},
+"https://aobklab.com/glossary/estate-planning/": {
+"d": "2026-12-05",
+"h": "2f9e395a3bb0d360"
+},
+"https://aobklab.com/glossary/estimation-29110/": {
+"d": "2026-12-05",
+"h": "5f67e3986c55acdb"
+},
+"https://aobklab.com/glossary/etda/": {
+"d": "2026-12-05",
+"h": "14df30520bcc36c6"
+},
+"https://aobklab.com/glossary/etf/": {
+"d": "2026-12-05",
+"h": "d2c447abdbf15a10"
+},
+"https://aobklab.com/glossary/etl/": {
+"d": "2026-12-05",
+"h": "d98536b080722ef1"
+},
+"https://aobklab.com/glossary/eu-ai-act/": {
+"d": "2026-12-05",
+"h": "ba6dd28a3789ddc9"
+},
+"https://aobklab.com/glossary/eu-taxonomy/": {
+"d": "2026-12-05",
+"h": "a63392b00cff2d57"
+},
+"https://aobklab.com/glossary/eudr/": {
+"d": "2026-12-05",
+"h": "23a3b05b640baf4d"
+},
+"https://aobklab.com/glossary/ev-charging/": {
+"d": "2026-12-05",
+"h": "71c65cccf6f29680"
+},
+"https://aobklab.com/glossary/evals/": {
+"d": "2026-12-05",
+"h": "4bfd3b3a73c9e909"
+},
+"https://aobklab.com/glossary/event-driven-architecture/": {
+"d": "2026-12-05",
+"h": "d23f4858d7361670"
+},
+"https://aobklab.com/glossary/event-driven-review/": {
+"d": "2026-12-05",
+"h": "52a38e69dbac9778"
+},
+"https://aobklab.com/glossary/event-log-analysis/": {
+"d": "2026-12-05",
+"h": "92c435816d8dd364"
+},
+"https://aobklab.com/glossary/event-reporting/": {
+"d": "2026-12-05",
+"h": "47eb9af26161a9d6"
+},
+"https://aobklab.com/glossary/evidence-bag/": {
+"d": "2026-12-05",
+"h": "66e40378eba4a5a9"
+},
+"https://aobklab.com/glossary/evidence-based-policy/": {
+"d": "2026-12-05",
+"h": "c164e0ba9eae4492"
+},
+"https://aobklab.com/glossary/evidence-collection/": {
+"d": "2026-12-05",
+"h": "12d6c7d161a12f4d"
+},
+"https://aobklab.com/glossary/evidence-integrity/": {
+"d": "2026-12-05",
+"h": "4ae4e234c113e01e"
+},
+"https://aobklab.com/glossary/exclusion/": {
+"d": "2026-12-05",
+"h": "37211c2b43907b55"
+},
+"https://aobklab.com/glossary/executive-communication/": {
+"d": "2026-12-05",
+"h": "7a4172a21e7096ea"
+},
+"https://aobklab.com/glossary/executive-presence/": {
+"d": "2026-12-05",
+"h": "1c51e2c150cde7ea"
+},
+"https://aobklab.com/glossary/exit-strategy/": {
+"d": "2026-12-05",
+"h": "86619970da1fceb6"
+},
+"https://aobklab.com/glossary/expense-management/": {
+"d": "2026-12-05",
+"h": "1ed9cf0513effb4d"
+},
+"https://aobklab.com/glossary/expense-ratio/": {
+"d": "2026-12-05",
+"h": "212a9413ab59e9c5"
+},
+"https://aobklab.com/glossary/experiment-design/": {
+"d": "2026-12-05",
+"h": "a49e7f74efa9ecf9"
+},
+"https://aobklab.com/glossary/expert-witness/": {
+"d": "2026-12-05",
+"h": "2f43f2b773b76bff"
+},
+"https://aobklab.com/glossary/explainable-ai/": {
+"d": "2026-12-05",
+"h": "4df5c2b710879102"
+},
+"https://aobklab.com/glossary/explicit-consent/": {
+"d": "2026-12-05",
+"h": "07be25b218159adc"
+},
+"https://aobklab.com/glossary/face-identification/": {
+"d": "2026-12-05",
+"h": "a1e458db8e0dbea5"
+},
+"https://aobklab.com/glossary/face-matching/": {
+"d": "2026-12-05",
+"h": "7514ed25793888af"
+},
+"https://aobklab.com/glossary/fal/": {
+"d": "2026-12-05",
+"h": "f0720bdfd3423dfd"
+},
+"https://aobklab.com/glossary/false-positive-reduction/": {
+"d": "2026-12-05",
+"h": "4a529229fd3c4164"
+},
+"https://aobklab.com/glossary/family-office-tech/": {
+"d": "2026-12-05",
+"h": "b0286c253adeaf12"
+},
+"https://aobklab.com/glossary/faq-bot-line/": {
+"d": "2026-12-05",
+"h": "2100e6830a86b5a1"
+},
+"https://aobklab.com/glossary/far-frr/": {
+"d": "2026-12-05",
+"h": "6c554aa2ad99881d"
+},
+"https://aobklab.com/glossary/faraday-bag/": {
+"d": "2026-12-05",
+"h": "c268bde6a3cc7e7c"
+},
+"https://aobklab.com/glossary/fatf/": {
+"d": "2026-12-05",
+"h": "620f9bc848f319fd"
+},
+"https://aobklab.com/glossary/feature-adoption/": {
+"d": "2026-12-05",
+"h": "2416061417f0677e"
+},
+"https://aobklab.com/glossary/feature-flag/": {
+"d": "2026-12-05",
+"h": "6c8bdf8d306fcdd1"
+},
+"https://aobklab.com/glossary/federated-identity/": {
+"d": "2026-12-05",
+"h": "c2d7d36622e70f64"
+},
+"https://aobklab.com/glossary/feedback-culture/": {
+"d": "2026-12-05",
+"h": "06b78b5f81e672ef"
+},
+"https://aobklab.com/glossary/few-shot-prompting/": {
+"d": "2026-12-05",
+"h": "7e3d7b3c2ac4ce8d"
+},
+"https://aobklab.com/glossary/fido2/": {
+"d": "2026-12-05",
+"h": "58648003925be8ab"
+},
+"https://aobklab.com/glossary/fiduciary-duty/": {
+"d": "2026-12-05",
+"h": "901af8c8adc1ffaa"
+},
+"https://aobklab.com/glossary/file-carving/": {
+"d": "2026-12-05",
+"h": "791ff9c571b798b7"
+},
+"https://aobklab.com/glossary/file-signature/": {
+"d": "2026-12-05",
+"h": "c72e96ef7e718b46"
+},
+"https://aobklab.com/glossary/file-system-forensics/": {
+"d": "2026-12-05",
+"h": "083118f2bf52a616"
+},
+"https://aobklab.com/glossary/fileless-malware/": {
+"d": "2026-12-05",
+"h": "ab0db0fe9057eaa2"
+},
+"https://aobklab.com/glossary/financed-emissions/": {
+"d": "2026-12-05",
+"h": "44c5a567d96ef1d5"
+},
+"https://aobklab.com/glossary/financial-literacy/": {
+"d": "2026-12-05",
+"h": "7ceac8d255ff3470"
+},
+"https://aobklab.com/glossary/financial-planning/": {
+"d": "2026-12-05",
+"h": "55e7868a6894c1df"
+},
+"https://aobklab.com/glossary/fine-tuning/": {
+"d": "2026-12-05",
+"h": "a1871fc956805592"
+},
+"https://aobklab.com/glossary/finops/": {
+"d": "2026-12-05",
+"h": "c08f02f47301dea6"
+},
+"https://aobklab.com/glossary/fintech/": {
+"d": "2026-12-05",
+"h": "42b9c5c239f39628"
+},
+"https://aobklab.com/glossary/firewall/": {
+"d": "2026-12-05",
+"h": "c3289a547f23706f"
+},
+"https://aobklab.com/glossary/first-notice-of-loss/": {
+"d": "2026-12-05",
+"h": "b3ebdb5066c2199c"
+},
+"https://aobklab.com/glossary/first-pass-yield/": {
+"d": "2026-12-05",
+"h": "8bb083883241a87a"
+},
+"https://aobklab.com/glossary/first-principles/": {
+"d": "2026-12-05",
+"h": "04c12d464379cb9a"
+},
+"https://aobklab.com/glossary/fishbone-diagram/": {
+"d": "2026-12-05",
+"h": "6bc65db39209b949"
+},
+"https://aobklab.com/glossary/five-forces/": {
+"d": "2026-12-05",
+"h": "b4c8b688c61c3973"
+},
+"https://aobklab.com/glossary/five-whys/": {
+"d": "2026-12-05",
+"h": "e1495e5f30840deb"
+},
+"https://aobklab.com/glossary/fixed-income/": {
+"d": "2026-12-05",
+"h": "477a025fa2285da3"
+},
+"https://aobklab.com/glossary/fleet-electrification/": {
+"d": "2026-12-05",
+"h": "42538443b002faa4"
+},
+"https://aobklab.com/glossary/flex-message/": {
+"d": "2026-12-05",
+"h": "d612bed305749d63"
+},
+"https://aobklab.com/glossary/forensic-image/": {
+"d": "2026-12-05",
+"h": "1ce87b88d045c46b"
+},
+"https://aobklab.com/glossary/forensic-lab/": {
+"d": "2026-12-05",
+"h": "4d5355c570c57755"
+},
+"https://aobklab.com/glossary/forensic-process/": {
+"d": "2026-12-05",
+"h": "39c36cca638199f6"
+},
+"https://aobklab.com/glossary/forensic-readiness/": {
+"d": "2026-12-05",
+"h": "57bd6ef14a4a1991"
+},
+"https://aobklab.com/glossary/forensic-report/": {
+"d": "2026-12-05",
+"h": "e009905278e615a2"
+},
+"https://aobklab.com/glossary/forensic-suite/": {
+"d": "2026-12-05",
+"h": "404acc89cc3c9f68"
+},
+"https://aobklab.com/glossary/fractional-investing/": {
+"d": "2026-12-05",
+"h": "4ff33f981ddf6134"
+},
+"https://aobklab.com/glossary/fraud-detection/": {
+"d": "2026-12-05",
+"h": "428890f53b7ac676"
+},
+"https://aobklab.com/glossary/freemium/": {
+"d": "2026-12-05",
+"h": "38242a78a78aa403"
+},
+"https://aobklab.com/glossary/friendly-fraud/": {
+"d": "2026-12-05",
+"h": "a03c2a16b524f3b8"
+},
+"https://aobklab.com/glossary/ftix/": {
+"d": "2026-12-05",
+"h": "922e8620798296ba"
+},
+"https://aobklab.com/glossary/full-disk-encryption-forensics/": {
+"d": "2026-12-05",
+"h": "4ddc9aaf2f3326c4"
+},
+"https://aobklab.com/glossary/function-as-a-service/": {
+"d": "2026-12-05",
+"h": "7998592476c66bde"
+},
+"https://aobklab.com/glossary/function-calling/": {
+"d": "2026-12-05",
+"h": "a8629ec38225e16e"
+},
+"https://aobklab.com/glossary/fund-supermarket/": {
+"d": "2026-12-05",
+"h": "dbc3b5401153bffd"
+},
+"https://aobklab.com/glossary/fuzzy-hashing/": {
+"d": "2026-12-05",
+"h": "987120157cdd34f7"
+},
+"https://aobklab.com/glossary/fx-conversion/": {
+"d": "2026-12-05",
+"h": "d349700d66260f7c"
+},
+"https://aobklab.com/glossary/gamification-investing/": {
+"d": "2026-12-05",
+"h": "f8b893124c50674a"
+},
+"https://aobklab.com/glossary/gantt-chart/": {
+"d": "2026-12-05",
+"h": "f750fbd246b042e2"
+},
+"https://aobklab.com/glossary/gap-analysis-27001/": {
+"d": "2026-12-05",
+"h": "45164b9b0adcfa55"
+},
+"https://aobklab.com/glossary/gap-analysis-29110/": {
+"d": "2026-12-05",
+"h": "22834a3d3480963a"
+},
+"https://aobklab.com/glossary/gdpr/": {
+"d": "2026-12-05",
+"h": "766a446baa3671c8"
+},
+"https://aobklab.com/glossary/gemba-walk/": {
+"d": "2026-12-05",
+"h": "9691effdd4dadbe1"
+},
+"https://aobklab.com/glossary/generative-ai/": {
+"d": "2026-12-05",
+"h": "a410ebd6e9dfeeb7"
+},
+"https://aobklab.com/glossary/generic-profile-group/": {
+"d": "2026-12-05",
+"h": "02a639d2a1f5cad2"
+},
+"https://aobklab.com/glossary/ghg-scope/": {
+"d": "2026-12-05",
+"h": "5bdc3d8696988bb4"
+},
+"https://aobklab.com/glossary/git/": {
+"d": "2026-12-05",
+"h": "c34c496a46e739e3"
+},
+"https://aobklab.com/glossary/github-actions/": {
+"d": "2026-12-05",
+"h": "0fe71a988a6f02a7"
+},
+"https://aobklab.com/glossary/gitops/": {
+"d": "2026-12-05",
+"h": "48608154ecc503c8"
+},
+"https://aobklab.com/glossary/global-investing-app/": {
+"d": "2026-12-05",
+"h": "026a9e52c3ca1272"
+},
+"https://aobklab.com/glossary/go-to-market/": {
+"d": "2026-12-05",
+"h": "a98d183cbcfaeefa"
+},
+"https://aobklab.com/glossary/goal-based-investing/": {
+"d": "2026-12-05",
+"h": "d661eb09ce10e9d6"
+},
+"https://aobklab.com/glossary/government-data-exchange/": {
+"d": "2026-12-05",
+"h": "b5f83496ad6325da"
+},
+"https://aobklab.com/glossary/govtech-challenge/": {
+"d": "2026-12-05",
+"h": "2c07021289b281a6"
+},
+"https://aobklab.com/glossary/govtech/": {
+"d": "2026-12-05",
+"h": "8eba36cd122b413f"
+},
+"https://aobklab.com/glossary/gpu/": {
+"d": "2026-12-05",
+"h": "dedcd3a1db33acd8"
+},
+"https://aobklab.com/glossary/graph-analytics/": {
+"d": "2026-12-05",
+"h": "a2fd6b996d3f95f3"
+},
+"https://aobklab.com/glossary/grc-platform/": {
+"d": "2026-12-05",
+"h": "c403944ce7526b24"
+},
+"https://aobklab.com/glossary/green-bond-principles/": {
+"d": "2026-12-05",
+"h": "8b65e03079609b4f"
+},
+"https://aobklab.com/glossary/green-bond/": {
+"d": "2026-12-05",
+"h": "5e362d190cc270cc"
+},
+"https://aobklab.com/glossary/green-building/": {
+"d": "2026-12-05",
+"h": "93344f8bdad1b776"
+},
+"https://aobklab.com/glossary/green-crowdfunding/": {
+"d": "2026-12-05",
+"h": "e4ee9b15761abae4"
+},
+"https://aobklab.com/glossary/green-data-center/": {
+"d": "2026-12-05",
+"h": "b3af3e33b5d6becc"
+},
+"https://aobklab.com/glossary/green-finance-tech/": {
+"d": "2026-12-05",
+"h": "a5c034a8598e4251"
+},
+"https://aobklab.com/glossary/green-finance/": {
+"d": "2026-12-05",
+"h": "2e77383168d21cb2"
+},
+"https://aobklab.com/glossary/green-financing/": {
+"d": "2026-12-05",
+"h": "20e2bc1cc8e16147"
+},
+"https://aobklab.com/glossary/green-fintech-platform/": {
+"d": "2026-12-05",
+"h": "8715887269717423"
+},
+"https://aobklab.com/glossary/green-hydrogen/": {
+"d": "2026-12-05",
+"h": "d509b826db298109"
+},
+"https://aobklab.com/glossary/green-it/": {
+"d": "2026-12-05",
+"h": "7c32e2c6bc127149"
+},
+"https://aobklab.com/glossary/green-loan/": {
+"d": "2026-12-05",
+"h": "9a9dce4e56903e06"
+},
+"https://aobklab.com/glossary/green-taxonomy/": {
+"d": "2026-12-05",
+"h": "ef5ad9e60327f995"
+},
+"https://aobklab.com/glossary/green-technology/": {
+"d": "2026-12-05",
+"h": "e9f1528c13b14b6b"
+},
+"https://aobklab.com/glossary/greenwashing/": {
+"d": "2026-12-05",
+"h": "5f0f9c1b21cca03c"
+},
+"https://aobklab.com/glossary/greeting-message/": {
+"d": "2026-12-05",
+"h": "92094c1c5df41f03"
+},
+"https://aobklab.com/glossary/gri-standards/": {
+"d": "2026-12-05",
+"h": "873a0b3d7c9c7857"
+},
+"https://aobklab.com/glossary/grievance-platform/": {
+"d": "2026-12-05",
+"h": "61dc603601394372"
+},
+"https://aobklab.com/glossary/grounding/": {
+"d": "2026-12-05",
+"h": "88759e3292519d04"
+},
+"https://aobklab.com/glossary/group-insurance/": {
+"d": "2026-12-05",
+"h": "5e9dea67f98fa2a0"
+},
+"https://aobklab.com/glossary/growth-loop/": {
+"d": "2026-12-05",
+"h": "007ce2d2e8dba28b"
+},
+"https://aobklab.com/glossary/growth-mindset/": {
+"d": "2026-12-05",
+"h": "3d76b8a18e1de49f"
+},
+"https://aobklab.com/glossary/guardrails/": {
+"d": "2026-12-05",
+"h": "55b5bf691fbf9e59"
+},
+"https://aobklab.com/glossary/hackathon/": {
+"d": "2026-12-05",
+"h": "45ea5be1c75ad243"
+},
+"https://aobklab.com/glossary/hallucination/": {
+"d": "2026-12-05",
+"h": "55ac010ced421bb4"
+},
+"https://aobklab.com/glossary/handoff/": {
+"d": "2026-12-05",
+"h": "b58976ead55c1c1f"
+},
+"https://aobklab.com/glossary/hash-set/": {
+"d": "2026-12-05",
+"h": "d4840f94f9c73d7f"
+},
+"https://aobklab.com/glossary/hash-value/": {
+"d": "2026-12-05",
+"h": "8704a4a04f03248d"
+},
+"https://aobklab.com/glossary/health-insurance/": {
+"d": "2026-12-05",
+"h": "4e10f45586c03b0b"
+},
+"https://aobklab.com/glossary/heat-pump/": {
+"d": "2026-12-05",
+"h": "fb9ec57e8ec6cbb7"
+},
+"https://aobklab.com/glossary/hedging/": {
+"d": "2026-12-05",
+"h": "4af1efd96bec23a0"
+},
+"https://aobklab.com/glossary/high-availability/": {
+"d": "2026-12-05",
+"h": "aaba456dce3b0a9c"
+},
+"https://aobklab.com/glossary/horizon-scanning/": {
+"d": "2026-12-05",
+"h": "2db8f7c0a7acf2f0"
+},
+"https://aobklab.com/glossary/human-handoff/": {
+"d": "2026-12-05",
+"h": "d228068b66c2a487"
+},
+"https://aobklab.com/glossary/human-in-the-loop/": {
+"d": "2026-12-05",
+"h": "3112898a875181e7"
+},
+"https://aobklab.com/glossary/human-rights-due-diligence/": {
+"d": "2026-12-05",
+"h": "eb607e7359125314"
+},
+"https://aobklab.com/glossary/hvac-optimization/": {
+"d": "2026-12-05",
+"h": "9eab9f88e9b7b106"
+},
+"https://aobklab.com/glossary/hybrid-advisory/": {
+"d": "2026-12-05",
+"h": "c4441a2360dc0304"
+},
+"https://aobklab.com/glossary/hybrid-cloud/": {
+"d": "2026-12-05",
+"h": "27df741452b268e1"
+},
+"https://aobklab.com/glossary/hybrid-search/": {
+"d": "2026-12-05",
+"h": "c7d253e6a2f506d0"
+},
+"https://aobklab.com/glossary/hype-cycle/": {
+"d": "2026-12-05",
+"h": "4d7c1d36c7a3e773"
+},
+"https://aobklab.com/glossary/hyper-personalized-wealth/": {
+"d": "2026-12-05",
+"h": "4fbe8131cf1f00f9"
+},
+"https://aobklab.com/glossary/hypothesis-driven-development/": {
+"d": "2026-12-05",
+"h": "eaf7a3ec87941ed4"
+},
+"https://aobklab.com/glossary/iaas-paas/": {
+"d": "2026-12-05",
+"h": "48f80585ccdb09c3"
+},
+"https://aobklab.com/glossary/iaas/": {
+"d": "2026-12-05",
+"h": "90b598c109051bbb"
+},
+"https://aobklab.com/glossary/ial/": {
+"d": "2026-12-05",
+"h": "aca1e2bdaf60d808"
+},
+"https://aobklab.com/glossary/iam/": {
+"d": "2026-12-05",
+"h": "e8e3582388dd4d5a"
+},
+"https://aobklab.com/glossary/ict-readiness-bc/": {
+"d": "2026-12-05",
+"h": "413bf4166f1a0b00"
+},
+"https://aobklab.com/glossary/ict-supply-chain/": {
+"d": "2026-12-05",
+"h": "3d597163644f4ea3"
+},
+"https://aobklab.com/glossary/identifier-vs-attribute/": {
+"d": "2026-12-05",
+"h": "69a23695ec66711d"
+},
+"https://aobklab.com/glossary/identity-and-access-management/": {
+"d": "2026-12-05",
+"h": "d97b9bbaa613876e"
+},
+"https://aobklab.com/glossary/identity-governance/": {
+"d": "2026-12-05",
+"h": "96a05e1d3a530884"
+},
+"https://aobklab.com/glossary/identity-lifecycle/": {
+"d": "2026-12-05",
+"h": "f2baa0f1fd868571"
+},
+"https://aobklab.com/glossary/identity-management-27001/": {
+"d": "2026-12-05",
+"h": "26e4781acc9ea754"
+},
+"https://aobklab.com/glossary/identity-proofing/": {
+"d": "2026-12-05",
+"h": "9a8b477ac6c1133f"
+},
+"https://aobklab.com/glossary/identity-provider-idp/": {
+"d": "2026-12-05",
+"h": "41277ea9722376d2"
+},
+"https://aobklab.com/glossary/identity-theft/": {
+"d": "2026-12-05",
+"h": "0b00646fea64ccf5"
+},
+"https://aobklab.com/glossary/idp/": {
+"d": "2026-12-05",
+"h": "f9683340d7f6ea5a"
+},
+"https://aobklab.com/glossary/ifrs-17/": {
+"d": "2026-12-05",
+"h": "d998bc5ca582e6b2"
+},
+"https://aobklab.com/glossary/image-metadata/": {
+"d": "2026-12-05",
+"h": "80f9e795821bb07b"
+},
+"https://aobklab.com/glossary/impact-evaluation/": {
+"d": "2026-12-05",
+"h": "5d828093b05de9be"
+},
+"https://aobklab.com/glossary/impact-reporting/": {
+"d": "2026-12-05",
+"h": "e620b69936cf74cc"
+},
+"https://aobklab.com/glossary/implementation-science/": {
+"d": "2026-12-05",
+"h": "b9607b8bcf77f3ea"
+},
+"https://aobklab.com/glossary/improvement-clause-10/": {
+"d": "2026-12-05",
+"h": "c31e00439d310d31"
+},
+"https://aobklab.com/glossary/incident-management-planning/": {
+"d": "2026-12-05",
+"h": "a8099cb9855e1f07"
+},
+"https://aobklab.com/glossary/incident-management/": {
+"d": "2026-12-05",
+"h": "491f11b923174ea6"
+},
+"https://aobklab.com/glossary/incident-reporting/": {
+"d": "2026-12-05",
+"h": "35d8c8ef6fbc468c"
+},
+"https://aobklab.com/glossary/incident-response/": {
+"d": "2026-12-05",
+"h": "bab3786541522125"
+},
+"https://aobklab.com/glossary/index-fund/": {
+"d": "2026-12-05",
+"h": "ef7fb2949cc6e92a"
+},
+"https://aobklab.com/glossary/industrial-symbiosis/": {
+"d": "2026-12-05",
+"h": "211272de769d6037"
+},
+"https://aobklab.com/glossary/inference/": {
+"d": "2026-12-05",
+"h": "0bbfd8b7c871f66f"
+},
+"https://aobklab.com/glossary/inflation-risk/": {
+"d": "2026-12-05",
+"h": "5115402a65d88eec"
+},
+"https://aobklab.com/glossary/information-asset/": {
+"d": "2026-12-05",
+"h": "bfdfab1a0e28ec12"
+},
+"https://aobklab.com/glossary/information-classification/": {
+"d": "2026-12-05",
+"h": "9500e2fe7f2c5b7f"
+},
+"https://aobklab.com/glossary/information-deletion/": {
+"d": "2026-12-05",
+"h": "2e7b0a30ba082ab0"
+},
+"https://aobklab.com/glossary/information-security-event/": {
+"d": "2026-12-05",
+"h": "40108c995cdcd968"
+},
+"https://aobklab.com/glossary/information-security-in-projects/": {
+"d": "2026-12-05",
+"h": "16359c49934c435f"
+},
+"https://aobklab.com/glossary/information-security-incident/": {
+"d": "2026-12-05",
+"h": "61d0e88f00f69c30"
+},
+"https://aobklab.com/glossary/information-security-policy/": {
+"d": "2026-12-05",
+"h": "74cafd057b41b943"
+},
+"https://aobklab.com/glossary/information-transfer/": {
+"d": "2026-12-05",
+"h": "18ec310f9fde9f1f"
+},
+"https://aobklab.com/glossary/infrastructure-as-code/": {
+"d": "2026-12-05",
+"h": "d95091fee4092734"
+},
+"https://aobklab.com/glossary/injection-attack/": {
+"d": "2026-12-05",
+"h": "91acce971bf9416a"
+},
+"https://aobklab.com/glossary/innovation-district/": {
+"d": "2026-12-05",
+"h": "cade5a847721595b"
+},
+"https://aobklab.com/glossary/innovation-ecosystem/": {
+"d": "2026-12-05",
+"h": "b8476845a3ccd867"
+},
+"https://aobklab.com/glossary/innovation-management/": {
+"d": "2026-12-05",
+"h": "df72b5f45611697d"
+},
+"https://aobklab.com/glossary/innovation-policy/": {
+"d": "2026-12-05",
+"h": "0d89c35dbe7628e1"
+},
+"https://aobklab.com/glossary/innovation-procurement/": {
+"d": "2026-12-05",
+"h": "cba48dc6aa4a7038"
+},
+"https://aobklab.com/glossary/input-output-product/": {
+"d": "2026-12-05",
+"h": "ad24a969ce5a3109"
+},
+"https://aobklab.com/glossary/insider-investigation/": {
+"d": "2026-12-05",
+"h": "2aafe8627600bef7"
+},
+"https://aobklab.com/glossary/instant-payment/": {
+"d": "2026-12-05",
+"h": "a26cd24feef6b843"
+},
+"https://aobklab.com/glossary/instruction-tuning/": {
+"d": "2026-12-05",
+"h": "b3dae69ed6ca1906"
+},
+"https://aobklab.com/glossary/insurance-agent/": {
+"d": "2026-12-05",
+"h": "0c224f0aba5437fd"
+},
+"https://aobklab.com/glossary/insurance-broker/": {
+"d": "2026-12-05",
+"h": "282603c32c480773"
+},
+"https://aobklab.com/glossary/insurance-fraud/": {
+"d": "2026-12-05",
+"h": "1872b7f959eb56f3"
+},
+"https://aobklab.com/glossary/insurance-literacy/": {
+"d": "2026-12-05",
+"h": "f4f58615ff07be76"
+},
+"https://aobklab.com/glossary/insurtech/": {
+"d": "2026-12-05",
+"h": "d949ec190e57dd46"
+},
+"https://aobklab.com/glossary/integration-and-tests/": {
+"d": "2026-12-05",
+"h": "60065d58647dcf6e"
+},
+"https://aobklab.com/glossary/integrity/": {
+"d": "2026-12-05",
+"h": "113bb2ab20c803bc"
+},
+"https://aobklab.com/glossary/intelligent-automation/": {
+"d": "2026-12-05",
+"h": "d2d293a554c1c635"
+},
+"https://aobklab.com/glossary/interchange-fee/": {
+"d": "2026-12-05",
+"h": "d799b0022c866772"
+},
+"https://aobklab.com/glossary/interested-parties/": {
+"d": "2026-12-05",
+"h": "e07ba3215ecd65f1"
+},
+"https://aobklab.com/glossary/intermediate-profile/": {
+"d": "2026-12-05",
+"h": "4a60532f706f29bb"
+},
+"https://aobklab.com/glossary/internal-audit-29110/": {
+"d": "2026-12-05",
+"h": "868dabc54b341f6f"
+},
+"https://aobklab.com/glossary/internal-audit/": {
+"d": "2026-12-05",
+"h": "62418012f9ab3cdb"
+},
+"https://aobklab.com/glossary/internal-carbon-price/": {
+"d": "2026-12-05",
+"h": "8d8458437546aac2"
+},
+"https://aobklab.com/glossary/internal-product/": {
+"d": "2026-12-05",
+"h": "9379ae072281ea27"
+},
+"https://aobklab.com/glossary/intrapreneurship/": {
+"d": "2026-12-05",
+"h": "5422076ac1a96e37"
+},
+"https://aobklab.com/glossary/investment-scam/": {
+"d": "2026-12-05",
+"h": "12d67cc69eb2d5f4"
+},
+"https://aobklab.com/glossary/investment-token/": {
+"d": "2026-12-05",
+"h": "c2993f928775053d"
+},
+"https://aobklab.com/glossary/investor-education-tech/": {
+"d": "2026-12-05",
+"h": "22f32bdb643137cb"
+},
+"https://aobklab.com/glossary/ioc/": {
+"d": "2026-12-05",
+"h": "a410d81eaab0a536"
+},
+"https://aobklab.com/glossary/iot-forensics/": {
+"d": "2026-12-05",
+"h": "5510363a99ce8e39"
+},
+"https://aobklab.com/glossary/iot/": {
+"d": "2026-12-05",
+"h": "b917d2c05f5fe7a0"
+},
+"https://aobklab.com/glossary/ip-attribution/": {
+"d": "2026-12-05",
+"h": "8fd7436a7b55f189"
+},
+"https://aobklab.com/glossary/ir-retainer/": {
+"d": "2026-12-05",
+"h": "5e05fe45b3794dce"
+},
+"https://aobklab.com/glossary/isms-scope/": {
+"d": "2026-12-05",
+"h": "dd7303651e6e6b05"
+},
+"https://aobklab.com/glossary/isms/": {
+"d": "2026-12-05",
+"h": "a069442a9aa8f7d4"
+},
+"https://aobklab.com/glossary/iso-12207/": {
+"d": "2026-12-05",
+"h": "5c9e5db1a65bca2a"
+},
+"https://aobklab.com/glossary/iso-14064/": {
+"d": "2026-12-05",
+"h": "c2ce4f4c1ee86ab9"
+},
+"https://aobklab.com/glossary/iso-15288/": {
+"d": "2026-12-05",
+"h": "36fedf31aa4c69e3"
+},
+"https://aobklab.com/glossary/iso-15289/": {
+"d": "2026-12-05",
+"h": "9c9095a1f00ee2ad"
+},
+"https://aobklab.com/glossary/iso-20022/": {
+"d": "2026-12-05",
+"h": "8c6039888abad581"
+},
+"https://aobklab.com/glossary/iso-27001-2022/": {
+"d": "2026-12-05",
+"h": "c23e3e923fc684e2"
+},
+"https://aobklab.com/glossary/iso-27001/": {
+"d": "2026-12-05",
+"h": "21fb0de3d8513698"
+},
+"https://aobklab.com/glossary/iso-27002/": {
+"d": "2026-12-05",
+"h": "2ce103d3e0cce2ba"
+},
+"https://aobklab.com/glossary/iso-27017-27018/": {
+"d": "2026-12-05",
+"h": "05d1569bab39b71d"
+},
+"https://aobklab.com/glossary/iso-27037/": {
+"d": "2026-12-05",
+"h": "ddd9566de6b82dd5"
+},
+"https://aobklab.com/glossary/iso-27043/": {
+"d": "2026-12-05",
+"h": "0714c4b3033298a0"
+},
+"https://aobklab.com/glossary/iso-27701/": {
+"d": "2026-12-05",
+"h": "b51e2b2f42c1228d"
+},
+"https://aobklab.com/glossary/iso-29110/": {
+"d": "2026-12-05",
+"h": "aa7c590de43dacca"
+},
+"https://aobklab.com/glossary/iso-42001/": {
+"d": "2026-12-05",
+"h": "476973c151c21a98"
+},
+"https://aobklab.com/glossary/iso-50001/": {
+"d": "2026-12-05",
+"h": "bfd414441bfae0a9"
+},
+"https://aobklab.com/glossary/iso-9001-vs-29110/": {
+"d": "2026-12-05",
+"h": "56a54e9385835879"
+},
+"https://aobklab.com/glossary/iso-iec-29110/": {
+"d": "2026-12-05",
+"h": "15487bdfb57b1bf9"
+},
+"https://aobklab.com/glossary/iso29110-part-1/": {
+"d": "2026-12-05",
+"h": "5bcbd56d0db81e54"
+},
+"https://aobklab.com/glossary/iso29110-part-2/": {
+"d": "2026-12-05",
+"h": "3d43598644c96a39"
+},
+"https://aobklab.com/glossary/iso29110-part-3/": {
+"d": "2026-12-05",
+"h": "7bd4401911cbc62c"
+},
+"https://aobklab.com/glossary/iso29110-part-4/": {
+"d": "2026-12-05",
+"h": "2ba0d2c077bc189a"
+},
+"https://aobklab.com/glossary/iso29110-part-5/": {
+"d": "2026-12-05",
+"h": "02e3ca1b4138646f"
+},
+"https://aobklab.com/glossary/issb/": {
+"d": "2026-12-05",
+"h": "240fc8a217830398"
+},
+"https://aobklab.com/glossary/issuer/": {
+"d": "2026-12-05",
+"h": "153b380acc8357b5"
+},
+"https://aobklab.com/glossary/it-governance/": {
+"d": "2026-12-05",
+"h": "dca6240819a4f4cc"
+},
+"https://aobklab.com/glossary/itil/": {
+"d": "2026-12-05",
+"h": "8ef1ded25cc17c9c"
+},
+"https://aobklab.com/glossary/jailbreak/": {
+"d": "2026-12-05",
+"h": "e8d24b52b93b60be"
+},
+"https://aobklab.com/glossary/jobs-to-be-done/": {
+"d": "2026-12-05",
+"h": "928127f9ed05e89d"
+},
+"https://aobklab.com/glossary/joiner-mover-leaver/": {
+"d": "2026-12-05",
+"h": "578dc2870ce2fdcf"
+},
+"https://aobklab.com/glossary/joint-controller/": {
+"d": "2026-12-05",
+"h": "6d1561bc9d0da302"
+},
+"https://aobklab.com/glossary/jwt/": {
+"d": "2026-12-05",
+"h": "c0917440eb5794c8"
+},
+"https://aobklab.com/glossary/kaizen/": {
+"d": "2026-12-05",
+"h": "03aad2123c4f7615"
+},
+"https://aobklab.com/glossary/kanban/": {
+"d": "2026-12-05",
+"h": "33113edfda05ff7b"
+},
+"https://aobklab.com/glossary/kano-model/": {
+"d": "2026-12-05",
+"h": "f8550b95d18b1980"
+},
+"https://aobklab.com/glossary/kape/": {
+"d": "2026-12-05",
+"h": "26620d87259d9f0e"
+},
+"https://aobklab.com/glossary/key-account-management/": {
+"d": "2026-12-05",
+"h": "adea9c33b245c549"
+},
+"https://aobklab.com/glossary/keyword-search/": {
+"d": "2026-12-05",
+"h": "1d45298f53a06233"
+},
+"https://aobklab.com/glossary/know-your-business/": {
+"d": "2026-12-05",
+"h": "0eca659c492177eb"
+},
+"https://aobklab.com/glossary/know-your-customer/": {
+"d": "2026-12-05",
+"h": "1e8647d03dc84ceb"
+},
+"https://aobklab.com/glossary/knowledge-cutoff/": {
+"d": "2026-12-05",
+"h": "d4485606786f53e0"
+},
+"https://aobklab.com/glossary/knowledge-graph/": {
+"d": "2026-12-05",
+"h": "cef3026ddf24159a"
+},
+"https://aobklab.com/glossary/knowledge-management/": {
+"d": "2026-12-05",
+"h": "f8b568ca4c6ef3a9"
+},
+"https://aobklab.com/glossary/kpi-spt/": {
+"d": "2026-12-05",
+"h": "2e213cc68bffb92c"
+},
+"https://aobklab.com/glossary/kpi/": {
+"d": "2026-12-05",
+"h": "df63aa12cb4d4d96"
+},
+"https://aobklab.com/glossary/kubernetes/": {
+"d": "2026-12-05",
+"h": "f5b539dcb451c54a"
+},
+"https://aobklab.com/glossary/kyb/": {
+"d": "2026-12-05",
+"h": "e07e617bbe62336b"
+},
+"https://aobklab.com/glossary/kyc-aml/": {
+"d": "2026-12-05",
+"h": "228a177b9f0381b5"
+},
+"https://aobklab.com/glossary/latency-ttft/": {
+"d": "2026-12-05",
+"h": "241e784fa5602fb0"
+},
+"https://aobklab.com/glossary/lateral-movement/": {
+"d": "2026-12-05",
+"h": "649561be97a70daf"
+},
+"https://aobklab.com/glossary/lawful-basis/": {
+"d": "2026-12-05",
+"h": "003af5296be328ea"
+},
+"https://aobklab.com/glossary/lead-auditor-27001/": {
+"d": "2026-12-05",
+"h": "e20337626b9a4ce1"
+},
+"https://aobklab.com/glossary/lead/": {
+"d": "2026-12-05",
+"h": "bd83ecf0336ecddb"
+},
+"https://aobklab.com/glossary/leadership-27001/": {
+"d": "2026-12-05",
+"h": "40bd3ab1caa51cce"
+},
+"https://aobklab.com/glossary/lean-canvas/": {
+"d": "2026-12-05",
+"h": "77ee3d9b5be5844a"
+},
+"https://aobklab.com/glossary/lean-six-sigma/": {
+"d": "2026-12-05",
+"h": "b78fd6f6534da71f"
+},
+"https://aobklab.com/glossary/lean-software-development/": {
+"d": "2026-12-05",
+"h": "f99ad6c66a524d38"
+},
+"https://aobklab.com/glossary/lean-startup/": {
+"d": "2026-12-05",
+"h": "26ed14d2cb30648c"
+},
+"https://aobklab.com/glossary/lean/": {
+"d": "2026-12-05",
+"h": "72815b799afc9ded"
+},
+"https://aobklab.com/glossary/learning-organization/": {
+"d": "2026-12-05",
+"h": "09927ca1cef9caf9"
+},
+"https://aobklab.com/glossary/least-privilege/": {
+"d": "2026-12-05",
+"h": "90640d1b36a4e9a6"
+},
+"https://aobklab.com/glossary/legacy-modernization/": {
+"d": "2026-12-05",
+"h": "dd937e0d9b58777d"
+},
+"https://aobklab.com/glossary/legacy-system/": {
+"d": "2026-12-05",
+"h": "c8a5f4e721cd9cde"
+},
+"https://aobklab.com/glossary/legal-hold/": {
+"d": "2026-12-05",
+"h": "9615abe876491c80"
+},
+"https://aobklab.com/glossary/legal-obligation-basis/": {
+"d": "2026-12-05",
+"h": "149fe5a2163dcd11"
+},
+"https://aobklab.com/glossary/legal-requirements-27001/": {
+"d": "2026-12-05",
+"h": "eb7ae214a4e19add"
+},
+"https://aobklab.com/glossary/legitimate-interest/": {
+"d": "2026-12-05",
+"h": "c36135faea0b5acf"
+},
+"https://aobklab.com/glossary/lessons-from-incidents/": {
+"d": "2026-12-05",
+"h": "693b1ce5bdcf3d0e"
+},
+"https://aobklab.com/glossary/life-cycle-assessment/": {
+"d": "2026-12-05",
+"h": "1683c7f581e4dbcb"
+},
+"https://aobklab.com/glossary/life-event-services/": {
+"d": "2026-12-05",
+"h": "a8330535b2152b10"
+},
+"https://aobklab.com/glossary/life-insurance-planning/": {
+"d": "2026-12-05",
+"h": "19a7665b4f4d71dc"
+},
+"https://aobklab.com/glossary/lifecycle-profile/": {
+"d": "2026-12-05",
+"h": "4a5c294ed260bf71"
+},
+"https://aobklab.com/glossary/liff/": {
+"d": "2026-12-05",
+"h": "ba4a8ceab3c05a74"
+},
+"https://aobklab.com/glossary/line-ads-platform/": {
+"d": "2026-12-05",
+"h": "728d8a2e00ae921a"
+},
+"https://aobklab.com/glossary/line-coach/": {
+"d": "2026-12-05",
+"h": "9a33caed63ab836f"
+},
+"https://aobklab.com/glossary/line-crm-integration/": {
+"d": "2026-12-05",
+"h": "3e5ccf4e5f379112"
+},
+"https://aobklab.com/glossary/line-customer-journey/": {
+"d": "2026-12-05",
+"h": "29c9840e2af3a395"
+},
+"https://aobklab.com/glossary/line-insights/": {
+"d": "2026-12-05",
+"h": "7ccd036bcb5b6835"
+},
+"https://aobklab.com/glossary/line-kpi/": {
+"d": "2026-12-05",
+"h": "acea87707ababca7"
+},
+"https://aobklab.com/glossary/line-login/": {
+"d": "2026-12-05",
+"h": "b1a0e15b2a7315a9"
+},
+"https://aobklab.com/glossary/line-mini-app/": {
+"d": "2026-12-05",
+"h": "5a15aad6f8a44070"
+},
+"https://aobklab.com/glossary/line-myshop/": {
+"d": "2026-12-05",
+"h": "04af4c63da5da256"
+},
+"https://aobklab.com/glossary/line-notify-sunset/": {
+"d": "2026-12-05",
+"h": "5c5522d00beea2f7"
+},
+"https://aobklab.com/glossary/line-oa-manager/": {
+"d": "2026-12-05",
+"h": "97bc157ebfa52d2b"
+},
+"https://aobklab.com/glossary/line-oa-plan/": {
+"d": "2026-12-05",
+"h": "950cbb000d44e3d8"
+},
+"https://aobklab.com/glossary/line-oa/": {
+"d": "2026-12-05",
+"h": "0df61acf756ba654"
+},
+"https://aobklab.com/glossary/line-pos-integration/": {
+"d": "2026-12-05",
+"h": "efb55cb3ee15c8f4"
+},
+"https://aobklab.com/glossary/line-provider/": {
+"d": "2026-12-05",
+"h": "3b4ff17f3f0e263c"
+},
+"https://aobklab.com/glossary/line-use-case-canvas/": {
+"d": "2026-12-05",
+"h": "09c05475147d1258"
+},
+"https://aobklab.com/glossary/line-user-id/": {
+"d": "2026-12-05",
+"h": "92125a505dbc0f08"
+},
+"https://aobklab.com/glossary/liquidity/": {
+"d": "2026-12-05",
+"h": "5693d61385aa3c5e"
+},
+"https://aobklab.com/glossary/live-vs-dead-acquisition/": {
+"d": "2026-12-05",
+"h": "17e068e4530c97b3"
+},
+"https://aobklab.com/glossary/liveness-detection/": {
+"d": "2026-12-05",
+"h": "16b8d870f0779020"
+},
+"https://aobklab.com/glossary/living-lab/": {
+"d": "2026-12-05",
+"h": "41b65fc5f9e31202"
+},
+"https://aobklab.com/glossary/living-off-the-land/": {
+"d": "2026-12-05",
+"h": "a0ab6328ce8e89d0"
+},
+"https://aobklab.com/glossary/llm-as-judge/": {
+"d": "2026-12-05",
+"h": "e060fed58fef47f9"
+},
+"https://aobklab.com/glossary/llm/": {
+"d": "2026-12-05",
+"h": "7da085561a2ead20"
+},
+"https://aobklab.com/glossary/lnk-jumplist/": {
+"d": "2026-12-05",
+"h": "990785b97579afea"
+},
+"https://aobklab.com/glossary/load-balancer/": {
+"d": "2026-12-05",
+"h": "06b00a3cafe02ba1"
+},
+"https://aobklab.com/glossary/log-management/": {
+"d": "2026-12-05",
+"h": "0a2ec5b60de0d187"
+},
+"https://aobklab.com/glossary/log-retention-forensics/": {
+"d": "2026-12-05",
+"h": "781522d6f758c6f0"
+},
+"https://aobklab.com/glossary/logging-27001/": {
+"d": "2026-12-05",
+"h": "288005de813de7c4"
+},
+"https://aobklab.com/glossary/logic-model/": {
+"d": "2026-12-05",
+"h": "ce1db667c74dee38"
+},
+"https://aobklab.com/glossary/lora/": {
+"d": "2026-12-05",
+"h": "c578ae0b96c4e101"
+},
+"https://aobklab.com/glossary/loss-ratio/": {
+"d": "2026-12-05",
+"h": "7aae8b231d49ce8e"
+},
+"https://aobklab.com/glossary/low-carbon-rice/": {
+"d": "2026-12-05",
+"h": "97d6dcee2308416a"
+},
+"https://aobklab.com/glossary/low-ceremony/": {
+"d": "2026-12-05",
+"h": "1f2b29483e2b8efc"
+},
+"https://aobklab.com/glossary/low-code/": {
+"d": "2026-12-05",
+"h": "0d9f1654d67519e1"
+},
+"https://aobklab.com/glossary/loyalty-program/": {
+"d": "2026-12-05",
+"h": "554e496672b4dc2b"
+},
+"https://aobklab.com/glossary/ltv-cac-ratio/": {
+"d": "2026-12-05",
+"h": "b0e232d6866272c7"
+},
+"https://aobklab.com/glossary/m365-audit-log/": {
+"d": "2026-12-05",
+"h": "5c4f4f2752494914"
+},
+"https://aobklab.com/glossary/macc/": {
+"d": "2026-12-05",
+"h": "949f710b244ac7ab"
+},
+"https://aobklab.com/glossary/machine-learning/": {
+"d": "2026-12-05",
+"h": "7fe9e95b5aadf67e"
+},
+"https://aobklab.com/glossary/machine-readable-regulation/": {
+"d": "2026-12-05",
+"h": "1cd8ccd0cdb59d6a"
+},
+"https://aobklab.com/glossary/maintenance-documentation/": {
+"d": "2026-12-05",
+"h": "7a1bb2acca4808c9"
+},
+"https://aobklab.com/glossary/malware-analysis/": {
+"d": "2026-12-05",
+"h": "7ebe0fdbfcc095a9"
+},
+"https://aobklab.com/glossary/malware-protection/": {
+"d": "2026-12-05",
+"h": "74bc736765ad01ea"
+},
+"https://aobklab.com/glossary/malware-sandbox/": {
+"d": "2026-12-05",
+"h": "814288d1c56ea5c9"
+},
+"https://aobklab.com/glossary/managed-database/": {
+"d": "2026-12-05",
+"h": "164bcfb1fdd9635f"
+},
+"https://aobklab.com/glossary/management-review/": {
+"d": "2026-12-05",
+"h": "37e3f6e1f563e886"
+},
+"https://aobklab.com/glossary/manual-review/": {
+"d": "2026-12-05",
+"h": "7f76d152b87e7790"
+},
+"https://aobklab.com/glossary/market-data-api/": {
+"d": "2026-12-05",
+"h": "6b0cd2b19bb5b925"
+},
+"https://aobklab.com/glossary/marketing-automation/": {
+"d": "2026-12-05",
+"h": "3901b6f9fa5420f4"
+},
+"https://aobklab.com/glossary/master-data-management/": {
+"d": "2026-12-05",
+"h": "d1b1279d0a625577"
+},
+"https://aobklab.com/glossary/matching-threshold/": {
+"d": "2026-12-05",
+"h": "b5d6e7ac417f859c"
+},
+"https://aobklab.com/glossary/materiality-assessment/": {
+"d": "2026-12-05",
+"h": "99e371565e004fb9"
+},
+"https://aobklab.com/glossary/mcp/": {
+"d": "2026-12-05",
+"h": "9117565aa3e59a87"
+},
+"https://aobklab.com/glossary/mdr-security/": {
+"d": "2026-12-05",
+"h": "e454d6818b6e74e1"
+},
+"https://aobklab.com/glossary/mdr/": {
+"d": "2026-12-05",
+"h": "abca42d5e84adae3"
+},
+"https://aobklab.com/glossary/mece/": {
+"d": "2026-12-05",
+"h": "f103730da6a05664"
+},
+"https://aobklab.com/glossary/meeting-record/": {
+"d": "2026-12-05",
+"h": "76a6ff8272b17d34"
+},
+"https://aobklab.com/glossary/megatrends/": {
+"d": "2026-12-05",
+"h": "7d5b4cbb65615728"
+},
+"https://aobklab.com/glossary/membership-card-line/": {
+"d": "2026-12-05",
+"h": "6803607454383583"
+},
+"https://aobklab.com/glossary/memory-acquisition/": {
+"d": "2026-12-05",
+"h": "68629827655c320e"
+},
+"https://aobklab.com/glossary/memory-forensics/": {
+"d": "2026-12-05",
+"h": "7f5f107d7535317a"
+},
+"https://aobklab.com/glossary/merchant-acquiring/": {
+"d": "2026-12-05",
+"h": "cf2bc32bd9fab79e"
+},
+"https://aobklab.com/glossary/merchant-onboarding-kyb/": {
+"d": "2026-12-05",
+"h": "25e46741179ea958"
+},
+"https://aobklab.com/glossary/message-cost-optimization/": {
+"d": "2026-12-05",
+"h": "9da3b16e08cae1b0"
+},
+"https://aobklab.com/glossary/message-queue/": {
+"d": "2026-12-05",
+"h": "78ca62085da50995"
+},
+"https://aobklab.com/glossary/messaging-api/": {
+"d": "2026-12-05",
+"h": "835999dc03492a46"
+},
+"https://aobklab.com/glossary/mfa/": {
+"d": "2026-12-05",
+"h": "5cbf91681a4b7d17"
+},
+"https://aobklab.com/glossary/mft-analysis/": {
+"d": "2026-12-05",
+"h": "542fa752a26b74f0"
+},
+"https://aobklab.com/glossary/micro-investing/": {
+"d": "2026-12-05",
+"h": "67da825ad7e05dcb"
+},
+"https://aobklab.com/glossary/microinsurance/": {
+"d": "2026-12-05",
+"h": "7ae02a26b6a57a4e"
+},
+"https://aobklab.com/glossary/microservices/": {
+"d": "2026-12-05",
+"h": "fc72e2f0dcbdbbfe"
+},
+"https://aobklab.com/glossary/milestone/": {
+"d": "2026-12-05",
+"h": "7566372020f3f1b4"
+},
+"https://aobklab.com/glossary/minor-consent/": {
+"d": "2026-12-05",
+"h": "e6588f4fe6116e7b"
+},
+"https://aobklab.com/glossary/mission-oriented-policy/": {
+"d": "2026-12-05",
+"h": "e38c5d99f0dc5895"
+},
+"https://aobklab.com/glossary/mitre-attack/": {
+"d": "2026-12-05",
+"h": "289722030d32a236"
+},
+"https://aobklab.com/glossary/mlops/": {
+"d": "2026-12-05",
+"h": "dc335ee45ba4d435"
+},
+"https://aobklab.com/glossary/mobile-driving-licence/": {
+"d": "2026-12-05",
+"h": "8048a4fa40bf0a4a"
+},
+"https://aobklab.com/glossary/mobile-extraction-levels/": {
+"d": "2026-12-05",
+"h": "741170bb1cfec677"
+},
+"https://aobklab.com/glossary/mobile-forensics/": {
+"d": "2026-12-05",
+"h": "edd90e302ae6cd0f"
+},
+"https://aobklab.com/glossary/mobile-wallet/": {
+"d": "2026-12-05",
+"h": "0e8ac16c442d43eb"
+},
+"https://aobklab.com/glossary/model-card/": {
+"d": "2026-12-05",
+"h": "e03ca5487821f060"
+},
+"https://aobklab.com/glossary/model-drift/": {
+"d": "2026-12-05",
+"h": "109c2693e4858781"
+},
+"https://aobklab.com/glossary/model-portfolio/": {
+"d": "2026-12-05",
+"h": "b0c2d516160539bf"
+},
+"https://aobklab.com/glossary/model-risk-management/": {
+"d": "2026-12-05",
+"h": "4668ca1ec7687139"
+},
+"https://aobklab.com/glossary/model-routing/": {
+"d": "2026-12-05",
+"h": "7e25adf8e6564cf1"
+},
+"https://aobklab.com/glossary/model-selection/": {
+"d": "2026-12-05",
+"h": "507e2b6e1b21c65a"
+},
+"https://aobklab.com/glossary/model-validation/": {
+"d": "2026-12-05",
+"h": "beef02886121d745"
+},
+"https://aobklab.com/glossary/monitoring-activities/": {
+"d": "2026-12-05",
+"h": "6115c9cc54f92085"
+},
+"https://aobklab.com/glossary/monitoring-alerting/": {
+"d": "2026-12-05",
+"h": "e38c45648f756036"
+},
+"https://aobklab.com/glossary/monolith/": {
+"d": "2026-12-05",
+"h": "758885482a2b21b4"
+},
+"https://aobklab.com/glossary/monte-carlo-planning/": {
+"d": "2026-12-05",
+"h": "fd429d6c165dda7a"
+},
+"https://aobklab.com/glossary/moonshot/": {
+"d": "2026-12-05",
+"h": "23549a7aed1a534e"
+},
+"https://aobklab.com/glossary/moscow/": {
+"d": "2026-12-05",
+"h": "9642ce47cb74194b"
+},
+"https://aobklab.com/glossary/motor-insurance/": {
+"d": "2026-12-05",
+"h": "f2ab58d594a8965a"
+},
+"https://aobklab.com/glossary/mrv/": {
+"d": "2026-12-05",
+"h": "ee9e153f4011c59e"
+},
+"https://aobklab.com/glossary/mttr/": {
+"d": "2026-12-05",
+"h": "ab6a75eac3cb12bd"
+},
+"https://aobklab.com/glossary/mule-account/": {
+"d": "2026-12-05",
+"h": "4953bcd8fb8fcbe9"
+},
+"https://aobklab.com/glossary/multi-agent-system/": {
+"d": "2026-12-05",
+"h": "6e197f6ac5af4111"
+},
+"https://aobklab.com/glossary/multi-cloud/": {
+"d": "2026-12-05",
+"h": "83ec0a8bd8863fb4"
+},
+"https://aobklab.com/glossary/multimodal-ai/": {
+"d": "2026-12-05",
+"h": "ccfed4e53dc01728"
+},
+"https://aobklab.com/glossary/multimodal-input/": {
+"d": "2026-12-05",
+"h": "73c1457a07f9a013"
+},
+"https://aobklab.com/glossary/mutual-fund/": {
+"d": "2026-12-05",
+"h": "52e511ea6848cec1"
+},
+"https://aobklab.com/glossary/mvp/": {
+"d": "2026-12-05",
+"h": "c0091002ba0cc295"
+},
+"https://aobklab.com/glossary/name-matching/": {
+"d": "2026-12-05",
+"h": "431ab5d33e225237"
+},
+"https://aobklab.com/glossary/nano-finance/": {
+"d": "2026-12-05",
+"h": "24635535fc0a1640"
+},
+"https://aobklab.com/glossary/narrowcast/": {
+"d": "2026-12-05",
+"h": "656de2d73e0910e7"
+},
+"https://aobklab.com/glossary/national-innovation-system/": {
+"d": "2026-12-05",
+"h": "30e71dac641dc2c9"
+},
+"https://aobklab.com/glossary/ndid/": {
+"d": "2026-12-05",
+"h": "1feb24e32788641e"
+},
+"https://aobklab.com/glossary/net-metering/": {
+"d": "2026-12-05",
+"h": "10896575b8c938e4"
+},
+"https://aobklab.com/glossary/net-revenue-retention/": {
+"d": "2026-12-05",
+"h": "1f00cfcd08e4bd1c"
+},
+"https://aobklab.com/glossary/net-worth-tracker/": {
+"d": "2026-12-05",
+"h": "e4e9da06bf6bc2a6"
+},
+"https://aobklab.com/glossary/net-zero-banking/": {
+"d": "2026-12-05",
+"h": "9e63cbbe0f27b130"
+},
+"https://aobklab.com/glossary/net-zero-target/": {
+"d": "2026-12-05",
+"h": "8aab3a6b64141dca"
+},
+"https://aobklab.com/glossary/netflow/": {
+"d": "2026-12-05",
+"h": "198c25a34cec1e82"
+},
+"https://aobklab.com/glossary/network-effect/": {
+"d": "2026-12-05",
+"h": "fc6fa7077b72cde9"
+},
+"https://aobklab.com/glossary/network-forensics/": {
+"d": "2026-12-05",
+"h": "cba1ee5a158190b4"
+},
+"https://aobklab.com/glossary/network-security/": {
+"d": "2026-12-05",
+"h": "9e20516001686cb4"
+},
+"https://aobklab.com/glossary/network-segmentation/": {
+"d": "2026-12-05",
+"h": "3e89ca7560c1167c"
+},
+"https://aobklab.com/glossary/nfc-id-reading/": {
+"d": "2026-12-05",
+"h": "cb22f71f01134e72"
+},
+"https://aobklab.com/glossary/nist-800-63/": {
+"d": "2026-12-05",
+"h": "34aed0f5c396abf8"
+},
+"https://aobklab.com/glossary/nist-800-86/": {
+"d": "2026-12-05",
+"h": "3622d8d4c314c9ba"
+},
+"https://aobklab.com/glossary/nist-csf/": {
+"d": "2026-12-05",
+"h": "e7947512f37294ef"
+},
+"https://aobklab.com/glossary/nlp/": {
+"d": "2026-12-05",
+"h": "147185c51bf17344"
+},
+"https://aobklab.com/glossary/nonconformity/": {
+"d": "2026-12-05",
+"h": "c781e8a3ccd2a68a"
+},
+"https://aobklab.com/glossary/north-star-metric/": {
+"d": "2026-12-05",
+"h": "820f2a2bb9d8558c"
+},
+"https://aobklab.com/glossary/nostro-vostro/": {
+"d": "2026-12-05",
+"h": "1883963ee9f1f6b6"
+},
+"https://aobklab.com/glossary/notification-design/": {
+"d": "2026-12-05",
+"h": "df9c8fa17b14d1e9"
+},
+"https://aobklab.com/glossary/nps/": {
+"d": "2026-12-05",
+"h": "6a2ca53c6b9f693b"
+},
+"https://aobklab.com/glossary/nudge-unit/": {
+"d": "2026-12-05",
+"h": "b4375f4047378e5b"
+},
+"https://aobklab.com/glossary/oauth-2/": {
+"d": "2026-12-05",
+"h": "3d878ced07f45097"
+},
+"https://aobklab.com/glossary/object-storage/": {
+"d": "2026-12-05",
+"h": "47ff0fb3a4c1164d"
+},
+"https://aobklab.com/glossary/objective-evidence/": {
+"d": "2026-12-05",
+"h": "a34cd9647eb6a266"
+},
+"https://aobklab.com/glossary/observability/": {
+"d": "2026-12-05",
+"h": "8a8b37e4973b00ee"
+},
+"https://aobklab.com/glossary/ocr-id-card/": {
+"d": "2026-12-05",
+"h": "4956cac67636cfc1"
+},
+"https://aobklab.com/glossary/ocr/": {
+"d": "2026-12-05",
+"h": "5fd8b50645f34499"
+},
+"https://aobklab.com/glossary/ohs-tech/": {
+"d": "2026-12-05",
+"h": "990b9576b1c0ea66"
+},
+"https://aobklab.com/glossary/okr-government/": {
+"d": "2026-12-05",
+"h": "3a5959cd458798fa"
+},
+"https://aobklab.com/glossary/okr/": {
+"d": "2026-12-05",
+"h": "1f00526e7b8f1927"
+},
+"https://aobklab.com/glossary/omnichannel-line/": {
+"d": "2026-12-05",
+"h": "5a51d2779df1d5d0"
+},
+"https://aobklab.com/glossary/omnichannel/": {
+"d": "2026-12-05",
+"h": "9403429553cc3f51"
+},
+"https://aobklab.com/glossary/on-call/": {
+"d": "2026-12-05",
+"h": "2ddbc5689e4a1cb1"
+},
+"https://aobklab.com/glossary/on-demand-insurance/": {
+"d": "2026-12-05",
+"h": "4537cee825b11b52"
+},
+"https://aobklab.com/glossary/on-device-biometrics/": {
+"d": "2026-12-05",
+"h": "77b66fd043170b2c"
+},
+"https://aobklab.com/glossary/on-premise-ai/": {
+"d": "2026-12-05",
+"h": "3e6e3f01da052989"
+},
+"https://aobklab.com/glossary/onboarding-drop-off/": {
+"d": "2026-12-05",
+"h": "2f71047ff5e99874"
+},
+"https://aobklab.com/glossary/onboarding/": {
+"d": "2026-12-05",
+"h": "865ded1dc01fec6f"
+},
+"https://aobklab.com/glossary/once-only-principle/": {
+"d": "2026-12-05",
+"h": "4473b16225a682c4"
+},
+"https://aobklab.com/glossary/one-on-one/": {
+"d": "2026-12-05",
+"h": "0b83a605e530f3e8"
+},
+"https://aobklab.com/glossary/one-report/": {
+"d": "2026-12-05",
+"h": "f9c5733c6cd34d80"
+},
+"https://aobklab.com/glossary/one-stop-service/": {
+"d": "2026-12-05",
+"h": "36cc145cd1572391"
+},
+"https://aobklab.com/glossary/one-way-two-way-door/": {
+"d": "2026-12-05",
+"h": "b3c9876e9879ba57"
+},
+"https://aobklab.com/glossary/open-banking/": {
+"d": "2026-12-05",
+"h": "328f89a7d7131570"
+},
+"https://aobklab.com/glossary/open-contracting/": {
+"d": "2026-12-05",
+"h": "2c006ecb068d1862"
+},
+"https://aobklab.com/glossary/open-finance/": {
+"d": "2026-12-05",
+"h": "057afffd76727a2f"
+},
+"https://aobklab.com/glossary/open-government-data/": {
+"d": "2026-12-05",
+"h": "ffe3e1168305dc9f"
+},
+"https://aobklab.com/glossary/open-government/": {
+"d": "2026-12-05",
+"h": "4e95c42482ce1785"
+},
+"https://aobklab.com/glossary/open-source/": {
+"d": "2026-12-05",
+"h": "1901f3bf98680c4a"
+},
+"https://aobklab.com/glossary/open-weight-model/": {
+"d": "2026-12-05",
+"h": "5053a26dbcf961df"
+},
+"https://aobklab.com/glossary/openid-connect/": {
+"d": "2026-12-05",
+"h": "606c31d3036b7162"
+},
+"https://aobklab.com/glossary/operating-model/": {
+"d": "2026-12-05",
+"h": "6686e7d271d45b49"
+},
+"https://aobklab.com/glossary/operation-clause-8/": {
+"d": "2026-12-05",
+"h": "7154ae66911cd3be"
+},
+"https://aobklab.com/glossary/operational-resilience/": {
+"d": "2026-12-05",
+"h": "fd7bdf6a68290452"
+},
+"https://aobklab.com/glossary/opportunity-solution-tree/": {
+"d": "2026-12-05",
+"h": "335f58131ca5e4f1"
+},
+"https://aobklab.com/glossary/orchestration/": {
+"d": "2026-12-05",
+"h": "8af56a3d99d2a3cc"
+},
+"https://aobklab.com/glossary/order-management-system/": {
+"d": "2026-12-05",
+"h": "ba9f041dd38ebc03"
+},
+"https://aobklab.com/glossary/order-of-volatility/": {
+"d": "2026-12-05",
+"h": "96ebd98fc862293b"
+},
+"https://aobklab.com/glossary/order-on-line/": {
+"d": "2026-12-05",
+"h": "85d0485a08423c5e"
+},
+"https://aobklab.com/glossary/organizational-management-profile/": {
+"d": "2026-12-05",
+"h": "a7e27606d727c1fd"
+},
+"https://aobklab.com/glossary/osint-investigation/": {
+"d": "2026-12-05",
+"h": "4d3345c32c4a0474"
+},
+"https://aobklab.com/glossary/otp/": {
+"d": "2026-12-05",
+"h": "08526d7ce4416a9e"
+},
+"https://aobklab.com/glossary/outcome-based-contracting/": {
+"d": "2026-12-05",
+"h": "030df2909f1915b8"
+},
+"https://aobklab.com/glossary/outcome-indicator/": {
+"d": "2026-12-05",
+"h": "f30a35547cf97571"
+},
+"https://aobklab.com/glossary/owasp-top-10/": {
+"d": "2026-12-05",
+"h": "a028d7129f1990fd"
+},
+"https://aobklab.com/glossary/p2p-lending/": {
+"d": "2026-12-05",
+"h": "3b7421139285cc39"
+},
+"https://aobklab.com/glossary/paas/": {
+"d": "2026-12-05",
+"h": "8f6405551d84decd"
+},
+"https://aobklab.com/glossary/pam/": {
+"d": "2026-12-05",
+"h": "282cd63bae7548d3"
+},
+"https://aobklab.com/glossary/paper-trading/": {
+"d": "2026-12-05",
+"h": "c565ecfc3757e338"
+},
+"https://aobklab.com/glossary/parametric-insurance/": {
+"d": "2026-12-05",
+"h": "49f4e81b9ddb1a35"
+},
+"https://aobklab.com/glossary/pareto-chart/": {
+"d": "2026-12-05",
+"h": "e4d03484ac3a6af1"
+},
+"https://aobklab.com/glossary/participatory-budgeting/": {
+"d": "2026-12-05",
+"h": "f25102b173df30bb"
+},
+"https://aobklab.com/glossary/participatory-policy/": {
+"d": "2026-12-05",
+"h": "4ea536cba0b12444"
+},
+"https://aobklab.com/glossary/passive-investing/": {
+"d": "2026-12-05",
+"h": "20ddc645ef6ecf26"
+},
+"https://aobklab.com/glossary/passkey/": {
+"d": "2026-12-05",
+"h": "9da631b22f83c14c"
+},
+"https://aobklab.com/glossary/patch-management/": {
+"d": "2026-12-05",
+"h": "d21598fe70006b89"
+},
+"https://aobklab.com/glossary/payback-period/": {
+"d": "2026-12-05",
+"h": "f81c3d59cd2db10d"
+},
+"https://aobklab.com/glossary/payment-dispute/": {
+"d": "2026-12-05",
+"h": "167ae579e6f967ab"
+},
+"https://aobklab.com/glossary/payment-facilitator/": {
+"d": "2026-12-05",
+"h": "9f58c902d9ea5f12"
+},
+"https://aobklab.com/glossary/payment-for-order-flow/": {
+"d": "2026-12-05",
+"h": "329629ce2f54c8b4"
+},
+"https://aobklab.com/glossary/payment-gateway/": {
+"d": "2026-12-05",
+"h": "edc799c8d0359a12"
+},
+"https://aobklab.com/glossary/payment-link/": {
+"d": "2026-12-05",
+"h": "0f6aa13d22ad138d"
+},
+"https://aobklab.com/glossary/payment-orchestration/": {
+"d": "2026-12-05",
+"h": "d4ee03a73a852d0f"
+},
+"https://aobklab.com/glossary/payment-success-rate/": {
+"d": "2026-12-05",
+"h": "a1d9c02f3ed2a649"
+},
+"https://aobklab.com/glossary/pcaf/": {
+"d": "2026-12-05",
+"h": "c8fdf0ad0ad931d3"
+},
+"https://aobklab.com/glossary/pcap-analysis/": {
+"d": "2026-12-05",
+"h": "ee9e3c662fa59868"
+},
+"https://aobklab.com/glossary/pci-dss/": {
+"d": "2026-12-05",
+"h": "4c52b04c0a06e571"
+},
+"https://aobklab.com/glossary/pdca-27001/": {
+"d": "2026-12-05",
+"h": "46301668430f740f"
+},
+"https://aobklab.com/glossary/pdca/": {
+"d": "2026-12-05",
+"h": "87074f49eaedd75c"
+},
+"https://aobklab.com/glossary/pdpa-penalties/": {
+"d": "2026-12-05",
+"h": "31aa82dd91ff7545"
+},
+"https://aobklab.com/glossary/pdpa-training/": {
+"d": "2026-12-05",
+"h": "ac9262511f0ac745"
+},
+"https://aobklab.com/glossary/pdpa/": {
+"d": "2026-12-05",
+"h": "b37fc8e7ee6a453a"
+},
+"https://aobklab.com/glossary/pdpc-thailand/": {
+"d": "2026-12-05",
+"h": "e1a611fae208e249"
+},
+"https://aobklab.com/glossary/peak-shaving/": {
+"d": "2026-12-05",
+"h": "d5b474235c797c3e"
+},
+"https://aobklab.com/glossary/peer-review/": {
+"d": "2026-12-05",
+"h": "bedf0a9811fd001b"
+},
+"https://aobklab.com/glossary/penetration-testing/": {
+"d": "2026-12-05",
+"h": "0642b82c8d01dbc2"
+},
+"https://aobklab.com/glossary/pep-screening/": {
+"d": "2026-12-05",
+"h": "91c8f24417b5f09f"
+},
+"https://aobklab.com/glossary/pep/": {
+"d": "2026-12-05",
+"h": "3a8499088474260d"
+},
+"https://aobklab.com/glossary/performance-attribution/": {
+"d": "2026-12-05",
+"h": "421e08bbd6f9c715"
+},
+"https://aobklab.com/glossary/performance-budgeting/": {
+"d": "2026-12-05",
+"h": "d7f7f2262b10c3e2"
+},
+"https://aobklab.com/glossary/performance-evaluation/": {
+"d": "2026-12-05",
+"h": "0ed246da4cc37f1c"
+},
+"https://aobklab.com/glossary/periodic-review-kyc/": {
+"d": "2026-12-05",
+"h": "10cf184cd49dd552"
+},
+"https://aobklab.com/glossary/perpetual-kyc/": {
+"d": "2026-12-05",
+"h": "8c38783d509b9a90"
+},
+"https://aobklab.com/glossary/persistence-mechanism/": {
+"d": "2026-12-05",
+"h": "7556c79fb7a05aac"
+},
+"https://aobklab.com/glossary/persona/": {
+"d": "2026-12-05",
+"h": "6e0cb71b54b0702a"
+},
+"https://aobklab.com/glossary/personal-data/": {
+"d": "2026-12-05",
+"h": "9b568633f4a045cd"
+},
+"https://aobklab.com/glossary/personalization/": {
+"d": "2026-12-05",
+"h": "8d7bae6c2854bbbd"
+},
+"https://aobklab.com/glossary/pestel/": {
+"d": "2026-12-05",
+"h": "1c8ea6adf008b129"
+},
+"https://aobklab.com/glossary/pfm/": {
+"d": "2026-12-05",
+"h": "f92faf248b4bf87f"
+},
+"https://aobklab.com/glossary/phishing-resistant-mfa/": {
+"d": "2026-12-05",
+"h": "2a564936d23cd062"
+},
+"https://aobklab.com/glossary/phishing-simulation/": {
+"d": "2026-12-05",
+"h": "bd4d207aca41a153"
+},
+"https://aobklab.com/glossary/phishing/": {
+"d": "2026-12-05",
+"h": "161313528ee27b83"
+},
+"https://aobklab.com/glossary/physical-entry/": {
+"d": "2026-12-05",
+"h": "846df1e1fbe4fcf9"
+},
+"https://aobklab.com/glossary/physical-monitoring/": {
+"d": "2026-12-05",
+"h": "c836f75bbb965855"
+},
+"https://aobklab.com/glossary/physical-risk-analytics/": {
+"d": "2026-12-05",
+"h": "9cc4b2f4fef16d33"
+},
+"https://aobklab.com/glossary/physical-security-perimeter/": {
+"d": "2026-12-05",
+"h": "3491074eb7197d0f"
+},
+"https://aobklab.com/glossary/pilot-program/": {
+"d": "2026-12-05",
+"h": "bf75869113bc2231"
+},
+"https://aobklab.com/glossary/pilot-purgatory/": {
+"d": "2026-12-05",
+"h": "437b695dc548a75c"
+},
+"https://aobklab.com/glossary/pipeline/": {
+"d": "2026-12-05",
+"h": "c82e13df38078a6c"
+},
+"https://aobklab.com/glossary/pitch-deck/": {
+"d": "2026-12-05",
+"h": "43e5a3b9e6898633"
+},
+"https://aobklab.com/glossary/pivot/": {
+"d": "2026-12-05",
+"h": "0b51e3333515ecc2"
+},
+"https://aobklab.com/glossary/pki/": {
+"d": "2026-12-05",
+"h": "492ae908d6ba1d78"
+},
+"https://aobklab.com/glossary/planning-6-1/": {
+"d": "2026-12-05",
+"h": "82b1cdafa6adcd4f"
+},
+"https://aobklab.com/glossary/platform-business/": {
+"d": "2026-12-05",
+"h": "fca1a70cf0d5a65d"
+},
+"https://aobklab.com/glossary/platform-team/": {
+"d": "2026-12-05",
+"h": "01fda78ab4a1181b"
+},
+"https://aobklab.com/glossary/playbook-security/": {
+"d": "2026-12-05",
+"h": "29317473af4ce0a4"
+},
+"https://aobklab.com/glossary/pm-process/": {
+"d": "2026-12-05",
+"h": "395385e0d061b376"
+},
+"https://aobklab.com/glossary/pmo/": {
+"d": "2026-12-05",
+"h": "e4b0b8fd9bb8e68c"
+},
+"https://aobklab.com/glossary/poka-yoke/": {
+"d": "2026-12-05",
+"h": "2c9956c5ae879424"
+},
+"https://aobklab.com/glossary/policy-administration/": {
+"d": "2026-12-05",
+"h": "19e993eca12ca903"
+},
+"https://aobklab.com/glossary/policy-entrepreneur/": {
+"d": "2026-12-05",
+"h": "37ed84ac5d48ba1c"
+},
+"https://aobklab.com/glossary/policy-evaluation/": {
+"d": "2026-12-05",
+"h": "4063b0907e46ab41"
+},
+"https://aobklab.com/glossary/policy-feedback-loop/": {
+"d": "2026-12-05",
+"h": "4e41feba7cfd2477"
+},
+"https://aobklab.com/glossary/policy-innovation/": {
+"d": "2026-12-05",
+"h": "64e6d9cdd8c01b53"
+},
+"https://aobklab.com/glossary/policy-instruments/": {
+"d": "2026-12-05",
+"h": "194eba54623ddf1a"
+},
+"https://aobklab.com/glossary/policy-lab/": {
+"d": "2026-12-05",
+"h": "56b6ad9ccda4d026"
+},
+"https://aobklab.com/glossary/policy-management/": {
+"d": "2026-12-05",
+"h": "00dc76cfd68546d0"
+},
+"https://aobklab.com/glossary/policy-mix/": {
+"d": "2026-12-05",
+"h": "c8bf2717f9545b9b"
+},
+"https://aobklab.com/glossary/policy-prototyping/": {
+"d": "2026-12-05",
+"h": "83b7c0f0ef51fb65"
+},
+"https://aobklab.com/glossary/policy-window/": {
+"d": "2026-12-05",
+"h": "2a46d59764f772ee"
+},
+"https://aobklab.com/glossary/policy-wording/": {
+"d": "2026-12-05",
+"h": "b27c1e99c456211f"
+},
+"https://aobklab.com/glossary/portfolio-alignment/": {
+"d": "2026-12-05",
+"h": "f36c6f0c73cecfd9"
+},
+"https://aobklab.com/glossary/portfolio-management-system/": {
+"d": "2026-12-05",
+"h": "473db70a8a3cce3f"
+},
+"https://aobklab.com/glossary/postback-action/": {
+"d": "2026-12-05",
+"h": "2adf33689f50ec89"
+},
+"https://aobklab.com/glossary/postmortem/": {
+"d": "2026-12-05",
+"h": "aaaab66a671377b1"
+},
+"https://aobklab.com/glossary/powershell-logging/": {
+"d": "2026-12-05",
+"h": "5867085eee961bcd"
+},
+"https://aobklab.com/glossary/pre-commercial-procurement/": {
+"d": "2026-12-05",
+"h": "e3d9e16c2fc61e39"
+},
+"https://aobklab.com/glossary/pre-existing-condition/": {
+"d": "2026-12-05",
+"h": "540c028231cdbfa2"
+},
+"https://aobklab.com/glossary/pre-trade-compliance/": {
+"d": "2026-12-05",
+"h": "c9048cad3b6543a8"
+},
+"https://aobklab.com/glossary/precision-agriculture/": {
+"d": "2026-12-05",
+"h": "086eb0674c7a31ef"
+},
+"https://aobklab.com/glossary/predictive-analytics/": {
+"d": "2026-12-05",
+"h": "95ad99b8010e8155"
+},
+"https://aobklab.com/glossary/prefetch/": {
+"d": "2026-12-05",
+"h": "a1135d323455a833"
+},
+"https://aobklab.com/glossary/premium-id/": {
+"d": "2026-12-05",
+"h": "bbadb85397aeba37"
+},
+"https://aobklab.com/glossary/premium/": {
+"d": "2026-12-05",
+"h": "8a4601c0f6f36f2b"
+},
+"https://aobklab.com/glossary/presentation-attack-detection/": {
+"d": "2026-12-05",
+"h": "cb6e6457847e0387"
+},
+"https://aobklab.com/glossary/pretraining/": {
+"d": "2026-12-05",
+"h": "60ab5ef9b68946b1"
+},
+"https://aobklab.com/glossary/pricing-strategy/": {
+"d": "2026-12-05",
+"h": "d6f57872ea0cfc98"
+},
+"https://aobklab.com/glossary/principles-based-regulation/": {
+"d": "2026-12-05",
+"h": "b9ade0e45bddf95e"
+},
+"https://aobklab.com/glossary/prioritization-framework/": {
+"d": "2026-12-05",
+"h": "d2dd0b078d0a846f"
+},
+"https://aobklab.com/glossary/privacy-by-default/": {
+"d": "2026-12-05",
+"h": "9b08c148b35c990f"
+},
+"https://aobklab.com/glossary/privacy-by-design/": {
+"d": "2026-12-05",
+"h": "cca210d20e0c9264"
+},
+"https://aobklab.com/glossary/privacy-enhancing-technology/": {
+"d": "2026-12-05",
+"h": "e376fbd2cae6dd56"
+},
+"https://aobklab.com/glossary/privacy-notice/": {
+"d": "2026-12-05",
+"h": "0da2c01b39c69e96"
+},
+"https://aobklab.com/glossary/privacy-pii-protection/": {
+"d": "2026-12-05",
+"h": "9ad7118e3cf9bfd6"
+},
+"https://aobklab.com/glossary/private-cloud/": {
+"d": "2026-12-05",
+"h": "7b032a83eb83a0a0"
+},
+"https://aobklab.com/glossary/private-market-platform/": {
+"d": "2026-12-05",
+"h": "5a0d44239a731ec1"
+},
+"https://aobklab.com/glossary/privileged-access-management/": {
+"d": "2026-12-05",
+"h": "c62e9fd621005ecc"
+},
+"https://aobklab.com/glossary/privileged-access/": {
+"d": "2026-12-05",
+"h": "084bf6b83fb567a1"
+},
+"https://aobklab.com/glossary/problem-statement/": {
+"d": "2026-12-05",
+"h": "ffb252216143b2e2"
+},
+"https://aobklab.com/glossary/process-29110/": {
+"d": "2026-12-05",
+"h": "a00354ff63879189"
+},
+"https://aobklab.com/glossary/process-architecture/": {
+"d": "2026-12-05",
+"h": "f687256295cc5350"
+},
+"https://aobklab.com/glossary/process-efficiency/": {
+"d": "2026-12-05",
+"h": "a3bbc91e9d80881e"
+},
+"https://aobklab.com/glossary/process-governance/": {
+"d": "2026-12-05",
+"h": "b7571fa28fce7776"
+},
+"https://aobklab.com/glossary/process-improvement-vse/": {
+"d": "2026-12-05",
+"h": "1f466780be6691e6"
+},
+"https://aobklab.com/glossary/process-kpi/": {
+"d": "2026-12-05",
+"h": "7de022fe694ccbed"
+},
+"https://aobklab.com/glossary/process-mapping/": {
+"d": "2026-12-05",
+"h": "5118c5759643c632"
+},
+"https://aobklab.com/glossary/process-mining/": {
+"d": "2026-12-05",
+"h": "76d3df028d34139b"
+},
+"https://aobklab.com/glossary/process-objective-29110/": {
+"d": "2026-12-05",
+"h": "30ed3e4211466b31"
+},
+"https://aobklab.com/glossary/process-owner/": {
+"d": "2026-12-05",
+"h": "631694068efc5bcc"
+},
+"https://aobklab.com/glossary/processing-personal-data/": {
+"d": "2026-12-05",
+"h": "5c40b4424db8391f"
+},
+"https://aobklab.com/glossary/product-analytics/": {
+"d": "2026-12-05",
+"h": "4fb67e3ab1162a53"
+},
+"https://aobklab.com/glossary/product-backlog/": {
+"d": "2026-12-05",
+"h": "1bc651b58cc87595"
+},
+"https://aobklab.com/glossary/product-delivery/": {
+"d": "2026-12-05",
+"h": "b82d90cc4a4aea7b"
+},
+"https://aobklab.com/glossary/product-discovery/": {
+"d": "2026-12-05",
+"h": "1635248742c3133d"
+},
+"https://aobklab.com/glossary/product-launch/": {
+"d": "2026-12-05",
+"h": "6a168c821ff187d4"
+},
+"https://aobklab.com/glossary/product-led-growth/": {
+"d": "2026-12-05",
+"h": "0286676b8dadfb23"
+},
+"https://aobklab.com/glossary/product-lifecycle/": {
+"d": "2026-12-05",
+"h": "47080942489c558d"
+},
+"https://aobklab.com/glossary/product-manager/": {
+"d": "2026-12-05",
+"h": "5343ecdb76e9f9bb"
+},
+"https://aobklab.com/glossary/product-market-fit/": {
+"d": "2026-12-05",
+"h": "e1039cd49468b2f9"
+},
+"https://aobklab.com/glossary/product-operation-guide/": {
+"d": "2026-12-05",
+"h": "33b419f6a373ce41"
+},
+"https://aobklab.com/glossary/product-owner/": {
+"d": "2026-12-05",
+"h": "f1599b8fbb1a03d5"
+},
+"https://aobklab.com/glossary/product-portfolio/": {
+"d": "2026-12-05",
+"h": "df58bbb7802ad236"
+},
+"https://aobklab.com/glossary/product-requirements-document/": {
+"d": "2026-12-05",
+"h": "9422e85250daf057"
+},
+"https://aobklab.com/glossary/product-roadmap/": {
+"d": "2026-12-05",
+"h": "06ef0b35ebf19ef7"
+},
+"https://aobklab.com/glossary/product-strategy/": {
+"d": "2026-12-05",
+"h": "d8998e990ecb3ae4"
+},
+"https://aobklab.com/glossary/product-vision/": {
+"d": "2026-12-05",
+"h": "9969ddc1e874764f"
+},
+"https://aobklab.com/glossary/progress-status-record/": {
+"d": "2026-12-05",
+"h": "d6afeb0b2d97c81e"
+},
+"https://aobklab.com/glossary/project-assessment-control/": {
+"d": "2026-12-05",
+"h": "efb3a1b29a73584f"
+},
+"https://aobklab.com/glossary/project-charter/": {
+"d": "2026-12-05",
+"h": "4263da33dc88871d"
+},
+"https://aobklab.com/glossary/project-closure/": {
+"d": "2026-12-05",
+"h": "11a58b1c0d64b7c9"
+},
+"https://aobklab.com/glossary/project-nexus/": {
+"d": "2026-12-05",
+"h": "743dccaac0b3604a"
+},
+"https://aobklab.com/glossary/project-plan-29110/": {
+"d": "2026-12-05",
+"h": "b195651e6f671669"
+},
+"https://aobklab.com/glossary/project-plan-execution/": {
+"d": "2026-12-05",
+"h": "7d2528cbe5e347bb"
+},
+"https://aobklab.com/glossary/project-planning/": {
+"d": "2026-12-05",
+"h": "f39094c8c76c269d"
+},
+"https://aobklab.com/glossary/project-repository-backup/": {
+"d": "2026-12-05",
+"h": "e359e823fd34431e"
+},
+"https://aobklab.com/glossary/project-repository/": {
+"d": "2026-12-05",
+"h": "c5b569f3d04780ac"
+},
+"https://aobklab.com/glossary/prompt-caching/": {
+"d": "2026-12-05",
+"h": "5433d1354f0d87cf"
+},
+"https://aobklab.com/glossary/prompt-injection/": {
+"d": "2026-12-05",
+"h": "dd7c9c7e294f62ba"
+},
+"https://aobklab.com/glossary/prompt/": {
+"d": "2026-12-05",
+"h": "1c728df0a45d9cb5"
+},
+"https://aobklab.com/glossary/promptpay/": {
+"d": "2026-12-05",
+"h": "c0cc4e909409c61a"
+},
+"https://aobklab.com/glossary/property-insurance/": {
+"d": "2026-12-05",
+"h": "651e49275ba50701"
+},
+"https://aobklab.com/glossary/prosumer/": {
+"d": "2026-12-05",
+"h": "545e3b3b398436c3"
+},
+"https://aobklab.com/glossary/prototype/": {
+"d": "2026-12-05",
+"h": "fd114441a5fcbdda"
+},
+"https://aobklab.com/glossary/provident-fund/": {
+"d": "2026-12-05",
+"h": "aa345ea3fd3b59b1"
+},
+"https://aobklab.com/glossary/pseudonymization/": {
+"d": "2026-12-05",
+"h": "923298cbd2fc2f89"
+},
+"https://aobklab.com/glossary/psp/": {
+"d": "2026-12-05",
+"h": "557834a54aa130b7"
+},
+"https://aobklab.com/glossary/psychological-safety/": {
+"d": "2026-12-05",
+"h": "e33a9929351cdf6c"
+},
+"https://aobklab.com/glossary/public-cloud/": {
+"d": "2026-12-05",
+"h": "4a66f527e34e61f9"
+},
+"https://aobklab.com/glossary/public-consultation-platform/": {
+"d": "2026-12-05",
+"h": "b1a6cf77ca628552"
+},
+"https://aobklab.com/glossary/public-sector-innovation/": {
+"d": "2026-12-05",
+"h": "41882e290c0dc86d"
+},
+"https://aobklab.com/glossary/public-service-design/": {
+"d": "2026-12-05",
+"h": "2872308953398646"
+},
+"https://aobklab.com/glossary/public-task-basis/": {
+"d": "2026-12-05",
+"h": "bae71e9f67b0f6e1"
+},
+"https://aobklab.com/glossary/pue/": {
+"d": "2026-12-05",
+"h": "f2ef44a06fbbb67e"
+},
+"https://aobklab.com/glossary/pull-request/": {
+"d": "2026-12-05",
+"h": "2d28c2d6ee938f3e"
+},
+"https://aobklab.com/glossary/purpose-limitation/": {
+"d": "2026-12-05",
+"h": "7d4b4627110fe5ae"
+},
+"https://aobklab.com/glossary/push-message/": {
+"d": "2026-12-05",
+"h": "5e1a4854c616ba29"
+},
+"https://aobklab.com/glossary/pyramid-principle/": {
+"d": "2026-12-05",
+"h": "66e5278eb20103b4"
+},
+"https://aobklab.com/glossary/qr-cross-border/": {
+"d": "2026-12-05",
+"h": "a2014730d38437c6"
+},
+"https://aobklab.com/glossary/qr-payment/": {
+"d": "2026-12-05",
+"h": "34b05a52c4a4bf75"
+},
+"https://aobklab.com/glossary/quantization/": {
+"d": "2026-12-05",
+"h": "2c771ceeb3121d9a"
+},
+"https://aobklab.com/glossary/quantum-computing/": {
+"d": "2026-12-05",
+"h": "6236eebdd6afff8a"
+},
+"https://aobklab.com/glossary/quasi-experiment/": {
+"d": "2026-12-05",
+"h": "2cd9b804d1b55198"
+},
+"https://aobklab.com/glossary/quick-reply/": {
+"d": "2026-12-05",
+"h": "ccef71b10d5f691e"
+},
+"https://aobklab.com/glossary/raci/": {
+"d": "2026-12-05",
+"h": "d74f7cf45f3a4f24"
+},
+"https://aobklab.com/glossary/rag/": {
+"d": "2026-12-05",
+"h": "e6496349b9ad2577"
+},
+"https://aobklab.com/glossary/randomized-controlled-trial/": {
+"d": "2026-12-05",
+"h": "4f81f58263fcf60b"
+},
+"https://aobklab.com/glossary/ransomware-forensics/": {
+"d": "2026-12-05",
+"h": "5589bb9a992901c0"
+},
+"https://aobklab.com/glossary/ransomware/": {
+"d": "2026-12-05",
+"h": "81126eb69ac3c750"
+},
+"https://aobklab.com/glossary/re100/": {
+"d": "2026-12-05",
+"h": "37d784ee95a4ed18"
+},
+"https://aobklab.com/glossary/real-return/": {
+"d": "2026-12-05",
+"h": "3015871084519d12"
+},
+"https://aobklab.com/glossary/real-time-analytics/": {
+"d": "2026-12-05",
+"h": "ffd3a13151f1a07a"
+},
+"https://aobklab.com/glossary/real-world-assets/": {
+"d": "2026-12-05",
+"h": "deca0274f8ebff9e"
+},
+"https://aobklab.com/glossary/reasoning-model/": {
+"d": "2026-12-05",
+"h": "3ebd6cec2abaf2f3"
+},
+"https://aobklab.com/glossary/rebalancing/": {
+"d": "2026-12-05",
+"h": "6eb9bc11f62652a3"
+},
+"https://aobklab.com/glossary/rec/": {
+"d": "2026-12-05",
+"h": "3acbda5cd95399c5"
+},
+"https://aobklab.com/glossary/recommendation-system/": {
+"d": "2026-12-05",
+"h": "46569c5e913d57a1"
+},
+"https://aobklab.com/glossary/reconciliation/": {
+"d": "2026-12-05",
+"h": "3d080049bbe426c3"
+},
+"https://aobklab.com/glossary/recurring-payment/": {
+"d": "2026-12-05",
+"h": "d15e519059f95ff8"
+},
+"https://aobklab.com/glossary/red-team-blue-team/": {
+"d": "2026-12-05",
+"h": "414d81b67b54fc17"
+},
+"https://aobklab.com/glossary/red-teaming/": {
+"d": "2026-12-05",
+"h": "12a9ca7c8cb44aff"
+},
+"https://aobklab.com/glossary/referral-program/": {
+"d": "2026-12-05",
+"h": "8fbf2249ae6cfb48"
+},
+"https://aobklab.com/glossary/registry-forensics/": {
+"d": "2026-12-05",
+"h": "d9ac594dea0074d9"
+},
+"https://aobklab.com/glossary/regtech/": {
+"d": "2026-12-05",
+"h": "ad572780cbbf7b98"
+},
+"https://aobklab.com/glossary/regulatory-api/": {
+"d": "2026-12-05",
+"h": "2450dade63218bbf"
+},
+"https://aobklab.com/glossary/regulatory-change-management/": {
+"d": "2026-12-05",
+"h": "6239e0cad30f280c"
+},
+"https://aobklab.com/glossary/regulatory-guillotine/": {
+"d": "2026-12-05",
+"h": "43e21aaadb83662b"
+},
+"https://aobklab.com/glossary/regulatory-reporting/": {
+"d": "2026-12-05",
+"h": "546d8f8016a02c91"
+},
+"https://aobklab.com/glossary/regulatory-review/": {
+"d": "2026-12-05",
+"h": "0bdde3f1d4ae405a"
+},
+"https://aobklab.com/glossary/regulatory-sandbox-test/": {
+"d": "2026-12-05",
+"h": "8213dced27c6d00c"
+},
+"https://aobklab.com/glossary/regulatory-sandbox/": {
+"d": "2026-12-05",
+"h": "6f59fbd41799a602"
+},
+"https://aobklab.com/glossary/reinsurance/": {
+"d": "2026-12-05",
+"h": "e3d5f12ad564271e"
+},
+"https://aobklab.com/glossary/relying-party/": {
+"d": "2026-12-05",
+"h": "279d97dcf30ec3f9"
+},
+"https://aobklab.com/glossary/remittance/": {
+"d": "2026-12-05",
+"h": "ad9297ad68a67f21"
+},
+"https://aobklab.com/glossary/remote-forensics/": {
+"d": "2026-12-05",
+"h": "1db53b04ac0b5232"
+},
+"https://aobklab.com/glossary/remote-working/": {
+"d": "2026-12-05",
+"h": "77e969b62859d4f4"
+},
+"https://aobklab.com/glossary/renewable-energy/": {
+"d": "2026-12-05",
+"h": "766d1605f0fbd172"
+},
+"https://aobklab.com/glossary/reply-message/": {
+"d": "2026-12-05",
+"h": "4d09eaa2e7b65034"
+},
+"https://aobklab.com/glossary/reproducibility/": {
+"d": "2026-12-05",
+"h": "49553d65a0c84cd8"
+},
+"https://aobklab.com/glossary/request-to-pay/": {
+"d": "2026-12-05",
+"h": "978674fa9523b790"
+},
+"https://aobklab.com/glossary/requirements-analysis-29110/": {
+"d": "2026-12-05",
+"h": "dd5857545cdedecf"
+},
+"https://aobklab.com/glossary/requirements-specification/": {
+"d": "2026-12-05",
+"h": "b7c2776d7b847874"
+},
+"https://aobklab.com/glossary/reranking/": {
+"d": "2026-12-05",
+"h": "c8153dcad91d9f05"
+},
+"https://aobklab.com/glossary/research-archive-basis/": {
+"d": "2026-12-05",
+"h": "0cc24dba266dfa77"
+},
+"https://aobklab.com/glossary/research-utilization-act/": {
+"d": "2026-12-05",
+"h": "8495632728bc2977"
+},
+"https://aobklab.com/glossary/reserved-instance/": {
+"d": "2026-12-05",
+"h": "f536c7f057c036e5"
+},
+"https://aobklab.com/glossary/residual-risk/": {
+"d": "2026-12-05",
+"h": "094c5fee0d1e1888"
+},
+"https://aobklab.com/glossary/reskilling/": {
+"d": "2026-12-05",
+"h": "66d3cd0d7fb23b7c"
+},
+"https://aobklab.com/glossary/resource-planning/": {
+"d": "2026-12-05",
+"h": "c721991a822a1570"
+},
+"https://aobklab.com/glossary/responsible-ai/": {
+"d": "2026-12-05",
+"h": "93d64b93418b9890"
+},
+"https://aobklab.com/glossary/responsible-disclosure/": {
+"d": "2026-12-05",
+"h": "930b895637ea52ee"
+},
+"https://aobklab.com/glossary/responsible-scaling/": {
+"d": "2026-12-05",
+"h": "755769b53c46d29d"
+},
+"https://aobklab.com/glossary/retention-curve/": {
+"d": "2026-12-05",
+"h": "e4ac6f9df38bb7ab"
+},
+"https://aobklab.com/glossary/retention-period/": {
+"d": "2026-12-05",
+"h": "0e20cc3228fbf6a9"
+},
+"https://aobklab.com/glossary/retirement-planning/": {
+"d": "2026-12-05",
+"h": "d15b5f0e36534979"
+},
+"https://aobklab.com/glossary/retirement-tech/": {
+"d": "2026-12-05",
+"h": "a8be97cfb7f54cf9"
+},
+"https://aobklab.com/glossary/retrospective/": {
+"d": "2026-12-05",
+"h": "fbfce7bf9f4496b7"
+},
+"https://aobklab.com/glossary/reusable-kyc/": {
+"d": "2026-12-05",
+"h": "edcd70269d754f44"
+},
+"https://aobklab.com/glossary/reverse-engineering/": {
+"d": "2026-12-05",
+"h": "f35ae4ca4ee19a8b"
+},
+"https://aobklab.com/glossary/reverse-vending-machine/": {
+"d": "2026-12-05",
+"h": "42a1b8628873d75e"
+},
+"https://aobklab.com/glossary/reward-card/": {
+"d": "2026-12-05",
+"h": "3ec6f0392f6e12d6"
+},
+"https://aobklab.com/glossary/rework/": {
+"d": "2026-12-05",
+"h": "ecc99cecb1d472cc"
+},
+"https://aobklab.com/glossary/ria/": {
+"d": "2026-12-05",
+"h": "69f2c12e69603f36"
+},
+"https://aobklab.com/glossary/rice-scoring/": {
+"d": "2026-12-05",
+"h": "da378cc83653432a"
+},
+"https://aobklab.com/glossary/rich-menu/": {
+"d": "2026-12-05",
+"h": "04e3b14b35887c3a"
+},
+"https://aobklab.com/glossary/right-of-access/": {
+"d": "2026-12-05",
+"h": "c22265c36d5afe44"
+},
+"https://aobklab.com/glossary/right-to-be-informed/": {
+"d": "2026-12-05",
+"h": "d72733c6ec05517c"
+},
+"https://aobklab.com/glossary/right-to-data-portability/": {
+"d": "2026-12-05",
+"h": "e1a44ef0ddc63976"
+},
+"https://aobklab.com/glossary/right-to-erasure/": {
+"d": "2026-12-05",
+"h": "5d4df8c019d8c27e"
+},
+"https://aobklab.com/glossary/right-to-object/": {
+"d": "2026-12-05",
+"h": "525179f5eff2b81c"
+},
+"https://aobklab.com/glossary/right-to-rectification/": {
+"d": "2026-12-05",
+"h": "ca4f1f0b7c8f56ce"
+},
+"https://aobklab.com/glossary/right-to-restriction/": {
+"d": "2026-12-05",
+"h": "5c9832fb1a9bb1e8"
+},
+"https://aobklab.com/glossary/risk-acceptance-criteria/": {
+"d": "2026-12-05",
+"h": "80557f44f7c58bb7"
+},
+"https://aobklab.com/glossary/risk-appetite/": {
+"d": "2026-12-05",
+"h": "d5ee3b7053af7edd"
+},
+"https://aobklab.com/glossary/risk-assessment-27001/": {
+"d": "2026-12-05",
+"h": "7cf64d13638aff95"
+},
+"https://aobklab.com/glossary/risk-based-approach-aml/": {
+"d": "2026-12-05",
+"h": "10672b4994724c4a"
+},
+"https://aobklab.com/glossary/risk-based-approach/": {
+"d": "2026-12-05",
+"h": "79a5b9e79ae4c35b"
+},
+"https://aobklab.com/glossary/risk-based-authentication/": {
+"d": "2026-12-05",
+"h": "d72d4d7d0ae5d7a1"
+},
+"https://aobklab.com/glossary/risk-based-capital/": {
+"d": "2026-12-05",
+"h": "f919731c36038e24"
+},
+"https://aobklab.com/glossary/risk-identification-29110/": {
+"d": "2026-12-05",
+"h": "c5aadb0cfa4aa627"
+},
+"https://aobklab.com/glossary/risk-owner/": {
+"d": "2026-12-05",
+"h": "20934bbe750b8e2c"
+},
+"https://aobklab.com/glossary/risk-profile/": {
+"d": "2026-12-05",
+"h": "d585032657e9fae8"
+},
+"https://aobklab.com/glossary/risk-register/": {
+"d": "2026-12-05",
+"h": "6cad60f7bd194c56"
+},
+"https://aobklab.com/glossary/risk-return/": {
+"d": "2026-12-05",
+"h": "5c74927d3f445a4e"
+},
+"https://aobklab.com/glossary/risk-treatment-27001/": {
+"d": "2026-12-05",
+"h": "0b3d754f82952beb"
+},
+"https://aobklab.com/glossary/risk-treatment-plan/": {
+"d": "2026-12-05",
+"h": "1ac483a25fd69a24"
+},
+"https://aobklab.com/glossary/rlhf/": {
+"d": "2026-12-05",
+"h": "894c305b8fa12f2a"
+},
+"https://aobklab.com/glossary/robo-advisor/": {
+"d": "2026-12-05",
+"h": "8b3b66f767a881d2"
+},
+"https://aobklab.com/glossary/roi/": {
+"d": "2026-12-05",
+"h": "cef595ad0ba9f042"
+},
+"https://aobklab.com/glossary/role-analyst/": {
+"d": "2026-12-05",
+"h": "b31868a96eaa854f"
+},
+"https://aobklab.com/glossary/role-based-access-control/": {
+"d": "2026-12-05",
+"h": "c18f2f0ca31a0583"
+},
+"https://aobklab.com/glossary/role-customer/": {
+"d": "2026-12-05",
+"h": "05bcd4fdd1034cdf"
+},
+"https://aobklab.com/glossary/role-designer/": {
+"d": "2026-12-05",
+"h": "19acad00fb91d79f"
+},
+"https://aobklab.com/glossary/role-programmer/": {
+"d": "2026-12-05",
+"h": "595b4c2e5f9da9e9"
+},
+"https://aobklab.com/glossary/role-project-manager/": {
+"d": "2026-12-05",
+"h": "19ea4e0cd17082bb"
+},
+"https://aobklab.com/glossary/role-technical-leader/": {
+"d": "2026-12-05",
+"h": "7f0d0021d9189a5c"
+},
+"https://aobklab.com/glossary/role-work-team/": {
+"d": "2026-12-05",
+"h": "a0e91b32764a1d85"
+},
+"https://aobklab.com/glossary/roles-responsibilities-27001/": {
+"d": "2026-12-05",
+"h": "de30c218633842bb"
+},
+"https://aobklab.com/glossary/rollback/": {
+"d": "2026-12-05",
+"h": "103669c9f872bcb0"
+},
+"https://aobklab.com/glossary/root-cause-analysis/": {
+"d": "2026-12-05",
+"h": "09db9cd9a259e98b"
+},
+"https://aobklab.com/glossary/ropa/": {
+"d": "2026-12-05",
+"h": "5aa5f71743c22bce"
+},
+"https://aobklab.com/glossary/round-up-investing/": {
+"d": "2026-12-05",
+"h": "88349c5c8b73e08d"
+},
+"https://aobklab.com/glossary/rpa/": {
+"d": "2026-12-05",
+"h": "e33b250b9c7a5929"
+},
+"https://aobklab.com/glossary/rtgs/": {
+"d": "2026-12-05",
+"h": "c99703006a8727f2"
+},
+"https://aobklab.com/glossary/rto-rpo/": {
+"d": "2026-12-05",
+"h": "37a8d392d2d37f3e"
+},
+"https://aobklab.com/glossary/runbook/": {
+"d": "2026-12-05",
+"h": "2a31b038c3aadb9c"
+},
+"https://aobklab.com/glossary/saas/": {
+"d": "2026-12-05",
+"h": "1a6fd0d337ab3d34"
+},
+"https://aobklab.com/glossary/sales-enablement/": {
+"d": "2026-12-05",
+"h": "ba6514ccd96ee2f0"
+},
+"https://aobklab.com/glossary/sales-forecast/": {
+"d": "2026-12-05",
+"h": "863be806a1b85566"
+},
+"https://aobklab.com/glossary/sales-funnel/": {
+"d": "2026-12-05",
+"h": "5562f3b338902642"
+},
+"https://aobklab.com/glossary/sales-led-growth/": {
+"d": "2026-12-05",
+"h": "d254314778521529"
+},
+"https://aobklab.com/glossary/saml/": {
+"d": "2026-12-05",
+"h": "a692df38bbe19645"
+},
+"https://aobklab.com/glossary/sanctions-screening/": {
+"d": "2026-12-05",
+"h": "d3b2d57bc7e067f5"
+},
+"https://aobklab.com/glossary/sase/": {
+"d": "2026-12-05",
+"h": "2816e88e8055433b"
+},
+"https://aobklab.com/glossary/sast-dast/": {
+"d": "2026-12-05",
+"h": "6265ac5ec8986923"
+},
+"https://aobklab.com/glossary/satellite-esg-monitoring/": {
+"d": "2026-12-05",
+"h": "dac52e01167b76c9"
+},
+"https://aobklab.com/glossary/sbom/": {
+"d": "2026-12-05",
+"h": "9e146c86ef982b3c"
+},
+"https://aobklab.com/glossary/sbti/": {
+"d": "2026-12-05",
+"h": "a16a8f2560b28adb"
+},
+"https://aobklab.com/glossary/scaling-ai/": {
+"d": "2026-12-05",
+"h": "3f3b81b99a5422b8"
+},
+"https://aobklab.com/glossary/scaling-policy/": {
+"d": "2026-12-05",
+"h": "17d5e5e0b206d615"
+},
+"https://aobklab.com/glossary/scenario-planning/": {
+"d": "2026-12-05",
+"h": "bdea595acd6bcd49"
+},
+"https://aobklab.com/glossary/scene-documentation/": {
+"d": "2026-12-05",
+"h": "40ee1e6bc44574ed"
+},
+"https://aobklab.com/glossary/scope-3-supplier-data/": {
+"d": "2026-12-05",
+"h": "3ebf5f1258d341ee"
+},
+"https://aobklab.com/glossary/scope-creep/": {
+"d": "2026-12-05",
+"h": "34c7266c6255d3d4"
+},
+"https://aobklab.com/glossary/screening/": {
+"d": "2026-12-05",
+"h": "705047f17c8fb41d"
+},
+"https://aobklab.com/glossary/scrum/": {
+"d": "2026-12-05",
+"h": "1e9e56f9f2f8941d"
+},
+"https://aobklab.com/glossary/sdlc/": {
+"d": "2026-12-05",
+"h": "43cb943fabe105ab"
+},
+"https://aobklab.com/glossary/seat-based-pricing/": {
+"d": "2026-12-05",
+"h": "3d25e718b23c598f"
+},
+"https://aobklab.com/glossary/second-party-opinion/": {
+"d": "2026-12-05",
+"h": "18deb030c7dbb194"
+},
+"https://aobklab.com/glossary/secure-authentication/": {
+"d": "2026-12-05",
+"h": "650715ab3e45d80f"
+},
+"https://aobklab.com/glossary/secure-coding/": {
+"d": "2026-12-05",
+"h": "15ae2d81c00cf5df"
+},
+"https://aobklab.com/glossary/secure-development-lifecycle/": {
+"d": "2026-12-05",
+"h": "55771759ee6a042b"
+},
+"https://aobklab.com/glossary/secure-disposal/": {
+"d": "2026-12-05",
+"h": "c3ff40233675e9c9"
+},
+"https://aobklab.com/glossary/security-awareness/": {
+"d": "2026-12-05",
+"h": "c5efbe0525557cb2"
+},
+"https://aobklab.com/glossary/security-champion/": {
+"d": "2026-12-05",
+"h": "e637e67ced5c99b1"
+},
+"https://aobklab.com/glossary/security-key/": {
+"d": "2026-12-05",
+"h": "14aad770e1c2e968"
+},
+"https://aobklab.com/glossary/security-kpi/": {
+"d": "2026-12-05",
+"h": "5f20545a355bfdc2"
+},
+"https://aobklab.com/glossary/security-metrics/": {
+"d": "2026-12-05",
+"h": "6e17d936040e98f1"
+},
+"https://aobklab.com/glossary/security-objectives/": {
+"d": "2026-12-05",
+"h": "e6135f95bb48dde3"
+},
+"https://aobklab.com/glossary/security-testing/": {
+"d": "2026-12-05",
+"h": "9861e54eaa6505e8"
+},
+"https://aobklab.com/glossary/segregation-of-duties/": {
+"d": "2026-12-05",
+"h": "fe5322acf6262242"
+},
+"https://aobklab.com/glossary/selective-disclosure/": {
+"d": "2026-12-05",
+"h": "cffa9e37d1276c1c"
+},
+"https://aobklab.com/glossary/self-assessment-29110/": {
+"d": "2026-12-05",
+"h": "4449a41457d28f15"
+},
+"https://aobklab.com/glossary/self-sovereign-identity/": {
+"d": "2026-12-05",
+"h": "540a142f0b4bda3e"
+},
+"https://aobklab.com/glossary/semantic-search/": {
+"d": "2026-12-05",
+"h": "1e2b971af487e570"
+},
+"https://aobklab.com/glossary/sensitive-personal-data/": {
+"d": "2026-12-05",
+"h": "783d10574d6c5506"
+},
+"https://aobklab.com/glossary/sentiment-analysis/": {
+"d": "2026-12-05",
+"h": "7628d4fdf7553d22"
+},
+"https://aobklab.com/glossary/servant-leadership/": {
+"d": "2026-12-05",
+"h": "f1614d779bf4d4b5"
+},
+"https://aobklab.com/glossary/serverless/": {
+"d": "2026-12-05",
+"h": "bf9a86630748ac49"
+},
+"https://aobklab.com/glossary/service-delivery-29110/": {
+"d": "2026-12-05",
+"h": "61bf746b3f1ca931"
+},
+"https://aobklab.com/glossary/service-delivery/": {
+"d": "2026-12-05",
+"h": "e3fe3b062ceea28b"
+},
+"https://aobklab.com/glossary/set-esg-ratings/": {
+"d": "2026-12-05",
+"h": "f83a73ac6e58eb5c"
+},
+"https://aobklab.com/glossary/shadow-ai/": {
+"d": "2026-12-05",
+"h": "e7843057980da9ca"
+},
+"https://aobklab.com/glossary/shadow-it/": {
+"d": "2026-12-05",
+"h": "b74011b290232fc3"
+},
+"https://aobklab.com/glossary/shared-responsibility-forensics/": {
+"d": "2026-12-05",
+"h": "c8abfa93910eec18"
+},
+"https://aobklab.com/glossary/shared-responsibility/": {
+"d": "2026-12-05",
+"h": "c2150aaf76dc1e74"
+},
+"https://aobklab.com/glossary/shift-left/": {
+"d": "2026-12-05",
+"h": "79474efa021b3743"
+},
+"https://aobklab.com/glossary/si-initiation/": {
+"d": "2026-12-05",
+"h": "827d92acad1b9ae4"
+},
+"https://aobklab.com/glossary/si-process/": {
+"d": "2026-12-05",
+"h": "e8a8707a9463d025"
+},
+"https://aobklab.com/glossary/siem/": {
+"d": "2026-12-05",
+"h": "f6f073aabf0fea6e"
+},
+"https://aobklab.com/glossary/sim-swap/": {
+"d": "2026-12-05",
+"h": "fc02def2aac599e7"
+},
+"https://aobklab.com/glossary/simplified-due-diligence/": {
+"d": "2026-12-05",
+"h": "3bfaec4521bd0b07"
+},
+"https://aobklab.com/glossary/single-sign-on/": {
+"d": "2026-12-05",
+"h": "9b52f6a4f979d65f"
+},
+"https://aobklab.com/glossary/sipoc/": {
+"d": "2026-12-05",
+"h": "429abced06adbc96"
+},
+"https://aobklab.com/glossary/six-sigma/": {
+"d": "2026-12-05",
+"h": "193ee5382de49d3c"
+},
+"https://aobklab.com/glossary/skills-matrix/": {
+"d": "2026-12-05",
+"h": "4faf14f303d59b3f"
+},
+"https://aobklab.com/glossary/sla/": {
+"d": "2026-12-05",
+"h": "7eb520cacce32e3b"
+},
+"https://aobklab.com/glossary/slo/": {
+"d": "2026-12-05",
+"h": "e5dbde197a07a470"
+},
+"https://aobklab.com/glossary/sludge/": {
+"d": "2026-12-05",
+"h": "28f12f16ecf43c7c"
+},
+"https://aobklab.com/glossary/small-language-model/": {
+"d": "2026-12-05",
+"h": "ad995f554dc33949"
+},
+"https://aobklab.com/glossary/smart-city/": {
+"d": "2026-12-05",
+"h": "ce99dbe9f29745f8"
+},
+"https://aobklab.com/glossary/smart-contract/": {
+"d": "2026-12-05",
+"h": "299dac0f0eda3f62"
+},
+"https://aobklab.com/glossary/smart-farming/": {
+"d": "2026-12-05",
+"h": "ae56179d28d89b85"
+},
+"https://aobklab.com/glossary/smart-grid/": {
+"d": "2026-12-05",
+"h": "90875b60f12aaad3"
+},
+"https://aobklab.com/glossary/smart-meter/": {
+"d": "2026-12-05",
+"h": "fd6de2916fc2dfc5"
+},
+"https://aobklab.com/glossary/smart-routing/": {
+"d": "2026-12-05",
+"h": "f92fbf39157b566d"
+},
+"https://aobklab.com/glossary/smart-waste-management/": {
+"d": "2026-12-05",
+"h": "136d51a2ae79ffb1"
+},
+"https://aobklab.com/glossary/smart-water-management/": {
+"d": "2026-12-05",
+"h": "be926ab406f561e2"
+},
+"https://aobklab.com/glossary/soar/": {
+"d": "2026-12-05",
+"h": "acfc1f29b5b37657"
+},
+"https://aobklab.com/glossary/soc/": {
+"d": "2026-12-05",
+"h": "5a88e1660f137022"
+},
+"https://aobklab.com/glossary/social-commerce/": {
+"d": "2026-12-05",
+"h": "7af93b3c8ffe58e3"
+},
+"https://aobklab.com/glossary/social-engineering/": {
+"d": "2026-12-05",
+"h": "36f487b917a5aaba"
+},
+"https://aobklab.com/glossary/social-impact-bond/": {
+"d": "2026-12-05",
+"h": "c8e32604f55bb914"
+},
+"https://aobklab.com/glossary/social-innovation/": {
+"d": "2026-12-05",
+"h": "6d5fb61d194edbf1"
+},
+"https://aobklab.com/glossary/social-listening/": {
+"d": "2026-12-05",
+"h": "98358b0b28950a19"
+},
+"https://aobklab.com/glossary/social-media-forensics/": {
+"d": "2026-12-05",
+"h": "5d479f1c7021ebad"
+},
+"https://aobklab.com/glossary/social-return-on-investment/": {
+"d": "2026-12-05",
+"h": "d9fc4fd9bef57ff4"
+},
+"https://aobklab.com/glossary/social-trading/": {
+"d": "2026-12-05",
+"h": "527e72c6f5994474"
+},
+"https://aobklab.com/glossary/soft-pos/": {
+"d": "2026-12-05",
+"h": "6e285fd1e9389017"
+},
+"https://aobklab.com/glossary/software-29110/": {
+"d": "2026-12-05",
+"h": "65d44aa63f13134f"
+},
+"https://aobklab.com/glossary/software-component/": {
+"d": "2026-12-05",
+"h": "7e86b4f2b911841c"
+},
+"https://aobklab.com/glossary/software-configuration/": {
+"d": "2026-12-05",
+"h": "20f853532ea49c34"
+},
+"https://aobklab.com/glossary/software-construction/": {
+"d": "2026-12-05",
+"h": "c34caba3172f642d"
+},
+"https://aobklab.com/glossary/software-design-29110/": {
+"d": "2026-12-05",
+"h": "424fbe1dc5da2597"
+},
+"https://aobklab.com/glossary/software-supply-chain/": {
+"d": "2026-12-05",
+"h": "8eda441a010b689d"
+},
+"https://aobklab.com/glossary/software-user-documentation/": {
+"d": "2026-12-05",
+"h": "88cff8fb4b8c0175"
+},
+"https://aobklab.com/glossary/solar-ppa/": {
+"d": "2026-12-05",
+"h": "34000d23c7f67a04"
+},
+"https://aobklab.com/glossary/solar-rooftop/": {
+"d": "2026-12-05",
+"h": "97ba47420aeb86bf"
+},
+"https://aobklab.com/glossary/solution-blueprint-line/": {
+"d": "2026-12-05",
+"h": "85a010b104feaa64"
+},
+"https://aobklab.com/glossary/sop/": {
+"d": "2026-12-05",
+"h": "9ea6e84e177d72f5"
+},
+"https://aobklab.com/glossary/speech-to-text/": {
+"d": "2026-12-05",
+"h": "26ba50bc21cf6135"
+},
+"https://aobklab.com/glossary/spoofing-attack/": {
+"d": "2026-12-05",
+"h": "a5b8072c66ff2d63"
+},
+"https://aobklab.com/glossary/spot-instance/": {
+"d": "2026-12-05",
+"h": "fe54297549f45d59"
+},
+"https://aobklab.com/glossary/sprint/": {
+"d": "2026-12-05",
+"h": "ae528eea0974bb26"
+},
+"https://aobklab.com/glossary/sre/": {
+"d": "2026-12-05",
+"h": "96cd2993b5f2b616"
+},
+"https://aobklab.com/glossary/sso/": {
+"d": "2026-12-05",
+"h": "06ba49b8b205e2c4"
+},
+"https://aobklab.com/glossary/stablecoin/": {
+"d": "2026-12-05",
+"h": "d9731ce94d2f5c5f"
+},
+"https://aobklab.com/glossary/stage-1-audit/": {
+"d": "2026-12-05",
+"h": "4713ed90d0583231"
+},
+"https://aobklab.com/glossary/stage-2-audit/": {
+"d": "2026-12-05",
+"h": "8c40b7059870e0de"
+},
+"https://aobklab.com/glossary/stakeholder-engagement-platform/": {
+"d": "2026-12-05",
+"h": "a68c3c31cd90746b"
+},
+"https://aobklab.com/glossary/stakeholder-management/": {
+"d": "2026-12-05",
+"h": "be1ee38a866bdc37"
+},
+"https://aobklab.com/glossary/standard-work/": {
+"d": "2026-12-05",
+"h": "6693e240dd9007c6"
+},
+"https://aobklab.com/glossary/startup-policy/": {
+"d": "2026-12-05",
+"h": "59ae244c35ebbb77"
+},
+"https://aobklab.com/glossary/startup-visa/": {
+"d": "2026-12-05",
+"h": "5130932eac9ed82d"
+},
+"https://aobklab.com/glossary/startup/": {
+"d": "2026-12-05",
+"h": "8f1b79f6a0e56eec"
+},
+"https://aobklab.com/glossary/statement-of-applicability/": {
+"d": "2026-12-05",
+"h": "4708250ecf1268d6"
+},
+"https://aobklab.com/glossary/statement-of-work/": {
+"d": "2026-12-05",
+"h": "a1047cdae241a3a9"
+},
+"https://aobklab.com/glossary/statistical-significance/": {
+"d": "2026-12-05",
+"h": "6378ff36a7da43bb"
+},
+"https://aobklab.com/glossary/steganography/": {
+"d": "2026-12-05",
+"h": "d7f7fcca1f7b7c55"
+},
+"https://aobklab.com/glossary/step-up-authentication/": {
+"d": "2026-12-05",
+"h": "17b800b59934f346"
+},
+"https://aobklab.com/glossary/storage-media/": {
+"d": "2026-12-05",
+"h": "1e7d2a62b2425f70"
+},
+"https://aobklab.com/glossary/storytelling-with-data/": {
+"d": "2026-12-05",
+"h": "5518f4582fa73337"
+},
+"https://aobklab.com/glossary/str-reporting/": {
+"d": "2026-12-05",
+"h": "6127102bd0bcfc60"
+},
+"https://aobklab.com/glossary/straight-through-processing/": {
+"d": "2026-12-05",
+"h": "f6cbf4257920d210"
+},
+"https://aobklab.com/glossary/strangler-fig/": {
+"d": "2026-12-05",
+"h": "7362d67dc2e6d9dd"
+},
+"https://aobklab.com/glossary/strategic-foresight/": {
+"d": "2026-12-05",
+"h": "593ac89b9ddfdc55"
+},
+"https://aobklab.com/glossary/strategic-partnership/": {
+"d": "2026-12-05",
+"h": "57d72b04a2e3a91b"
+},
+"https://aobklab.com/glossary/strategic-thinking/": {
+"d": "2026-12-05",
+"h": "e1f29b5be2385831"
+},
+"https://aobklab.com/glossary/streaming-response/": {
+"d": "2026-12-05",
+"h": "4a318e8844c37990"
+},
+"https://aobklab.com/glossary/street-level-bureaucracy/": {
+"d": "2026-12-05",
+"h": "d6bdeb212153424a"
+},
+"https://aobklab.com/glossary/structured-note/": {
+"d": "2026-12-05",
+"h": "566c914a1f0b80bd"
+},
+"https://aobklab.com/glossary/structured-output/": {
+"d": "2026-12-05",
+"h": "7d81385b830c116d"
+},
+"https://aobklab.com/glossary/sub-processor/": {
+"d": "2026-12-05",
+"h": "9ffdd3fac56a1a29"
+},
+"https://aobklab.com/glossary/subscription-model/": {
+"d": "2026-12-05",
+"h": "15266f4ae1c390b3"
+},
+"https://aobklab.com/glossary/suitability/": {
+"d": "2026-12-05",
+"h": "438da390000ad8b1"
+},
+"https://aobklab.com/glossary/sum-insured/": {
+"d": "2026-12-05",
+"h": "d87d6a7de11d9a90"
+},
+"https://aobklab.com/glossary/sunset-clause/": {
+"d": "2026-12-05",
+"h": "c06fad1bebe379e3"
+},
+"https://aobklab.com/glossary/sunset-strategy/": {
+"d": "2026-12-05",
+"h": "105fd6752bae607a"
+},
+"https://aobklab.com/glossary/super-app/": {
+"d": "2026-12-05",
+"h": "cc18c3e3a911bdbc"
+},
+"https://aobklab.com/glossary/super-timeline/": {
+"d": "2026-12-05",
+"h": "11473dda478c47b2"
+},
+"https://aobklab.com/glossary/supplier-agreements/": {
+"d": "2026-12-05",
+"h": "b3a24e172f3ac8e9"
+},
+"https://aobklab.com/glossary/supplier-esg-rating/": {
+"d": "2026-12-05",
+"h": "56a59021c08d08d4"
+},
+"https://aobklab.com/glossary/supplier-security/": {
+"d": "2026-12-05",
+"h": "ab913ff493728f75"
+},
+"https://aobklab.com/glossary/supply-chain-attack/": {
+"d": "2026-12-05",
+"h": "f52f053404496701"
+},
+"https://aobklab.com/glossary/supply-chain-finance/": {
+"d": "2026-12-05",
+"h": "cbe1514cbf740b16"
+},
+"https://aobklab.com/glossary/supply-chain-traceability/": {
+"d": "2026-12-05",
+"h": "3c5d90611a3d32d3"
+},
+"https://aobklab.com/glossary/support-clause-7/": {
+"d": "2026-12-05",
+"h": "08dd032170bd0d7b"
+},
+"https://aobklab.com/glossary/suptech/": {
+"d": "2026-12-05",
+"h": "85117af2b0e725a8"
+},
+"https://aobklab.com/glossary/surveillance-audit/": {
+"d": "2026-12-05",
+"h": "cb8961d2fb0a5445"
+},
+"https://aobklab.com/glossary/suspicious-transaction-report/": {
+"d": "2026-12-05",
+"h": "73730c795e38f57a"
+},
+"https://aobklab.com/glossary/sustainability-bond/": {
+"d": "2026-12-05",
+"h": "3fb41b06c58540bc"
+},
+"https://aobklab.com/glossary/sustainability-linked-bond/": {
+"d": "2026-12-05",
+"h": "d3f6376a0586843c"
+},
+"https://aobklab.com/glossary/sustainability-linked-loan/": {
+"d": "2026-12-05",
+"h": "61a129eff7af89c9"
+},
+"https://aobklab.com/glossary/sustainable-ai/": {
+"d": "2026-12-05",
+"h": "b78a32467f92dfc0"
+},
+"https://aobklab.com/glossary/swift/": {
+"d": "2026-12-05",
+"h": "544c46871d6ea616"
+},
+"https://aobklab.com/glossary/swimlane-diagram/": {
+"d": "2026-12-05",
+"h": "a41a19b158579b81"
+},
+"https://aobklab.com/glossary/swot/": {
+"d": "2026-12-05",
+"h": "b134313599f2782b"
+},
+"https://aobklab.com/glossary/synthetic-data/": {
+"d": "2026-12-05",
+"h": "5fbf2c604f0ccd1f"
+},
+"https://aobklab.com/glossary/synthetic-identity/": {
+"d": "2026-12-05",
+"h": "bdef360fdcf7ffd5"
+},
+"https://aobklab.com/glossary/system-prompt/": {
+"d": "2026-12-05",
+"h": "b0f684248ccba99a"
+},
+"https://aobklab.com/glossary/systematic-review/": {
+"d": "2026-12-05",
+"h": "b1028c825794252b"
+},
+"https://aobklab.com/glossary/systems-engineering-profile/": {
+"d": "2026-12-05",
+"h": "251ecede8967cbb1"
+},
+"https://aobklab.com/glossary/systems-thinking-policy/": {
+"d": "2026-12-05",
+"h": "f9f5751493c9148b"
+},
+"https://aobklab.com/glossary/t-ver/": {
+"d": "2026-12-05",
+"h": "3cb263a43b4f181a"
+},
+"https://aobklab.com/glossary/tabletop-exercise/": {
+"d": "2026-12-05",
+"h": "8305f700b6724d59"
+},
+"https://aobklab.com/glossary/tailoring/": {
+"d": "2026-12-05",
+"h": "2e9fed574de80dfc"
+},
+"https://aobklab.com/glossary/tam-sam-som/": {
+"d": "2026-12-05",
+"h": "c2f295cf5d9683c3"
+},
+"https://aobklab.com/glossary/task-29110/": {
+"d": "2026-12-05",
+"h": "9217a4c07f1ee881"
+},
+"https://aobklab.com/glossary/task-schedule-29110/": {
+"d": "2026-12-05",
+"h": "086ac9d5f467b463"
+},
+"https://aobklab.com/glossary/tax-loss-harvesting/": {
+"d": "2026-12-05",
+"h": "e16283b944bb3648"
+},
+"https://aobklab.com/glossary/tax-optimization-tech/": {
+"d": "2026-12-05",
+"h": "f09b47281532a565"
+},
+"https://aobklab.com/glossary/tax-saving-funds/": {
+"d": "2026-12-05",
+"h": "3905eab0821ad586"
+},
+"https://aobklab.com/glossary/tcfd/": {
+"d": "2026-12-05",
+"h": "20576af019e67fa8"
+},
+"https://aobklab.com/glossary/tco/": {
+"d": "2026-12-05",
+"h": "a045f148552ce0fc"
+},
+"https://aobklab.com/glossary/team-composition/": {
+"d": "2026-12-05",
+"h": "162a9af6fbb02cf1"
+},
+"https://aobklab.com/glossary/team-topologies/": {
+"d": "2026-12-05",
+"h": "e0a3e73bafb4fd9b"
+},
+"https://aobklab.com/glossary/tech-radar/": {
+"d": "2026-12-05",
+"h": "a26395cff2ec901b"
+},
+"https://aobklab.com/glossary/technical-debt/": {
+"d": "2026-12-05",
+"h": "f4f94bb602af0e6a"
+},
+"https://aobklab.com/glossary/technical-vulnerability-mgmt/": {
+"d": "2026-12-05",
+"h": "5defe1114831c7ea"
+},
+"https://aobklab.com/glossary/technology-roadmap/": {
+"d": "2026-12-05",
+"h": "6bf26a05b645402b"
+},
+"https://aobklab.com/glossary/technology-transfer/": {
+"d": "2026-12-05",
+"h": "57770fb2a1010de8"
+},
+"https://aobklab.com/glossary/telematics/": {
+"d": "2026-12-05",
+"h": "7bbdbfeb1bea1120"
+},
+"https://aobklab.com/glossary/temperature/": {
+"d": "2026-12-05",
+"h": "f15006c3630c04a0"
+},
+"https://aobklab.com/glossary/terms-of-employment/": {
+"d": "2026-12-05",
+"h": "596e41d93aea0b76"
+},
+"https://aobklab.com/glossary/terraform/": {
+"d": "2026-12-05",
+"h": "dbf113ad5adb8b33"
+},
+"https://aobklab.com/glossary/test-cases-procedures/": {
+"d": "2026-12-05",
+"h": "6417d6be867e7fbc"
+},
+"https://aobklab.com/glossary/test-report/": {
+"d": "2026-12-05",
+"h": "16f2e4f166243cb1"
+},
+"https://aobklab.com/glossary/text-to-image/": {
+"d": "2026-12-05",
+"h": "527e51012442bb57"
+},
+"https://aobklab.com/glossary/text-to-speech/": {
+"d": "2026-12-05",
+"h": "8fa94ba3b545ac5a"
+},
+"https://aobklab.com/glossary/tgo/": {
+"d": "2026-12-05",
+"h": "5d3cd7fdcf669e8f"
+},
+"https://aobklab.com/glossary/thai-electronic-evidence/": {
+"d": "2026-12-05",
+"h": "e6b5f20fb2299f8d"
+},
+"https://aobklab.com/glossary/thai-esg-fund/": {
+"d": "2026-12-05",
+"h": "b20b8678eff499c8"
+},
+"https://aobklab.com/glossary/thai-innovation-list/": {
+"d": "2026-12-05",
+"h": "10ec6bf8106f4c59"
+},
+"https://aobklab.com/glossary/thaid/": {
+"d": "2026-12-05",
+"h": "bdf46a31cdfa106d"
+},
+"https://aobklab.com/glossary/thailand-taxonomy/": {
+"d": "2026-12-05",
+"h": "a34aa509b1a805c9"
+},
+"https://aobklab.com/glossary/thematic-investing-app/": {
+"d": "2026-12-05",
+"h": "5c25a00d824af8d5"
+},
+"https://aobklab.com/glossary/theory-of-change/": {
+"d": "2026-12-05",
+"h": "b200cd1e5f226b58"
+},
+"https://aobklab.com/glossary/theory-of-constraints/": {
+"d": "2026-12-05",
+"h": "b0bf619e7122b9e5"
+},
+"https://aobklab.com/glossary/third-party-risk-management/": {
+"d": "2026-12-05",
+"h": "b37d4f669fe62573"
+},
+"https://aobklab.com/glossary/threat-27001/": {
+"d": "2026-12-05",
+"h": "6c679f74b46ee05a"
+},
+"https://aobklab.com/glossary/threat-hunting/": {
+"d": "2026-12-05",
+"h": "d9a6557c1de483be"
+},
+"https://aobklab.com/glossary/threat-intelligence/": {
+"d": "2026-12-05",
+"h": "b0aca3ceec695011"
+},
+"https://aobklab.com/glossary/three-d-secure/": {
+"d": "2026-12-05",
+"h": "3e1fbc9f9f783c09"
+},
+"https://aobklab.com/glossary/three-lines-model/": {
+"d": "2026-12-05",
+"h": "4688f5afef753ecc"
+},
+"https://aobklab.com/glossary/time-synchronization/": {
+"d": "2026-12-05",
+"h": "cdf59a5e37bb4471"
+},
+"https://aobklab.com/glossary/timeline-analysis/": {
+"d": "2026-12-05",
+"h": "9f7d7b1a44d51f6b"
+},
+"https://aobklab.com/glossary/timestamp-analysis/": {
+"d": "2026-12-05",
+"h": "f94b7a85b8294d7b"
+},
+"https://aobklab.com/glossary/timestomping/": {
+"d": "2026-12-05",
+"h": "fd57a59139b05376"
+},
+"https://aobklab.com/glossary/tnfd/": {
+"d": "2026-12-05",
+"h": "bd5d81be6533cb41"
+},
+"https://aobklab.com/glossary/to-be-process/": {
+"d": "2026-12-05",
+"h": "6455565b81a20502"
+},
+"https://aobklab.com/glossary/token/": {
+"d": "2026-12-05",
+"h": "23db4cb211b522e8"
+},
+"https://aobklab.com/glossary/tokenization-card/": {
+"d": "2026-12-05",
+"h": "ad2a126ad2904ddc"
+},
+"https://aobklab.com/glossary/tokenization/": {
+"d": "2026-12-05",
+"h": "74f48f60af7b19d8"
+},
+"https://aobklab.com/glossary/tokenized-securities/": {
+"d": "2026-12-05",
+"h": "a9b68768fcd61997"
+},
+"https://aobklab.com/glossary/tool-validation/": {
+"d": "2026-12-05",
+"h": "dc668ca64ac7dd7b"
+},
+"https://aobklab.com/glossary/top-p/": {
+"d": "2026-12-05",
+"h": "55040d03444e6020"
+},
+"https://aobklab.com/glossary/topic-specific-policies/": {
+"d": "2026-12-05",
+"h": "068f12eca5c06436"
+},
+"https://aobklab.com/glossary/tor-brs/": {
+"d": "2026-12-05",
+"h": "d3be04dd475b397c"
+},
+"https://aobklab.com/glossary/totp/": {
+"d": "2026-12-05",
+"h": "e0e9099861df4206"
+},
+"https://aobklab.com/glossary/traceability-record/": {
+"d": "2026-12-05",
+"h": "4e55a17776667449"
+},
+"https://aobklab.com/glossary/traceability/": {
+"d": "2026-12-05",
+"h": "873624417ccf0e69"
+},
+"https://aobklab.com/glossary/trade-surveillance/": {
+"d": "2026-12-05",
+"h": "d6bcac7172147edb"
+},
+"https://aobklab.com/glossary/transaction-monitoring/": {
+"d": "2026-12-05",
+"h": "fdf92bdc008a8ab5"
+},
+"https://aobklab.com/glossary/transformer/": {
+"d": "2026-12-05",
+"h": "84602806be4ea552"
+},
+"https://aobklab.com/glossary/transition-2013-2022/": {
+"d": "2026-12-05",
+"h": "bd54b75c1ae1adca"
+},
+"https://aobklab.com/glossary/transition-finance/": {
+"d": "2026-12-05",
+"h": "9d8e4c37e90718d3"
+},
+"https://aobklab.com/glossary/travel-rule/": {
+"d": "2026-12-05",
+"h": "091e3a5ea5b6e051"
+},
+"https://aobklab.com/glossary/triage-collection/": {
+"d": "2026-12-05",
+"h": "d46f1f631b1676d5"
+},
+"https://aobklab.com/glossary/triple-helix/": {
+"d": "2026-12-05",
+"h": "f20b6e0c3e335fb0"
+},
+"https://aobklab.com/glossary/trunk-based-development/": {
+"d": "2026-12-05",
+"h": "f8741d498af3a177"
+},
+"https://aobklab.com/glossary/trust-framework/": {
+"d": "2026-12-05",
+"h": "d5b8d2f93a1fc210"
+},
+"https://aobklab.com/glossary/uat/": {
+"d": "2026-12-05",
+"h": "dc928584a630a694"
+},
+"https://aobklab.com/glossary/ubo-identification/": {
+"d": "2026-12-05",
+"h": "b6031c8d1129e68a"
+},
+"https://aobklab.com/glossary/unallocated-space/": {
+"d": "2026-12-05",
+"h": "7a457071c3840e33"
+},
+"https://aobklab.com/glossary/underinsurance/": {
+"d": "2026-12-05",
+"h": "646759056cb45e94"
+},
+"https://aobklab.com/glossary/underwriting/": {
+"d": "2026-12-05",
+"h": "a4ae3ed00ec05444"
+},
+"https://aobklab.com/glossary/unintended-consequences/": {
+"d": "2026-12-05",
+"h": "0b6ab2fad8dea8c6"
+},
+"https://aobklab.com/glossary/unit-economics/": {
+"d": "2026-12-05",
+"h": "493ee1d7ebacc207"
+},
+"https://aobklab.com/glossary/unit-linked/": {
+"d": "2026-12-05",
+"h": "ad80d26ed4f6f5f3"
+},
+"https://aobklab.com/glossary/university-spin-off/": {
+"d": "2026-12-05",
+"h": "13dfe2791618edad"
+},
+"https://aobklab.com/glossary/usability-testing/": {
+"d": "2026-12-05",
+"h": "b09a3be10e4e61e5"
+},
+"https://aobklab.com/glossary/usage-based-insurance/": {
+"d": "2026-12-05",
+"h": "7a042b4a7722b455"
+},
+"https://aobklab.com/glossary/usage-based-pricing/": {
+"d": "2026-12-05",
+"h": "12cf6dc934a90f16"
+},
+"https://aobklab.com/glossary/usb-device-history/": {
+"d": "2026-12-05",
+"h": "6f39ee2832df702f"
+},
+"https://aobklab.com/glossary/use-case-prioritization/": {
+"d": "2026-12-05",
+"h": "3638db9486d85b29"
+},
+"https://aobklab.com/glossary/use-of-proceeds/": {
+"d": "2026-12-05",
+"h": "f5bd18b01f64b7ef"
+},
+"https://aobklab.com/glossary/user-story/": {
+"d": "2026-12-05",
+"h": "340cbbe3d6237863"
+},
+"https://aobklab.com/glossary/utility-green-tariff/": {
+"d": "2026-12-05",
+"h": "56d90fe336a707d9"
+},
+"https://aobklab.com/glossary/ux-design/": {
+"d": "2026-12-05",
+"h": "91eb654883964fce"
+},
+"https://aobklab.com/glossary/validation-results/": {
+"d": "2026-12-05",
+"h": "668c0b76a4e29481"
+},
+"https://aobklab.com/glossary/validation/": {
+"d": "2026-12-05",
+"h": "a0ab00d30408a0dd"
+},
+"https://aobklab.com/glossary/value-added/": {
+"d": "2026-12-05",
+"h": "7709f3baaf213b17"
+},
+"https://aobklab.com/glossary/value-based-pricing/": {
+"d": "2026-12-05",
+"h": "6d2748be42afbc12"
+},
+"https://aobklab.com/glossary/value-chain/": {
+"d": "2026-12-05",
+"h": "ba89d8cd1938f10e"
+},
+"https://aobklab.com/glossary/value-proposition/": {
+"d": "2026-12-05",
+"h": "87f4e0119addb091"
+},
+"https://aobklab.com/glossary/value-stream-mapping/": {
+"d": "2026-12-05",
+"h": "51d43b68e3dfecee"
+},
+"https://aobklab.com/glossary/vanity-metric/": {
+"d": "2026-12-05",
+"h": "f75a6b452dc72127"
+},
+"https://aobklab.com/glossary/vector-database/": {
+"d": "2026-12-05",
+"h": "eb44aaec50c55902"
+},
+"https://aobklab.com/glossary/velocity-check/": {
+"d": "2026-12-05",
+"h": "e39dc786c3e127f5"
+},
+"https://aobklab.com/glossary/velocity/": {
+"d": "2026-12-05",
+"h": "6364a0916cbf7527"
+},
+"https://aobklab.com/glossary/vendor-lock-in/": {
+"d": "2026-12-05",
+"h": "8f76c9b0663a712a"
+},
+"https://aobklab.com/glossary/vendor-management/": {
+"d": "2026-12-05",
+"h": "57e53ff844ce4cb0"
+},
+"https://aobklab.com/glossary/vendor-risk-monitoring/": {
+"d": "2026-12-05",
+"h": "d3420fe9dc62847b"
+},
+"https://aobklab.com/glossary/vendor-strategy-ai/": {
+"d": "2026-12-05",
+"h": "56dbb201ac8e2a57"
+},
+"https://aobklab.com/glossary/venture-capital-policy/": {
+"d": "2026-12-05",
+"h": "16244b263c785095"
+},
+"https://aobklab.com/glossary/venture-capital/": {
+"d": "2026-12-05",
+"h": "9f8849dab15dc92e"
+},
+"https://aobklab.com/glossary/verifiable-credential/": {
+"d": "2026-12-05",
+"h": "37d92205b7fa15a2"
+},
+"https://aobklab.com/glossary/verification-results/": {
+"d": "2026-12-05",
+"h": "248385fbe84d2ea8"
+},
+"https://aobklab.com/glossary/verification/": {
+"d": "2026-12-05",
+"h": "8581a6d788f22229"
+},
+"https://aobklab.com/glossary/verified-badge/": {
+"d": "2026-12-05",
+"h": "f8f6d90c44ba6417"
+},
+"https://aobklab.com/glossary/version-control-strategy/": {
+"d": "2026-12-05",
+"h": "d78497afa14c2b6c"
+},
+"https://aobklab.com/glossary/vibe-coding/": {
+"d": "2026-12-05",
+"h": "a7d1e125200bac81"
+},
+"https://aobklab.com/glossary/video-kyc/": {
+"d": "2026-12-05",
+"h": "4c6871fd02a89a55"
+},
+"https://aobklab.com/glossary/viral-coefficient/": {
+"d": "2026-12-05",
+"h": "084e689063c9f832"
+},
+"https://aobklab.com/glossary/virtual-card/": {
+"d": "2026-12-05",
+"h": "4fb6ed2d71c630f6"
+},
+"https://aobklab.com/glossary/virtual-machine/": {
+"d": "2026-12-05",
+"h": "8cfab5b2f8926e29"
+},
+"https://aobklab.com/glossary/virtual-power-plant/": {
+"d": "2026-12-05",
+"h": "795dd547e9385e20"
+},
+"https://aobklab.com/glossary/visual-management/": {
+"d": "2026-12-05",
+"h": "2b0b0f59cc60041a"
+},
+"https://aobklab.com/glossary/vital-interest-basis/": {
+"d": "2026-12-05",
+"h": "d3326d41ae8f6de5"
+},
+"https://aobklab.com/glossary/voice-analytics-compliance/": {
+"d": "2026-12-05",
+"h": "e5a2d0de9a21f0e3"
+},
+"https://aobklab.com/glossary/voice-of-customer/": {
+"d": "2026-12-05",
+"h": "5f91bad8e5b7e072"
+},
+"https://aobklab.com/glossary/voicebot/": {
+"d": "2026-12-05",
+"h": "652f22085825d3e8"
+},
+"https://aobklab.com/glossary/volatility/": {
+"d": "2026-12-05",
+"h": "e35759bc3e82ba40"
+},
+"https://aobklab.com/glossary/voluntary-carbon-market/": {
+"d": "2026-12-05",
+"h": "2cf9127fe90fec76"
+},
+"https://aobklab.com/glossary/vse/": {
+"d": "2026-12-05",
+"h": "78931e98bee9dc3b"
+},
+"https://aobklab.com/glossary/vulnerability-27001/": {
+"d": "2026-12-05",
+"h": "b6c8554fbaa784f2"
+},
+"https://aobklab.com/glossary/vulnerability-management/": {
+"d": "2026-12-05",
+"h": "7d17a3ae390a89c3"
+},
+"https://aobklab.com/glossary/waiting-period/": {
+"d": "2026-12-05",
+"h": "d8e61afc61212ae4"
+},
+"https://aobklab.com/glossary/waste-muda/": {
+"d": "2026-12-05",
+"h": "bf77497a13816d80"
+},
+"https://aobklab.com/glossary/waste-to-energy/": {
+"d": "2026-12-05",
+"h": "572818c3eb8db3ef"
+},
+"https://aobklab.com/glossary/waste-to-value/": {
+"d": "2026-12-05",
+"h": "e6e3451d959a6c9b"
+},
+"https://aobklab.com/glossary/water-recycling/": {
+"d": "2026-12-05",
+"h": "00b8bbdc2c56fb58"
+},
+"https://aobklab.com/glossary/waterfall/": {
+"d": "2026-12-05",
+"h": "7ae175e72bf9327e"
+},
+"https://aobklab.com/glossary/wbs/": {
+"d": "2026-12-05",
+"h": "8dfb96c34bff53c7"
+},
+"https://aobklab.com/glossary/wealth-as-a-service/": {
+"d": "2026-12-05",
+"h": "b4067bb4831658b6"
+},
+"https://aobklab.com/glossary/wealth-chatbot/": {
+"d": "2026-12-05",
+"h": "b3c1a1b374bd1970"
+},
+"https://aobklab.com/glossary/wealth-management/": {
+"d": "2026-12-05",
+"h": "390dfdfb663e31fe"
+},
+"https://aobklab.com/glossary/wealthtech/": {
+"d": "2026-12-05",
+"h": "30f97483f828b6b3"
+},
+"https://aobklab.com/glossary/web-capture/": {
+"d": "2026-12-05",
+"h": "4cdf33048e53b7fa"
+},
+"https://aobklab.com/glossary/web-filtering/": {
+"d": "2026-12-05",
+"h": "608c9274b1f07d0a"
+},
+"https://aobklab.com/glossary/webauthn/": {
+"d": "2026-12-05",
+"h": "b5ada6eb893e251e"
+},
+"https://aobklab.com/glossary/webhook-line/": {
+"d": "2026-12-05",
+"h": "3bd48f22e0f52f4b"
+},
+"https://aobklab.com/glossary/webhook-signature/": {
+"d": "2026-12-05",
+"h": "15bbcc8297e733f9"
+},
+"https://aobklab.com/glossary/what-works/": {
+"d": "2026-12-05",
+"h": "26bb70b0421d1caf"
+},
+"https://aobklab.com/glossary/whistleblowing-system/": {
+"d": "2026-12-05",
+"h": "b3986a6a89a5ae73"
+},
+"https://aobklab.com/glossary/wicked-problem/": {
+"d": "2026-12-05",
+"h": "fdecd3b4e824ee1c"
+},
+"https://aobklab.com/glossary/willingness-to-pay/": {
+"d": "2026-12-05",
+"h": "fa4ff882b7e316b0"
+},
+"https://aobklab.com/glossary/win-rate/": {
+"d": "2026-12-05",
+"h": "7ee9dd060c5f25a6"
+},
+"https://aobklab.com/glossary/windows-artifacts/": {
+"d": "2026-12-05",
+"h": "8bb9015c63e913fd"
+},
+"https://aobklab.com/glossary/withdraw-consent/": {
+"d": "2026-12-05",
+"h": "ee215d0c6f9ee340"
+},
+"https://aobklab.com/glossary/work-product/": {
+"d": "2026-12-05",
+"h": "6b93f2cd5d8b90d9"
+},
+"https://aobklab.com/glossary/workflow-automation/": {
+"d": "2026-12-05",
+"h": "edaad5bf6ad05ef7"
+},
+"https://aobklab.com/glossary/workforce-planning/": {
+"d": "2026-12-05",
+"h": "6673a457a8dc8624"
+},
+"https://aobklab.com/glossary/write-blocker/": {
+"d": "2026-12-05",
+"h": "175f966ace54f885"
+},
+"https://aobklab.com/glossary/xbrl/": {
+"d": "2026-12-05",
+"h": "555e1fc0c08ccb02"
+},
+"https://aobklab.com/glossary/yara/": {
+"d": "2026-12-05",
+"h": "783a901f98a97daa"
+},
+"https://aobklab.com/glossary/your-data/": {
+"d": "2026-12-05",
+"h": "2cde3d211b2fa1d1"
+},
+"https://aobklab.com/glossary/zero-commission-trading/": {
+"d": "2026-12-05",
+"h": "d0a14954a1575b35"
+},
+"https://aobklab.com/glossary/zero-day/": {
+"d": "2026-12-05",
+"h": "876940018694980c"
+},
+"https://aobklab.com/glossary/zero-knowledge-proof/": {
+"d": "2026-12-05",
+"h": "dc117d49d127eb28"
+},
+"https://aobklab.com/glossary/zero-shot/": {
+"d": "2026-12-05",
+"h": "df892fcc89710899"
+},
+"https://aobklab.com/glossary/zero-trust/": {
+"d": "2026-12-05",
+"h": "bfe129d18238e30a"
+},
+"https://aobklab.com/glossary/ztna/": {
+"d": "2026-12-05",
+"h": "9df2a76eac947b82"
+},
+"https://aobklab.com/kanawat-klabklaydee/": {
+"d": "2026-12-05",
+"h": "4af844642e2ef226"
+},
+"https://aobklab.com/line-solutions/": {
+"d": "2026-12-05",
+"h": "fc825a61e81ed1d8"
+},
+"https://aobklab.com/topics/ai-dlc/": {
+"d": "2026-12-05",
+"h": "8c880ad23d720291"
+},
+"https://aobklab.com/topics/ai-driven-business/": {
+"d": "2026-12-05",
+"h": "da340940f751733a"
+},
+"https://aobklab.com/topics/ai-governance/": {
+"d": "2026-12-05",
+"h": "168b3940c729e2e6"
+},
+"https://aobklab.com/topics/ai-project-management/": {
+"d": "2026-12-05",
+"h": "ad422b4ea4149f3f"
+},
+"https://aobklab.com/topics/cdp/": {
+"d": "2026-12-05",
+"h": "66ddc860ec19177f"
+},
+"https://aobklab.com/topics/crm/": {
+"d": "2026-12-05",
+"h": "ab9635fa773b3793"
+},
+"https://aobklab.com/topics/fintech/": {
+"d": "2026-12-05",
+"h": "86bc70312b7fe8e6"
+},
+"https://aobklab.com/topics/insurtech/": {
+"d": "2026-12-05",
+"h": "092855502b926ee5"
+},
+"https://aobklab.com/topics/iot/": {
+"d": "2026-12-05",
+"h": "1c48f6f683753e5e"
+},
+"https://aobklab.com/topics/strategic-technology/": {
+"d": "2026-12-05",
+"h": "4df053e6040dde85"
+},
+"https://aobklab.com/vibe-coding-claude-code/": {
+"d": "2026-12-05",
+"h": "67b79a6ac25ccb9f"
+}
+}
