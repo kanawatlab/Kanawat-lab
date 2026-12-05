@@ -935,6 +935,29 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserve
   else if(a=='mail')mailBox('ติดต่อผ่านเว็บไซต์')});}
 /* ---------- issuer logos: only files that exist in /logos/ (list built at deploy) ---------- */
 {const LOGOS={};document.querySelectorAll('.czm[data-code]').forEach(s=>{const f=LOGOS[s.dataset.code];if(!f)return;s.classList.add('logo');s.textContent='';const i=new Image();i.src='logos/'+encodeURIComponent(f);i.alt='';i.loading='lazy';s.appendChild(i)})}
+/* ---------- content moderation for every form: profanity, abuse, spam, bots (runs before each form's own submit handler) ---------- */
+{const NZ=s=>String(s||'').toLowerCase().normalize('NFKC').replace(/[​-‍⁠﻿­]/g,'').replace(/[0@4]/g,m=>({0:'o','@':'a',4:'a'})[m]).replace(/[1!|]/g,'i').replace(/3/g,'e').replace(/[5$]/g,'s').replace(/7/g,'t').replace(/[^a-z฀-๿]/g,'').replace(/(.)\1+/g,'$1');
+ const TH=['เหี้ย','เหี่ย','ควย','เย็ด','เงี่ยน','ส้นตีน','ตีนตบ','สัส','ไอ้สัตว์','อีสัตว์','ไอ้สัด','อีสัด','แม่มึง','พ่อมึง','มึง','หน้าหี','หี','ระยำ','ชาติชั่ว','ชาติหมา','อีดอก','ดอกทอง','อีตัว','กะหรี่','แตด','จัญไร','ตอแหล','ไอ้ควาย','อีควาย','เสือก','เสร่อ','พ่อง','แม่ง','ร่าน','สถุน','สถุล','ไอ้บ้า','อีบ้า','ไอ้โง่','อีโง่','ปัญญาอ่อน','ไอ้หน้าโง่','ห่าราก','ไอ้ห่า','อีห่า','หัวควย','ไอ้เวร','อีเวร','อัปรีย์','ชิบหาย','ฉิบหาย'];
+ const EN=['fuck','fck','fuk','motherfucker','shit','bullshit','bitch','asshole','bastard','cunt','pussy','slut','whore','nigger','nigga','faggot','retard','dickhead','cocksucker','wanker','twat','stfu'];
+ const OK=['หีบ','หีด','สัสดี','สัดส่วน','แม่งาน','แม่งู','แกงกะหรี่','ข้าวกะหรี่','กะหรี่ปั๊บ','กะหรี่ปับ','shitake','shiitake','scunthorpe','cocktail','dickens','therapist','assess','pussycat','retardant','retardation'];
+ const RX=[...new Set(TH.concat(EN).map(NZ))],SAFE=OK.map(NZ);
+ const bad=v=>{let n=NZ(v);if(!n)return '';SAFE.forEach(w=>{n=n.split(w).join('·')});return RX.find(w=>w&&n.includes(w))||''};
+ const spam=v=>{const s=String(v||'');return (s.match(/https?:\/\/|www\./gi)||[]).length>2||/<\s*(script|iframe|a\s)/i.test(s)||/(.)\1{14,}/.test(s)||/\b(casino|viagra|crypto ?airdrop|bitcoin ?giveaway|สล็อต|บาคาร่า|เว็บพนัน|แทงบอล|เครดิตฟรี|ยืนยันตัวตนรับเงิน)\b/i.test(s)};
+ const LK='aobmod',now=()=>Date.now(),st=()=>{try{return JSON.parse(localStorage.getItem(LK)||'{}')}catch(e){return{}}},put=o=>{try{localStorage.setItem(LK,JSON.stringify(o))}catch(e){}};
+ const msg=(f,h)=>{let e=f.querySelector('.qzerr');if(!e){e=document.createElement('p');e.className='qzerr';e.setAttribute('aria-live','polite');(f.querySelector('button[type=submit]')||f.lastElementChild||f).before(e)}e.innerHTML=h};
+ const arm=f=>{if(f.dataset.mod)return;f.dataset.mod=1;const h=document.createElement('input');h.type='text';h.name='website_url';h.tabIndex=-1;h.autocomplete='off';h.setAttribute('aria-hidden','true');h.className='modhp';f.appendChild(h);f.dataset.t0=now()};
+ document.querySelectorAll('form').forEach(arm);new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!=1)return;if(n.tagName=='FORM')arm(n);n.querySelectorAll&&n.querySelectorAll('form').forEach(arm)}))).observe(document.body,{childList:true,subtree:true});
+ document.addEventListener('input',e=>{if(e.target.classList&&e.target.classList.contains('modbad'))e.target.classList.remove('modbad')},true);
+ document.addEventListener('submit',e=>{const f=e.target;if(!(f instanceof HTMLFormElement))return;arm(f);
+  const stop=()=>{e.preventDefault();e.stopImmediatePropagation()},o=st();
+  if(o.lock&&o.lock>now()){stop();msg(f,'⛔ '+T('ระงับการส่งข้อความจากเครื่องนี้ชั่วคราว เนื่องจากพบข้อความไม่เหมาะสมหลายครั้ง กรุณาลองใหม่ในอีก '+Math.ceil((o.lock-now())/60000)+' นาที','Sending is paused on this device after repeated inappropriate messages. Please try again in '+Math.ceil((o.lock-now())/60000)+' minutes.'));return}
+  const hp=f.querySelector('.modhp');if(hp&&hp.value){stop();msg(f,'✅ '+T('ได้รับข้อมูลแล้ว','Received'));return}
+  if(f.dataset.t0&&now()-f.dataset.t0<1500&&f.querySelectorAll('textarea,input[type=text],input:not([type])').length>1){stop();msg(f,T('ส่งเร็วเกินไป กรุณาตรวจข้อมูลแล้วกดส่งอีกครั้ง','That was very fast — please check and send again.'));f.dataset.t0=now()-2000;return}
+  let hit=null,sp=null;f.querySelectorAll('textarea,input').forEach(i=>{if(hit||sp||i.classList.contains('modhp'))return;const t=(i.type||'text').toLowerCase();if(!['text','search','textarea','email','url'].includes(t)&&i.tagName!='TEXTAREA')return;if(!i.value)return;const v=t=='email'?i.value.split('@')[0]:i.value;if(bad(v))hit=i;else if(i.tagName=='TEXTAREA'&&spam(i.value))sp=i});
+  if(!hit&&!sp)return;stop();const el=hit||sp;el.classList.add('modbad');el.focus({preventScroll:false});
+  const k=(o.hits||[]).filter(t=>now()-t<36e5);k.push(now());o.hits=k;if(k.length>=3){o.lock=now()+15*60000;o.hits=[]}put(o);
+  msg(f,hit?'🙏 '+T('ข้อความมีคำไม่สุภาพหรือไม่เหมาะสม กรุณาแก้ไขก่อนส่ง','Your message contains inappropriate language. Please edit it before sending.')+(k.length==2?' '+T('(หากพบอีกครั้ง ระบบจะระงับการส่งชั่วคราว 15 นาที)','(One more and sending will pause for 15 minutes.)'):''):'🙏 '+T('ข้อความดูเหมือนสแปมหรือมีลิงก์มากเกินไป กรุณาแก้ไขก่อนส่ง','This looks like spam or has too many links. Please edit it before sending.'))},true);
+ window.aobMod={bad,spam,NZ}}
 /* ---------- social follower dashboard (social.json; YouTube live if an API key is set) ---------- */
 {let SO={
  "updated": "",
