@@ -551,19 +551,34 @@ const qzStart=(k,lv)=>{lv=QL[lv]?lv:'basic';{const o=lmsGet(),u=o.users[o.cur];i
   let wr=[];if(L.near>1){wr=(b[11]||[]).map(r=>bid[r]).filter(Boolean).slice(0,2)}wr=wr.concat(shuf(src.filter(x=>!wr.includes(x))).slice(0,3-wr.length));
   return {b,mode:L.modes[n%L.modes.length],opts:shuf([b,...wr])}})};qzQ()};
 const cut=(t,n)=>t.length>n?t.slice(0,n-1)+'…':t;
-const qzQ=()=>{clearInterval(qtm);const q=qs.qs[qs.i],b=q.b,SEC=qs.L.sec;let left=SEC;
+let qkey=null;
+const qzQ=()=>{clearInterval(qtm);if(qkey)document.removeEventListener('keydown',qkey);const q=qs.qs[qs.i],b=q.b,SEC=qs.L.sec;let left=SEC,answered=false;const u=lmsUser(),LT='ABCD';
  const PQ={0:['คำใดตรงกับความหมายนี้','Which term matches this meaning',3],2:['คำใดทำงานตามหลักการนี้','Which term works like this',5],3:['สถานการณ์นี้ควรใช้แนวคิดใด','Which concept fits this situation',7],4:['คำแนะนำนี้เกี่ยวกับคำใด','Which term does this advice refer to',9]};
- const prompt=q.mode==1?`<p class="qzp">${T('ข้อใดคือความหมายของ','Which is the meaning of')} <b>${qe(b[1])}</b>?</p>`:`<p class="qzp">${T(PQ[q.mode][0],PQ[q.mode][1])}</p><blockquote class="qzd">${T(qe(b[PQ[q.mode][2]]),qe(b[PQ[q.mode][2]+1]))}</blockquote>`;
- qzEl.innerHTML=`<div class="qzbox"><div class="qztop"><span>${T('ข้อ','Q')} ${qs.i+1}/${qs.N}</span><span class="qzcat">${qs.L.ic} ${T(qs.L.th,qs.L.en)} · ${T(CAT[b[2]][0],CAT[b[2]][1])}</span><span>${T('คะแนน','Score')} <b>${qs.score}</b></span></div>
- <div class="qzt"><span id="qzt"></span></div>${prompt}<div class="qzo">${q.opts.map((o,i)=>`<button type="button" data-i="${i}">${q.mode==1?T(qe(cut(o[3],110)),qe(cut(o[4],110))):qe(o[1])}</button>`).join('')}</div><p class="qzf" id="qzf" aria-live="polite"></p></div>`;
+ const stem=q.mode==1?`<h2 class="qxq">${T('ข้อใดคือความหมายของ','Which is the meaning of')} <mark>${qe(b[1])}</mark> ?</h2>`:`<h2 class="qxq">${T(PQ[q.mode][0],PQ[q.mode][1])} ?</h2><blockquote class="qxs">${T(qe(b[PQ[q.mode][2]]),qe(b[PQ[q.mode][2]+1]))}</blockquote>`;
+ const mm=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
+ const nav=qs.qs.map((_,j)=>{const a=qs.ans[j];return `<i class="${j==qs.i?'cur':a?(a.right?'ok':'no'):''}" title="${j+1}"></i>`}).join('');
+ qzEl.innerHTML=`<div class="qx${q.mode==1?' qxlong':''}"><div class="qxbar"><div class="qxbrand"><b>AOBKLAB</b><span>${T('ระบบทดสอบความรู้','Knowledge Assessment')}</span></div>
+  <div class="qxmeta"><span>👤 ${qe(u?u.n:'')}</span><span>${qs.L.ic} ${T(qs.L.th,qs.L.en)}</span><span>🗂️ ${T(CAT[b[2]][0],CAT[b[2]][1])}</span></div>
+  <div class="qxclock" id="qxclock" role="timer" aria-label="${LG()=='en'?'Time left':'เวลาที่เหลือ'}"><small>${T('เวลาข้อนี้','Time left')}</small><b id="qxsec">${mm(left)}</b></div></div>
+  <div class="qzt qxt"><span id="qzt"></span></div>
+  <div class="qxnav" aria-hidden="true"><span>${T('ความคืบหน้า','Progress')} <b>${qs.i}/${qs.N}</b></span><div>${nav}</div><span>${T('คะแนน','Score')} <b>${qs.score}</b></span></div>
+  <div class="qxbody"><div class="qxno">${T('คำถามที่','Question')} <b>${qs.i+1}</b> ${T('จาก','of')} ${qs.N}</div>${stem}
+  <div class="qzo qxo" role="radiogroup">${q.opts.map((o,i)=>`<button type="button" role="radio" aria-checked="false" data-i="${i}"><span class="qxl">${LT[i]}</span><span class="qxa">${q.mode==1?T(qe(cut(o[3],140)),qe(cut(o[4],140))):qe(o[1])}</span><span class="qxm" aria-hidden="true"></span></button>`).join('')}</div>
+  <p class="qxhint">⌨️ ${T('กด A B C D หรือ 1–4 เพื่อเลือกคำตอบ · Enter เพื่อไปข้อถัดไป','Press A B C D or 1–4 to answer · Enter for next')}</p></div>
+  <div class="qxfoot"><p class="qzf qxf" id="qzf" aria-live="polite">${T('เลือกคำตอบที่ถูกต้องที่สุดเพียงข้อเดียว','Choose the single best answer')}</p><button type="button" class="qznext qxnext" id="qznext" disabled>${qs.i+1<qs.N?T('ข้อถัดไป','Next'):T('ส่งคำตอบและดูผล','Submit & see results')} →</button></div></div>`;
  const bar=document.getElementById('qzt');bar.style.transition='none';bar.style.transform='scaleX(1)';requestAnimationFrame(()=>{bar.style.transition=`transform ${SEC}s linear`;bar.style.transform='scaleX(0)'});
- const done=(i)=>{clearInterval(qtm);const right=i!=null&&q.opts[i][0]==b[0];qzEl.querySelectorAll('.qzo button').forEach((x,j)=>{x.disabled=true;if(q.opts[j][0]==b[0])x.classList.add('ok');else if(j==i)x.classList.add('no')});
+ const nx=document.getElementById('qznext'),go=()=>{if(!answered)return;document.removeEventListener('keydown',qkey);qkey=null;qs.i++;qs.i<qs.N?qzQ():qzEnd()};nx.addEventListener('click',go);
+ const done=(i)=>{if(answered)return;answered=true;clearInterval(qtm);const right=i!=null&&q.opts[i][0]==b[0];qzEl.querySelectorAll('.qzo button').forEach((x,j)=>{x.disabled=true;if(j==i)x.setAttribute('aria-checked','true');if(q.opts[j][0]==b[0])x.classList.add('ok');else if(j==i)x.classList.add('no')});
   if(right){qs.ok++;qs.score+=10+Math.floor(left/2)}qs.ans.push({b,right});
-  document.getElementById('qzf').innerHTML=(right?T('✅ ถูกต้อง!','✅ Correct!'):i==null?T('⏰ หมดเวลา','⏰ Time’s up'):T('❌ ยังไม่ใช่','❌ Not quite'))+` — <a href="#blog-${b[0]}" target="_blank">${T('อ่านคำนี้','Read this term')}</a> <button type="button" class="qznext" id="qznext">${qs.i+1<qs.N?T('ข้อต่อไป →','Next →'):T('ดูผล →','See results →')}</button>`;
-  document.getElementById('qznext').focus();document.getElementById('qznext').addEventListener('click',()=>{qs.i++;qs.i<qs.N?qzQ():qzEnd()})};
+  const ci=q.opts.findIndex(o=>o[0]==b[0]);
+  document.getElementById('qzf').innerHTML=(right?`<b class="qxok">✅ ${T('ถูกต้อง','Correct')}</b>`:i==null?`<b class="qxno2">⏰ ${T('หมดเวลา','Time’s up')}</b> ${T('คำตอบที่ถูกคือ','The answer is')} <b>${LT[ci]}</b>`:`<b class="qxno2">❌ ${T('ยังไม่ถูก','Incorrect')}</b> ${T('คำตอบที่ถูกคือ','The answer is')} <b>${LT[ci]}</b>`)+` · <a href="#blog-${b[0]}" target="_blank">${T('อ่านคำนี้','Read this term')}</a>`;
+  nx.disabled=false;nx.focus({preventScroll:true})};
  qzEl.querySelector('.qzo').addEventListener('click',e=>{const x=e.target.closest('button');if(x&&!x.disabled)done(+x.dataset.i)});
- qtm=setInterval(()=>{left--;if(left<=0)done(null)},1000)};
-const qzEnd=()=>{const pct=qs.ok/qs.N,pass=pct>=qs.L.pass,o=lmsGet(),u=o.users[o.cur];
+ qkey=e=>{if(e.ctrlKey||e.metaKey||e.altKey||/input|textarea|select/i.test((e.target.tagName||'')))return;const k=e.key.toUpperCase();let i=LT.indexOf(k);if(i<0&&/^[1-4]$/.test(k))i=+k-1;if(i>=0&&i<q.opts.length&&!answered){e.preventDefault();done(i)}else if(k=='ENTER'&&answered&&document.activeElement!==nx){e.preventDefault();go()}};document.addEventListener('keydown',qkey);
+ const ck=document.getElementById('qxclock'),sec=document.getElementById('qxsec');
+ qtm=setInterval(()=>{left--;sec.textContent=mm(Math.max(0,left));ck.classList.toggle('warn',left<=5);if(left<=0)done(null)},1000);
+ if(qs.i==0)qzEl.scrollIntoView({behavior:'smooth',block:'start'})};
+const qzEnd=()=>{if(qkey){document.removeEventListener('keydown',qkey);qkey=null}const pct=qs.ok/qs.N,pass=pct>=qs.L.pass,o=lmsGet(),u=o.users[o.cur];
  if(u){const at=u.a.filter(x=>x.st=='run').pop();if(at){Object.assign(at,{c:qs.ok,t:qs.N,s:qs.score,p:pass?1:0,st:'done',dur:Math.round((Date.now()-at.d)/1000)})}lmsPut(o)}
  const grade=pct==1?T('ระดับเซียน 🏆','Master 🏆'):pct>=.9?T('ยอดเยี่ยม 🌟','Excellent 🌟'):pass?T('ผ่าน 👍','Pass 👍'):T('อีกนิดเดียว 💪','Almost there 💪');
  qzEl.innerHTML=`<div class="qzbox qzres"><div class="qzbig"><b>${qs.ok}/${qs.N}</b><span>${grade}</span><small>${qs.L.ic} ${T('ระดับ','Level')} ${T(qs.L.th,qs.L.en)} · ${T('คะแนนรวม','Total score')} ${qs.score} · ${catName(qs.k)}</small></div>

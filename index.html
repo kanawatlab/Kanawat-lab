@@ -716,6 +716,27 @@ video{background:#0d1b3e}
 .sodc ul{list-style:none;display:flex;gap:14px;margin:0;padding:0;color:var(--mute);font-size:14px}.sodc ul b{color:var(--ink)}.sodgo{font-weight:700;font-size:14px}.sodc.fb .sodgo{color:light-dark(#0b5fcc,#8db4ff)}.sodc.yt .sodgo{color:light-dark(#c00000,#ff8a8a)}.sodu{margin:8px 0 0;font-size:12.5px;color:var(--mute)}
 @media(max-width:620px){.sodg{grid-template-columns:1fr}}
 .modhp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0;pointer-events:none}.modbad{border-color:#dc2626!important;box-shadow:0 0 0 3px color-mix(in srgb,#dc2626 25%,transparent)!important}
+.qx{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--bg);box-shadow:0 24px 50px -34px rgba(15,23,42,.55);scroll-margin-top:80px}
+.qxbar{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding:12px 18px;background:#0b1b3a;color:#e6eeff}.qxbrand{display:grid;line-height:1.15}.qxbrand b{letter-spacing:.06em;color:#7fe3bd}.qxbrand span{font-size:12px;opacity:.8}
+.qxmeta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;justify-content:center}.qxmeta span{white-space:nowrap}
+.qxclock{display:grid;justify-items:end;line-height:1.1}.qxclock small{font-size:11px;opacity:.75}.qxclock b{font-size:1.7rem;font-variant-numeric:tabular-nums;letter-spacing:.04em}.qxclock.warn b{color:#ff8a8a;animation:qxp .5s ease-in-out infinite alternate}@keyframes qxp{to{opacity:.45}}
+.qxt{margin:0;border-radius:0;height:5px}
+.qxnav{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:10px 18px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute);background:var(--soft)}.qxnav b{color:var(--ink)}.qxnav>div{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}.qxnav i{width:12px;height:12px;border-radius:3px;border:1px solid var(--line);background:var(--bg)}.qxnav i.ok{background:#16a34a;border-color:#16a34a}.qxnav i.no{background:#dc2626;border-color:#dc2626}.qxnav i.cur{border:2px solid var(--v);background:color-mix(in srgb,var(--v) 25%,var(--bg))}
+.qxbody{padding:26px clamp(18px,4vw,40px) 10px}.qxno{font-size:14px;color:var(--mute);margin:0 0 8px;text-transform:uppercase;letter-spacing:.04em}.qxno b{color:var(--v);font-size:1.15rem}
+.qxq{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.45;margin:0 0 14px}.qxq mark{background:color-mix(in srgb,var(--v) 16%,transparent);color:inherit;padding:0 .25em;border-radius:6px}
+.qxs{margin:0 0 20px;padding:16px 20px;border-left:5px solid var(--v);border-radius:0 14px 14px 0;background:var(--soft);font-size:clamp(1.2rem,2.3vw,1.55rem);line-height:1.65;font-weight:500}
+.qxo{display:grid;gap:10px;margin:0 0 6px}.qxo button{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;width:100%;text-align:left;padding:14px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:clamp(1.02rem,1.6vw,1.15rem);line-height:1.5;cursor:pointer;transition:border-color .12s,background .12s,transform .12s}
+.qxlong .qxo button{font-size:clamp(.98rem,1.4vw,1.05rem)}
+.qxo button:hover:not(:disabled),.qxo button:focus-visible{border-color:var(--v);background:color-mix(in srgb,var(--v) 7%,var(--bg));outline:none;transform:translateX(2px)}
+.qxl{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:var(--soft);border:1px solid var(--line);font-weight:800;font-size:1.05rem;color:var(--v)}
+.qxm{font-size:1.3rem;font-weight:800;width:1.6em;text-align:center}
+.qxo button:disabled{cursor:default}.qxo button.ok{border-color:#16a34a;background:color-mix(in srgb,#16a34a 12%,var(--bg))}.qxo button.ok .qxl{background:#16a34a;color:#fff;border-color:#16a34a}.qxo button.ok .qxm::after{content:'✓';color:#16a34a}
+.qxo button.no{border-color:#dc2626;background:color-mix(in srgb,#dc2626 10%,var(--bg))}.qxo button.no .qxl{background:#dc2626;color:#fff;border-color:#dc2626}.qxo button.no .qxm::after{content:'✗';color:#dc2626}
+.qxo button:disabled:not(.ok):not(.no){opacity:.55}
+.qxhint{font-size:12.5px;color:var(--mute);margin:10px 0 0}
+.qxfoot{position:sticky;bottom:0;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px clamp(18px,4vw,40px);border-top:1px solid var(--line);background:color-mix(in srgb,var(--soft) 92%,transparent);backdrop-filter:blur(6px)}
+.qxf{margin:0;font-size:15px}.qxok{color:#16a34a}.qxno2{color:#dc2626}.qxnext{min-height:48px;padding:0 26px}.qxnext:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:700px){.qxbar{grid-template-columns:1fr auto}.qxmeta{grid-column:1/-1;grid-row:2;justify-content:flex-start;font-size:12.5px}.qxnav{grid-template-columns:1fr 1fr}.qxnav>div{grid-column:1/-1;grid-row:2}.qxnav span:last-child{text-align:right}.qxo button{gap:10px;padding:12px}.qxl{width:36px;height:36px}.qxhint{display:none}}
 .abbio p{margin:0 0 12px;line-height:1.75}.abbio p:last-child{margin:0}.abbio b{color:var(--ink,inherit)}
 .abhead{display:grid;grid-template-columns:clamp(240px,28vw,340px) minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;margin-bottom:32px}
 .portrait{margin:0;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:1;background:#0a2580;box-shadow:0 20px 40px -20px rgba(10,37,128,.6),0 0 0 6px var(--soft)}
@@ -1248,6 +1269,6 @@ footer{padding:0 max(5vw,16px);font-size:14px;color:var(--mute);background:var(-
 </div>
 <div class="fbar"><span class="fbl"><a class="fpqc" id="fpqc" href="#tech" hidden title="Post-quantum TLS"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="pqg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fe0b0"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs><path d="M16 2.5l11 4v8.6c0 7-4.7 12.3-11 14.4C9.7 27.4 5 22.1 5 15.1V6.5z" fill="url(#pqg)"/><path d="M11 16.2l3.4 3.4L21.2 12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="fpt"><b>PQC</b><small><span data-l="th">ปลอดภัยแบบหลังควอนตัม</span><span data-l="en">Post-quantum secured</span> · <em id="fpqk">ML-KEM</em></small></span></a><span>© 2026 Kanawat Klabklaydee · <a href="#copyright" class="fpl">CC BY-NC 4.0</a> · <span data-l="th">ประเทศไทย</span><span data-l="en">Thailand</span></span></span><span class="fbr"><button type="button" class="cklink" id="ck-open"><span data-l="th">ตั้งค่าคุกกี้</span><span data-l="en">Cookie settings</span></button><a href="#top" class="ftop"><span data-l="th">กลับขึ้นด้านบน</span><span data-l="en">Back to top</span> ↑</a></span></div></footer>
 
-<script src="/data/app.4c1c84908a.js" defer></script>
+<script src="/data/app.d432c96d29.js" defer></script>
 </body>
 </html>
